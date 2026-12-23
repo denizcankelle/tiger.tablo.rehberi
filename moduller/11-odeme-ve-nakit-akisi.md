@@ -60,7 +60,7 @@
 | `PAYNO` | smallint |  | Ödeme num. † |
 | `DELAYTOTAL` | float |  | Gecikme Tutarı † |
 | `LASTSENDREMLEV` | int |  | Gönderim seviyesi † |
-| `POINTTRANS` | smallint |  |  † |
+| `POINTTRANS` | smallint |  | Puan hareketi * † |
 | `BANKPAYDATE` | datetime |  | Geri Ödeme Tarihi (Banka) † |
 | `POSCOMSN` | float |  | Hizmet † |
 | `POINTCOMSN` | float |  | Komisyon † |
@@ -400,16 +400,16 @@ Nakit akış raporu kartları
 | `SDATE` | datetime |  | Başlangıç tarihi * |
 | `FDATE` | datetime |  | Bitiş tarihi * |
 | `INCEXPTYP` | smallint |  | Gelir/gider türü * |
-| `BANKDTYP` | smallint |  |  |
-| `BANKCTYP` | smallint |  |  |
-| `CSTCHCKS` | smallint |  |  |
-| `CSTPNOTES` | smallint |  |  |
+| `BANKDTYP` | smallint |  | Banka borç hareket türü * |
+| `BANKCTYP` | smallint |  | Banka alacak hareket türü * |
+| `CSTCHCKS` | smallint |  | Müşteri çekleri dahil * |
+| `CSTPNOTES` | smallint |  | Müşteri senetleri dahil * |
 | `DATE_` | datetime |  | Tarih |
 | `BRNCHSTRG1` … `BRNCHSTRG5` | varchar |  | İşyeri listesi * (5 alan) |
-| `BRNCHSTRCAP` | varchar |  |  |
+| `BRNCHSTRCAP` | varchar |  | İşyeri listesi başlığı * |
 | `USRNR` | int |  | Kullanıcı numarası * |
-| `STRMDATE` | datetime |  |  |
-| `FTRMDATE` | datetime |  |  |
+| `STRMDATE` | datetime |  | Vade başlangıç tarihi * |
+| `FTRMDATE` | datetime |  | Vade bitiş tarihi * |
 
 **İndeksler:** `REPCODE`
 

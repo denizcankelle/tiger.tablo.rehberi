@@ -238,11 +238,11 @@ Sabit kıymet zimmet hareketleri *
 | `FACTORY` | smallint |  | Fabrika |
 | `DEPARTMENT` | smallint |  | Bölüm |
 | `WAREHOUSE` | smallint |  | Ambar * |
-| `FADEPARTMENT` | varchar |  |  |
+| `FADEPARTMENT` | varchar |  | Sabit kıymetin bölümü * |
 | `AMOUNT` | float |  | Miktar/tutar |
 | `DATE_` | datetime |  | Tarih |
 | `LASTTRANDATE` | datetime |  | Son hareket tarihi * |
-| `HAVEDATE` | datetime |  |  |
+| `HAVEDATE` | datetime |  | Teslim alma tarihi * |
 | `PLNDUEDATE` | datetime |  | Planlanan vade tarihi * |
 | `DUEDATE` | datetime |  | Vade |
 | `FASTATUS` | smallint |  | Sabit kıymet durumu * |
@@ -271,12 +271,12 @@ Sabit kıymete bağlanan giderler *
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `FAREGISTREF` | int |  | Sabit kıymet kaydı referansı * |
-| `FAEXPITEMREF` | int |  |  |
-| `FAEXSTFCREF` | int |  |  |
-| `FAEXSTLINEREF` | int |  |  |
-| `FAEXPTYP` | smallint |  |  |
-| `FAEXPBINDDATE` | datetime |  |  |
-| `FAEXPFAREGREF` | int |  |  |
+| `FAEXPITEMREF` | int |  | Gider kalemi referansı * |
+| `FAEXSTFCREF` | int |  | Giderin malzeme fişi referansı * |
+| `FAEXSTLINEREF` | int |  | Giderin malzeme hareketi referansı * |
+| `FAEXPTYP` | smallint |  | Gider türü * |
+| `FAEXPBINDDATE` | datetime |  | Giderin bağlanma tarihi * |
+| `FAEXPFAREGREF` | int |  | Giderin bağlandığı sabit kıymet referansı * |
 | `DEVIR` | smallint |  | Devir |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
@@ -297,11 +297,11 @@ Sabit kıymet yeni değer kayıtları *
 | `DATE_` | datetime |  | Tarih |
 | `NEWVALUE` | float |  | Yeni değer * |
 | `LINENO_` | smallint |  | Satır numarası |
-| `ACCFLG` | smallint |  |  |
+| `ACCFLG` | smallint |  | Muhasebeleştirildi işareti * |
 | `ACCFICHEREF` | int |  | Genel Muhasebe Fişi Referansı |
 | `REPORTRATE` | float |  | RD Kuru |
 | `NEWREPORTNET` | float |  | Yeni değer (RD) * |
-| `DEPTABTYP` | smallint |  |  |
+| `DEPTABTYP` | smallint |  | Amortisman tablosu türü * |
 | `LINEEXP` | varchar |  | Satır Açıklaması |
 
 
@@ -501,7 +501,7 @@ Leasing ödeme planı satırları *
 | `MAINREMAINED` | float |  | Kalan ana para * |
 | `TRCURR` | smallint |  | İD Türü |
 | `TRRATE` | float |  | İşlem dövizi kuru |
-| `BOSTATUS` | smallint |  |  |
+| `BOSTATUS` | smallint |  | Ödeme satırı durumu * |
 | `VATINPAYMENTTOTAL` | float |  | KDV dahil ödeme tutarı * |
 | `PAYMENTTYPE` | smallint |  | Ödeme türü |
 | `WFSTATUS` | int |  | İş akışı durumu |
@@ -513,10 +513,10 @@ Leasing ödeme planı satırları *
 | `INTRATE` | float |  | Faiz Oranı |
 | `NPVTODAYVAL` | float |  | Net bugünkü değer * |
 | `TENANCY` | float |  | Kira tutarı * |
-| `RENTOBL` | float |  |  |
+| `RENTOBL` | float |  | Kira yükümlülüğü * |
 | `DEPRECIATION` | float |  | Amortisman * |
 | `PROFITLOSS` | float |  | Kâr/zarar * |
-| `ACTACCREF` | int |  |  |
+| `ACTACCREF` | int |  | Gerçekleşen muhasebe hesabı referansı * |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
 

@@ -553,7 +553,7 @@ Talep fişi satırları
 | `PRCURR` | smallint |  | Fiyatlandırma dövizi türü |
 | `PRPRICE` | float |  | Fiyat (Fiyatlandırma dövizi) |
 | `VARIANTREF` | int |  | Varyant referansı * |
-| `MEETWITHSTOCK` | smallint |  |  |
+| `MEETWITHSTOCK` | smallint |  | Stoktan karşıla * |
 | `FICHETYPE` | smallint |  | Fiş Türü |
 | `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
 | `PRODORDTYP` | smallint |  | Üretim emri türü * |
@@ -705,7 +705,7 @@ Satınalma teklifleri ve sözleşmeleri *
 | `POFFERENDDT` | datetime |  | Teklif bitiş tarihi * |
 | `REVISNR` | varchar |  | Teklif revizyon num. |
 | `LASTREVISION` | smallint |  | Son Revizyon |
-| `CHECKAMOUNT` | smallint |  |  |
+| `CHECKAMOUNT` | smallint |  | Miktar kontrolü * |
 | `SLSOPPRREF` | int |  | Satış fırsatı referansı * |
 | `SLSACTREF` | int |  | Satış faaliyeti referansı * |
 | `SLSCUSTREF` | int |  | CRM müşterisi referansı * |
@@ -714,16 +714,16 @@ Satınalma teklifleri ve sözleşmeleri *
 | `TOTALEXADDTAX` | float |  | İstisna ek vergi toplamı * |
 | `APPROVE` | smallint |  | Onay bilgisi * |
 | `APPROVEDATE` | datetime |  | Onay tarihi * |
-| `CHECKPRICE` | smallint |  |  |
-| `TRANSFERWITHPAY` | smallint |  |  |
-| `FCSTATUSREF` | int |  |  |
-| `CHECKTOTAL` | smallint |  |  |
+| `CHECKPRICE` | smallint |  | Fiyat kontrolü * |
+| `TRANSFERWITHPAY` | smallint |  | Ödeme bilgisiyle aktar * |
+| `FCSTATUSREF` | int |  | Fiş statüsü referansı * |
+| `CHECKTOTAL` | smallint |  | Tutar kontrolü * |
 | `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
 | `CANTCREDEDUCT` | smallint |  | Tevkifat uygulanamaz * |
 | `DEDUCTIONPART1` | smallint |  | Tevkifat oranı (pay/payda) 1 * |
 | `DEDUCTIONPART2` | smallint |  | Tevkifat oranı (pay/payda) 2 * |
 | `GLOBALID` | varchar |  | Global kimlik * |
-| `DEFAULTFICHE` | smallint |  |  |
+| `DEFAULTFICHE` | smallint |  | Öndeğer fiş * |
 | `LEASINGREF` | int |  | Leasing kaydı referansı * |
 | `CAMPAIGNCODE` | varchar |  | Kampanya kodu * |
 | `ADDEXPENSESVAT` | float |  | Ek masraf KDV'si * |
@@ -733,14 +733,14 @@ Satınalma teklifleri ve sözleşmeleri *
 | `DELIVERYCODE` | varchar |  | Teslimat kodu * |
 | `EINVOICETYP` | smallint |  | e-Fatura türü * |
 | `EINVOICE` | smallint |  | e-Fatura işareti * |
-| `PUBLICBNACCREF` | int |  |  |
-| `ACCEPTEINVPUBLIC` | smallint |  |  |
+| `PUBLICBNACCREF` | int |  | Kamu ödemesi banka hesabı referansı * |
+| `ACCEPTEINVPUBLIC` | smallint |  | Kamu kurumu e-Fatura mükellefi * |
 | `INSTEADOFDESP` | smallint |  | İrsaliye yerine geçer * |
 | `VATEXCEPTCODE` | varchar |  | KDV istisna kodu * |
 | `VATEXCEPTREASON` | varchar |  | KDV istisna nedeni * |
 | `ATAXEXCEPTCODE` | varchar |  | Ek vergi istisna kodu * |
 | `ATAXEXCEPTREASON` | varchar |  | Ek vergi istisna nedeni * |
-| `TAXFREECHX` | smallint |  |  |
+| `TAXFREECHX` | smallint |  | Vergisiz satış (Tax Free) işareti * |
 | `ORGDATE` | datetime |  | İlk tarih * |
 | `ACTRENTING` | smallint |  | Kiralama * |
 | `ADDDISCOUNTSVAT` | float |  | Ek indirim KDV'si * |
@@ -759,12 +759,12 @@ Satınalma teklifleri ve sözleşmeleri *
 | `CMPAYMENTTOTAL` | float |  | Sözleşme ödeme toplamı * |
 | `CMPRICE` | float |  | Sözleşme fiyatı * |
 | `CMPAIDTOTAL` | float |  | Sözleşme ödenen tutar * |
-| `CMCANDEDUCT` | smallint |  |  |
+| `CMCANDEDUCT` | smallint |  | Sözleşmede tevkifat uygulanabilir * |
 | `CMDEDUCTPART1` | smallint |  | Sözleşme tevkifat oranı (pay/payda) 1 * |
 | `CMDEDUCTPART2` | smallint |  | Sözleşme tevkifat oranı (pay/payda) 2 * |
 | `CMVAT` | float |  | Sözleşme KDV oranı * |
-| `CMDEVIRODEMEBAKIYE` | float |  |  |
-| `PAYERMICRO` | smallint |  |  |
+| `CMDEVIRODEMEBAKIYE` | float |  | Sözleşme devir ödeme bakiyesi * |
+| `PAYERMICRO` | smallint |  | Ödeyici mikro bilgisi * |
 | `CONTACTREF` | int |  | İlgili Kişi referansı |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
@@ -895,7 +895,7 @@ Satınalma teklif/sözleşme satırları *
 | `PURCHOFFNR` | smallint |  | Satınalma teklif numarası * |
 | `DEMFICHEREF` | int |  | Talep fişi referansı * |
 | `DEMTRANSREF` | int |  | Talep satırı referansı * |
-| `ALTPROMFLAG` | smallint |  |  |
+| `ALTPROMFLAG` | smallint |  | Alternatif promosyon işareti * |
 | `VARIANTREF` | int |  | Varyant referansı * |
 | `REFLVATACCREF` | int |  | Yansıtılan KDV hesabı referansı * |
 | `REFLVATOTHACCREF` | int |  | Yansıtılan KDV karşı hesabı referansı * |
@@ -918,7 +918,7 @@ Satınalma teklif/sözleşme satırları *
 | `EXADDTAXAMNT` | float |  | İstisna ek vergi tutarı * |
 | `EUVATSTATUS` | int |  | AB KDV durumu * |
 | `ADDTAXVATMATRAH` | float |  | Ek vergi KDV matrahı * |
-| `CAMPPAYDEFREF` | int |  |  |
+| `CAMPPAYDEFREF` | int |  | Kampanya ödeme planı referansı * |
 | `RPRICE` | float |  | RD birim fiyat * |
 | `ORGDUEDATE` | datetime |  | İlk teslim tarihi * |
 | `ORGAMOUNT` | float |  | İlk miktar * |
@@ -933,7 +933,7 @@ Satınalma teklif/sözleşme satırları *
 | `PARENTLNREF` | int |  | Üst satır referansı * |
 | `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
 | `DISTEXPVAT` | float |  | Dağıtılan masraf KDV'si * |
-| `SHIPPEDAMNTSUGG` | float |  |  |
+| `SHIPPEDAMNTSUGG` | float |  | Sevk edilen miktar (öneri) * |
 | `RESERVEAMOUNT` | float |  | Rezerve miktarı * |
 | `DEDUCTCODE` | varchar |  | Tevkifat kodu * |
 | `BOMTYPE` | smallint |  | Reçete türü * |
@@ -955,7 +955,7 @@ Satınalma teklif/sözleşme satırları *
 | `DRAFTSTOCKNAME2` | varchar |  | Taslak malzeme adı 2 * |
 | `DRAFTSTOCKNAME3` | varchar |  | Taslak malzeme adı 3 * |
 | `PARENTSTOCKREF` | int |  | Üst malzeme referansı * |
-| `PURCHOFFCAPTION` | varchar |  |  |
+| `PURCHOFFCAPTION` | varchar |  | Satınalma teklif başlığı * |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 

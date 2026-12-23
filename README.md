@@ -55,9 +55,8 @@ Netsis kullanıyorsanız: [Netsis Tablo Rehberi](https://github.com/denizcankell
 ## Okuma notları
 
 - Tablo adlarındaki `XXX` firma, `XX` dönem numarasıdır: `LG_XXX_XX_INVOICE` → `LG_001_01_INVOICE`.
-- Sonunda `*` olan açıklamalar yalnızca tablo veya alan adına bakılarak yorumlandı.
+- Sonunda `*` olan açıklamalar yalnızca tablo veya alan adına bakılarak yorumlandı; kullanmadan önce doğrulayın.
 - Sonunda `†` olan alanlar yalnızca eski sürüm tablo listesinde geçiyor; sizin sürümünüzde olmayabilir.
-- Açıklaması boş alanlar henüz yazılmadı (621 alan).
 - Metin uzunlukları eski sürüm dokümanından alındı; yeni sürümlerde daha uzun olabilir.
 - RD raporlama dövizi, İD işlem dövizi demektir.
 - Adı `REF` ile biten alanlar genellikle başka bir tablonun `LOGICALREF` alanını gösterir.

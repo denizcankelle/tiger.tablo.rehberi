@@ -420,7 +420,7 @@ Kampanya kartları
 | `VARIABLEDEFS23` | varchar |  | Değişken tanımı 23 * |
 | `VARIABLEDEFS24` | varchar |  | Değişken tanımı 24 * |
 | `VARIABLEDEFS25` | varchar |  | Değişken tanımı 25 * |
-| `CLAPPLYCOUNT` | smallint |  |  |
+| `CLAPPLYCOUNT` | smallint |  | Cari hesaba uygulama sayısı * |
 | `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
 | `VARIABLEDEFS31` | varchar |  | Değişken tanımı 31 * |
 | `VARIABLEDEFS32` | varchar |  | Değişken tanımı 32 * |
@@ -714,8 +714,8 @@ Satış tahmini başlıkları *
 | `AMOUNTTYPE` | smallint |  | Miktar türü * |
 | `GRPVARIANT` | smallint |  | Varyanta göre grupla * |
 | `CORRECTION` | smallint |  | Düzeltme * |
-| `EXTCOUNT` | smallint |  |  |
-| `CYCLECOUNT` | smallint |  |  |
+| `EXTCOUNT` | smallint |  | Ek dönem sayısı * |
+| `CYCLECOUNT` | smallint |  | Döngü sayısı * |
 
 **İndeksler:** `CODE`
 
@@ -743,7 +743,7 @@ Satış tahmini satırları *
 | `PREVAMOUNT` | float |  | Önceki miktar * |
 | `AMOUNT` | float |  | Miktar/tutar |
 | `CASTAMOUNT` | float |  | Tahmin miktarı * |
-| `ERRVAL` | float |  |  |
+| `ERRVAL` | float |  | Tahmin hata değeri * |
 | `METHODNO` | smallint |  | Yöntem numarası * |
 
 

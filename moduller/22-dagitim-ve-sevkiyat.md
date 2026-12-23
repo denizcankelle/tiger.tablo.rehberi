@@ -42,7 +42,7 @@ Dağıtım emirleri
 | `SALESMANREF` | int |  | Satış Temsilcisi Referansı |
 | `GODATE` | datetime |  | Dağıtım aracı başlangıç tarihi |
 | `RETURNDATE` | datetime |  | Dağıtım aracı iade tarihi |
-| `ORDFCWITHPAY` | smallint |  |  |
+| `ORDFCWITHPAY` | smallint |  | Ödemeli sipariş fişi * |
 | `AFFECTCOLLATRL` | smallint |  | Teminat riskini etkiler * |
 | `AFFECTRISK` | smallint |  | Riski etkiler * |
 | `BRANCH` | smallint |  | İşyeri |
@@ -251,8 +251,8 @@ Dağıtım araçları
 | `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir |
 | `WFSTATUS` | int |  | Kullanımda Değil |
 | `UNITCOST` | float |  | Birim maliyeti |
-| `UNITCOSTCODE` | varchar |  |  |
-| `WAITINGPRICE` | float |  |  |
+| `UNITCOSTCODE` | varchar |  | Birim maliyet kodu * |
+| `WAITINGPRICE` | float |  | Bekleme ücreti * |
 | `FIXEDPRICE` | float |  | Sabit fiyat * |
 | `MINIMALPRICE` | float |  | Asgari fiyat * |
 | `ITMSPECODE` | varchar |  | Malzeme özel kodu * |
@@ -294,7 +294,7 @@ Araçların cari hesap/sevkiyat adresi günleri *
 | `DAYNR` | smallint |  | Gün numarası * |
 | `SHIPBEGTIME` | int |  | Sevkiyat başlangıç saati * |
 | `SHIPENDTIME` | int |  | Sevkiyat bitiş saati * |
-| `CANGO` | smallint |  |  |
+| `CANGO` | smallint |  | Sevkiyat yapılabilir * |
 | `LINENR` | smallint |  | Satır numarası |
 
 

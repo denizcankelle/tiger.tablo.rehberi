@@ -469,7 +469,7 @@ Cari hesabın sevkiyat adresleri
 | `ACTIVE` | smallint |  | Kullanım durumu |
 | `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir |
 | `EMAILADDR` | varchar |  | E-Posta Adresi |
-| `INCHANGE` | varchar |  |  |
+| `INCHANGE` | varchar |  | İlgili kişi * |
 | `TELCODES1` | varchar |  | Telefon alan kodu 1 * |
 | `TELCODES2` | varchar |  | Telefon alan kodu 2 * |
 | `FAXCODE` | varchar |  | Faks alan kodu * |
@@ -597,14 +597,14 @@ Cari hesap parametre başlıkları *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `CLLOGOID` | varchar |  |  |
+| `CLLOGOID` | varchar |  | Cari hesabın Logo ID bilgisi * |
 | `ISDEFAULT` | smallint |  | Öndeğer * |
 | `INACTIVE` | smallint |  | Kullanım dışı * |
 | `GROUPED` | smallint |  | Gruplanmış * |
 | `GROUPTYPE` | smallint |  | Grup türü * |
-| `BCINITIALIZED` | smallint |  |  |
+| `BCINITIALIZED` | smallint |  | Barkod ayarı yapıldı * |
 | `BCBARCODETYPE` | smallint |  | Barkod türü * |
-| `BCCODE128SUBSET` | smallint |  |  |
+| `BCCODE128SUBSET` | smallint |  | Code 128 barkod alt kümesi * |
 | `BCROTATION` | smallint |  | Barkod döndürme açısı * |
 | `BCSHOWCODE` | smallint |  | Barkod kodunu göster * |
 | `BCBARWIDTH` | smallint |  | Barkod çubuk genişliği * |
@@ -612,12 +612,12 @@ Cari hesap parametre başlıkları *
 | `BCBARCOLOR` | int |  | Barkod çubuk rengi * |
 | `BCFONTCOLOR` | int |  | Barkod yazı rengi * |
 | `CARDTYPE` | smallint |  | Kart Türü |
-| `BCINITIALIZEDEA` | smallint |  |  |
-| `BCINITIALIZEDDE` | smallint |  |  |
-| `BCINITIALIZEDQR` | smallint |  |  |
-| `BCINITIALIZEDQRMM` | smallint |  |  |
-| `BCINITIALIZEDQREI` | smallint |  |  |
-| `BCINITIALIZEDQREA` | smallint |  |  |
+| `BCINITIALIZEDEA` | smallint |  | Barkod ayarı yapıldı (e-Arşiv) * |
+| `BCINITIALIZEDDE` | smallint |  | Barkod ayarı yapıldı (e-İrsaliye) * |
+| `BCINITIALIZEDQR` | smallint |  | Karekod ayarı yapıldı * |
+| `BCINITIALIZEDQRMM` | smallint |  | Karekod ayarı yapıldı (e-Müstahsil makbuzu) * |
+| `BCINITIALIZEDQREI` | smallint |  | Karekod ayarı yapıldı (e-Fatura) * |
+| `BCINITIALIZEDQREA` | smallint |  | Karekod ayarı yapıldı (e-Arşiv) * |
 
 **İndeksler:** `CLLOGOID` + `GROUPED`; `ISDEFAULT`
 

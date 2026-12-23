@@ -262,7 +262,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 | `LINENR` | smallint |  | Satır Numarası |
 | `OVERLAPTYPE` | smallint |  | Örtüşme tipi |
 | `OVERLAPAMNT` | float |  | Örtüşme miktarı |
-| `OVERLAPMETHOD` | smallint |  |  |
+| `OVERLAPMETHOD` | smallint |  | Örtüşme yöntemi * |
 
 **İlişkiler**
 
@@ -334,7 +334,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 | `FACTORYNR` | smallint |  | Fabrika Numarası |
 | `PRODORDTYP` | smallint |  | Üretim emri türü * |
 | `BOMTYPE` | smallint |  | Reçete türü * |
-| `NEXTLEVBOMTYPE` | smallint |  |  |
+| `NEXTLEVBOMTYPE` | smallint |  | Alt seviye reçete türü * |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
@@ -530,7 +530,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 | `MOVEBATCH` | float |  | Taşıma partisi |
 | `MOVETIME` | int |  | Taşıma süresi |
 | `CALCTYP` | smallint |  | İşlem süresi hesaplama türü |
-| `WAITBATCH` | float |  |  |
+| `WAITBATCH` | float |  | Bekleme parti miktarı * |
 | `WAITTIME` | int |  | Bekleme süresi * |
 
 **İlişkiler**

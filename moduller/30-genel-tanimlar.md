@@ -205,13 +205,13 @@ Döviz türleri
 | `COEF` | smallint |  | Katsayı * |
 | `SUBDIGITS` | smallint |  | Küsurat hane sayısı * |
 | `SUBNAME` | varchar |  | Küsurat adı * |
-| `DIVFLAG` | smallint |  |  |
+| `DIVFLAG` | smallint |  | Bölerek çevir * |
 | `EMUCURR` | smallint |  | Euro bölgesi para birimi * |
 | `EURORATE` | float |  | Euro kuru * |
-| `SUBLIMIT` | smallint |  |  |
+| `SUBLIMIT` | smallint |  | Küsurat sınırı * |
 | `CURSYMBOL` | varchar |  | Döviz simgesi * |
 | `ROUNDMTD` | smallint |  | Yuvarlama yöntemi * |
-| `TRIEXCH` | smallint |  |  |
+| `TRIEXCH` | smallint |  | Çapraz (üçlü) kur * |
 | `CURINUSE` | smallint |  | Döviz kullanımda * |
 | `GLOBALID` | varchar |  | Global kimlik * |
 
@@ -234,27 +234,27 @@ Döviz parametreleri *
 | `EXCTYPHEADS2` | varchar |  | Kur türü başlığı 2 * |
 | `EXCTYPHEADS3` | varchar |  | Kur türü başlığı 3 * |
 | `EXCTYPHEADS4` | varchar |  | Kur türü başlığı 4 * |
-| `USEEXCTYPE` | smallint |  |  |
+| `USEEXCTYPE` | smallint |  | Kullanılacak kur türü * |
 | `PTOLERPERC` | smallint |  | Pozitif tolerans yüzdesi * |
 | `NTOLERPERC` | smallint |  | Negatif tolerans yüzdesi * |
-| `CHKTOLER` | smallint |  |  |
-| `CHKTOLEREXC` | smallint |  |  |
-| `CHKTOLERTRN` | smallint |  |  |
-| `MONFRAC` | smallint |  |  |
-| `USEEXCTYPEITM` | smallint |  |  |
-| `USEEXCTYPEPRCH` | smallint |  |  |
-| `USEEXCTYPESALE` | smallint |  |  |
-| `USEEXCTYPECL` | smallint |  |  |
-| `USEEXCTYPECS` | smallint |  |  |
-| `USEEXCTYPEBN` | smallint |  |  |
-| `USEEXCTYPECASH` | smallint |  |  |
-| `USEEXCTYPEIMPORT` | smallint |  |  |
-| `USEEXCTYPEEXPORT` | smallint |  |  |
-| `CHSEXCCOL3` | smallint |  |  |
-| `CHSEXCCOL4` | smallint |  |  |
-| `CHSEXCCOL1` | smallint |  |  |
-| `CHSEXCCOL2` | smallint |  |  |
-| `CHKCURRTRNS` | smallint |  |  |
+| `CHKTOLER` | smallint |  | Tolerans kontrolü * |
+| `CHKTOLEREXC` | smallint |  | Kurda tolerans kontrolü * |
+| `CHKTOLERTRN` | smallint |  | Harekette tolerans kontrolü * |
+| `MONFRAC` | smallint |  | Para küsurat hanesi * |
+| `USEEXCTYPEITM` | smallint |  | Malzemede kullanılacak kur türü * |
+| `USEEXCTYPEPRCH` | smallint |  | Satınalmada kullanılacak kur türü * |
+| `USEEXCTYPESALE` | smallint |  | Satışta kullanılacak kur türü * |
+| `USEEXCTYPECL` | smallint |  | Cari hesapta kullanılacak kur türü * |
+| `USEEXCTYPECS` | smallint |  | Çek/senette kullanılacak kur türü * |
+| `USEEXCTYPEBN` | smallint |  | Bankada kullanılacak kur türü * |
+| `USEEXCTYPECASH` | smallint |  | Kasada kullanılacak kur türü * |
+| `USEEXCTYPEIMPORT` | smallint |  | İthalatta kullanılacak kur türü * |
+| `USEEXCTYPEEXPORT` | smallint |  | İhracatta kullanılacak kur türü * |
+| `CHSEXCCOL3` | smallint |  | Seçilen kur sütunu 3 * |
+| `CHSEXCCOL4` | smallint |  | Seçilen kur sütunu 4 * |
+| `CHSEXCCOL1` | smallint |  | Seçilen kur sütunu 1 * |
+| `CHSEXCCOL2` | smallint |  | Seçilen kur sütunu 2 * |
+| `CHKCURRTRNS` | smallint |  | Döviz hareketi kontrolü * |
 
 **İndeksler:** `FIRMNR`
 
@@ -616,7 +616,7 @@ Organizasyon şeması tanımları *
 | `ENDDATE` | datetime |  | Bitiş Tarihi |
 | `CODE` | varchar |  | Kod |
 | `EXP` | varchar |  | Açıklama * |
-| `GROUPING` | smallint |  |  |
+| `GROUPING` | smallint |  | Gruplama * |
 
 **İndeksler:** `CODE` + `REVDATE`; `CHARTID` + `REVDATE`
 
@@ -633,14 +633,14 @@ Organizasyon şeması pozisyonları *
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `CHARTREF` | int |  | Organizasyon şeması referansı * |
-| `WORKID` | int |  |  |
+| `WORKID` | int |  | Pozisyon kimliği * |
 | `UPID` | int |  | Üst pozisyon kimliği * |
 | `BEGDATE` | datetime |  | Başlangıç tarihi |
 | `DEPTNR` | smallint |  | Bölüm numarası * |
 | `CODE` | varchar |  | Kod |
 | `EXP` | varchar |  | Açıklama * |
 | `UNITNR` | smallint |  | Birim Numarası |
-| `ASSISTANT` | smallint |  |  |
+| `ASSISTANT` | smallint |  | Yardımcı pozisyon * |
 | `EXPCENTER` | varchar |  | Masraf merkezi * |
 
 **İndeksler:** `CHARTREF` + `WORKID`; `CHARTREF` + `UPID` + `CODE`

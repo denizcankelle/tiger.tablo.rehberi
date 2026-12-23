@@ -202,7 +202,7 @@ Bakım emirleri *
 | `MAINTFAREGREF` | int |  | Bakım yapılan sabit kıymet referansı * |
 | `MAINTWSREF` | int |  | Bakım yapılan iş istasyonu referansı * |
 | `MAINTTYPE` | smallint |  | Bakım türü * |
-| `MAINTITEMTYPE` | smallint |  |  |
+| `MAINTITEMTYPE` | smallint |  | Bakım yapılan malzeme türü * |
 | `MAINTTMPLREF` | int |  | Bakım şablonu referansı * |
 | `MAINTDURATION` | float |  | Bakım süresi * |
 | `MAINTDURATIONTYPE` | smallint |  | Bakım süre birimi * |
@@ -214,7 +214,7 @@ Bakım emirleri *
 | `ACTBEGTIME` | int |  | Gerçekleşen Başlama Zamanı |
 | `ACTENDDATE` | datetime |  | Gerçekleşen Bitiş Tarihi |
 | `ACTENDTIME` | int |  | Gerçekleşen Bitiş Zamanı |
-| `ISEXPENSE` | smallint |  |  |
+| `ISEXPENSE` | smallint |  | Gider mi * |
 | `ACTMTRLCOST` | float |  | Gerçekleşen malzeme maliyeti * |
 | `ACTSRVCOST` | float |  | Gerçekleşen hizmet maliyeti * |
 | `ACTEMPCOST` | float |  | Gerçekleşen çalışan maliyeti * |
@@ -264,7 +264,7 @@ Bakım emri satırları *
 | `UINFO1` | float |  | Birim çevrim katsayısı 1 |
 | `UINFO2` | float |  | Birim çevrim katsayısı 2 |
 | `UINFO3` … `UINFO8` | float |  | Boyut Katsayısı (6 alan) |
-| `USAGESLIP` | smallint |  |  |
+| `USAGESLIP` | smallint |  | Sarf fişi * |
 | `BRANCH` | smallint |  | İşyeri |
 | `DEPARTMENT` | smallint |  | Bölüm |
 | `FACTORYNR` | smallint |  | Fabrika Numarası |

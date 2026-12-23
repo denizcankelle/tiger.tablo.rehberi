@@ -97,7 +97,7 @@ Sistem alanları: `SITEID`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CRE
 | `WORKPHONE` | varchar | 16 | İş telefonu |
 | `HOMEPHONE` | varchar | 16 | Ev Tel. |
 | `MOBPHONE` | varchar | 16 | Mobil Telefon |
-| `ASSTPHONE` | varchar | 16 |  |
+| `ASSTPHONE` | varchar | 16 | Asistan telefonu * |
 | `OFFICEFAX` | varchar | 16 | Ofis faks num. |
 | `EMAILADDR` | varchar | 51 | E-Posta Adresi |
 | `ADDR1` | varchar | 51 | Adres İlk Satır |
@@ -113,11 +113,11 @@ Sistem alanları: `SITEID`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CRE
 | `TOWN` | varchar | 51 | İlçe açıklaması |
 | `DISTRICTCODE` | varchar | 13 | Semt Kodu |
 | `DISTRICT` | varchar | 51 | Semt Açıklaması |
-| `WORKPHCOD` | varchar |  |  |
-| `HOMEPHCOD` | varchar |  |  |
-| `MOBPHCOD` | varchar |  |  |
-| `ASSTPHCOD` | varchar |  |  |
-| `OFFFAXCOD` | varchar |  |  |
+| `WORKPHCOD` | varchar |  | İş telefonu alan kodu * |
+| `HOMEPHCOD` | varchar |  | Ev telefonu alan kodu * |
+| `MOBPHCOD` | varchar |  | Cep telefonu alan kodu * |
+| `ASSTPHCOD` | varchar |  | Asistan telefonu alan kodu * |
+| `OFFFAXCOD` | varchar |  | İş faksı alan kodu * |
 | `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
 
 Sistem alanları: `SITEID`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `RECSTATUS`
@@ -290,7 +290,7 @@ Satış fırsatları
 | `COMMENTS` | varchar | 121 | Açıklama (Başarılı / Hatalı) |
 | `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir |
 | `REPORTRATE` | float |  | RD Kuru |
-| `REPORTREV` | float |  |  |
+| `REPORTREV` | float |  | Beklenen gelir (RD) * |
 | `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
 
 Sistem alanları: `SITEID`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `RECSTATUS`

@@ -304,7 +304,7 @@ Müstahsil makbuzu kesinti parametreleri *
 | `EK3PER` | float |  | Ek kesinti 3 oranı (%) * |
 | `EK4PER` | float |  | Ek kesinti 4 oranı (%) * |
 | `EK5PER` | float |  | Ek kesinti 5 oranı (%) * |
-| `BORSAMAXVALUE` | float |  |  |
+| `BORSAMAXVALUE` | float |  | Borsa kesintisi üst sınırı * |
 
 
 ## LG_XXX_XX_OKCINFO
@@ -325,7 +325,7 @@ Müstahsil makbuzu kesinti parametreleri *
 | `TIME_` | int |  | Zaman |
 | `SERIALNUMBER` | varchar |  | Seri numarası * |
 | `ZNUMBER` | varchar |  | Z raporu numarası * |
-| `FIXEDVALUE` | varchar |  |  |
+| `FIXEDVALUE` | varchar |  | Sabit değer * |
 | `LINENR` | smallint |  | Satır numarası |
 | `STFREF` | int |  | Malzeme fişi referansı * |
 
@@ -360,7 +360,7 @@ Taksit kartları *
 | `WFSTATUS` | int |  | Kullanımda Değil |
 | `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir |
 | `PRINTCNT` | smallint |  | Basılmış Toplam Hesap |
-| `RETURN_` | float |  |  |
+| `RETURN_` | float |  | İade tutarı * |
 | `DEVIR` | smallint |  | Devir |
 | `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
 
@@ -429,7 +429,7 @@ Fatura eşleştirme tanımları *
 | `NAME` | varchar |  | Ad/açıklama |
 | `INVCLIENTREF` | int |  | Fatura cari hesap referansı * |
 | `BASEDONTAXRATE` | smallint |  | Vergi oranına göre * |
-| `BASEDONSRVNO` | smallint |  |  |
+| `BASEDONSRVNO` | smallint |  | Hizmet numarasına göre * |
 | `AGGINVOICE` | smallint |  | Toplu fatura * |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
@@ -447,7 +447,7 @@ Fatura eşleştirme satırları *
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `LINETYPE` | smallint |  | Satır Tipi |
-| `UIMTCHTBLREF` | int |  |  |
+| `UIMTCHTBLREF` | int |  | Fatura eşleştirme tanımı referansı * |
 | `SERVICEREF` | int |  | Hizmet kartı referansı * |
 | `SERVICENO` | varchar |  | Hizmet numarası * |
 | `TAXRATE` | float |  | Vergi oranı * |
