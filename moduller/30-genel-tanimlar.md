@@ -121,7 +121,7 @@ Kayıtların diğer dillerdeki açıklamaları
 | `CNTRNR` | int |  | Ülke numarası * |
 | `CODE` | varchar |  | Kod |
 | `NAME` | varchar |  | Ad/açıklama |
-| `NAME2` | varchar |  | Açıklama 2 * |
+| `NAME2` | varchar |  | Açıklama 2 |
 | `NETFLAG` | varchar |  | Ağ işareti * |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
@@ -143,7 +143,7 @@ Semtler/mahalleler
 | `TOWNNR` | int |  | İlçe numarası * |
 | `CODE` | varchar |  | Kod |
 | `NAME` | varchar |  | Ad/açıklama |
-| `NAME2` | varchar |  | Açıklama 2 * |
+| `NAME2` | varchar |  | Açıklama 2 |
 | `NETFLAG` | varchar |  | Ağ işareti * |
 | `POSTCODE` | varchar |  | Posta kodu |
 
@@ -213,7 +213,7 @@ Döviz türleri
 | `ROUNDMTD` | smallint |  | Yuvarlama yöntemi * |
 | `TRIEXCH` | smallint |  | Çapraz (üçlü) kur * |
 | `CURINUSE` | smallint |  | Döviz kullanımda * |
-| `GLOBALID` | varchar |  | Global kimlik * |
+| `GLOBALID` | varchar |  | Global kimlik |
 
 **İndeksler:** `FIRMNR` + `CURTYPE`; `FIRMNR` + `CURCODE`; `GLOBALID`
 
@@ -294,9 +294,9 @@ Firma döviz kurları *
 | `RATES3` | float |  | Kur 3 |
 | `RATES4` | float |  | Kur 4 |
 | `EDATE` | datetime |  | Bitiş tarihi * |
-| `GLOBALID` | varchar |  | Global kimlik * |
-| `APPROVE` | smallint |  | Onay bilgisi * |
-| `APPROVEDATE` | datetime |  | Onay tarihi * |
+| `GLOBALID` | varchar |  | Global kimlik |
+| `APPROVE` | smallint |  | Kilit/onay bilgisi |
+| `APPROVEDATE` | datetime |  | Kilit/onay tarihi |
 
 **İndeksler:** `LREF`; `CRTYPE` + `DATE_`; `DATE_` + `CRTYPE`; `CRTYPE` + `EDATE` + `LREF`; `EDATE` + `CRTYPE` + `LREF`; `GLOBALID`; `LREF`; `CRTYPE` + `DATE_`; `DATE_` + `CRTYPE`; `CRTYPE` + `EDATE` + `LREF`; `EDATE` + `CRTYPE` + `LREF`; `GLOBALID`; `LREF`; `CRTYPE` + `DATE_`; `DATE_` + `CRTYPE`; `CRTYPE` + `EDATE` + `LREF`; `EDATE` + `CRTYPE` + `LREF`; `GLOBALID`; `LREF`; `CRTYPE` + `DATE_`; `DATE_` + `CRTYPE`; `CRTYPE` + `EDATE` + `LREF`; `EDATE` + `CRTYPE` + `LREF`; `GLOBALID`; `LREF`; `CRTYPE` + `DATE_`; `DATE_` + `CRTYPE`; `CRTYPE` + `EDATE` + `LREF`; `EDATE` + `CRTYPE` + `LREF`; `GLOBALID`
 
@@ -314,7 +314,7 @@ Firma döviz kurları *
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `CODE` | varchar |  | Kod |
 | `NAME` | varchar |  | Ad/açıklama |
-| `NAME2` | varchar |  | Açıklama 2 * |
+| `NAME2` | varchar |  | Açıklama 2 |
 
 **İndeksler:** `CODE`
 

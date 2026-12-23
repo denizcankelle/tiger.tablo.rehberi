@@ -79,7 +79,7 @@ Tedarikçi değerlendirme kriterleri *
 | `TEXTINC` | smallint |  | Ayrıntılı açıklama var |
 | `DEFAULT_` | smallint |  | Öndeğer * |
 | `CRTYPE` | smallint |  | Tür |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
 
@@ -163,7 +163,7 @@ Değerlendirme kriter setleri *
 | `COUNTRYCODE` | varchar |  | Ülke Kodu |
 | `WFSTATUS` | int |  | İş akışı durumu |
 | `TEXTINC` | smallint |  | Ayrıntılı açıklama var |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
 
@@ -262,12 +262,12 @@ Tedarikçi değerlendirme sonuçları *
 | `ENDDATE` | datetime |  | Bitiş Tarihi |
 | `CLIENTREF` | int |  | Cari hesap referansı |
 | `ITEMREF` | int |  | Malzeme Kartı Referansı |
-| `VARIANTREF` | int |  | Varyant referansı * |
+| `VARIANTREF` | int |  | Varyant referansı |
 | `SPEVALCRSETREF` | int |  | Değerlendirme kriter seti referansı * |
 | `SCORE` | float |  | Puan |
 | `WFSTATUS` | int |  | İş akışı durumu |
 | `TEXTINC` | smallint |  | Ayrıntılı açıklama var |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
@@ -291,7 +291,7 @@ Kriter bazında değerlendirme sonuçları *
 | `SPEVALCRREF` | int |  | Değerlendirme kriteri referansı * |
 | `CLIENTREF` | int |  | Cari hesap referansı |
 | `ITEMREF` | int |  | Malzeme Kartı Referansı |
-| `VARIANTREF` | int |  | Varyant referansı * |
+| `VARIANTREF` | int |  | Varyant referansı |
 | `LINENO_` | smallint |  | Satır numarası |
 | `WEIGHT` | float |  | Ağırlık |
 | `SCORE` | float |  | Puan |
@@ -317,7 +317,7 @@ Alt kriter bazında değerlendirme sonuçları *
 | `SPEVALCRLNREF` | int |  | Değerlendirme kriteri satırı referansı * |
 | `CLIENTREF` | int |  | Cari hesap referansı |
 | `ITEMREF` | int |  | Malzeme Kartı Referansı |
-| `VARIANTREF` | int |  | Varyant referansı * |
+| `VARIANTREF` | int |  | Varyant referansı |
 | `LINENO_` | smallint |  | Satır numarası |
 | `WEIGHT` | float |  | Ağırlık |
 | `SCORE` | float |  | Puan |

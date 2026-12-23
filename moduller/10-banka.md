@@ -136,7 +136,7 @@ Banka fişlerinin başlık bilgileri
 | `LINEEXCTYP` | smallint |  | Döviz Türü (Satır) |
 | `REPDEBIT` | float |  | Borç (RD) |
 | `REPCREDIT` | float |  | Alacak (RD) |
-| `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir (1- Evet, 0- Hayır) |
+| `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir (1: Evet, 0: Hayır) |
 | `CANCELLEDACC` | smallint |  | Muhasebeleştirme İşlemi İptal Edilmiş † |
 | `WFSTATUS` | int |  | Kullanımda Değil † |
 | `CRCARDWZD` | smallint |  | Kredi kartı sihirbazıyla oluşturuldu * † |
@@ -361,7 +361,7 @@ Banka kredi kartları (kredi tanımları) *
 | `PROJECTREF` | int |  | Proje Referansı |
 | `CREATEBNFICHE` | smallint |  | Banka fişi oluştur * |
 | `PAYBEGDATE` | datetime |  | Ödeme başlangıç tarihi * |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 | `CRESTATUS` | smallint |  | Kredi durumu * |
 | `PPIASDEBT` | smallint |  | Peşin ödenen faizi borç say * |
 | `STRUCTDATE` | datetime |  | Yapılandırma tarihi * |
@@ -488,7 +488,7 @@ Akreditifler *
 | `REDCLAUSE` | smallint |  | Kırmızı şartlı akreditif * |
 | `GREENCLAUSE` | smallint |  | Yeşil şartlı akreditif * |
 | `TEXTINC` | smallint |  | Ayrıntılı açıklama var |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 | `INSTALLDATE` | datetime |  | Kurulum tarihi * |
 | `LASTINSTALLDATE` | datetime |  | Son kurulum tarihi * |
 | `CLIENTREF` | int |  | Cari hesap referansı |

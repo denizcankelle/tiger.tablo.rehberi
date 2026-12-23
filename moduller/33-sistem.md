@@ -163,7 +163,7 @@ Firmalar
 | `ACTAREA` | smallint |  | Faaliyet alanı * |
 | `SECTOR` | smallint |  | Sektör * |
 | `SRCCRITERIA` | varchar |  | Arama ölçütü * |
-| `CONSCODEREF` | int |  | Konsolosluk kodu referansı * |
+| `CONSCODEREF` | int |  | Konsolosluk kodu referansı |
 | `TCELLAPPID` | varchar |  | Turkcell uygulama kimliği * |
 | `TCELLAPPPW` | varchar |  | Turkcell uygulama parolası * |
 | `DNCNSTLEN` | smallint |  | Sabit belge numarası uzunluğu * |

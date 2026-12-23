@@ -4,7 +4,7 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`LG_XXX_CLCARD`](#lg_xxx_clcard) | Cari hesap kartları (alıcı ve satıcılar) | 118 |
+| [`LG_XXX_CLCARD`](#lg_xxx_clcard) | Cari hesap kartları (alıcı ve satıcılar) | 131 |
 | [`LG_XXX_XX_CLFICHE`](#lg_xxx_xx_clfiche) | Cari hesap fişlerinin başlık bilgileri | 54 |
 | [`LG_XXX_XX_CLFLINE`](#lg_xxx_xx_clfline) | Cari hesap hareketleri | 68 |
 | [`LG_XXX_XX_CLTOTFIL`](#lg_xxx_xx_cltotfil) | Cari hesapların aylık borç/alacak toplamları | 7 |
@@ -58,7 +58,7 @@ Cari hesap kartları (alıcı ve satıcılar)
 | `WARNFAXNR` | varchar | 16 | Faks Numarası |
 | `CLANGUAGE` | smallint |  | Dil |
 | `VATNR` | varchar | 33 | KDV numarası |
-| `BLOCKED` | smallint |  | Engellenmiş (0: Evet; 1: Hayır) |
+| `BLOCKED` | smallint |  | Bloke durumu. Kaynakta 0: evet, 1: hayır yazıyor; ters olabilir, doğrulayın |
 | `BANKBRANCHS1` … `BANKBRANCHS7` | varchar | 17 | Banka Şubesi Numarası (7 alan) |
 | `BANKACCOUNTS1` … `BANKACCOUNTS7` | varchar | 17 | Banka Hesabı Numarası (7 alan) |
 | `DELIVERYMETHOD` | varchar | 13 | Teslimat Şekli |
@@ -123,6 +123,19 @@ Cari hesap kartları (alıcı ve satıcılar)
 | `STATECODE` | varchar | 13 | Eyalet Kodu † |
 | `STATENAME` | varchar | 41 | Eyalet İsmi † |
 | `WFLOWCRDREF` | int |  | İş Akış Kartı Referansı † |
+| `SPECODE2` | varchar |  | Özel kod 2 ‡ |
+| `SPECODE3` | varchar |  | Özel kod 3 ‡ |
+| `SPECODE4` | varchar |  | Özel kod 4 ‡ |
+| `SPECODE5` | varchar |  | Özel kod 5 ‡ |
+| `NAME` | varchar |  | Ad (şahıs şirketi) ‡ |
+| `SURNAME` | varchar |  | Soyadı (şahıs şirketi) ‡ |
+| `TCKNO` | varchar |  | T.C. kimlik numarası ‡ |
+| `ISPERSCOMP` | smallint |  | Şahıs şirketi (0: hayır, 1: evet; evet ise vergi numarası yerine TCKNO kullanılır) ‡ |
+| `ACCEPTEINV` | smallint |  | e-Fatura mükellefi (0: hayır, 1: evet) ‡ |
+| `EMAILADDR2` | varchar |  | E-posta adresi 2 ‡ |
+| `EMAILADDR3` | varchar |  | E-posta adresi 3 ‡ |
+| `LONGITUDE` | varchar |  | Boylam ‡ |
+| `LATITUTE` | varchar |  | Enlem (alan adı veritabanında da böyle yazılır) ‡ |
 
 Sistem alanları: `SITEID`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `RECSTATUS`
 
@@ -493,7 +506,7 @@ Cari hesabın sevkiyat adresleri
 | `TCKNO` | varchar |  | T.C. kimlik numarası * |
 | `SNAME` | varchar |  | Şahıs adı * |
 | `SSURNAME` | varchar |  | Şahıs soyadı * |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 

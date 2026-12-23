@@ -188,13 +188,13 @@ Malzeme birimlerinin barkodları *
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `ITMUNITAREF` | int |  | Malzeme birimi referansı * |
 | `ITEMREF` | int |  | Malzeme Kartı Referansı |
-| `VARIANTREF` | int |  | Varyant referansı * |
+| `VARIANTREF` | int |  | Varyant referansı |
 | `UNITLINEREF` | int |  | Birim referansı(UNITSETL) |
 | `LINENR` | smallint |  | Satır numarası |
 | `BARCODE` | varchar |  | Barkod |
 | `TYP` | smallint |  | Tür |
 | `WBARCODESHIFT` | smallint |  | Terazi barkodu kaydırma * |
-| `GLOBALID` | varchar |  | Global kimlik * |
+| `GLOBALID` | varchar |  | Global kimlik |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
 
@@ -247,15 +247,15 @@ Malzeme varyantları
 | `UNITSETREF` | int |  | Birim Seti Referansı |
 | `QCCSETREF` | int |  | Kalite Kontrol Kriter Seti Referansı |
 | `TEXTINC` | smallint |  | Ayrıntılı açıklama var |
-| `USEDINPERIODS` | smallint |  | Dönemlerde kullanıldı * |
+| `USEDINPERIODS` | smallint |  | Diğer dönemlerde kullanıldı |
 | `ORGLOGOID` | varchar |  | Kaynak veri merkezi kaydı |
 | `CREATEDIN` | smallint |  | Oluşturulduğu yer * |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
-| `NAME2` | varchar |  | Açıklama 2 * |
-| `SPECODE2` | varchar |  | Özel kod 2 * |
-| `SPECODE3` | varchar |  | Özel kod 3 * |
-| `SPECODE4` | varchar |  | Özel kod 4 * |
-| `SPECODE5` | varchar |  | Özel kod 5 * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
+| `NAME2` | varchar |  | Açıklama 2 |
+| `SPECODE2` | varchar |  | Özel kod 2 |
+| `SPECODE3` | varchar |  | Özel kod 3 |
+| `SPECODE4` | varchar |  | Özel kod 4 |
+| `SPECODE5` | varchar |  | Özel kod 5 |
 | `STGRPCODE` | varchar |  | Malzeme Grup Kodu |
 | `PRODUCERCODE` | varchar |  | Üretici Kodu |
 | `IMAGEINC` | smallint |  | Resim var |
@@ -281,7 +281,7 @@ Varyanta atanan özellik değerleri *
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `ITEMREF` | int |  | Malzeme Kartı Referansı |
-| `VARIANTREF` | int |  | Varyant referansı * |
+| `VARIANTREF` | int |  | Varyant referansı |
 | `CHARCODEREF` | int |  | Özellik Kodu Referansı |
 | `CHARVALREF` | int |  | Özellik değeri referansı |
 | `LINENR` | smallint |  | Satır numarası |
@@ -360,7 +360,7 @@ Varyantların ambar bazında genel toplamları *
 | `COUNTDEC` | float |  | Sayım Eksiği |
 | `DISTRESERVED` | float |  | Dağıtım rezerve miktarı |
 | `ONVEHICLE` | float |  | Dağıtımda |
-| `VARIANTREF` | int |  | Varyant referansı * |
+| `VARIANTREF` | int |  | Varyant referansı |
 | `PLNRSRVPRODIN` | float |  | Planlanan rezerve (üretimden giriş) * |
 | `PLNRSRVPRODOUT` | float |  | Planlanan rezerve (üretime çıkış) * |
 | `PLNRSRVWHOUSEIN` | float |  | Planlanan rezerve (ambar girişi) * |
@@ -396,7 +396,7 @@ Varyantların aylık alış/satış toplamları *
 | `PURCHASES_DISCAMNT` | float |  | Alış indirim tutarı * |
 | `PURCHASES_RETAMNT` | float |  | Alış iade miktarı * |
 | `YEAR_` | smallint |  | Yıl |
-| `VARIANTREF` | int |  | Varyant referansı * |
+| `VARIANTREF` | int |  | Varyant referansı |
 | `MTRLINC` | smallint |  | Malzemeyi içerir * |
 | `VIRTUALINVEN` | smallint |  | Sanal ambar * |
 
@@ -451,7 +451,7 @@ Varyantların günlük ambar toplamları *
 | `COUNTDEC` | float |  | Sayım Eksiği |
 | `DISTRESERVED` | float |  | Dağıtım rezerve miktarı |
 | `ONVEHICLE` | float |  | Dağıtımda |
-| `VARIANTREF` | int |  | Varyant referansı * |
+| `VARIANTREF` | int |  | Varyant referansı |
 | `INVENCOSTGRP` | smallint |  | Ambar maliyet grubu * |
 | `MEETPLANIN` | float |  | Planlanan girişle karşıla * |
 | `PLNRSRVPRODIN` | float |  | Planlanan rezerve (üretimden giriş) * |

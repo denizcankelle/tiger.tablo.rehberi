@@ -36,7 +36,7 @@ Müşteri/tedarikçi (CRM) kartları
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `ACTIVE` | smallint |  | Kullanım durumu |
-| `CARDTYPE` | smallint |  | Kart Türü (1: Customer; 2: Vendor) |
+| `CARDTYPE` | smallint |  | Kart Türü (1: Müşteri; 2: Tedarikçi) |
 | `CODE` | varchar | 17 | Kod |
 | `TITLE` | varchar | 51 | Ünvan |
 | `SPECODE` | varchar | 11 | Özel Kod |
@@ -68,7 +68,7 @@ Müşteri/tedarikçi (CRM) kartları
 | `TELCODES1` | varchar |  | Telefon alan kodu 1 * |
 | `TELCODES2` | varchar |  | Telefon alan kodu 2 * |
 | `FAXCODE` | varchar |  | Faks alan kodu * |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 
 Sistem alanları: `SITEID`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `RECSTATUS`
 
@@ -106,7 +106,7 @@ Sistem alanları: `SITEID`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CRE
 | `COUNTRY` | varchar | 21 | Ülke |
 | `POSTCODE` | varchar | 11 | Posta kodu |
 | `CONTCAT` | int |  | Kategori |
-| `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir (1- Evet, 0- Hayır) |
+| `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir (1: Evet, 0: Hayır) |
 | `COUNTRYCODE` | varchar | 13 | Ülke Kodu |
 | `CITYCODE` | varchar | 13 | Şehir Kodu |
 | `TOWNCODE` | varchar | 13 | İlçe kodu |
@@ -118,7 +118,7 @@ Sistem alanları: `SITEID`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CRE
 | `MOBPHCOD` | varchar |  | Cep telefonu alan kodu * |
 | `ASSTPHCOD` | varchar |  | Asistan telefonu alan kodu * |
 | `OFFFAXCOD` | varchar |  | İş faksı alan kodu * |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 
 Sistem alanları: `SITEID`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `RECSTATUS`
 
@@ -253,7 +253,7 @@ Sektörler
 | `DESCRIPTION` | varchar | 51 | Sektör açıklaması |
 | `INDCAT` | int |  | Sektör kategorisi |
 | `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 
 Sistem alanları: `SITEID`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `RECSTATUS`
 
@@ -291,7 +291,7 @@ Satış fırsatları
 | `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir |
 | `REPORTRATE` | float |  | RD Kuru |
 | `REPORTREV` | float |  | Beklenen gelir (RD) * |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 
 Sistem alanları: `SITEID`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `RECSTATUS`
 
@@ -359,7 +359,7 @@ Satış faaliyetleri
 | `LASTREVISION` | smallint |  | Son Revizyon |
 | `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir |
 | `DESCRIPTION2` | varchar |  | Açıklama 2 * |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
@@ -532,7 +532,7 @@ Ana sektörler *
 | `SPECODE` | varchar |  | Özel Kod |
 | `CYPHCODE` | varchar |  | Yetki Kodu |
 | `TEXTINC` | smallint |  | Ayrıntılı açıklama var |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
 

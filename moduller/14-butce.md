@@ -44,7 +44,7 @@ Bütçe kartları *
 | `TOTALCREDIT` | float |  | Toplam alacak * |
 | `ORGLOGOID` | varchar |  | Kaynak veri merkezi kaydı |
 | `TEXTINC` | smallint |  | Ayrıntılı açıklama var |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 | `PRINTCNT` | smallint |  | Yazdırma sayısı |
 | `PRINTDATE` | datetime |  | Yazdırma tarihi * |
 
@@ -173,7 +173,7 @@ Bütçe aktarım fişleri *
 | `SRCBDGTREF` | int |  | Kaynak bütçe referansı * |
 | `ORGLOGOID` | varchar |  | Kaynak veri merkezi kaydı |
 | `TEXTINC` | smallint |  | Ayrıntılı açıklama var |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 | `PRINTCNT` | smallint |  | Yazdırma sayısı |
 | `PRINTDATE` | datetime |  | Yazdırma tarihi * |
 
@@ -236,7 +236,7 @@ Bütçe aktarım satırları *
 | `CREDIT` | float |  | Alacak |
 | `LINEEXP` | varchar |  | Satır Açıklaması |
 | `ORGLOGOID` | varchar |  | Kaynak veri merkezi kaydı |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
@@ -305,7 +305,7 @@ Bütçe revizyon fişleri *
 | `PRVBDRVNO` | smallint |  | Önceki bütçe revizyon numarası * |
 | `ORGLOGOID` | varchar |  | Kaynak veri merkezi kaydı |
 | `TEXTINC` | smallint |  | Ayrıntılı açıklama var |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 | `PRINTCNT` | smallint |  | Yazdırma sayısı |
 | `PRINTDATE` | datetime |  | Yazdırma tarihi * |
 

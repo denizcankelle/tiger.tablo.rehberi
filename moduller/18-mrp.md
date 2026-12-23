@@ -101,7 +101,7 @@ MRP satırları
 | `SUPPLIERREF` | int |  | Cari Hesap referansı |
 | `PRIORITY` | smallint |  | Öncelik |
 | `ORDLINEREF` | int |  | Sipariş hareketleri referansı |
-| `VARIANTREF` | int |  | Varyant referansı * |
+| `VARIANTREF` | int |  | Varyant referansı |
 | `OPERATIONREF` | int |  | Operasyon referansı |
 | `WSREF` | int |  | İş İstasyonu referansı |
 | `BOMTYPE` | smallint |  | Reçete türü * |
@@ -139,7 +139,7 @@ MRP ihtiyaç bağlantıları
 | `AMOUNT` | float |  | Tutar |
 | `ORDPERIOD` | int |  | Periyot numarası |
 | `HEADERREF` | int |  | Başlık referansı |
-| `VARIANTREF` | int |  | Varyant referansı * |
+| `VARIANTREF` | int |  | Varyant referansı |
 
 **İlişkiler**
 
@@ -184,7 +184,7 @@ MRP önerileri
 | `SOURCETYPE` | smallint |  | Kaynak türü (1: MPS; 2: MRP) |
 | `SOURCEREF` | int |  | Kaynak referansı |
 | `MOVEDTODEMAND` | smallint |  | Talep Kısmına |
-| `VARIANTREF` | int |  | Varyant referansı * |
+| `VARIANTREF` | int |  | Varyant referansı |
 
 **İlişkiler**
 
@@ -215,7 +215,7 @@ MRP kapsamındaki malzemeler
 | `HEADERREF` | int |  | MRP ve MPS Başlık referansı |
 | `ITEMREF` | int |  | Malzeme Kartları Referansı |
 | `CHANGED` | smallint |  | Değişmiş / Değişmemiş |
-| `VARIANTREF` | int |  | Varyant referansı * |
+| `VARIANTREF` | int |  | Varyant referansı |
 
 **İndeksler:** `HEADERREF` + `ITEMREF` + `VARIANTREF`
 
@@ -233,4 +233,4 @@ MRP sonrası değişen malzemeler *
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `ITEMREF` | int |  | Malzeme Kartları Referansı |
 | `PARITEMREF` | int |  | Malzeme Kartları Referansı |
-| `VARIANTREF` | int |  | Varyant referansı * |
+| `VARIANTREF` | int |  | Varyant referansı |

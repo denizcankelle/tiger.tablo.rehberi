@@ -421,7 +421,7 @@ Kampanya kartları
 | `VARIABLEDEFS24` | varchar |  | Değişken tanımı 24 * |
 | `VARIABLEDEFS25` | varchar |  | Değişken tanımı 25 * |
 | `CLAPPLYCOUNT` | smallint |  | Cari hesaba uygulama sayısı * |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 | `VARIABLEDEFS31` | varchar |  | Değişken tanımı 31 * |
 | `VARIABLEDEFS32` | varchar |  | Değişken tanımı 32 * |
 | `VARIABLEDEFS33` | varchar |  | Değişken tanımı 33 * |
@@ -463,7 +463,7 @@ Kampanya satırları
 | `LINEEXP` | varchar | 31 | Satır Açıklaması |
 | `ACCOUNTREF` | int |  | EMUHACC LOGICALREF |
 | `CENTERREF` | int |  | EMCENTER LOGICALREF |
-| `VARIANTREF` | int |  | Varyant referansı * |
+| `VARIANTREF` | int |  | Varyant referansı |
 | `PAYDEFREF` | int |  | Ödeme Planı Referansı |
 
 **İlişkiler**
@@ -737,7 +737,7 @@ Satış tahmini satırları *
 | `GROUPCODE1` | varchar |  | Grup kodu 1 * |
 | `GROUPCODE2` | varchar |  | Grup kodu 2 * |
 | `STOCKREF` | int |  | Malzeme Kartı Referansı |
-| `VARIANTREF` | int |  | Varyant referansı * |
+| `VARIANTREF` | int |  | Varyant referansı |
 | `UOMREF` | int |  | Birim referansı |
 | `UOMSTR` | varchar |  | Birim adı * |
 | `PREVAMOUNT` | float |  | Önceki miktar * |

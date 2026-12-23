@@ -42,7 +42,7 @@ Muhasebe hesap planı
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `ACTIVE` | smallint |  | 0: Kullanım da, 1: Kullanım dışı |
+| `ACTIVE` | smallint |  | 0: Kullanımda, 1: Kullanım dışı |
 | `CODE` | varchar | 25 | Genel Muhasebe Hesap Kodu |
 | `DEFINITION_` | varchar | 51 | Açıklama |
 | `EXTNAME` | varchar | 41 | İkinci açıklama |
@@ -475,7 +475,7 @@ Muhasebe dağıtım şablonları
 | `ENDDATE` | datetime |  | Bitiş Tarihi |
 | `BRANCH` | smallint |  | İşyeri |
 | `DEPARTMENT` | smallint |  | Bölüm |
-| `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir (1- Evet, 0- Hayır) |
+| `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir (1: Evet, 0: Hayır) |
 | `WFSTATUS` | int |  | Kullanımda Değil |
 | `BEGACCCODE` | varchar |  | Başlangıç hesap kodu * |
 | `ENDACCCODE` | varchar |  | Bitiş hesap kodu * |
@@ -671,11 +671,11 @@ Muhasebe talep fişleri *
 | `EMDEMFCREF` | int |  | Muhasebe talep fişi referansı * |
 | `WFLOWCRDREF` | int |  | İş Akış Kartı Referansı |
 | `VIAAUTOGL` | smallint |  | Otomatik muhasebeleştirmeyle oluştu * |
-| `APPROVE` | smallint |  | Onay bilgisi * |
-| `APPROVEDATE` | datetime |  | Onay tarihi * |
+| `APPROVE` | smallint |  | Kilit/onay bilgisi |
+| `APPROVEDATE` | datetime |  | Kilit/onay tarihi |
 | `DOCDATE` | datetime |  | Belge tarihi * |
 | `BATCHTYPE` | smallint |  | Toplu işlem türü * |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 | `LINEBASEDDOCDET` | smallint |  | Satır bazında belge detayı * |
 | `ISIMPDISTFC` | smallint |  | İthalat dağıtım fişi mi * |
 | `PRINTDATE` | datetime |  | Yazdırma tarihi * |
@@ -745,7 +745,7 @@ Muhasebe talep fişi satırları *
 | `FROMDEMTYPE` | smallint |  | Oluşturan talep türü * |
 | `EMDEMFCREF` | int |  | Muhasebe talep fişi referansı * |
 | `EMDEMLNREF` | int |  | Muhasebe talep satırı referansı * |
-| `PARENTLNREF` | int |  | Üst satır referansı * |
+| `PARENTLNREF` | int |  | Üst malzeme hareketi referansı |
 | `PAIDTOTAL` | float |  | Ödenen toplam * |
 | `CLOSED` | smallint |  | Kapanmış Teklif |
 | `OUTFCTYPE` | smallint |  | Çıkış fişi türü * |
@@ -764,9 +764,9 @@ Muhasebe talep fişi satırları *
 | `GLOBLINENO` | int |  | Müteselsil satır numarası * |
 | `LINETYPE` | smallint |  | Satır Tipi |
 | `CODEREF` | int |  | Kod referansı * |
-| `SPECODE2` | varchar |  | Özel kod 2 * |
+| `SPECODE2` | varchar |  | Özel kod 2 |
 | `SOURCEFREF` | int |  | Tanımlanmış modülde fiş referansı |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 | `CLCODE` | varchar |  | Cari hesap kodu * |
 | `SOURCEFLNREF` | int |  | Kaynak fiş satırı referansı * |
 | `DISTTEMPREF` | int |  | Dağıtım Şablonu referansı |

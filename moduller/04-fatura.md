@@ -4,7 +4,7 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`LG_XXX_XX_INVOICE`](#lg_xxx_xx_invoice) | Faturaların başlık bilgileri | 99 |
+| [`LG_XXX_XX_INVOICE`](#lg_xxx_xx_invoice) | Faturaların başlık bilgileri | 103 |
 | [`LG_XXX_XX_INVOICEINTEL`](#lg_xxx_xx_invoiceintel) | Fatura ek bilgileri | 15 |
 | [`LG_XXX_XX_INVOICEEXCH`](#lg_xxx_xx_invoiceexch) | Fatura toplamlarının ek döviz karşılıkları * | 29 |
 | [`LG_XXX_XX_PRODUCER`](#lg_xxx_xx_producer) | Müstahsil makbuzu ek bilgileri | 35 |
@@ -110,6 +110,10 @@ Faturaların başlık bilgileri
 | `PROJECTREF` | int |  | Proje Referansı † |
 | `WFLOWCRDREF` | int |  | İş Akış Kartı Referansı † |
 | `STATUS` | smallint |  | Durumu † |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği; e-belgede ETTN olarak kullanılır * ‡ |
+| `EINVOICE` | smallint |  | e-Belge türü (0: kağıt, 1: e-Fatura, 2: e-Arşiv) * ‡ |
+| `PROFILEID` | smallint |  | e-Fatura senaryosu (1: temel, 2: ticari) * ‡ |
+| `ESTATUS` | smallint |  | e-Fatura durumu * ‡ |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREATEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `ORGLOGICREF`, `CAPIBLOCK_CREADEDDATE`, `RECSTATUS`
 
@@ -362,7 +366,7 @@ Taksit kartları *
 | `PRINTCNT` | smallint |  | Basılmış Toplam Hesap |
 | `RETURN_` | float |  | İade tutarı * |
 | `DEVIR` | smallint |  | Devir |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 

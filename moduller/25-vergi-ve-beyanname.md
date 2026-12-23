@@ -116,21 +116,21 @@ Fiş satırlarının ek vergi detayları *
 | `LINEREF` | int |  | Kalite Kontrol Satırı referansı |
 | `ADDTAXREF` | int |  | Ek Vergi Referansı |
 | `ADDTAXAMOUNT` | float |  | Ek Vergi Tutarı |
-| `ADDTAXVATMATRAH` | float |  | Ek vergi KDV matrahı * |
+| `ADDTAXVATMATRAH` | float |  | Ek vergi matrahı |
 | `ADDTAXAMNTISUPD` | smallint |  | Güncel Ek Vergi Tutarı |
 | `VATMATRAH` | float |  | KDV matrahı |
 | `ADDTAXRATE` | float |  | Ek Vergi Oranı |
 | `ADDTAXCONVFACT` | float |  | Ek Vergi Çevrim Katsayısı |
 | `ADDTAXDISCAMOUNT` | float |  | Ek Vergi İndirim Tutarı |
-| `EXADDTAXAMNT` | float |  | İstisna ek vergi tutarı * |
-| `EXADDTAXRATE` | float |  | İstisna ek vergi oranı * |
-| `EXADDTAXCONVF` | float |  | İstisna ek vergi çevrim katsayısı * |
+| `EXADDTAXAMNT` | float |  | İstisna ek vergi tutarı |
+| `EXADDTAXRATE` | float |  | İstisna ek vergi oranı |
+| `EXADDTAXCONVF` | float |  | İstisna ek vergi çevrim katsayısı |
 | `ADDTAXACCREF` | int |  | Ek Vergi Genel Muhasebe Hesabı Referansı |
 | `ADDTAXCENTERREF` | int |  | Ek Vergi Masraf Merkezi Referansı |
-| `EXADDTAXAREF` | int |  | İstisna ek vergi muhasebe hesabı referansı * |
-| `EXADDTAXCREF` | int |  | İstisna ek vergi masraf merkezi referansı * |
-| `OTHRADDTAXAREF` | int |  | Diğer ek vergi muhasebe hesabı referansı * |
-| `OTHRADDTAXCREF` | int |  | Diğer ek vergi masraf merkezi referansı * |
+| `EXADDTAXAREF` | int |  | İstisna ek vergi muhasebe hesabı referansı |
+| `EXADDTAXCREF` | int |  | İstisna ek vergi masraf merkezi referansı |
+| `OTHRADDTAXAREF` | int |  | Diğer ek vergi muhasebe hesabı referansı |
+| `OTHRADDTAXCREF` | int |  | Diğer ek vergi masraf merkezi referansı |
 | `ADDTAXAMOUNTX` | float |  | Ek vergi tutarı (ek döviz) * |
 | `ADDTAXVATMATRAHX` | float |  | Ek vergi KDV matrahı (ek döviz) * |
 | `ADDTAXCONVFACTX` | float |  | Ek vergi çevrim katsayısı (ek döviz) * |
