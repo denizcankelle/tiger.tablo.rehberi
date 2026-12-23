@@ -1,0 +1,14 @@
+Logo Tiger Tablo Rehberi
+Copyright 2026 Denizcan Kelle
+
+Bu çalışma aşağıdaki açık kaynak projelerden derlenen ve değiştirilen içerik barındırır:
+
+- ugurozpinar/Logo (https://github.com/ugurozpinar/Logo)
+  Apache License 2.0, metni: lisanslar/Apache-2.0.txt
+- canberkdoger/logo-tiger-araclar (https://github.com/canberkdoger/logo-tiger-araclar)
+  Copyright (c) 2025 Canberk Doger, MIT License, metni: lisanslar/MIT-logo-tiger-araclar.txt
+
+Değişiklikler: kaynaklar birleştirildi, modüllere ayrıldı, Türkçe karakterleri ve
+yazımı düzeltildi, eksik tablo ve alan açıklamaları eklendi.
+
+Logo ve Tiger ilgili sahiplerinin markalarıdır.
