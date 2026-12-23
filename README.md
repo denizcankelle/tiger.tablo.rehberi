@@ -50,7 +50,7 @@ Logo Tiger veritabanındaki tablolar için modüllere ayrılmış Türkçe başv
 - [Hazır raporlar](tiger/raporlar/README.md): yaşlandırma, vadesi geçenler, ambar stoku, kârlılık, KDV ve diğerleri
 - [Örnek sorgular](tiger/ornek-sorgular.sql)
 
-Netsis kullanıyorsanız: [Netsis Tablo Rehberi](https://github.com/denizcankelle/netsis-tablo-rehberi)
+Netsis kullanıyorsanız: [Netsis Tablo Rehberi](https://github.com/denizcankelle/netsis.tablo.rehberi)
 
 ## Okuma notları
 
