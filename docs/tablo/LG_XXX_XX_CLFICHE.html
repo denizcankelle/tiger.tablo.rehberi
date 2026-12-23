@@ -23,16 +23,16 @@
 <tr><td><code>DATE_</code></td><td>Tarih</td><td>datetime</td></tr>
 <tr><td><code>DOCODE</code></td><td>Belge Numarası</td><td>varchar (9)</td></tr>
 <tr><td><code>TRCODE</code></td><td>Hareket türü (1: Nakit tahsilat, 2: Borç ödeme, 3: Borç dekontu, 4: Alacak dekontu, 5: Virman fişi, 6: Kur farkı fişi, 12: Özel fiş, 14: Açılış fişi, 41: Verilen vade farkı faturası, 42: Alınan vade farkı faturası)</td><td>smallint</td></tr>
-<tr><td><code>SPECCODE</code></td><td>Özel Kod</td><td>varchar (11)</td></tr>
+<tr><td><code>SPECCODE</code></td><td>Özel Kod (yeni sürümde <code>SPECODE</code>)</td><td>varchar (11)</td></tr>
 <tr><td><code>CYPHCODE</code></td><td>Yetki Kodu</td><td>varchar (11)</td></tr>
 <tr><td><code>BRANCH</code></td><td>İşyeri</td><td>smallint</td></tr>
-<tr><td><code>DEPARTMENT</code></td><td>Bölüm</td><td>smallint</td></tr>
+<tr><td><code>DEPARTMENT</code></td><td>Bölüm (yeni sürümde <code>DEPARMENT</code>)</td><td>smallint</td></tr>
 <tr><td><code>GENEXP1</code></td><td>Açıklama</td><td>varchar (51)</td></tr>
 <tr><td><code>GENEXP2</code></td><td>Açıklama</td><td>varchar (51)</td></tr>
 <tr><td><code>GENEXP3</code></td><td>Açıklama</td><td>varchar (51)</td></tr>
 <tr><td><code>GENEXP4</code></td><td>Açıklama</td><td>varchar (51)</td></tr>
-<tr><td><code>DEBIT</code></td><td>Borç</td><td>float</td></tr>
-<tr><td><code>CREDIT</code></td><td>Alacak</td><td>float</td></tr>
+<tr><td><code>DEBIT</code></td><td>Borç (yeni sürümde <code>DEBITTOT</code>)</td><td>float</td></tr>
+<tr><td><code>CREDIT</code></td><td>Alacak (yeni sürümde <code>CREDITTOT</code>)</td><td>float</td></tr>
 <tr><td><code>REPDEBIT</code></td><td>Borç (RD)</td><td>float</td></tr>
 <tr><td><code>REPCREDIT</code></td><td>Alacak (RD)</td><td>float</td></tr>
 <tr><td><code>ACCOUNTED</code></td><td>Muhasebeleşen hesap referansı</td><td>smallint</td></tr>
@@ -47,7 +47,7 @@
 <tr><td><code>LINEEXCTYP</code></td><td>Döviz Türü (Satır)</td><td>smallint</td></tr>
 <tr><td><code>TEXTINC</code></td><td>Detay açıklama var (1: Evet, 0: Hayır)</td><td>smallint</td></tr>
 <tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil †</td><td>int</td></tr>
-<tr><td><code>TIME</code></td><td>Zaman †</td><td>int</td></tr>
+<tr><td><code>TIME</code></td><td>Zaman (yeni sürümde <code>FTIME</code>) †</td><td>int</td></tr>
 <tr><td><code>CLCARDREF</code></td><td>Müşteri Kartı referansı †</td><td>int</td></tr>
 <tr><td><code>BANKACCREF</code></td><td>Banka Hesabı referansı †</td><td>int</td></tr>
 <tr><td><code>BNACCREF</code></td><td>EMUHACC LOGICALREF †</td><td>int</td></tr>
@@ -74,7 +74,7 @@
 <p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/moduller/03-cari.md#lg_xxx_xx_clfiche">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>* yalnızca adına bakılarak yorumlandı. † yalnızca eski sürüm listesinde geçiyor. ‡ yeni sürüm alanı, sürümünüzde kontrol edin. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
-<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub deposu</a></p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub deposu</a></p>
 </footer>
 </main>
 </body>
