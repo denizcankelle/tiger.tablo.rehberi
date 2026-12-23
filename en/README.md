@@ -59,7 +59,7 @@ A reference to the tables of the Logo Tiger database, grouped by module. Logo Ti
 
 Other guides: [Netsis](https://github.com/denizcankelle/netsis.tablo.rehberi), [SAP S/4HANA](https://github.com/denizcankelle/sap.hana.tablo.rehberi)
 
-Search ten programs at once and compare tables: [ERP Table Guide](https://denizcankelle.github.io/erp.tablo.rehberi/)
+Search all programs at once and compare tables: [ERP Table Guide](https://denizcankelle.github.io/erp.tablo.rehberi/en/)
 
 ## Reading notes
 
