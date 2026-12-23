@@ -12,6 +12,9 @@
 | [Slow-moving stock](06-hareketsiz-stoklar.sql) | Materials without an issue for a long time |
 | [Monthly sales](07-aylik-satis.sql) | Sales, returns and net sales by month |
 | [Revenue by customer](08-musteri-ciro.sql) | Customer revenue and share of the total |
+| [Inventory turnover](09-stok-devir-hizi.sql) | Issues divided by average stock, and days on hand |
+| [Purchasing performance](10-satinalma-performansi.sql) | On-time delivery, delay and fill rate by vendor |
+| [VAT check](11-kdv-kontrolu.sql) | Differences between recorded VAT and VAT calculated from the rate |
 
 - `001` is the company number and `01` is the period number; change them to your own.
 - Change the dates in the `DECLARE` lines at the top of each file.

@@ -12,6 +12,9 @@
 | [Hareketsiz stoklar](06-hareketsiz-stoklar.sql) | Uzun süredir çıkışı olmayan malzemeler |
 | [Aylık satış](07-aylik-satis.sql) | Ay bazında satış, iade ve net satış |
 | [Müşteri bazında ciro](08-musteri-ciro.sql) | Müşterilerin cirosu ve toplamdaki payı |
+| [Stok devir hızı](09-stok-devir-hizi.sql) | Dönem çıkışının ortalama stoka oranı ve stokta kalma günü |
+| [Satınalma performansı](10-satinalma-performansi.sql) | Satıcı bazında zamanında teslim, gecikme ve karşılama oranı |
+| [KDV kontrolü](11-kdv-kontrolu.sql) | Kayıtlı KDV ile orandan hesaplanan KDV arasındaki farklar |
 
 - `001` firma, `01` dönem numarasıdır; kendinize göre değiştirin.
 - Tarihleri her dosyanın başındaki `DECLARE` satırlarından değiştirin.
