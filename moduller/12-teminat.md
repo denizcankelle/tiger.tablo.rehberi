@@ -62,8 +62,8 @@ Teminat kartları
 | `CITY` | varchar |  | Şehir |
 | `KEFIL` | varchar |  | Kefil |
 | `STAMPAMOUNT` | float |  | Damga vergisi tutarı * |
-| `COMPAYOWNER` | smallint |  |  |
-| `COMPAYBANKREF` | int |  |  |
+| `COMPAYOWNER` | smallint |  | Komisyonu ödeyen taraf * |
+| `COMPAYBANKREF` | int |  | Komisyon ödeme bankası referansı * |
 | `MORTGTYPE` | varchar |  | İpotek türü * |
 | `MORTGRANK` | varchar |  | İpotek derecesi * |
 | `MORTGYEVMINO` | varchar |  | İpotek yevmiye numarası * |
@@ -75,7 +75,7 @@ Teminat kartları
 | `MORTGADANO` | varchar |  | Ada numarası * |
 | `MORTGPARSELNO` | varchar |  | Parsel numarası * |
 | `MORTGAREA` | varchar |  | Yüzölçümü * |
-| `MORTGBUILDAMNT` | varchar |  |  |
+| `MORTGBUILDAMNT` | varchar |  | İpotekli bina sayısı * |
 | `MORTGBLOCKNO` | varchar |  | Blok numarası * |
 | `MORTGLAYERNO` | varchar |  | Kat numarası * |
 | `MORTGINDPARTNO` | varchar |  | Bağımsız bölüm numarası * |
@@ -86,8 +86,8 @@ Teminat kartları
 | `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
 | `PRINTCNT` | smallint |  | Yazdırma sayısı |
 | `PRINTDATE` | datetime |  | Yazdırma tarihi * |
-| `EXCSTAMPTAX` | smallint |  |  |
-| `BSMVTAX` | smallint |  |  |
+| `EXCSTAMPTAX` | smallint |  | Damga vergisinden muaf * |
+| `BSMVTAX` | smallint |  | BSMV uygulanır * |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
 

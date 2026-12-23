@@ -85,8 +85,8 @@ e-Fatura ve e-İrsaliye detayları
 | `EXITTIME` | int |  | Çıkış saati * |
 | `FLIGHTNUMBER` | varchar |  | Uçuş numarası * |
 | `GUIDE` | varchar |  | Rehber * |
-| `TURETPRICE` | float |  |  |
-| `SENDEINVCUSTOM` | smallint |  |  |
+| `TURETPRICE` | float |  | Turist iade tutarı * |
+| `SENDEINVCUSTOM` | smallint |  | e-Faturayı gümrüğe gönder * |
 | `EINVOICETYPSGK` | smallint |  | e-Fatura türü (SGK) * |
 | `TAXPAYERCODE` | varchar |  | Mükellef kodu * |
 | `TAXPAYERNAME` | varchar |  | Mükellef adı * |
@@ -232,7 +232,7 @@ e-Fatura eşleştirme kayıtları *
 | `INVFCDATE` | datetime |  | Fatura tarihi * |
 | `STFCNO` | varchar |  | İrsaliye numarası * |
 | `STFCDATE` | datetime |  | İrsaliye tarihi * |
-| `STFCNOIN` | varchar |  |  |
+| `STFCNOIN` | varchar |  | Gelen irsaliye numarası * |
 | `STFCREF` | int |  | Malzeme Fişleri Referansı |
 | `ITEMCODE` | varchar |  | Malzeme kodu |
 | `UOMCODE` | varchar |  | Birim kodu * |
@@ -368,7 +368,7 @@ LDX kayıt silme istekleri *
 | `DOCDATE` | datetime |  | Belge tarihi * |
 | `DOCAUXCODE` | varchar |  | Belge özel kodu * |
 | `DOCDESC` | varchar |  | Belge açıklaması * |
-| `ARPLID` | varchar |  |  |
+| `ARPLID` | varchar |  | Cari hesap kimliği * |
 | `ORGLOGOID` | varchar |  | Kaynak veri merkezi kaydı |
 | `PARAM1` | int |  | Parametre 1 * |
 | `PARAM2` | varchar |  | Parametre 2 * |
@@ -413,12 +413,12 @@ e-Defter dönem bilgileri *
 | `DATEOFCREATE` | datetime |  | Oluşturulma tarihi * |
 | `PERMONTH` | smallint |  | Dönem ayı * |
 | `PERYEAR` | smallint |  | Dönem yılı * |
-| `FTELNRTYPE` | smallint |  |  |
+| `FTELNRTYPE` | smallint |  | Firma telefon türü * |
 | `FTELCODE` | varchar |  | Firma telefon alan kodu * |
 | `FTELNR` | varchar |  | Firma telefon numarası * |
 | `REPORTSTARTDATE` | datetime |  | Rapor başlangıç tarihi * |
 | `REPORTENDDATE` | datetime |  | Rapor bitiş tarihi * |
-| `SMMTELNRTYPE` | smallint |  |  |
+| `SMMTELNRTYPE` | smallint |  | SMM telefon türü * |
 | `SMMTELCODE` | varchar |  | SMM telefon alan kodu * |
 | `SMMTELNR` | varchar |  | SMM telefon numarası * |
 | `BOOKSTATUS` | smallint |  | Defter durumu * |
@@ -429,17 +429,17 @@ e-Defter dönem bilgileri *
 | `GENEXP5` | varchar |  | Genel açıklama 5 * |
 | `GENEXP6` | varchar |  | Genel açıklama 6 * |
 | `FILESIZE` | int |  | Dosya boyutu * |
-| `CONTROLNOBEG` | varchar |  |  |
+| `CONTROLNOBEG` | varchar |  | Başlangıç kontrol numarası * |
 | `FILECOUNT` | smallint |  | Dosya sayısı * |
 | `BRANCH` | smallint |  | İşyeri |
 | `WITHTIMESTAMP` | smallint |  | Zaman damgalı * |
 | `TIMESTAMPDATE` | datetime |  | Zaman damgası tarihi * |
 | `TIMESTAMPTIME` | int |  | Zaman damgası saati * |
-| `WITHGROUP` | smallint |  |  |
+| `WITHGROUP` | smallint |  | Gruplu * |
 | `TAXNR` | varchar |  | Vergi numarası |
 | `GROUPNO` | smallint |  | Grup numarası * |
-| `PARTLYSENT` | smallint |  |  |
-| `SENDSTATUSSTR` | varchar |  |  |
+| `PARTLYSENT` | smallint |  | Parçalı gönderildi * |
+| `SENDSTATUSSTR` | varchar |  | Gönderim durumu metni * |
 | `BJOURNALNO` | int |  | Başlangıç yevmiye numarası * |
 | `EJOURNALNO` | int |  | Bitiş yevmiye numarası * |
 | `BGLOBLINENO` | int |  | Başlangıç müteselsil satır no * |
@@ -447,7 +447,7 @@ e-Defter dönem bilgileri *
 | `TOTALDEBIT` | float |  | Toplam borç * |
 | `TOTALCREDIT` | float |  | Toplam alacak * |
 | `CURRTYPE` | smallint |  | Döviz Türü |
-| `ORJREPSTARTDATE` | datetime |  |  |
+| `ORJREPSTARTDATE` | datetime |  | Orijinal rapor başlangıç tarihi * |
 | `SENDINGCNT` | smallint |  | Gönderim sayısı * |
 | `BACKUPSTATUS` | smallint |  | Yedekleme durumu * |
 | `ACCVALUES1` … `ACCVALUES10` | float |  | Hesap değeri * (10 alan) |
@@ -530,19 +530,19 @@ GİB defter beyan fişleri *
 | `TOTALACTIVE` | float |  | Toplam aktif |
 | `TOTALPASSIVE` | float |  | Kullanım dışı toplamı |
 | `GIBDOCTYPREF` | int |  | GİB belge türü referansı * |
-| `GIBDOCSERIALNO` | varchar |  |  |
-| `GIBDOCROWNO` | varchar |  |  |
-| `GIBCLCARDTYPE` | smallint |  |  |
-| `GIBCLCARDREF` | int |  |  |
-| `GIBCLCARDNAME` | varchar |  |  |
-| `GIBCLCARDSURNAME` | varchar |  |  |
-| `GIBCREDITCARDTOTAL` | float |  |  |
+| `GIBDOCSERIALNO` | varchar |  | GİB belge seri numarası * |
+| `GIBDOCROWNO` | varchar |  | GİB belge sıra numarası * |
+| `GIBCLCARDTYPE` | smallint |  | GİB cari hesap türü * |
+| `GIBCLCARDREF` | int |  | GİB cari hesap referansı * |
+| `GIBCLCARDNAME` | varchar |  | GİB cari hesap adı * |
+| `GIBCLCARDSURNAME` | varchar |  | GİB cari hesap soyadı * |
+| `GIBCREDITCARDTOTAL` | float |  | GİB kredi kartı tutarı * |
 | `GIBCOUNTRYREF` | int |  | GİB ülke referansı * |
 | `GIBID` | varchar |  | GİB kimliği * |
 | `GIBSTATUS` | smallint |  | GİB durumu * |
 | `SOURCEFICHEREF` | int |  | Kaynak fiş referansı * |
 | `SOURCEFICHETYPE` | smallint |  | Kaynak fiş türü * |
-| `PERIODICITYDOCREF` | int |  |  |
+| `PERIODICITYDOCREF` | int |  | Dönemsellik belgesi referansı * |
 
 
 ## LG_XXX_XX_GIBACCFICHELN
@@ -572,29 +572,29 @@ GİB defter beyan fişi satırları *
 | `GIBLINETYPREF` | int |  | GİB satır türü referansı * |
 | `GIBRECTYPREF` | int |  | GİB kayıt türü referansı * |
 | `GIBSUBRECTYPREF` | int |  | GİB kayıt alt türü referansı * |
-| `GIBINCMTAXREF` | int |  |  |
-| `GIBINCMTAXRATE` | float |  |  |
-| `GIBINCMTAXTOTAL` | float |  |  |
-| `GIBEXPSALESREF` | int |  |  |
-| `GIBPARTDEDUCTREF` | int |  |  |
-| `GIBPARTDEDUCTRATE` | float |  |  |
-| `GIBPARTDEDUCTTOTAL` | float |  |  |
-| `GIBOTHEROPRREF` | int |  |  |
-| `GIBPARTEXCEPTREF` | int |  |  |
-| `GIBFULLEXCEPTREF` | int |  |  |
+| `GIBINCMTAXREF` | int |  | GİB gelir vergisi stopajı referansı * |
+| `GIBINCMTAXRATE` | float |  | GİB gelir vergisi stopaj oranı * |
+| `GIBINCMTAXTOTAL` | float |  | GİB gelir vergisi stopaj tutarı * |
+| `GIBEXPSALESREF` | int |  | GİB ihracat/istisnalı satış türü referansı * |
+| `GIBPARTDEDUCTREF` | int |  | GİB kısmi tevkifat türü referansı * |
+| `GIBPARTDEDUCTRATE` | float |  | GİB kısmi tevkifat oranı * |
+| `GIBPARTDEDUCTTOTAL` | float |  | GİB kısmi tevkifat tutarı * |
+| `GIBOTHEROPRREF` | int |  | GİB diğer işlem türü referansı * |
+| `GIBPARTEXCEPTREF` | int |  | GİB kısmi istisna türü referansı * |
+| `GIBFULLEXCEPTREF` | int |  | GİB tam istisna türü referansı * |
 | `NOVAT` | smallint |  | KDV'siz * |
-| `GIBPAYMENTTYPREF` | int |  |  |
-| `GIBCUSTVATMATRAH` | float |  |  |
-| `GIBCUSTSTOCKTOTAL` | float |  |  |
-| `GIBCUSTEXTPAYMENT` | float |  |  |
+| `GIBPAYMENTTYPREF` | int |  | GİB ödeme türü referansı * |
+| `GIBCUSTVATMATRAH` | float |  | GİB özel KDV matrahı * |
+| `GIBCUSTSTOCKTOTAL` | float |  | GİB özel matrah mal bedeli * |
+| `GIBCUSTEXTPAYMENT` | float |  | GİB özel matrah ek ödeme * |
 | `GIBID` | varchar |  | GİB kimliği * |
 | `FAREGREF` | int |  | Sabit Kıymet Kaydı referansı |
-| `GIBFAREGEXPTYPREF` | int |  |  |
-| `GIBCOSTID` | varchar |  |  |
-| `GIBSALESQUANTITY` | float |  |  |
-| `GIBFAREGSALESREF` | int |  |  |
-| `PERIODICITY` | smallint |  |  |
-| `PARENTPERCTYGIBID` | varchar |  |  |
+| `GIBFAREGEXPTYPREF` | int |  | GİB sabit kıymet gider türü referansı * |
+| `GIBCOSTID` | varchar |  | GİB maliyet kimliği * |
+| `GIBSALESQUANTITY` | float |  | GİB satış miktarı * |
+| `GIBFAREGSALESREF` | int |  | GİB sabit kıymet satışı referansı * |
+| `PERIODICITY` | smallint |  | Dönemsellik * |
+| `PARENTPERCTYGIBID` | varchar |  | Üst dönemsellik kaydının GİB kimliği * |
 
 
 ## L_GIBDOCTYPE
@@ -610,9 +610,9 @@ GİB belge türleri
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `GIBCODE` | varchar |  | GİB kodu * |
 | `GIBDEF` | varchar |  | GİB açıklaması * |
-| `SIMPLEMETHOD` | smallint |  |  |
-| `IDACCOUNT` | smallint |  |  |
-| `SELFEMP` | smallint |  |  |
+| `SIMPLEMETHOD` | smallint |  | Basit usul için geçerli * |
+| `IDACCOUNT` | smallint |  | İşletme hesabı için geçerli * |
+| `SELFEMP` | smallint |  | Serbest meslek için geçerli * |
 | `FCTYPE` | smallint |  | Fiş türü * |
 | `SERIALREQUIRED` | smallint |  | Seri zorunlu * |
 
@@ -647,8 +647,8 @@ GİB kayıt türleri
 | `GIBCODE` | varchar |  | GİB kodu * |
 | `GIBDEF` | varchar |  | GİB açıklaması * |
 | `FCTYPE` | smallint |  | Fiş türü * |
-| `SUBRECUSETYPE` | smallint |  |  |
-| `CONSTSUBRECTYPREF` | int |  |  |
+| `SUBRECUSETYPE` | smallint |  | Alt kayıt türü kullanımı * |
+| `CONSTSUBRECTYPREF` | int |  | Sabit alt kayıt türü referansı * |
 
 
 ## L_GIBSUBRECTYPE
@@ -665,7 +665,7 @@ GİB kayıt alt türleri *
 | `GIBCODE` | varchar |  | GİB kodu * |
 | `GIBDEF` | varchar |  | GİB açıklaması * |
 | `FCTYPE` | smallint |  | Fiş türü * |
-| `RECGIBCODE` | varchar |  |  |
+| `RECGIBCODE` | varchar |  | Kayıt türünün GİB kodu * |
 | `GIBID` | varchar |  | GİB kimliği * |
 | `GIBCLIENTID` | varchar |  | GİB istemci kimliği * |
 | `GIBRECTYPREF` | int |  | GİB kayıt türü referansı * |

@@ -300,7 +300,7 @@ Bütçe revizyon fişleri *
 | `DOCODE` | varchar |  | Belge Numarası |
 | `BDGTREF` | int |  | Bütçe referansı * |
 | `BDALLOCFCREF` | int |  | Bütçe aktarım fişi referansı * |
-| `DIFFACCFCCRE` | smallint |  |  |
+| `DIFFACCFCCRE` | smallint |  | Fark muhasebe fişi oluşturuldu * |
 | `PRVBDRVFCREF` | int |  | Önceki bütçe revizyon fişi referansı * |
 | `PRVBDRVNO` | smallint |  | Önceki bütçe revizyon numarası * |
 | `ORGLOGOID` | varchar |  | Kaynak veri merkezi kaydı |

@@ -35,8 +35,8 @@ Ek vergi kartları
 | `GLOBALCODE` | varchar |  | Global kod * |
 | `CANTEFFECTCOST` | smallint |  | Maliyeti etkilemez * |
 | `MULTIPLEADDTAX` | smallint |  | Birden fazla ek vergi * |
-| `MULTIPLEORDERNO` | smallint |  |  |
-| `EFFECTTAXVAL` | smallint |  |  |
+| `MULTIPLEORDERNO` | smallint |  | Çoklu ek vergi sıra numarası * |
+| `EFFECTTAXVAL` | smallint |  | Vergi değerini etkiler * |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
 
@@ -127,14 +127,14 @@ Fiş satırlarının ek vergi detayları *
 | `EXADDTAXCONVF` | float |  | İstisna ek vergi çevrim katsayısı * |
 | `ADDTAXACCREF` | int |  | Ek Vergi Genel Muhasebe Hesabı Referansı |
 | `ADDTAXCENTERREF` | int |  | Ek Vergi Masraf Merkezi Referansı |
-| `EXADDTAXAREF` | int |  |  |
-| `EXADDTAXCREF` | int |  |  |
-| `OTHRADDTAXAREF` | int |  |  |
-| `OTHRADDTAXCREF` | int |  |  |
-| `ADDTAXAMOUNTX` | float |  |  |
+| `EXADDTAXAREF` | int |  | İstisna ek vergi muhasebe hesabı referansı * |
+| `EXADDTAXCREF` | int |  | İstisna ek vergi masraf merkezi referansı * |
+| `OTHRADDTAXAREF` | int |  | Diğer ek vergi muhasebe hesabı referansı * |
+| `OTHRADDTAXCREF` | int |  | Diğer ek vergi masraf merkezi referansı * |
+| `ADDTAXAMOUNTX` | float |  | Ek vergi tutarı (ek döviz) * |
 | `ADDTAXVATMATRAHX` | float |  | Ek vergi KDV matrahı (ek döviz) * |
-| `ADDTAXCONVFACTX` | float |  |  |
-| `ADDTAXDISCAMOUNTX` | float |  |  |
+| `ADDTAXCONVFACTX` | float |  | Ek vergi çevrim katsayısı (ek döviz) * |
+| `ADDTAXDISCAMOUNTX` | float |  | Ek vergi indirim tutarı (ek döviz) * |
 | `EXADDTAXAMNTX` | float |  | İstisna ek vergi tutarı (ek döviz) * |
 | `EXADDTAXCONVFX` | float |  | İstisna ek vergi çevrim katsayısı (ek döviz) * |
 
@@ -188,23 +188,23 @@ KDV iadesi alış/satış eşleşmeleri *
 | `PINVFICHENO` | varchar |  | Alış faturası fiş numarası * |
 | `PPERIODNR` | int |  | Alış dönem numarası * |
 | `SPERIODNR` | int |  | Satış dönem numarası * |
-| `EXPORTVATAMNT` | float |  |  |
+| `EXPORTVATAMNT` | float |  | İhracat KDV tutarı * |
 | `CUSTDOCNO` | varchar |  | GGB Formu Numarası |
-| `RETTRANSCODE` | varchar |  |  |
+| `RETTRANSCODE` | varchar |  | İade işlem kodu * |
 | `UOMREF` | int |  | Birim referansı |
 | `CLIENTREF` | int |  | Cari hesap referansı |
-| `PEXIMFCTYPE` | smallint |  |  |
-| `SEXIMFCTYPE` | smallint |  |  |
-| `PLINETYPE` | smallint |  |  |
-| `UPLOADTYPE` | varchar |  |  |
-| `DOCDISPER` | int |  |  |
-| `DOCUPLPER` | int |  |  |
+| `PEXIMFCTYPE` | smallint |  | Alış dış ticaret fişi türü * |
+| `SEXIMFCTYPE` | smallint |  | Satış dış ticaret fişi türü * |
+| `PLINETYPE` | smallint |  | Alış satırı türü * |
+| `UPLOADTYPE` | varchar |  | Yüklenim türü * |
+| `DOCDISPER` | int |  | Belge indirim dönemi * |
+| `DOCUPLPER` | int |  | Belge yüklenim dönemi * |
 | `SMAINAMNT` | float |  | Satış ana birim miktarı * |
 | `PAMOUNT` | float |  | Alış miktarı * |
-| `VREGNUMBER` | varchar |  |  |
-| `VIDENNUMBER` | varchar |  |  |
-| `TOTALBASEDSLP` | float |  |  |
-| `TOTALVATBASEDSLP` | float |  |  |
+| `VREGNUMBER` | varchar |  | Araç tescil numarası * |
+| `VIDENNUMBER` | varchar |  | Araç şasi numarası * |
+| `TOTALBASEDSLP` | float |  | Dayanak fiş toplamı * |
+| `TOTALVATBASEDSLP` | float |  | Dayanak fiş KDV toplamı * |
 
 
 ## LG_XXX_TAXDECLHDR
@@ -281,33 +281,33 @@ Beyanname başlıkları *
 | `YMMINF_IDENNR` | varchar |  | YMM T.C. kimlik numarası * |
 | `YMMINF_TRDREGISNR` | varchar |  | YMM ticaret sicil numarası * |
 | `YMMINF_BAGKURNR` | varchar |  | YMM Bağ-Kur numarası * |
-| `TAXDECLCHK` | smallint |  |  |
+| `TAXDECLCHK` | smallint |  | Beyanname işareti * |
 | `TAXDECLID` | smallint |  | Beyanname kimliği * |
 | `ORGLOGOID` | varchar |  | Kaynak veri merkezi kaydı |
-| `OTHSERVTOT` | float |  |  |
+| `OTHSERVTOT` | float |  | Diğer hizmet toplamı * |
 | `WORKERCNT` | smallint |  | Çalışan sayısı * |
-| `ACTIVITYSUB` | varchar |  |  |
-| `ACTIVITYSUB2` | varchar |  |  |
-| `PCTRIALTYP` | smallint |  |  |
-| `TRANSFERSTATUS` | smallint |  |  |
+| `ACTIVITYSUB` | varchar |  | Faaliyet konusu * |
+| `ACTIVITYSUB2` | varchar |  | Faaliyet konusu 2 * |
+| `PCTRIALTYP` | smallint |  | Geçici vergi/mizan türü * |
+| `TRANSFERSTATUS` | smallint |  | Aktarım durumu * |
 | `BMAILTO` | varchar |  | E-posta alıcısı * |
 | `BMAILCC` | varchar |  | E-posta bilgi (CC) * |
 | `BMAILBCC` | varchar |  | E-posta gizli bilgi (BCC) * |
 | `USERNR` | smallint |  | Kullanıcı numarası |
-| `TCVRGNO` | varchar |  |  |
-| `PATSAHDURUM` | smallint |  |  |
-| `TAXDECLRADIO` | smallint |  |  |
-| `TAXDECLSGKCHK` | smallint |  |  |
-| `TAXDECLAPHBCHK` | smallint |  |  |
-| `TAXDECLBRANCHN` | varchar |  |  |
+| `TCVRGNO` | varchar |  | T.C. kimlik/vergi numarası * |
+| `PATSAHDURUM` | smallint |  | Patent sahipliği durumu * |
+| `TAXDECLRADIO` | smallint |  | Beyanname seçenek alanı * |
+| `TAXDECLSGKCHK` | smallint |  | Beyanname SGK işareti * |
+| `TAXDECLAPHBCHK` | smallint |  | Aylık prim ve hizmet belgesi (APHB) işareti * |
+| `TAXDECLBRANCHN` | varchar |  | Beyanname şube numarası * |
 | `BRANCH` | smallint |  | İşyeri |
-| `TAXDECLM19` | smallint |  |  |
-| `TAXDECLM20` | smallint |  |  |
+| `TAXDECLM19` | smallint |  | Beyanname 19. madde alanı * |
+| `TAXDECLM20` | smallint |  | Beyanname 20. madde alanı * |
 | `TAXDECLVERS` | smallint |  | Beyanname sürümü * |
 | `BEGMONTH` | smallint |  | Başlangıç ayı * |
-| `KISTDT` | int |  |  |
-| `KISTREASON` | smallint |  |  |
-| `BYNTYP` | smallint |  |  |
+| `KISTDT` | int |  | Kıst dönem tarihi * |
+| `KISTREASON` | smallint |  | Kıst dönem nedeni * |
+| `BYNTYP` | smallint |  | Beyan türü * |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
@@ -445,14 +445,14 @@ Beyanname satırları *
 | `ACCARR10_FORMULA` | varchar |  | Hesap satırı 10: formülü * |
 | `ACCARR10_TOTAL` | float |  | Hesap satırı 10: toplamı * |
 | `ORGLOGOID` | varchar |  | Kaynak veri merkezi kaydı |
-| `TAXDECCHCK1` | smallint |  |  |
-| `TAXDECCHCK2` | smallint |  |  |
-| `TAXDECCHCK3` | smallint |  |  |
-| `TAXDECCHCK4` | smallint |  |  |
+| `TAXDECCHCK1` | smallint |  | Beyanname satır işareti 1 * |
+| `TAXDECCHCK2` | smallint |  | Beyanname satır işareti 2 * |
+| `TAXDECCHCK3` | smallint |  | Beyanname satır işareti 3 * |
+| `TAXDECCHCK4` | smallint |  | Beyanname satır işareti 4 * |
 | `COUNTRYCODE` | varchar |  | Ülke Kodu |
-| `ITEMDEFS` | varchar |  |  |
-| `ITEMAMOUNTS` | varchar |  |  |
-| `TAXASSESSMENTTYPE` | smallint |  |  |
+| `ITEMDEFS` | varchar |  | Malzeme açıklamaları * |
+| `ITEMAMOUNTS` | varchar |  | Malzeme miktarları * |
+| `TAXASSESSMENTTYPE` | smallint |  | Tarh türü * |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 

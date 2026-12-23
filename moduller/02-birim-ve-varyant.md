@@ -397,7 +397,7 @@ Varyantların aylık alış/satış toplamları *
 | `PURCHASES_RETAMNT` | float |  | Alış iade miktarı * |
 | `YEAR_` | smallint |  | Yıl |
 | `VARIANTREF` | int |  | Varyant referansı * |
-| `MTRLINC` | smallint |  |  |
+| `MTRLINC` | smallint |  | Malzemeyi içerir * |
 | `VIRTUALINVEN` | smallint |  | Sanal ambar * |
 
 **İndeksler:** `PURCHASES_CASHAMNT` + `INVENNO` + `MONTH_` + `PURCHASES_AMOUNT`; `STOCKREF` + `PURCHASES_CASHAMNT` + `INVENNO` + `MONTH_` + `PURCHASES_AMOUNT`

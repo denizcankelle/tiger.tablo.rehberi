@@ -284,19 +284,19 @@ Dinamik raporlar *
 | `ACTIVE` | smallint |  | Kullanım durumu (0: kullanımda, 1: kullanım dışı) |
 | `REPORTOWNER` | smallint |  | Rapor sahibi * |
 | `REPORTTYPE` | smallint |  | Rapor türü * |
-| `GETTFROMFILTER` | smallint |  |  |
-| `PRNTTALLPAGES` | smallint |  |  |
-| `GETSHWDETFILTER` | smallint |  |  |
+| `GETTFROMFILTER` | smallint |  | Başlığı filtreden al * |
+| `PRNTTALLPAGES` | smallint |  | Başlığı bütün sayfalara yazdır * |
+| `GETSHWDETFILTER` | smallint |  | Detay gösterimini filtreden al * |
 | `ENGINEVER` | int |  | Rapor motoru sürümü * |
 | `REPORTVER` | varchar |  | Rapor sürümü * |
-| `DONTPRNTMSTRDETNOTEX` | smallint |  |  |
+| `DONTPRNTMSTRDETNOTEX` | smallint |  | Detayı olmayan ana satırı yazdırma * |
 | `NAME` | varchar |  | Ad/açıklama |
-| `NAME_LNGLISTID` | int |  |  |
+| `NAME_LNGLISTID` | int |  | Rapor adı dil listesi kimliği * |
 | `TITLE` | varchar |  | Unvan/başlık |
-| `TITLE_LNGLISTID` | int |  |  |
-| `DBTYPE` | smallint |  |  |
-| `USERCANSORTGRP` | smallint |  |  |
-| `FLNAMEFORNAV` | varchar |  |  |
+| `TITLE_LNGLISTID` | int |  | Rapor başlığı dil listesi kimliği * |
+| `DBTYPE` | smallint |  | Veritabanı türü * |
+| `USERCANSORTGRP` | smallint |  | Kullanıcı grupları sıralayabilir * |
+| `FLNAMEFORNAV` | varchar |  | Gezinme için dosya adı * |
 | `LDATA` | image |  | İkili veri içeriği * |
 
 **İndeksler:** `REPID`
@@ -315,9 +315,9 @@ Dinamik rapor kullanıcı yetkileri *
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `USERNR` | smallint |  | Kullanıcı numarası |
 | `REPID` | int |  | Rapor kimliği * |
-| `ALLOWCUSTDSGN` | smallint |  |  |
-| `ALLOWCUSTDSGNSEL` | smallint |  |  |
-| `ALLOWUSEREPORT` | smallint |  |  |
+| `ALLOWCUSTDSGN` | smallint |  | Tasarım değişikliğine izin ver * |
+| `ALLOWCUSTDSGNSEL` | smallint |  | Tasarım seçimine izin ver * |
+| `ALLOWUSEREPORT` | smallint |  | Rapor kullanımına izin ver * |
 | `FIRMNR` | smallint |  | Firma Numarası |
 
 **İndeksler:** `USERNR` + `FIRMNR`
@@ -340,49 +340,49 @@ Gösterge (grafik) parametreleri *
 | `BRANCH` | smallint |  | İşyeri |
 | `CURRTYPE` | smallint |  | Döviz Türü |
 | `CARDTYPE` | smallint |  | Kart Türü |
-| `ANTIALS` | smallint |  |  |
+| `ANTIALS` | smallint |  | Kenar yumuşatma * |
 | `SHOWMARGIN` | smallint |  | Kenar boşluğunu göster * |
 | `SHOWCIRCLES` | smallint |  | Daireleri göster * |
 | `SHOWMAINTICKS` | smallint |  | Ana çizgileri göster * |
 | `SHOWSUBTICKS` | smallint |  | Ara çizgileri göster * |
-| `SHOWINDICATORMIN` | smallint |  |  |
-| `SHOWINDICATORMID` | smallint |  |  |
-| `SHOWINDICATORMAX` | smallint |  |  |
+| `SHOWINDICATORMIN` | smallint |  | Alt bölge göstergesini göster * |
+| `SHOWINDICATORMID` | smallint |  | Orta bölge göstergesini göster * |
+| `SHOWINDICATORMAX` | smallint |  | Üst bölge göstergesini göster * |
 | `SHOWVALUES` | smallint |  | Değerleri göster * |
 | `SHOWCENTER` | smallint |  | Merkezi göster * |
 | `SHOWFRAME` | smallint |  | Çerçeveyi göster * |
 | `SHOW3D` | smallint |  | Üç boyutlu göster * |
 | `SHOWCAPTION` | smallint |  | Başlığı göster * |
-| `INDMIN` | int |  |  |
-| `INDMAX` | int |  |  |
-| `CENTRADIUS` | int |  |  |
-| `CIRCRADIUS` | int |  |  |
+| `INDMIN` | int |  | Alt bölge sınırı * |
+| `INDMAX` | int |  | Üst bölge sınırı * |
+| `CENTRADIUS` | int |  | Merkez yarıçapı * |
+| `CIRCRADIUS` | int |  | Daire yarıçapı * |
 | `SCALE` | int |  | Ölçek * |
-| `SCALEST` | int |  |  |
+| `SCALEST` | int |  | Ölçek başlangıcı * |
 | `ANGLE` | int |  | Açı * |
-| `AWIDTH` | int |  |  |
-| `NMAINT` | int |  |  |
-| `LMAINT` | int |  |  |
-| `LSUBT` | int |  |  |
-| `CAPT` | varchar |  |  |
-| `MINC` | int |  |  |
-| `MIDC` | int |  |  |
-| `MAXC` | int |  |  |
-| `FACEC` | int |  |  |
-| `TICKSC` | int |  |  |
-| `VALUEC` | int |  |  |
-| `CAPTIONC` | int |  |  |
-| `ARROWC` | int |  |  |
-| `MARGINC` | int |  |  |
-| `CENTERC` | int |  |  |
-| `CIRCLEC` | int |  |  |
+| `AWIDTH` | int |  | İbre genişliği * |
+| `NMAINT` | int |  | Ana çizgi sayısı * |
+| `LMAINT` | int |  | Ana çizgi uzunluğu * |
+| `LSUBT` | int |  | Ara çizgi uzunluğu * |
+| `CAPT` | varchar |  | Başlık metni * |
+| `MINC` | int |  | Alt bölge rengi * |
+| `MIDC` | int |  | Orta bölge rengi * |
+| `MAXC` | int |  | Üst bölge rengi * |
+| `FACEC` | int |  | Gösterge zemini rengi * |
+| `TICKSC` | int |  | Çizgi rengi * |
+| `VALUEC` | int |  | Değer rengi * |
+| `CAPTIONC` | int |  | Başlık rengi * |
+| `ARROWC` | int |  | İbre rengi * |
+| `MARGINC` | int |  | Kenar rengi * |
+| `CENTERC` | int |  | Merkez rengi * |
+| `CIRCLEC` | int |  | Daire rengi * |
 | `TIMEINTERVAL` | float |  | Zaman aralığı * |
 | `BEGDATE` | datetime |  | Başlangıç tarihi |
 | `ENDDATE` | datetime |  | Bitiş Tarihi |
-| `HORZROTATE` | smallint |  |  |
-| `VERTROTATE` | smallint |  |  |
-| `RATE3B` | smallint |  |  |
-| `ENLARGERATE` | smallint |  |  |
+| `HORZROTATE` | smallint |  | Yatay döndürme * |
+| `VERTROTATE` | smallint |  | Dikey döndürme * |
+| `RATE3B` | smallint |  | Üç boyut oranı * |
+| `ENLARGERATE` | smallint |  | Büyütme oranı * |
 | `VARIANTREF` | int |  | Varyant referansı * |
 
 **İndeksler:** `USERNR` + `GAUGTYPE`
@@ -401,9 +401,9 @@ Rapor kuyruğu *
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `TASKID` | int |  | Görev kimliği * |
 | `QUEUEID` | varchar |  | Kuyruk kimliği * |
-| `DEVTYPE` | smallint |  |  |
-| `GRIDTYPE` | smallint |  |  |
-| `CUSTDSGREF` | int |  |  |
+| `DEVTYPE` | smallint |  | Çıktı aygıtı türü * |
+| `GRIDTYPE` | smallint |  | Liste türü * |
+| `CUSTDSGREF` | int |  | Özel tasarım referansı * |
 | `FILTERREF` | int |  | Satış etkinlikleri ağacı malzeme filtreleri referansı |
 | `QUEUEDATE` | datetime |  | Kuyruğa alınma tarihi * |
 | `QUEUETIME` | int |  | Kuyruk süresi |

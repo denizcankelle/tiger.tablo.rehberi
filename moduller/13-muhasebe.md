@@ -576,7 +576,7 @@ Muhasebeleştirme öncesi dağıtım detayları *
 | `PREVLINETYPE` | smallint |  | Önceki satır türü * |
 | `MODULNR` | smallint |  | Modül numarası * |
 | `DISTTEMPREF` | int |  | Dağıtım Şablonu referansı |
-| `MADDTAXLNREF` | int |  |  |
+| `MADDTAXLNREF` | int |  | Çoklu ek vergi satırı referansı * |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
@@ -667,25 +667,25 @@ Muhasebe talep fişleri *
 | `STATUS` | smallint |  | Durum |
 | `BDGTFCTYPE` | smallint |  | Bütçe fişi türü * |
 | `BDGTFCREF` | int |  | Bütçe fişi referansı * |
-| `FROMDEMTYPE` | smallint |  |  |
+| `FROMDEMTYPE` | smallint |  | Oluşturan talep türü * |
 | `EMDEMFCREF` | int |  | Muhasebe talep fişi referansı * |
 | `WFLOWCRDREF` | int |  | İş Akış Kartı Referansı |
-| `VIAAUTOGL` | smallint |  |  |
+| `VIAAUTOGL` | smallint |  | Otomatik muhasebeleştirmeyle oluştu * |
 | `APPROVE` | smallint |  | Onay bilgisi * |
 | `APPROVEDATE` | datetime |  | Onay tarihi * |
 | `DOCDATE` | datetime |  | Belge tarihi * |
 | `BATCHTYPE` | smallint |  | Toplu işlem türü * |
 | `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
-| `LINEBASEDDOCDET` | smallint |  |  |
-| `ISIMPDISTFC` | smallint |  |  |
+| `LINEBASEDDOCDET` | smallint |  | Satır bazında belge detayı * |
+| `ISIMPDISTFC` | smallint |  | İthalat dağıtım fişi mi * |
 | `PRINTDATE` | datetime |  | Yazdırma tarihi * |
 | `PROJECTREF` | int |  | Proje Referansı |
-| `PERSBEGDATE` | datetime |  |  |
-| `PERSENDDATE` | datetime |  |  |
+| `PERSBEGDATE` | datetime |  | Dönemsel başlangıç tarihi * |
+| `PERSENDDATE` | datetime |  | Dönemsel bitiş tarihi * |
 | `NOTIFYCRDREF` | int |  | Bildirim yapılacak cari hesap referansı * |
-| `CONTROLINFO` | smallint |  |  |
+| `CONTROLINFO` | smallint |  | Kontrol bilgisi * |
 | `INFLATIONDIFF` | smallint |  | Enflasyon farkı * |
-| `INFDIFFFCREF` | int |  |  |
+| `INFDIFFFCREF` | int |  | Enflasyon farkı fişi referansı * |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`
 
@@ -742,25 +742,25 @@ Muhasebe talep fişi satırları *
 | `BDGTFCREF` | int |  | Bütçe fişi referansı * |
 | `BDGTFCLNREF` | int |  | Bütçe fişi satırı referansı * |
 | `BDGTFCPRDREF` | int |  | Bütçe fişi dönemi referansı * |
-| `FROMDEMTYPE` | smallint |  |  |
+| `FROMDEMTYPE` | smallint |  | Oluşturan talep türü * |
 | `EMDEMFCREF` | int |  | Muhasebe talep fişi referansı * |
 | `EMDEMLNREF` | int |  | Muhasebe talep satırı referansı * |
 | `PARENTLNREF` | int |  | Üst satır referansı * |
 | `PAIDTOTAL` | float |  | Ödenen toplam * |
 | `CLOSED` | smallint |  | Kapanmış Teklif |
-| `OUTFCTYPE` | smallint |  |  |
-| `OUTFCREF` | int |  |  |
+| `OUTFCTYPE` | smallint |  | Çıkış fişi türü * |
+| `OUTFCREF` | int |  | Çıkış fişi referansı * |
 | `CREATEBDGTLN` | smallint |  | Bütçe satırı oluştur * |
 | `MONTH_` | smallint |  | Ay |
 | `YEAR_` | smallint |  | Yıl |
-| `GRPFIRMTRANS` | smallint |  |  |
+| `GRPFIRMTRANS` | smallint |  | Grup firması hareketi * |
 | `INVOICENO` | varchar |  | Fatura numarası * |
 | `CLDEF` | varchar |  | Cari hesap unvanı * |
 | `TAXNR` | varchar |  | Vergi numarası |
-| `FORTAXDECL` | smallint |  |  |
+| `FORTAXDECL` | smallint |  | Beyanname için * |
 | `DOCDATE` | datetime |  | Belge tarihi * |
-| `UFRSLNREF` | int |  |  |
-| `UFRSNETAMNT` | float |  |  |
+| `UFRSLNREF` | int |  | UFRS satırı referansı * |
+| `UFRSNETAMNT` | float |  | UFRS net tutarı * |
 | `GLOBLINENO` | int |  | Müteselsil satır numarası * |
 | `LINETYPE` | smallint |  | Satır Tipi |
 | `CODEREF` | int |  | Kod referansı * |
@@ -768,19 +768,19 @@ Muhasebe talep fişi satırları *
 | `SOURCEFREF` | int |  | Tanımlanmış modülde fiş referansı |
 | `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
 | `CLCODE` | varchar |  | Cari hesap kodu * |
-| `SOURCEFLNREF` | int |  |  |
+| `SOURCEFLNREF` | int |  | Kaynak fiş satırı referansı * |
 | `DISTTEMPREF` | int |  | Dağıtım Şablonu referansı |
 | `PROJECTREF` | int |  | Proje Referansı |
 | `TCKNO` | varchar |  | T.C. kimlik numarası * |
-| `CASHLINE` | smallint |  |  |
-| `MNTHLINE` | smallint |  |  |
-| `MNTHSOURCEREF` | int |  |  |
-| `MNTHCOUNT` | smallint |  |  |
-| `ELECTDOC` | smallint |  |  |
+| `CASHLINE` | smallint |  | Kasa satırı * |
+| `MNTHLINE` | smallint |  | Aylık dağıtım satırı * |
+| `MNTHSOURCEREF` | int |  | Aylık dağıtım kaynak satırı referansı * |
+| `MNTHCOUNT` | smallint |  | Dağıtılan ay sayısı * |
+| `ELECTDOC` | smallint |  | Elektronik belge * |
 | `INFLATIONDIFF` | smallint |  | Enflasyon farkı * |
 | `FAYEARLNREF` | int |  | Sabit kıymet yıl satırı referansı * |
 | `PREVPERDATE` | datetime |  | Önceki dönem tarihi * |
-| `INFDIFFACCTYP` | smallint |  |  |
+| `INFDIFFACCTYP` | smallint |  | Enflasyon farkı hesap türü * |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
@@ -932,7 +932,7 @@ Mali tablo satırları
 | `TAXDECLLNREF` | int |  | Beyanname satırı referansı * |
 | `FIELDNR` | smallint |  | Alan numarası * |
 | `TAXDECLTYP` | smallint |  | Beyanname türü * |
-| `KDV1TXT` | varchar |  |  |
+| `KDV1TXT` | varchar |  | KDV metni 1 * |
 
 
 ## LG_XXX_FINTBLLINEACC

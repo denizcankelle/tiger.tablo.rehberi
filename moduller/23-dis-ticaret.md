@@ -71,15 +71,15 @@
 | `REGTYPREF` | int |  | Rejim türü referansı * |
 | `BANKREFNR` | varchar | 25 | Banka Referans Numarası |
 | `PCKCODESREF` | int |  | Paket kodu referansı * |
-| `CAPEUNIT` | float |  |  |
-| `FILELINENR` | smallint |  |  |
-| `EXPRAACCREF` | int |  |  |
-| `EXPRACNTRREF` | int |  |  |
-| `RESULTDATE0` | datetime |  |  |
+| `CAPEUNIT` | float |  | Kap adedi * |
+| `FILELINENR` | smallint |  | Dosya satır numarası * |
+| `EXPRAACCREF` | int |  | Masraf yansıtma hesabı referansı * |
+| `EXPRACNTRREF` | int |  | Masraf yansıtma masraf merkezi referansı * |
+| `RESULTDATE0` | datetime |  | Sonuç tarihi * |
 | `CLOSEDDATE` | datetime |  | Kapanış tarihi * |
-| `FILEREFNR` | varchar |  |  |
-| `TRNSEXPDSTTYPE` | smallint |  |  |
-| `GCBETGB` | smallint |  |  |
+| `FILEREFNR` | varchar |  | Dosya referans numarası * |
+| `TRNSEXPDSTTYPE` | smallint |  | Nakliye masrafı dağıtım türü * |
+| `GCBETGB` | smallint |  | GÇB/ETGB belge türü * |
 
 **İndeksler:** `EXIMFILECODE`; `EXIMFILENAME`; `INVOICEREF`; `EXIMFILECODE` + `EXIMFCTYPE` + `FILELINENR`
 
@@ -113,13 +113,13 @@
 | `CIFTOTAL` | float |  | CIF Tutar |
 | `TMPALINEREF` | int |  | DIIB Satırı referansı |
 | `TMPAPAR` | float |  | Geçici kabul paritesi |
-| `TMPAREF` | int |  |  |
+| `TMPAREF` | int |  | Geçici kabul referansı * |
 | `LINEFREIGHT` | float |  | Satır navlunu * |
 | `LINEINSURANCE` | float |  | Satır sigortası * |
 | `TAXRATE1` … `TAXRATE5` | float |  | Vergi oranı * (5 alan) |
 | `TRACKNR` | varchar |  | Paket/Koli No |
 | `PCKCODESREF` | int |  | Paket kodu referansı * |
-| `CAPEUNIT` | float |  |  |
+| `CAPEUNIT` | float |  | Kap adedi * |
 | `GTIPCODE` | varchar |  | GTIP Kodu |
 
 **İlişkiler**
@@ -167,7 +167,7 @@
 | `ACCOUNTEDCNT` | smallint |  | Muhasebeleştirme sayısı |
 | `PRINTCNT` | smallint |  | Basılmış Toplam Hesap |
 | `EXPTOTAL` | float |  | Toplam masraf |
-| `EXIMTOTAL` | float |  |  |
+| `EXIMTOTAL` | float |  | Dış ticaret toplamı * |
 | `APPROVE` | smallint |  | Onay bilgisi * |
 | `APPROVEDATE` | datetime |  | Onay tarihi * |
 | `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
@@ -175,8 +175,8 @@
 | `EISRVDSTTYP` | smallint |  | Hizmet dağıtım türü |
 | `PRINTDATE` | datetime |  | Yazdırma tarihi * |
 | `STATUS` | smallint |  | Durum |
-| `FICIMPRATE` | float |  |  |
-| `FICIMPCURR` | smallint |  |  |
+| `FICIMPRATE` | float |  | Fiili ithalat kuru * |
+| `FICIMPCURR` | smallint |  | Fiili ithalat dövizi * |
 | `SHPAGNCOD` | varchar |  | Taşıyıcı Kodu |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
@@ -243,8 +243,8 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 | `TEXTINC` | smallint |  | Ayrıntılı açıklama var |
 | `VARIANTREF` | int |  | Varyant referansı * |
 | `FAREGREF` | int |  | Sabit Kıymet Kaydı referansı |
-| `ADJPRICEUFRS` | float |  |  |
-| `ADJREPPRICEUFRS` | float |  |  |
+| `ADJPRICEUFRS` | float |  | Düzeltilmiş fiyat (UFRS) * |
+| `ADJREPPRICEUFRS` | float |  | Düzeltilmiş fiyat (UFRS, RD) * |
 | `SPECODE2` | varchar |  | Özel kod 2 * |
 | `PROJECTREF` | int |  | Proje Referansı |
 | `EXIMFILEREF` | int |  | Dış ticaret operasyon fişi referansı |

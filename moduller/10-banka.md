@@ -139,7 +139,7 @@ Banka fişlerinin başlık bilgileri
 | `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir (1- Evet, 0- Hayır) |
 | `CANCELLEDACC` | smallint |  | Muhasebeleştirme İşlemi İptal Edilmiş † |
 | `WFSTATUS` | int |  | Kullanımda Değil † |
-| `CRCARDWZD` | smallint |  |  † |
+| `CRCARDWZD` | smallint |  | Kredi kartı sihirbazıyla oluşturuldu * † |
 | `BNACCOUNTREF` | int |  | Banka Hesapları Referansı † |
 | `TRANGRPNO` | varchar | 10 | Hareket grup numarası (fiş) † |
 | `PROJECTREF` | int |  | Proje Referansı † |
@@ -230,15 +230,15 @@ Banka hareketleri
 | `EXIMINFOREF` | int |  | INVEXIMINFO referansı † |
 | `EXIMINFOPAR` | float |  | Eximbank kredisi paritesi † |
 | `EXCREREF` | int |  | İhracat Kredisi referansı † |
-| `CRCARDWZD` | smallint |  |  † |
+| `CRCARDWZD` | smallint |  | Kredi kartı sihirbazıyla oluşturuldu * † |
 | `COMSTYPE` | smallint |  | Komisyon Türü (1:Puan Komisyonu; 2:Hizmet Komisyonu) † |
-| `PROVISIONREF` | int |  |  † |
+| `PROVISIONREF` | int |  | Provizyon referansı * † |
 | `TRANGRPLINENO` | smallint |  | Hareket grup numarası (fiş satırı) † |
 | `PROJECTREF` | int |  | Proje Referansı † |
 | `TRANGRPDATE` | datetime |  | Hareket grup tarihi † |
 | `TRANGRPNO` | varchar | 10 | Hareket grup numarası (öndeğer) † |
 | `BANKREFNR` | varchar | 25 | Banka Referans Numarası † |
-| `CUSTOMDOCNR` | varchar | 17 |  † |
+| `CUSTOMDOCNR` | varchar | 17 | Gümrük belge numarası * † |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
@@ -334,7 +334,7 @@ Banka kredi kartları (kredi tanımları) *
 | `CRCARDTYPE` | smallint |  | Kredi kartı türü * |
 | `CREDITTYPE` | smallint |  | Kredi Tipi |
 | `CRCALCTYPE` | smallint |  | Kredi hesaplama türü * |
-| `GKSNO` | varchar |  |  |
+| `GKSNO` | varchar |  | Genel kredi sözleşmesi numarası * |
 | `BEGDATE` | datetime |  | Başlangıç tarihi |
 | `ENDDATE` | datetime |  | Bitiş Tarihi |
 | `TRCURR` | smallint |  | İD Türü |
@@ -357,17 +357,17 @@ Banka kredi kartları (kredi tanımları) *
 | `TEXTINC` | smallint |  | Ayrıntılı açıklama var |
 | `BRANCH` | smallint |  | İşyeri |
 | `DUEDATE` | smallint |  | Vade |
-| `REVERSEPAYMENT` | smallint |  |  |
+| `REVERSEPAYMENT` | smallint |  | Ters ödeme * |
 | `PROJECTREF` | int |  | Proje Referansı |
 | `CREATEBNFICHE` | smallint |  | Banka fişi oluştur * |
 | `PAYBEGDATE` | datetime |  | Ödeme başlangıç tarihi * |
 | `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
 | `CRESTATUS` | smallint |  | Kredi durumu * |
-| `PPIASDEBT` | smallint |  |  |
-| `STRUCTDATE` | datetime |  |  |
-| `PERIODENDPAY` | smallint |  |  |
+| `PPIASDEBT` | smallint |  | Peşin ödenen faizi borç say * |
+| `STRUCTDATE` | datetime |  | Yapılandırma tarihi * |
+| `PERIODENDPAY` | smallint |  | Dönem sonu ödemeli * |
 | `PARENTREF` | int |  | Üst kayıt referansı |
-| `VALORCALC` | smallint |  |  |
+| `VALORCALC` | smallint |  | Valör hesaplaması * |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
 
@@ -410,12 +410,12 @@ Banka kredisi geri ödeme hareketleri *
 | `LINEEXP` | varchar |  | Satır Açıklaması |
 | `INTRATE` | float |  | Faiz Oranı |
 | `BSMVRATE` | float |  | BSMV oranı * |
-| `FROMCREDITCLOSE` | smallint |  |  |
-| `TRANLINEEXP` | varchar |  |  |
-| `TRANSPECODE` | varchar |  |  |
+| `FROMCREDITCLOSE` | smallint |  | Kredi kapamadan oluştu * |
+| `TRANLINEEXP` | varchar |  | Hareket satır açıklaması * |
+| `TRANSPECODE` | varchar |  | Hareket özel kodu * |
 | `SINTRATE` | float |  | Standart faiz oranı * |
 | `SBSMVRATE` | float |  | Standart BSMV oranı * |
-| `STRUCTED` | smallint |  |  |
+| `STRUCTED` | smallint |  | Yapılandırıldı * |
 | `BNCRPARENTREF` | int |  | Üst kredi referansı * |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`
@@ -439,7 +439,7 @@ Akreditifler *
 | `ISSUEDATE` | datetime |  | Düzenlenme tarihi * |
 | `DUEDATE` | datetime |  | Vade |
 | `DOCDELIVERYDATE` | datetime |  | Belge teslim tarihi * |
-| `POLICYDUE` | datetime |  |  |
+| `POLICYDUE` | datetime |  | Poliçe vadesi * |
 | `SPECODE` | varchar |  | Özel Kod |
 | `CYPHCODE` | varchar |  | Yetki Kodu |
 | `EXPLAIN` | varchar |  | Açıklama |
@@ -450,15 +450,15 @@ Akreditifler *
 | `REPORTRATE` | float |  | RD Kuru |
 | `REPORTNET` | float |  | RD Tutarı |
 | `TOTAL` | float |  | Toplam |
-| `SENDLTDFLAG` | smallint |  |  |
+| `SENDLTDFLAG` | smallint |  | Gönderim sınırı işareti * |
 | `TRANSFERFLAG` | smallint |  | Devredilebilir * |
-| `RETURNFLAG` | smallint |  |  |
+| `RETURNFLAG` | smallint |  | İade işareti * |
 | `CONFIRMFLAG` | smallint |  | Teyitli * |
-| `INSURANCERANGE` | smallint |  |  |
+| `INSURANCERANGE` | smallint |  | Sigorta kapsamı * |
 | `USAGETYPE` | smallint |  | Kullanım türü * |
 | `BANKREF` | int |  | Banka Referansı |
 | `BNACCREF` | int |  | Banka hesabı referansı |
-| `REFERENCENR` | varchar |  |  |
+| `REFERENCENR` | varchar |  | Referans numarası * |
 | `INFOBANKNAME` | varchar |  | İhbar bankası adı * |
 | `INFOBANKADDR1` | varchar |  | İhbar bankası adresi 1 * |
 | `INFOBANKADDR2` | varchar |  | İhbar bankası adresi 2 * |
@@ -469,11 +469,11 @@ Akreditifler *
 | `RAMSBANKNAME` | varchar |  | Rambursman bankası adı * |
 | `RAMSBANKADDR1` | varchar |  | Rambursman bankası adresi 1 * |
 | `RAMSBANKADDR2` | varchar |  | Rambursman bankası adresi 2 * |
-| `EXPINFLAG` | smallint |  |  |
-| `EXPOUTFLAG` | smallint |  |  |
-| `INFOBANKCOMMFLAG` | smallint |  |  |
-| `COMMASTBANK` | float |  |  |
-| `COMINFOBANK` | float |  |  |
+| `EXPINFLAG` | smallint |  | Yurt içi masraf işareti * |
+| `EXPOUTFLAG` | smallint |  | Yurt dışı masraf işareti * |
+| `INFOBANKCOMMFLAG` | smallint |  | İhbar bankası komisyonu işareti * |
+| `COMMASTBANK` | float |  | Amir banka komisyonu * |
+| `COMINFOBANK` | float |  | İhbar bankası komisyonu * |
 | `DELIVERYPLACE` | varchar |  | Teslim yeri * |
 | `DELIVERYDATE` | datetime |  | Teslim tarihi * |
 | `DELIVERYADDR` | varchar |  | Teslim adresi * |

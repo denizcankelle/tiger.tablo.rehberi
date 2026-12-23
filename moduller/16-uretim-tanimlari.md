@@ -135,7 +135,7 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 | `NEXTLEVREVREF` | int |  | Reçete Revizyon referansı Sonraki Seviye † |
 | `EFFECTOPTIME` | smallint |  | Operasyon Süresini Etkiler † |
 | `DREF` | int |  | Dağıtım Şablonu referansı † |
-| `BYDEFAULTEXISTS` | smallint |  |  † |
+| `BYDEFAULTEXISTS` | smallint |  | Öndeğer olarak bulunur * † |
 | `GROSSUINFO1` | float |  | Brüt Çevrim Katsayısı 1 † |
 | `GROSSUINFO2` | float |  | Brüt Çevrim Katsayısı 2 † |
 | `USESTDCOST` | smallint |  | Standart maliyet kullanımı † |
@@ -248,10 +248,10 @@ Reçete satırı varyant formülleri *
 | `MAINITEMREF` | int |  | Ana Malzeme referansı |
 | `MAINCHARREF` | int |  | Ana özellik referansı * |
 | `OPERATOR` | smallint |  | İşleç * |
-| `ASGTYP` | smallint |  |  |
+| `ASGTYP` | smallint |  | Atama türü * |
 | `CARDREF` | int |  | Kart Referansı |
 | `LOGICOP` | smallint |  | Mantıksal işleç * |
-| `ISITEMREFCBOML` | smallint |  |  |
+| `ISITEMREFCBOML` | smallint |  | Malzeme referansı reçete satırından mı * |
 | `MAINVALREF` | int |  | Ana özellik değeri referansı * |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`

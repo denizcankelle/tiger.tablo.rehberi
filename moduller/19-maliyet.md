@@ -372,7 +372,7 @@ Dağıtılan maliyetlerin hareket bağlantıları *
 | `INVOICEREF` | int |  | Fatura Referansı |
 | `STFICHEREF` | int |  | Malzeme fişi referansı |
 | `STTRANSREF` | int |  | Malzeme Hareketi referansı |
-| `PARENTSTTRREF` | int |  |  |
+| `PARENTSTTRREF` | int |  | Üst malzeme hareketi referansı * |
 | `EXIMWHFCREF` | int |  | İthalat / İhracat Ambar Fişi Referansı |
 | `EXIMWHLNREF` | int |  | İthalat / İhracat Ambar Hareketi Referansı |
 | `LINENR` | smallint |  | Satır numarası |
@@ -388,13 +388,13 @@ Dağıtılan maliyetlerin hareket bağlantıları *
 | `STACCREF` | int |  | Genel Muhasebe Hesapları Referansı |
 | `STCENTERREF` | int |  | Masraf Merkezi Referansı |
 | `WFSTATUS` | int |  | İş akışı durumu |
-| `RECVSTTRANSREF` | int |  |  |
+| `RECVSTTRANSREF` | int |  | Dağıtımı alan malzeme hareketi referansı * |
 | `VARIANTREF` | int |  | Varyant referansı * |
 | `TRCODE` | smallint |  | Hareket türü |
 | `ADDEXPENSEUFRS` | float |  | Dağıtılan masraf (UFRS) * |
 | `ADDRPEXPENSEUFRS` | float |  | Dağıtılan masraf (UFRS, RD) * |
 | `DISTTOTALUFRS` | float |  | Dağıtılan toplam (UFRS) * |
-| `PRDCOSTTRREF` | int |  |  |
+| `PRDCOSTTRREF` | int |  | Üretim maliyeti hareketi referansı * |
 | `TRANTYPE` | smallint |  | Tür |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
@@ -451,7 +451,7 @@ Genel gider kartları
 | `PRDCTVCENTER` | int |  | Verimlilik Farkı Masraf Merkezi referansı |
 | `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir |
 | `WFSTATUS` | int |  | Kullanımda Değil |
-| `GRPCODENR` | smallint |  |  |
+| `GRPCODENR` | smallint |  | Grup kodu numarası * |
 | `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`

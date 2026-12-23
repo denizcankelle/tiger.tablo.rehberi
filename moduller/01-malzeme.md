@@ -254,7 +254,7 @@ Malzeme (stok) kartları
 | `PRODCLREF` | int |  | Ürün sınıfı referansı |
 | `TIBBICIHAZ` | smallint |  | Tıbbi cihaz (0: Hayır, 1: Evet) |
 | `GTIN_UNO` | varchar |  | GTIN/UNO numarası (Global Ticari Tanımlama) |
-| `BUFFER` | smallint |  |  † |
+| `BUFFER` | smallint |  | Tampon süre/miktar * † |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
@@ -1357,7 +1357,7 @@ Stok seviyesi şablonu satırları *
 | `NAME` | varchar |  | Ad/açıklama |
 | `VCODE` | varchar |  | Varyant kodu * |
 | `VNAME` | varchar |  | Varyant adı * |
-| `EXCEPTION_` | smallint |  |  |
+| `EXCEPTION_` | smallint |  | İstisna * |
 | `MINDAYS` | smallint |  | Asgari gün * |
 | `MAXDAYS` | smallint |  | Azami gün * |
 | `PROCUREDAYS` | smallint |  | Temin günü * |
@@ -1501,7 +1501,7 @@ Hızlı üretim fişleri
 | `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
 | `PRINTCNT` | smallint |  | Yazdırma sayısı |
 | `CLIENTREF` | int |  | Cari hesap referansı |
-| `CREATEWHFICHE` | smallint |  |  |
+| `CREATEWHFICHE` | smallint |  | Ambar fişi oluştur * |
 | `GENEXP1` | varchar |  | Genel açıklama 1 |
 | `GENEXP2` | varchar |  | Genel açıklama 2 |
 | `GENEXP3` | varchar |  | Genel açıklama 3 |
@@ -1548,7 +1548,7 @@ Hızlı üretim fişi satırları *
 | `UOMREF` | int |  | Birim referansı |
 | `CARDTYPE` | smallint |  | Kart Türü |
 | `DEPARTMENT` | smallint |  | Bölüm |
-| `QPROFCREF` | int |  |  |
+| `QPROFCREF` | int |  | Hızlı üretim fişi referansı * |
 | `VRNTREF` | int |  | Varyant referansı * |
 | `CLIENTREF` | int |  | Cari hesap referansı |
 | `COMPTYPE` | smallint |  | Bileşen türü * |
@@ -1927,7 +1927,7 @@ Performans testi kayıtları *
 | `DOMINANTREFS9` | int |  | Genel Muhasebe Hesabı Kodları (Üst Malzeme Sınıfı Referansı) |
 | `DOMINANTREFS10` | int |  | Kalite Kontrol Kriteri Setleri (Üst Malzeme Sınıfı Referansı) |
 | `DOMINANTREFS11` | int |  | Reçete Bağlantıları (Üst Malzeme Sınıfı Referansı) |
-| `DOMINANTREFS12` | int |  |  |
+| `DOMINANTREFS12` | int |  | Üst malzeme sınıfı referansı 12 * |
 | `IMAGEINC` | smallint |  | Resim var |
 | `TEXTINC` | smallint |  | Ayrıntılı açıklama var |
 | `DEPRTYPE` | smallint |  | Amortisman Türü |
@@ -2011,14 +2011,14 @@ Performans testi kayıtları *
 | `EXPENSE` | smallint |  | Masraf * |
 | `ORIGIN` | varchar |  | Geldiği Ülke |
 | `NAME2` | varchar |  | Açıklama 2 * |
-| `COMPKDVUSE` | smallint |  |  |
+| `COMPKDVUSE` | smallint |  | Bileşen KDV oranını kullan * |
 | `USEDINPERIODS` | smallint |  | Dönemlerde kullanıldı * |
 | `EXIMTAX1` … `EXIMTAX5` | float |  | Dış ticaret vergisi * (5 alan) |
 | `PRODUCTLEVEL` | smallint |  | Ürün seviyesi * |
-| `APPSPEVATMATRAH` | smallint |  |  |
+| `APPSPEVATMATRAH` | smallint |  | Özel KDV matrahı uygula * |
 | `NAME3` | varchar |  | Açıklama 3 * |
-| `FACOSTKEYS` | smallint |  |  |
-| `KKLINESDISABLE` | smallint |  |  |
+| `FACOSTKEYS` | smallint |  | Sabit kıymet maliyet anahtarları * |
+| `KKLINESDISABLE` | smallint |  | Karma koli satırları değiştirilemez * |
 | `APPROVE` | smallint |  | Onay bilgisi * |
 | `APPROVEDATE` | datetime |  | Onay tarihi * |
 | `GLOBALID` | varchar |  | Global kimlik * |
@@ -2043,22 +2043,22 @@ Performans testi kayıtları *
 | `MULTIADDTAX` | smallint |  | Birden fazla ek vergi * |
 | `CPACODE` | varchar |  | CPA kodu * |
 | `PUBLICCOUNTRYREF` | int |  | Ülke referansı * |
-| `FAUSEFULLIFECODE` | varchar |  |  |
-| `FAUSEFULLIFECODE2` | varchar |  |  |
+| `FAUSEFULLIFECODE` | varchar |  | Sabit kıymet faydalı ömür kodu * |
+| `FAUSEFULLIFECODE2` | varchar |  | Sabit kıymet faydalı ömür kodu 2 * |
 | `MOLD` | smallint |  | Kalıp * |
 | `MOLDLIFETRACKTYPE` | smallint |  | Kalıp ömür izleme türü * |
 | `MOLDUSAGELIFE` | float |  | Kalıp kullanım ömrü * |
 | `MOLDFACTOR` | smallint |  | Kalıp katsayısı * |
-| `MOLDMAINTNUMBER` | int |  |  |
-| `MOLDMAINTLIFETYPE` | smallint |  |  |
-| `MOLDMAINTLIFE` | float |  |  |
-| `MOLDLIFEASRATIO` | smallint |  |  |
+| `MOLDMAINTNUMBER` | int |  | Kalıp bakım sayısı * |
+| `MOLDMAINTLIFETYPE` | smallint |  | Kalıp bakım ömrü türü * |
+| `MOLDMAINTLIFE` | float |  | Kalıp bakım ömrü * |
+| `MOLDLIFEASRATIO` | smallint |  | Kalıp ömrü oran olarak * |
 | `MOLDMAINTTYPE` | smallint |  | Kalıp bakım türü * |
 | `MOLDMAINTBEGDATE` | datetime |  | Kalıp bakım başlangıç tarihi * |
 | `MOLDMAINTPERIOD` | float |  | Kalıp bakım periyodu * |
-| `MOLDMAINTPERUNIT` | smallint |  |  |
+| `MOLDMAINTPERUNIT` | smallint |  | Kalıp bakım periyodu birimi * |
 | `OBTAINTYPE` | smallint |  | Temin türü * |
-| `GAINTYPE` | smallint |  |  |
+| `GAINTYPE` | smallint |  | Kazanç türü * |
 | `FORECASTCODE` | varchar |  | Tahmin kodu * |
 | `SALESLIMITQUANTITY` | float |  | Satış limit miktarı * |
 | `NODISCOUNT` | smallint |  | İndirim uygulanmaz * |
@@ -2071,26 +2071,26 @@ Performans testi kayıtları *
 | `UETDSUNCODE` | varchar |  | U-ETDS UN (tehlikeli madde) kodu * |
 | `UETDSUNDEF` | varchar |  | U-ETDS UN kodu açıklaması * |
 | `UETDSLOADUNIT` | varchar |  | U-ETDS yük birimi * |
-| `TSENR` | varchar |  |  |
+| `TSENR` | varchar |  | TSE numarası * |
 | `PAYERNAME` | varchar |  | Ödeyici adı * |
-| `PAYERSUBTITLE` | varchar |  |  |
+| `PAYERSUBTITLE` | varchar |  | Ödeyici alt başlığı * |
 | `PAYERBARCODE` | varchar |  | Ödeyici barkodu * |
 | `PAYERPURCHPRICE` | float |  | Ödeyici alış fiyatı * |
 | `PAYERSALESPRICE` | float |  | Ödeyici satış fiyatı * |
 | `PAYERID` | varchar |  | Ödeyici kurum kimliği * |
-| `PAYERACTIVE` | smallint |  |  |
+| `PAYERACTIVE` | smallint |  | Ödeyici kaydı etkin * |
 | `PURCHDEDUCTCODE` | varchar |  | Satınalma tevkifat kodu * |
 | `EXIMREGTYPREF` | int |  | Dış ticaret rejim türü referansı * |
 | `PROFITMARGINRATE` | float |  | Kâr marjı oranı * |
 | `ORDCMPRICETYPECODE` | varchar |  | Sipariş taahhüt fiyat türü kodu * |
-| `PURCHDISPRATETOT` | float |  |  |
-| `SALESDISPRATETOT` | float |  |  |
+| `PURCHDISPRATETOT` | float |  | Satınalma indirim oranı toplamı * |
+| `SALESDISPRATETOT` | float |  | Satış indirim oranı toplamı * |
 | `ADDTAXPURCHBRWS` | smallint |  | Ek vergi satınalmada kullanılır * |
 | `ADDTAXSALESBRWS` | smallint |  | Ek vergi satışta kullanılır * |
-| `DRAFTOFFERBRWS` | smallint |  |  |
+| `DRAFTOFFERBRWS` | smallint |  | Taslak teklifte kullanılır * |
 | `PRODCLREF` | int |  | Üretici cari hesap referansı |
 | `TIBBICIHAZ` | smallint |  | Tıbbi cihaz * |
-| `GTIN_UNO` | varchar |  |  |
+| `GTIN_UNO` | varchar |  | GTIN / ürün numarası * |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 

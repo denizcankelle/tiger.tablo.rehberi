@@ -182,12 +182,12 @@ Belge aktarım şemaları *
 | `DOCTYPE` | smallint |  | Belge türü |
 | `DOCTRCODE` | smallint |  | Belge hareket türü * |
 | `DOCPLUGID` | smallint |  | Belge eklenti kimliği * |
-| `STRGHDOC` | smallint |  |  |
-| `STRGHTR` | smallint |  |  |
-| `STRGHPLUGID` | smallint |  |  |
-| `CROSSDOC` | smallint |  |  |
-| `CROSSTR` | smallint |  |  |
-| `CROSSPLUGID` | smallint |  |  |
+| `STRGHDOC` | smallint |  | Düz aktarım: belge * |
+| `STRGHTR` | smallint |  | Düz aktarım: hareket * |
+| `STRGHPLUGID` | smallint |  | Düz aktarım: eklenti kimliği * |
+| `CROSSDOC` | smallint |  | Çapraz aktarım: belge * |
+| `CROSSTR` | smallint |  | Çapraz aktarım: hareket * |
+| `CROSSPLUGID` | smallint |  | Çapraz aktarım: eklenti kimliği * |
 
 **İndeksler:** `XMLOPTYPE` + `DOCTYPE` + `DOCTRCODE`; `DOCGROUP`
 
@@ -207,9 +207,9 @@ Belge seçim listeleri *
 | `XMLOPTYPE` | smallint |  | XML işlem türü * |
 | `DOCTYPE` | smallint |  | Belge türü |
 | `TRCODE` | smallint |  | Hareket türü |
-| `SELDOC` | smallint |  |  |
-| `SELTR` | smallint |  |  |
-| `CROSS_` | smallint |  |  |
+| `SELDOC` | smallint |  | Seçilen belge * |
+| `SELTR` | smallint |  | Seçilen hareket * |
+| `CROSS_` | smallint |  | Çapraz aktarım * |
 
 **İndeksler:** `DOCTYPE` + `TRCODE`
 
@@ -361,10 +361,10 @@ Veri alışverişi geçmişi
 | `DESCRIPTION` | varchar |  | Açıklama |
 | `AUTOPACKREF` | int |  | Otomatik paket referansı * |
 | `DOCMODDATE` | datetime |  | Doküman değiştirilme tarihi * |
-| `DOCMODHOUR` | smallint |  |  |
-| `DOCMODMIN` | smallint |  |  |
-| `DOCMODSEC` | smallint |  |  |
-| `RECVPACKID` | varchar |  |  |
+| `DOCMODHOUR` | smallint |  | Doküman değiştirilme saati * |
+| `DOCMODMIN` | smallint |  | Doküman değiştirilme dakikası * |
+| `DOCMODSEC` | smallint |  | Doküman değiştirilme saniyesi * |
+| `RECVPACKID` | varchar |  | Alınan paket kimliği * |
 | `DOCDATE` | datetime |  | Belge tarihi * |
 
 **İndeksler:** `DOCTYPE` + `DOCREF`; `TRANSTYPE` + `DOCREF`
@@ -543,7 +543,7 @@ Tanımlı (ek) alan tanımları *
 | `TYP` | smallint |  | Tür |
 | `CAPTION` | varchar |  | Başlık * |
 | `FIRMSTRG1` … `FIRMSTRG5` | varchar |  | Firma listesi * (5 alan) |
-| `FIRMSTRCAP` | varchar |  |  |
+| `FIRMSTRCAP` | varchar |  | Firma listesi başlığı * |
 | `LINEINFO` | varchar |  | Satır bilgisi * |
 
 **İndeksler:** `MODULENR` + `LEVEL_` + `NR`
@@ -569,7 +569,7 @@ Zorunlu alan tanımları *
 | `TRNTYPE1` … `TRNTYPE25` | smallint |  | Hareket türü * (25 alan) |
 | `FIRMNR` | smallint |  | Firma Numarası |
 | `FRMSTRG1` … `FRMSTRG5` | varchar |  | Firma listesi * (5 alan) |
-| `FRMSTRCAP` | varchar |  |  |
+| `FRMSTRCAP` | varchar |  | Firma listesi başlığı * |
 | `LINEINFO` | varchar |  | Satır bilgisi * |
 | `MANDMINLEN` | smallint |  | Asgari uzunluk * |
 | `MANDMAXLEN` | smallint |  | Azami uzunluk * |
@@ -673,24 +673,24 @@ Kayıt saklama gereksinimleri (firma bazında) *
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `BEGDATE` | datetime |  | Başlangıç tarihi |
 | `ENDDATE` | datetime |  | Bitiş Tarihi |
-| `PURCHCREXML` | smallint |  |  |
-| `PURCHCREEXCEL` | smallint |  |  |
-| `PURCHCREXPRL` | smallint |  |  |
-| `SALESCREXML` | smallint |  |  |
-| `SALESCREEXCEL` | smallint |  |  |
-| `SALESCREXPRL` | smallint |  |  |
-| `IMPORTCREXML` | smallint |  |  |
-| `IMPORTCREEXCEL` | smallint |  |  |
-| `IMPORTCREXPRL` | smallint |  |  |
-| `EXPORTCREXML` | smallint |  |  |
-| `EXPORTCREEXCEL` | smallint |  |  |
-| `EXPORTCREXPRL` | smallint |  |  |
-| `PRODUCECREXML` | smallint |  |  |
-| `PRODUCECREEXCEL` | smallint |  |  |
-| `PRODUCECREXPRL` | smallint |  |  |
-| `STOCKCREXML` | smallint |  |  |
-| `STOCKCREEXCEL` | smallint |  |  |
-| `STOCKCREXPRL` | smallint |  |  |
+| `PURCHCREXML` | smallint |  | Satınalma kaydı: XML oluştur * |
+| `PURCHCREEXCEL` | smallint |  | Satınalma kaydı: Excel oluştur * |
+| `PURCHCREXPRL` | smallint |  | Satınalma kaydı: XPRL oluştur * |
+| `SALESCREXML` | smallint |  | Satış kaydı: XML oluştur * |
+| `SALESCREEXCEL` | smallint |  | Satış kaydı: Excel oluştur * |
+| `SALESCREXPRL` | smallint |  | Satış kaydı: XPRL oluştur * |
+| `IMPORTCREXML` | smallint |  | İthalat kaydı: XML oluştur * |
+| `IMPORTCREEXCEL` | smallint |  | İthalat kaydı: Excel oluştur * |
+| `IMPORTCREXPRL` | smallint |  | İthalat kaydı: XPRL oluştur * |
+| `EXPORTCREXML` | smallint |  | İhracat kaydı: XML oluştur * |
+| `EXPORTCREEXCEL` | smallint |  | İhracat kaydı: Excel oluştur * |
+| `EXPORTCREXPRL` | smallint |  | İhracat kaydı: XPRL oluştur * |
+| `PRODUCECREXML` | smallint |  | Üretim kaydı: XML oluştur * |
+| `PRODUCECREEXCEL` | smallint |  | Üretim kaydı: Excel oluştur * |
+| `PRODUCECREXPRL` | smallint |  | Üretim kaydı: XPRL oluştur * |
+| `STOCKCREXML` | smallint |  | Stok kaydı: XML oluştur * |
+| `STOCKCREEXCEL` | smallint |  | Stok kaydı: Excel oluştur * |
+| `STOCKCREXPRL` | smallint |  | Stok kaydı: XPRL oluştur * |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
 
@@ -708,24 +708,24 @@ Kayıt saklama gereksinimleri (dönem bazında) *
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `BEGDATE` | datetime |  | Başlangıç tarihi |
 | `ENDDATE` | datetime |  | Bitiş Tarihi |
-| `PURCHCREXML` | smallint |  |  |
-| `PURCHCREEXCEL` | smallint |  |  |
-| `PURCHCREXPRL` | smallint |  |  |
-| `SALESCREXML` | smallint |  |  |
-| `SALESCREEXCEL` | smallint |  |  |
-| `SALESCREXPRL` | smallint |  |  |
-| `IMPORTCREXML` | smallint |  |  |
-| `IMPORTCREEXCEL` | smallint |  |  |
-| `IMPORTCREXPRL` | smallint |  |  |
-| `EXPORTCREXML` | smallint |  |  |
-| `EXPORTCREEXCEL` | smallint |  |  |
-| `EXPORTCREXPRL` | smallint |  |  |
-| `PRODUCECREXML` | smallint |  |  |
-| `PRODUCECREEXCEL` | smallint |  |  |
-| `PRODUCECREXPRL` | smallint |  |  |
-| `STOCKCREXML` | smallint |  |  |
-| `STOCKCREEXCEL` | smallint |  |  |
-| `STOCKCREXPRL` | smallint |  |  |
+| `PURCHCREXML` | smallint |  | Satınalma kaydı: XML oluştur * |
+| `PURCHCREEXCEL` | smallint |  | Satınalma kaydı: Excel oluştur * |
+| `PURCHCREXPRL` | smallint |  | Satınalma kaydı: XPRL oluştur * |
+| `SALESCREXML` | smallint |  | Satış kaydı: XML oluştur * |
+| `SALESCREEXCEL` | smallint |  | Satış kaydı: Excel oluştur * |
+| `SALESCREXPRL` | smallint |  | Satış kaydı: XPRL oluştur * |
+| `IMPORTCREXML` | smallint |  | İthalat kaydı: XML oluştur * |
+| `IMPORTCREEXCEL` | smallint |  | İthalat kaydı: Excel oluştur * |
+| `IMPORTCREXPRL` | smallint |  | İthalat kaydı: XPRL oluştur * |
+| `EXPORTCREXML` | smallint |  | İhracat kaydı: XML oluştur * |
+| `EXPORTCREEXCEL` | smallint |  | İhracat kaydı: Excel oluştur * |
+| `EXPORTCREXPRL` | smallint |  | İhracat kaydı: XPRL oluştur * |
+| `PRODUCECREXML` | smallint |  | Üretim kaydı: XML oluştur * |
+| `PRODUCECREEXCEL` | smallint |  | Üretim kaydı: Excel oluştur * |
+| `PRODUCECREXPRL` | smallint |  | Üretim kaydı: XPRL oluştur * |
+| `STOCKCREXML` | smallint |  | Stok kaydı: XML oluştur * |
+| `STOCKCREEXCEL` | smallint |  | Stok kaydı: Excel oluştur * |
+| `STOCKCREXPRL` | smallint |  | Stok kaydı: XPRL oluştur * |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
 
