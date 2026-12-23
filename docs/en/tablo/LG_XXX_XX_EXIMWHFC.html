@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_EXIMWHFC table: Import/export warehouse slips | Logo Tiger</title>
+<meta name="description" content="Logo Tiger table LG_XXX_XX_EXIMWHFC: Import/export warehouse slips. Descriptions and types of its 37 fields: LOGICALREF, TRCODE, FICHENO, DATE_, FTIME, DOCODE.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_EXIMWHFC.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_EXIMWHFC.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_EXIMWHFC.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Table Guide", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_EXIMWHFC", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_EXIMWHFC.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m22">Foreign Trade</a></nav>
+<h1><code>LG_XXX_XX_EXIMWHFC</code> table</h1>
+<p>Import/export warehouse slips. Part of the Foreign Trade module in the Logo Tiger database.</p>
+<p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LG_001_01_EXIMWHFC</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>TRCODE</code></td><td>1: Material movement slip 2: Nationalization (customs clearance) slip</td><td>smallint</td></tr>
+<tr><td><code>FICHENO</code></td><td>Slip number</td><td>varchar (17)</td></tr>
+<tr><td><code>DATE_</code></td><td>Slip date</td><td>datetime</td></tr>
+<tr><td><code>FTIME</code></td><td>Time</td><td>int</td></tr>
+<tr><td><code>DOCODE</code></td><td>Document number</td><td>varchar (9)</td></tr>
+<tr><td><code>SPECODE</code></td><td>Special code</td><td>varchar (11)</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Authorization code</td><td>varchar (11)</td></tr>
+<tr><td><code>EXIMFILEREF</code></td><td>INVEXIMINFO reference</td><td>int</td></tr>
+<tr><td><code>EXIMPROCNR</code></td><td>Transaction order</td><td>smallint</td></tr>
+<tr><td><code>BRANCH</code></td><td>Division</td><td>smallint</td></tr>
+<tr><td><code>DEPARTMENT</code></td><td>Department</td><td>smallint</td></tr>
+<tr><td><code>FACTORY</code></td><td>Factory</td><td>smallint</td></tr>
+<tr><td><code>SOURCEINDEX</code></td><td>Warehouse</td><td>smallint</td></tr>
+<tr><td><code>GENEXCTYPE</code></td><td>General totals currency type</td><td>smallint</td></tr>
+<tr><td><code>LINEEXCTYPE</code></td><td>Line totals currency type</td><td>smallint</td></tr>
+<tr><td><code>NETTOTAL</code></td><td>Amount</td><td>float</td></tr>
+<tr><td><code>TEXTINC</code></td><td>Contains a detailed description</td><td>smallint</td></tr>
+<tr><td><code>TRCURR</code></td><td>TC type</td><td>smallint</td></tr>
+<tr><td><code>TRRATE</code></td><td>Transaction currency exchange rate</td><td>float</td></tr>
+<tr><td><code>REPORTRATE</code></td><td>RC exchange rate</td><td>float</td></tr>
+<tr><td><code>ACCOUNTED</code></td><td>0: Being posted to G/L 1: Posted to G/L</td><td>smallint</td></tr>
+<tr><td><code>ACCFICHEREF</code></td><td>G/L slip reference</td><td>int</td></tr>
+<tr><td><code>ACCOUNTEDCNT</code></td><td>G/L posting count</td><td>smallint</td></tr>
+<tr><td><code>PRINTCNT</code></td><td>Number of times printed</td><td>smallint</td></tr>
+<tr><td><code>EXPTOTAL</code></td><td>Total expense</td><td>float</td></tr>
+<tr><td><code>EXIMTOTAL</code></td><td>Foreign trade total *</td><td>float</td></tr>
+<tr><td><code>APPROVE</code></td><td>Lock/approval status</td><td>smallint</td></tr>
+<tr><td><code>APPROVEDATE</code></td><td>Lock/approval date</td><td>datetime</td></tr>
+<tr><td><code>GUID</code></td><td>Unique record identifier (GUID)</td><td>varchar</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Project reference</td><td>int</td></tr>
+<tr><td><code>EISRVDSTTYP</code></td><td>Service distribution type</td><td>smallint</td></tr>
+<tr><td><code>PRINTDATE</code></td><td>Print date *</td><td>datetime</td></tr>
+<tr><td><code>STATUS</code></td><td>Status</td><td>smallint</td></tr>
+<tr><td><code>FICIMPRATE</code></td><td>Actual import exchange rate *</td><td>float</td></tr>
+<tr><td><code>FICIMPCURR</code></td><td>Actual import currency *</td><td>smallint</td></tr>
+<tr><td><code>SHPAGNCOD</code></td><td>Carrier code</td><td>varchar</td></tr>
+</tbody></table>
+<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Indexes</h2>
+<p>TRCODE + FICHENO; TRCODE + DATE_ + FTIME + FICHENO; EXIMFILEREF + EXIMPROCNR</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/en/modules/23-dis-ticaret.md#lg_xxx_xx_eximwhfc">Open on GitHub</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* interpreted from the name only. † appears only in an old version list. ‡ newer version field, check it in your version. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_XX_EXIMWHFC.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

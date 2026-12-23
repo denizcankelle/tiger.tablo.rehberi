@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_EXPCREDITCRD table: Export loan cards | Logo Tiger</title>
+<meta name="description" content="Logo Tiger table LG_XXX_EXPCREDITCRD: Export loan cards. Descriptions and types of its 19 fields: LOGICALREF, CODE, NAME_, SPECODE, CYPHCODE, CREDITTYPE.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_EXPCREDITCRD.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_EXPCREDITCRD.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_EXPCREDITCRD.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Table Guide", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_EXPCREDITCRD", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_EXPCREDITCRD.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m22">Foreign Trade</a></nav>
+<h1><code>LG_XXX_EXPCREDITCRD</code> table</h1>
+<p>Export loan cards. Part of the Foreign Trade module in the Logo Tiger database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_EXPCREDITCRD</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>CODE</code></td><td>Code</td><td>varchar (25)</td></tr>
+<tr><td><code>NAME_</code></td><td>Name</td><td>varchar (51)</td></tr>
+<tr><td><code>SPECODE</code></td><td>Special code</td><td>varchar (11)</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Authorization code</td><td>varchar (11)</td></tr>
+<tr><td><code>CREDITTYPE</code></td><td>Loan type (1: Foreign currency loan; 2: Eximbank loan)</td><td>smallint</td></tr>
+<tr><td><code>BEGDATE</code></td><td>Start date</td><td>datetime</td></tr>
+<tr><td><code>ENDDATE</code></td><td>End date</td><td>datetime</td></tr>
+<tr><td><code>TRCURR</code></td><td>TC type</td><td>smallint</td></tr>
+<tr><td><code>TRTOTAL</code></td><td>Credit (TC)</td><td>float</td></tr>
+<tr><td><code>TRRATE</code></td><td>TC exchange rate</td><td>float</td></tr>
+<tr><td><code>REPORTRATE</code></td><td>Exchange rate (reporting currency)</td><td>float</td></tr>
+<tr><td><code>STATUS</code></td><td>Status (1: Closed; 2: In effect)</td><td>smallint</td></tr>
+<tr><td><code>INTRATE</code></td><td>Interest rate</td><td>float</td></tr>
+<tr><td><code>INTTOTAL</code></td><td>Interest amount</td><td>float</td></tr>
+<tr><td><code>TEXTINC</code></td><td>Contains a detailed description</td><td>smallint</td></tr>
+<tr><td><code>BANKACCREF</code></td><td>Bank account reference</td><td>int</td></tr>
+<tr><td><code>BANKREF</code></td><td>Cost center reference</td><td>int</td></tr>
+<tr><td><code>GUID</code></td><td>Unique record identifier (GUID)</td><td>varchar</td></tr>
+</tbody></table>
+<p>System fields: <code>SITEID, RECSTATUS, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC</code></p>
+<h2>Indexes</h2>
+<p>CREDITTYPE + CODE; CREDITTYPE + NAME_</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/en/modules/23-dis-ticaret.md#lg_xxx_expcreditcrd">Open on GitHub</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* interpreted from the name only. † appears only in an old version list. ‡ newer version field, check it in your version. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_EXPCREDITCRD.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_DISPLINE table: Work orders | Logo Tiger</title>
+<meta name="description" content="Logo Tiger table LG_XXX_DISPLINE: Work orders. Descriptions and types of its 73 fields: LOGICALREF, PRODORDREF, LINENO_, ROUTLINEREF, OPERATIONREF, QCOPOK.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_DISPLINE.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_DISPLINE.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_DISPLINE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Table Guide", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_DISPLINE", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_DISPLINE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m16">Production Operations</a></nav>
+<h1><code>LG_XXX_DISPLINE</code> table</h1>
+<p>Work orders. Part of the Production Operations module in the Logo Tiger database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_DISPLINE</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>PRODORDREF</code></td><td>Production order reference</td><td>int</td></tr>
+<tr><td><code>LINENO_</code></td><td>Line number</td><td>varchar (25)</td></tr>
+<tr><td><code>ROUTLINEREF</code></td><td>Production routing line reference</td><td>int</td></tr>
+<tr><td><code>OPERATIONREF</code></td><td>Operation reference</td><td>int</td></tr>
+<tr><td><code>QCOPOK</code></td><td>Quality control result is conforming</td><td>smallint</td></tr>
+<tr><td><code>OPREQREF</code></td><td>Operation requirement reference</td><td>int</td></tr>
+<tr><td><code>WSREF</code></td><td>Workstation reference</td><td>int</td></tr>
+<tr><td><code>WSDAILYOPTIME</code></td><td>Workstation daily working hours</td><td>int</td></tr>
+<tr><td><code>WSWORKINGDAYS</code></td><td>Workstation working days</td><td>smallint</td></tr>
+<tr><td><code>SCHEDULED</code></td><td>Scheduled</td><td>smallint</td></tr>
+<tr><td><code>RELEASED</code></td><td>Released</td><td>smallint</td></tr>
+<tr><td><code>OPBEGDATE</code></td><td>Planned operation start date</td><td>datetime</td></tr>
+<tr><td><code>OPBEGTIME</code></td><td>Planned operation start time</td><td>int</td></tr>
+<tr><td><code>OPDUEDATE</code></td><td>Planned operation end date</td><td>datetime</td></tr>
+<tr><td><code>OPDUETIME</code></td><td>Planned operation end time</td><td>int</td></tr>
+<tr><td><code>SETUPTIME</code></td><td>Setup duration</td><td>float</td></tr>
+<tr><td><code>RUNTIME</code></td><td>Operation time</td><td>float</td></tr>
+<tr><td><code>ACTBEGDATE</code></td><td>Actual operation start date</td><td>datetime</td></tr>
+<tr><td><code>ACTBEGTIME</code></td><td>Actual operation start time</td><td>int</td></tr>
+<tr><td><code>ACTDUEDATE</code></td><td>Actual operation end date</td><td>datetime</td></tr>
+<tr><td><code>ACTDUETIME</code></td><td>Actual operation end time</td><td>int</td></tr>
+<tr><td><code>ACTDURATION</code></td><td>Actual duration</td><td>float</td></tr>
+<tr><td><code>LINESTATUS</code></td><td>Status (0: Not started, 1: In progress, 2: Stopped, 3: Completed, 4: Closed)</td><td>smallint</td></tr>
+<tr><td><code>STDMATERIALCOST</code></td><td>Standard material cost</td><td>float</td></tr>
+<tr><td><code>STDEQUIPTCOST</code></td><td>Standard tool cost</td><td>float</td></tr>
+<tr><td><code>STDWSCOST</code></td><td>Standard workstation cost</td><td>float</td></tr>
+<tr><td><code>STDLABORCOST</code></td><td>Standard labor cost</td><td>float</td></tr>
+<tr><td><code>STDOVERHCOST</code></td><td>Standard overhead share</td><td>float</td></tr>
+<tr><td><code>STDTOTALCOST</code></td><td>Standard total cost</td><td>float</td></tr>
+<tr><td><code>ACTMATERIALCOST</code></td><td>Actual material cost</td><td>float</td></tr>
+<tr><td><code>ACTEQUIPTCOST</code></td><td>Actual tool cost</td><td>float</td></tr>
+<tr><td><code>ACTWSCOST</code></td><td>Actual workstation cost</td><td>float</td></tr>
+<tr><td><code>ACTLABORCOST</code></td><td>Actual employee cost</td><td>float</td></tr>
+<tr><td><code>ACTOVERHCOST</code></td><td>Actual overhead share</td><td>float</td></tr>
+<tr><td><code>ACTTOTALCOST</code></td><td>Actual total cost</td><td>float</td></tr>
+<tr><td><code>BOMLEVEL</code></td><td>Product BOM level †</td><td>smallint</td></tr>
+<tr><td><code>REVREF</code></td><td>Product BOM revision reference †</td><td>int</td></tr>
+<tr><td><code>QUEUETIME</code></td><td>Queue time †</td><td>int</td></tr>
+<tr><td><code>RUNBATCH</code></td><td>Operation batch †</td><td>float</td></tr>
+<tr><td><code>MOVEBATCH</code></td><td>Transfer batch †</td><td>float</td></tr>
+<tr><td><code>MOVETIME</code></td><td>Transfer time †</td><td>int</td></tr>
+<tr><td><code>INSPTIME</code></td><td>Inspection time †</td><td>int</td></tr>
+<tr><td><code>HEADTIME</code></td><td>Waiting time before the operation †</td><td>int</td></tr>
+<tr><td><code>TAILTIME</code></td><td>Waiting time after the operation †</td><td>int</td></tr>
+<tr><td><code>PLNDURATION</code></td><td>Planned duration †</td><td>float</td></tr>
+<tr><td><code>STDMATERIALRPCOST</code></td><td>RC standard material cost †</td><td>float</td></tr>
+<tr><td><code>STDEQUIPTRPCOST</code></td><td>RC standard tool cost †</td><td>float</td></tr>
+<tr><td><code>STDWSRPCOST</code></td><td>RC standard workstation cost †</td><td>float</td></tr>
+<tr><td><code>STDLABORRPCOST</code></td><td>RC standard labor cost †</td><td>float</td></tr>
+<tr><td><code>STDOVERHRPCOST</code></td><td>RC standard overhead share †</td><td>float</td></tr>
+<tr><td><code>STDTOTALRPCOST</code></td><td>RC standard total cost †</td><td>float</td></tr>
+<tr><td><code>ACTMATERIALRPCOST</code></td><td>Reporting currency actual material cost †</td><td>float</td></tr>
+<tr><td><code>ACTEQUIPTRPCOST</code></td><td>Reporting currency actual tool cost †</td><td>float</td></tr>
+<tr><td><code>ACTWSRPCOST</code></td><td>Reporting currency actual warehouse cost †</td><td>float</td></tr>
+<tr><td><code>ACTLABORRPCOST</code></td><td>Reporting currency actual labor cost †</td><td>float</td></tr>
+<tr><td><code>ACTOVERHRPCOST</code></td><td>Reporting currency actual overhead share †</td><td>float</td></tr>
+<tr><td><code>ACTTOTALRPCOST</code></td><td>Reporting currency actual total cost †</td><td>float</td></tr>
+<tr><td><code>STDOVHDFORMULA</code></td><td>Standard overhead formula †</td><td>varchar (121)</td></tr>
+<tr><td><code>STDOVHDRPFORMULA</code></td><td>RC standard overhead formula †</td><td>varchar (121)</td></tr>
+<tr><td><code>ACTOVHDFORMULA</code></td><td>Actual overhead formula †</td><td>varchar (121)</td></tr>
+<tr><td><code>ACTOVHDRPFORMULA</code></td><td>Reporting currency actual overhead formula †</td><td>varchar (121)</td></tr>
+<tr><td><code>ITEMREF</code></td><td>Material card reference †</td><td>int</td></tr>
+<tr><td><code>OPWSBEGDATE</code></td><td>Workstation start date †</td><td>datetime</td></tr>
+<tr><td><code>BOMMASTERREF</code></td><td>Product BOM reference †</td><td>int</td></tr>
+<tr><td><code>STPDURATION</code></td><td>Downtime †</td><td>float</td></tr>
+<tr><td><code>STPCOSTDURATION</code></td><td>Downtime †</td><td>float</td></tr>
+<tr><td><code>DOCODE</code></td><td>Document number †</td><td>varchar (25)</td></tr>
+<tr><td><code>SPECODE</code></td><td>Special code †</td><td>varchar (11)</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Authorization code †</td><td>varchar (11)</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Not in use †</td><td>int</td></tr>
+<tr><td><code>PRINTCNT</code></td><td>Number of times printed †</td><td>smallint</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Project reference †</td><td>int</td></tr>
+</tbody></table>
+<p>System fields: <code>SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PRODORDREF</code></td><td><a href="LG_XXX_PRODORD.html"><code>LG_XXX_PRODORD</code></a></td><td></td></tr>
+<tr><td><code>REVREF</code></td><td><a href="LG_XXX_BOMREVSN.html"><code>LG_XXX_BOMREVSN</code></a></td><td></td></tr>
+<tr><td><code>ROUTLINEREF</code></td><td><a href="LG_XXX_RTNGLINE.html"><code>LG_XXX_RTNGLINE</code></a></td><td></td></tr>
+<tr><td><code>OPERATIONREF</code></td><td><a href="LG_XXX_OPERTION.html"><code>LG_XXX_OPERTION</code></a></td><td></td></tr>
+<tr><td><code>OPREQREF</code></td><td><a href="LG_XXX_OPRTREQ.html"><code>LG_XXX_OPRTREQ</code></a></td><td></td></tr>
+<tr><td><code>WSREF</code></td><td><a href="LG_XXX_WORKSTAT.html"><code>LG_XXX_WORKSTAT</code></a></td><td></td></tr>
+<tr><td><code>ITEMREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>BOMMASTERREF</code></td><td><a href="LG_XXX_BOMASTER.html"><code>LG_XXX_BOMASTER</code></a></td><td></td></tr>
+<tr><td><code>PROJECTREF</code></td><td><a href="LG_XXX_PROJECT.html"><code>LG_XXX_PROJECT</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="LG_XXX_XX_STFICHE.html"><code>LG_XXX_XX_STFICHE</code></a>, <a href="LG_XXX_XX_STLINE.html"><code>LG_XXX_XX_STLINE</code></a>, <a href="LG_XXX_PREVDISPLINE.html"><code>LG_XXX_PREVDISPLINE</code></a>, <a href="LG_XXX_POLINE.html"><code>LG_XXX_POLINE</code></a>, <a href="LG_XXX_PEGGING.html"><code>LG_XXX_PEGGING</code></a>, <a href="LG_XXX_XX_PROCUREMENT.html"><code>LG_XXX_XX_PROCUREMENT</code></a>, <a href="LG_XXX_OCCUPATION.html"><code>LG_XXX_OCCUPATION</code></a>, <a href="LG_XXX_STOPTRANS.html"><code>LG_XXX_STOPTRANS</code></a>, <a href="LG_XXX_OVHDTRANS.html"><code>LG_XXX_OVHDTRANS</code></a>, <a href="LG_XXX_ACTIVITYAMNT.html"><code>LG_XXX_ACTIVITYAMNT</code></a>, <a href="LG_XXX_XX_SLQCASGN.html"><code>LG_XXX_XX_SLQCASGN</code></a></p>
+<h2>Indexes</h2>
+<p>PRODORDREF + LINENO_; PRODORDREF + ROUTLINEREF + LOGICALREF; PRODORDREF + LINENO_ + OPBEGDATE + OPBEGTIME + LOGICALREF</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/en/modules/17-uretim-islemleri.md#lg_xxx_displine">Open on GitHub</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* interpreted from the name only. † appears only in an old version list. ‡ newer version field, check it in your version. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_DISPLINE.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

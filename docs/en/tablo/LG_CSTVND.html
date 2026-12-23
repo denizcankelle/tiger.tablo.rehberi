@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_CSTVND table: Customer/vendor (CRM) cards | Logo Tiger</title>
+<meta name="description" content="Logo Tiger table LG_CSTVND: Customer/vendor (CRM) cards. Descriptions and types of its 35 fields: LOGICALREF, ACTIVE, CARDTYPE, CODE, TITLE, SPECODE.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_CSTVND.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_CSTVND.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_CSTVND.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Table Guide", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_CSTVND", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_CSTVND.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m26">CRM</a></nav>
+<h1><code>LG_CSTVND</code> table</h1>
+<p>Customer/vendor (CRM) cards. Part of the CRM module in the Logo Tiger database.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>ACTIVE</code></td><td>Usage status</td><td>smallint</td></tr>
+<tr><td><code>CARDTYPE</code></td><td>Card type (1: Customer; 2: Vendor)</td><td>smallint</td></tr>
+<tr><td><code>CODE</code></td><td>Code</td><td>varchar (17)</td></tr>
+<tr><td><code>TITLE</code></td><td>Company title</td><td>varchar (51)</td></tr>
+<tr><td><code>SPECODE</code></td><td>Special code</td><td>varchar (11)</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Authorization code</td><td>varchar (11)</td></tr>
+<tr><td><code>ADDR1</code></td><td>Address line 1</td><td>varchar (51)</td></tr>
+<tr><td><code>ADDR2</code></td><td>Address line 2</td><td>varchar (51)</td></tr>
+<tr><td><code>CITY</code></td><td>City</td><td>varchar (21)</td></tr>
+<tr><td><code>COUNTRY</code></td><td>Country</td><td>varchar (21)</td></tr>
+<tr><td><code>ORIGIN</code></td><td>Country of origin</td><td>varchar (21)</td></tr>
+<tr><td><code>POSTCODE</code></td><td>Postal code</td><td>varchar (11)</td></tr>
+<tr><td><code>TELNR1</code></td><td>Phone number 1</td><td>varchar (16)</td></tr>
+<tr><td><code>TELNR2</code></td><td>Phone number 2</td><td>varchar (16)</td></tr>
+<tr><td><code>FAXNR</code></td><td>Fax number</td><td>varchar (16)</td></tr>
+<tr><td><code>CLANGUAGE</code></td><td>Language</td><td>smallint</td></tr>
+<tr><td><code>CCURRENCY</code></td><td>Foreign currency</td><td>smallint</td></tr>
+<tr><td><code>WEBURL</code></td><td>Website address</td><td>varchar (41)</td></tr>
+<tr><td><code>CUSTCAT</code></td><td>Type (category)</td><td>int</td></tr>
+<tr><td><code>GROUPORG</code></td><td>Company group</td><td>smallint</td></tr>
+<tr><td><code>PARENTORG</code></td><td>Parent company</td><td>int</td></tr>
+<tr><td><code>TEXTINC</code></td><td>Contains a detailed description</td><td>smallint</td></tr>
+<tr><td><code>PRIMARYCONTREF</code></td><td>Contact persons reference</td><td>int</td></tr>
+<tr><td><code>COUNTRYCODE</code></td><td>Country code</td><td>varchar (13)</td></tr>
+<tr><td><code>CITYCODE</code></td><td>City code</td><td>varchar (13)</td></tr>
+<tr><td><code>TOWNCODE</code></td><td>District code</td><td>varchar (13)</td></tr>
+<tr><td><code>TOWN</code></td><td>District name</td><td>varchar (51)</td></tr>
+<tr><td><code>DISTRICTCODE</code></td><td>Neighborhood code</td><td>varchar (13)</td></tr>
+<tr><td><code>DISTRICT</code></td><td>Neighborhood name</td><td>varchar (51)</td></tr>
+<tr><td><code>RIVALFIRM</code></td><td>Competitor</td><td>varchar (25)</td></tr>
+<tr><td><code>TELCODES1</code></td><td>Phone area code 1 *</td><td>varchar</td></tr>
+<tr><td><code>TELCODES2</code></td><td>Phone area code 2 *</td><td>varchar</td></tr>
+<tr><td><code>FAXCODE</code></td><td>Fax area code *</td><td>varchar</td></tr>
+<tr><td><code>GUID</code></td><td>Unique record identifier (GUID)</td><td>varchar</td></tr>
+</tbody></table>
+<p>System fields: <code>SITEID, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, RECSTATUS</code></p>
+<h2>Tables that refer to this table</h2>
+<p><a href="LG_CONTACTS.html"><code>LG_CONTACTS</code></a>, <a href="LG_CVARPASG.html"><code>LG_CVARPASG</code></a>, <a href="LG_CVINDASG.html"><code>LG_CVINDASG</code></a>, <a href="LG_SLSOPPOR.html"><code>LG_SLSOPPOR</code></a>, <a href="LG_SLSACTIV.html"><code>LG_SLSACTIV</code></a></p>
+<h2>Indexes</h2>
+<p>CARDTYPE + CODE; CARDTYPE + TITLE; ACTIVE + CARDTYPE + CODE; ACTIVE + CARDTYPE + TITLE</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/en/modules/27-crm.md#lg_cstvnd">Open on GitHub</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* interpreted from the name only. † appears only in an old version list. ‡ newer version field, check it in your version. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_CSTVND.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

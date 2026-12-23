@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_INVENVAL table: Inventory valuation slips | Logo Tiger</title>
+<meta name="description" content="Logo Tiger table LG_XXX_XX_INVENVAL: Inventory valuation slips. Descriptions and types of its 11 fields: LOGICALREF, FICHENO, CALCDATE, BRANCH, DEPARTMENT, COSTMETHOD.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_INVENVAL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_INVENVAL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_INVENVAL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Table Guide", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_INVENVAL", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_INVENVAL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m0">Material Management</a></nav>
+<h1><code>LG_XXX_XX_INVENVAL</code> table</h1>
+<p>Inventory valuation slips *. Part of the Material Management module in the Logo Tiger database.</p>
+<p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LG_001_01_INVENVAL</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>FICHENO</code></td><td>Slip number</td><td>varchar</td></tr>
+<tr><td><code>CALCDATE</code></td><td>Calculation date *</td><td>datetime</td></tr>
+<tr><td><code>BRANCH</code></td><td>Division</td><td>smallint</td></tr>
+<tr><td><code>DEPARTMENT</code></td><td>Department</td><td>smallint</td></tr>
+<tr><td><code>COSTMETHOD</code></td><td>Costing method *</td><td>smallint</td></tr>
+<tr><td><code>VALUEDEC</code></td><td>Value decrease *</td><td>float</td></tr>
+<tr><td><code>VALUEINC</code></td><td>Value increase *</td><td>float</td></tr>
+<tr><td><code>DEBITACCREF</code></td><td>Debit account reference *</td><td>int</td></tr>
+<tr><td><code>CREDITACCREF</code></td><td>Credit account reference *</td><td>int</td></tr>
+<tr><td><code>CROSSACCREF</code></td><td>Offset account reference *</td><td>int</td></tr>
+</tbody></table>
+<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC</code></p>
+<h2>Indexes</h2>
+<p>FICHENO; CALCDATE; BRANCH</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/en/modules/01-malzeme.md#lg_xxx_xx_invenval">Open on GitHub</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* interpreted from the name only. † appears only in an old version list. ‡ newer version field, check it in your version. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_XX_INVENVAL.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

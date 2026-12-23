@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_EMDEMFICHE table: G/L demand slips | Logo Tiger</title>
+<meta name="description" content="Logo Tiger table LG_XXX_XX_EMDEMFICHE: G/L demand slips. Descriptions and types of its 60 fields: LOGICALREF, TRCODE, FICHENO, DATE_, SPECODE, CYPHCODE.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_EMDEMFICHE.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_EMDEMFICHE.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_EMDEMFICHE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Table Guide", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_EMDEMFICHE", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_EMDEMFICHE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m12">General Ledger</a></nav>
+<h1><code>LG_XXX_XX_EMDEMFICHE</code> table</h1>
+<p>G/L demand slips *. Part of the General Ledger module in the Logo Tiger database.</p>
+<p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LG_001_01_EMDEMFICHE</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>TRCODE</code></td><td>Transaction type</td><td>smallint</td></tr>
+<tr><td><code>FICHENO</code></td><td>Slip number</td><td>varchar</td></tr>
+<tr><td><code>DATE_</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>SPECODE</code></td><td>Special code</td><td>varchar</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Authorization code</td><td>varchar</td></tr>
+<tr><td><code>DOCODE</code></td><td>Document number</td><td>varchar</td></tr>
+<tr><td><code>BRANCH</code></td><td>Division</td><td>smallint</td></tr>
+<tr><td><code>DEPARTMENT</code></td><td>Department</td><td>smallint</td></tr>
+<tr><td><code>MODULENO</code></td><td>Module number</td><td>smallint</td></tr>
+<tr><td><code>SOURCEFREF</code></td><td>Slip reference in the specified module</td><td>int</td></tr>
+<tr><td><code>EXTENREF</code></td><td>File extension reference</td><td>int</td></tr>
+<tr><td><code>GENEXP1</code></td><td>General description 1</td><td>varchar</td></tr>
+<tr><td><code>GENEXP2</code></td><td>General description 2</td><td>varchar</td></tr>
+<tr><td><code>GENEXP3</code></td><td>General description 3</td><td>varchar</td></tr>
+<tr><td><code>GENEXP4</code></td><td>General description 4</td><td>varchar</td></tr>
+<tr><td><code>GENEXP5</code></td><td>General description 5 *</td><td>varchar</td></tr>
+<tr><td><code>GENEXP6</code></td><td>General description 6 *</td><td>varchar</td></tr>
+<tr><td><code>JOURNALNO</code></td><td>Journal entry number</td><td>int</td></tr>
+<tr><td><code>TOTALACTIVE</code></td><td>Total active</td><td>float</td></tr>
+<tr><td><code>TOTALPASSIVE</code></td><td>Not-in-use total</td><td>float</td></tr>
+<tr><td><code>CANCELLED</code></td><td>Canceled</td><td>smallint</td></tr>
+<tr><td><code>PRINTCNT</code></td><td>Print count</td><td>smallint</td></tr>
+<tr><td><code>MODULENR</code></td><td>Module number</td><td>smallint</td></tr>
+<tr><td><code>CANCFREF</code></td><td>Cancellation slip reference</td><td>int</td></tr>
+<tr><td><code>EMUTOTACTIVE</code></td><td>Total active (EURO)</td><td>float</td></tr>
+<tr><td><code>EMUTOTPASSIVE</code></td><td>Not-in-use total (EURO)</td><td>float</td></tr>
+<tr><td><code>GENEXCTYP</code></td><td>Currency type (general)</td><td>smallint</td></tr>
+<tr><td><code>LINEEXCTYP</code></td><td>Currency type (line)</td><td>smallint</td></tr>
+<tr><td><code>ORGLOGICALREF</code></td><td>Original record reference</td><td>int</td></tr>
+<tr><td><code>REPTOTACTIVE</code></td><td>Total active (RC)</td><td>float</td></tr>
+<tr><td><code>REPTOTPASSIVE</code></td><td>Not-in-use total (RC)</td><td>float</td></tr>
+<tr><td><code>TEXTINC</code></td><td>Has a detailed description</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Workflow status</td><td>int</td></tr>
+<tr><td><code>CROSSFREF</code></td><td>Reversing entry reference</td><td>int</td></tr>
+<tr><td><code>CROSSFLAG</code></td><td>Reversal flag</td><td>smallint</td></tr>
+<tr><td><code>DOCTYPE</code></td><td>Document type</td><td>smallint</td></tr>
+<tr><td><code>ORGLOGOID</code></td><td>Source data center record</td><td>varchar</td></tr>
+<tr><td><code>STATUS</code></td><td>Status</td><td>smallint</td></tr>
+<tr><td><code>BDGTFCTYPE</code></td><td>Budget slip type *</td><td>smallint</td></tr>
+<tr><td><code>BDGTFCREF</code></td><td>Budget slip reference *</td><td>int</td></tr>
+<tr><td><code>FROMDEMTYPE</code></td><td>Originating demand type *</td><td>smallint</td></tr>
+<tr><td><code>EMDEMFCREF</code></td><td>G/L demand slip reference *</td><td>int</td></tr>
+<tr><td><code>WFLOWCRDREF</code></td><td>Workflow card reference</td><td>int</td></tr>
+<tr><td><code>VIAAUTOGL</code></td><td>Created by automatic G/L posting *</td><td>smallint</td></tr>
+<tr><td><code>APPROVE</code></td><td>Lock/approval status</td><td>smallint</td></tr>
+<tr><td><code>APPROVEDATE</code></td><td>Lock/approval date</td><td>datetime</td></tr>
+<tr><td><code>DOCDATE</code></td><td>Document date *</td><td>datetime</td></tr>
+<tr><td><code>BATCHTYPE</code></td><td>Batch operation type *</td><td>smallint</td></tr>
+<tr><td><code>GUID</code></td><td>Unique record identifier (GUID)</td><td>varchar</td></tr>
+<tr><td><code>LINEBASEDDOCDET</code></td><td>Line-based document detail *</td><td>smallint</td></tr>
+<tr><td><code>ISIMPDISTFC</code></td><td>Is an import distribution slip *</td><td>smallint</td></tr>
+<tr><td><code>PRINTDATE</code></td><td>Print date *</td><td>datetime</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Project reference</td><td>int</td></tr>
+<tr><td><code>PERSBEGDATE</code></td><td>Periodic start date *</td><td>datetime</td></tr>
+<tr><td><code>PERSENDDATE</code></td><td>Periodic end date *</td><td>datetime</td></tr>
+<tr><td><code>NOTIFYCRDREF</code></td><td>Reference of the customer/vendor account to notify *</td><td>int</td></tr>
+<tr><td><code>CONTROLINFO</code></td><td>Control information *</td><td>smallint</td></tr>
+<tr><td><code>INFLATIONDIFF</code></td><td>Inflation difference *</td><td>smallint</td></tr>
+<tr><td><code>INFDIFFFCREF</code></td><td>Inflation difference slip reference *</td><td>int</td></tr>
+</tbody></table>
+<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS</code></p>
+<h2>Indexes</h2>
+<p>TRCODE + FICHENO; DATE_ + TRCODE + FICHENO; MODULENR + CANCFREF</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/en/modules/13-muhasebe.md#lg_xxx_xx_emdemfiche">Open on GitHub</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* interpreted from the name only. † appears only in an old version list. ‡ newer version field, check it in your version. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_XX_EMDEMFICHE.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

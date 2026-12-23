@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_MRPLINE table: MRP lines | Logo Tiger</title>
+<meta name="description" content="Logo Tiger table LG_XXX_MRPLINE: MRP lines. Descriptions and types of its 28 fields: LOGICALREF, USERNO, FACTNO, RUNDATE, LINETYPE, DUEDATE.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_MRPLINE.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_MRPLINE.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_MRPLINE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Table Guide", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_MRPLINE", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_MRPLINE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m17">MRP and Planning</a></nav>
+<h1><code>LG_XXX_MRPLINE</code> table</h1>
+<p>MRP lines. Part of the MRP and Planning module in the Logo Tiger database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_MRPLINE</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>USERNO</code></td><td>User number</td><td>smallint</td></tr>
+<tr><td><code>FACTNO</code></td><td>Factory number</td><td>smallint</td></tr>
+<tr><td><code>RUNDATE</code></td><td>Planning date</td><td>datetime</td></tr>
+<tr><td><code>LINETYPE</code></td><td>Line type (1: MPS; 2: MRP)</td><td>smallint</td></tr>
+<tr><td><code>DUEDATE</code></td><td>Due date</td><td>datetime</td></tr>
+<tr><td><code>PARITEMREF</code></td><td>Material class reference (for lines with material class details)</td><td>int</td></tr>
+<tr><td><code>ITEMREF</code></td><td>Material reference</td><td>int</td></tr>
+<tr><td><code>UNITREF</code></td><td>Main unit reference</td><td>int</td></tr>
+<tr><td><code>REQAMOUNT</code></td><td>Total requirement quantity</td><td>float</td></tr>
+<tr><td><code>PRODAMOUNT</code></td><td>Total production quantity</td><td>float</td></tr>
+<tr><td><code>FROZEN</code></td><td>Frozen *</td><td>smallint</td></tr>
+<tr><td><code>CUSTORDERS</code></td><td>Customer order amount</td><td>float</td></tr>
+<tr><td><code>USERDEMAND</code></td><td>User demand quantity</td><td>float</td></tr>
+<tr><td><code>UNSIZEDAMOUNT</code></td><td>Initial user amount</td><td>float</td></tr>
+<tr><td><code>PARENTLINEREF</code></td><td>Parent MRP line reference</td><td>int</td></tr>
+<tr><td><code>HEADERREF</code></td><td>Header reference</td><td>int</td></tr>
+<tr><td><code>USERINVEN</code></td><td>Target stock</td><td>float</td></tr>
+<tr><td><code>DEMANDTOTAL</code></td><td>Demand slip total</td><td>float</td></tr>
+<tr><td><code>PLNINVENCHG</code></td><td>Planned stock level change</td><td>float</td></tr>
+<tr><td><code>BOMREVREF</code></td><td>Product BOM revision reference</td><td>int</td></tr>
+<tr><td><code>SUPPLIERREF</code></td><td>Customer/vendor account reference</td><td>int</td></tr>
+<tr><td><code>PRIORITY</code></td><td>Priority</td><td>smallint</td></tr>
+<tr><td><code>ORDLINEREF</code></td><td>Order transaction reference</td><td>int</td></tr>
+<tr><td><code>VARIANTREF</code></td><td>Variant reference</td><td>int</td></tr>
+<tr><td><code>OPERATIONREF</code></td><td>Operation reference</td><td>int</td></tr>
+<tr><td><code>WSREF</code></td><td>Workstation reference</td><td>int</td></tr>
+<tr><td><code>BOMTYPE</code></td><td>BOM type *</td><td>smallint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PARITEMREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>ITEMREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>UNITREF</code></td><td><a href="LG_XXX_UNITSETL.html"><code>LG_XXX_UNITSETL</code></a></td><td></td></tr>
+<tr><td><code>PARENTLINEREF</code></td><td><a href="LG_XXX_MRPLINE.html"><code>LG_XXX_MRPLINE</code></a></td><td></td></tr>
+<tr><td><code>HEADERREF</code></td><td><a href="LG_XXX_MRPHEAD.html"><code>LG_XXX_MRPHEAD</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="LG_XXX_MRPPEGGING.html"><code>LG_XXX_MRPPEGGING</code></a></p>
+<h2>Indexes</h2>
+<p>LINETYPE + HEADERREF + ITEMREF + VARIANTREF + DUEDATE + PARENTLINEREF + ORDLINEREF; BOMREVREF</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/en/modules/18-mrp.md#lg_xxx_mrpline">Open on GitHub</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* interpreted from the name only. † appears only in an old version list. ‡ newer version field, check it in your version. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_MRPLINE.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

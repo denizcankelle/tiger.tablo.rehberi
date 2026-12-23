@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_DISPLINECOST table: Work order costs | Logo Tiger</title>
+<meta name="description" content="Logo Tiger table LG_XXX_DISPLINECOST: Work order costs. Descriptions and types of its 19 fields: LOGICALREF, PRODORDREF, DISPLINEREF, PRDREF, COSTTYPE, MATERIALCOST.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_DISPLINECOST.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_DISPLINECOST.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_DISPLINECOST.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Table Guide", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_DISPLINECOST", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_DISPLINECOST.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m18">Costing and Overheads</a></nav>
+<h1><code>LG_XXX_DISPLINECOST</code> table</h1>
+<p>Work order costs *. Part of the Costing and Overheads module in the Logo Tiger database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_DISPLINECOST</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>PRODORDREF</code></td><td>Production order reference</td><td>int</td></tr>
+<tr><td><code>DISPLINEREF</code></td><td>Work order reference</td><td>int</td></tr>
+<tr><td><code>PRDREF</code></td><td>Period reference *</td><td>int</td></tr>
+<tr><td><code>COSTTYPE</code></td><td>Cost type *</td><td>smallint</td></tr>
+<tr><td><code>MATERIALCOST</code></td><td>Material cost *</td><td>float</td></tr>
+<tr><td><code>EQUIPTCOST</code></td><td>Equipment cost *</td><td>float</td></tr>
+<tr><td><code>WSCOST</code></td><td>Workstation cost *</td><td>float</td></tr>
+<tr><td><code>LABORCOST</code></td><td>Labor cost *</td><td>float</td></tr>
+<tr><td><code>OVERHCOST</code></td><td>Overhead cost *</td><td>float</td></tr>
+<tr><td><code>TOTALCOST</code></td><td>Total cost *</td><td>float</td></tr>
+<tr><td><code>MATERIALRPCOST</code></td><td>Material cost (RC) *</td><td>float</td></tr>
+<tr><td><code>EQUIPTRPCOST</code></td><td>Equipment cost (RC) *</td><td>float</td></tr>
+<tr><td><code>WSRPCOST</code></td><td>Workstation cost (RC) *</td><td>float</td></tr>
+<tr><td><code>LABORRPCOST</code></td><td>Labor cost (RC) *</td><td>float</td></tr>
+<tr><td><code>OVERHRPCOST</code></td><td>Overhead cost (RC) *</td><td>float</td></tr>
+<tr><td><code>TOTALRPCOST</code></td><td>Total cost (RC) *</td><td>float</td></tr>
+<tr><td><code>OVERHCOSTG1 … OVERHCOSTG10</code></td><td>Overhead cost, group * (10 fields)</td><td>float</td></tr>
+<tr><td><code>OVERHRPCOSTG1 … OVERHRPCOSTG10</code></td><td>Overhead cost, group (RC) * (10 fields)</td><td>float</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<p>DISPLINEREF + PRDREF; DISPLINEREF + PRDREF + COSTTYPE; DISPLINEREF + COSTTYPE; PRODORDREF + DISPLINEREF + PRDREF + COSTTYPE</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/en/modules/19-maliyet.md#lg_xxx_displinecost">Open on GitHub</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* interpreted from the name only. † appears only in an old version list. ‡ newer version field, check it in your version. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_DISPLINECOST.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

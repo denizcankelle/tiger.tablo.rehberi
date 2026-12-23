@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_PROCUREMENT table: Material fulfillment records of production | Logo Tiger</title>
+<meta name="description" content="Logo Tiger table LG_XXX_XX_PROCUREMENT: Material fulfillment records of production. Descriptions and types of its 31 fields: LOGICALREF, PRODORDREF, POLINEREF, DISPLINEREF, INVENNR, ITEMREF.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_PROCUREMENT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_PROCUREMENT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_PROCUREMENT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Table Guide", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_PROCUREMENT", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_PROCUREMENT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m16">Production Operations</a></nav>
+<h1><code>LG_XXX_XX_PROCUREMENT</code> table</h1>
+<p>Material fulfillment records of production. Part of the Production Operations module in the Logo Tiger database.</p>
+<p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LG_001_01_PROCUREMENT</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>PRODORDREF</code></td><td>Production order reference</td><td>int</td></tr>
+<tr><td><code>POLINEREF</code></td><td>Production order line reference</td><td>int</td></tr>
+<tr><td><code>DISPLINEREF</code></td><td>Work order reference</td><td>int</td></tr>
+<tr><td><code>INVENNR</code></td><td>Destination warehouse number (supply)</td><td>smallint</td></tr>
+<tr><td><code>ITEMREF</code></td><td>Supplied material reference</td><td>int</td></tr>
+<tr><td><code>UOMREF</code></td><td>Unit reference</td><td>int</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Quantity</td><td>float</td></tr>
+<tr><td><code>MAINITEMREF</code></td><td>Main material reference</td><td>int</td></tr>
+<tr><td><code>MAINUOMREF</code></td><td>Main unit reference</td><td>int</td></tr>
+<tr><td><code>MAINAMOUNT</code></td><td>Main quantity</td><td>float</td></tr>
+<tr><td><code>PROCURETYPE</code></td><td>Supply type</td><td>smallint</td></tr>
+<tr><td><code>FICHEREF</code></td><td>Slip reference</td><td>int</td></tr>
+<tr><td><code>FICHELINEREF</code></td><td>Slip line reference</td><td>int</td></tr>
+<tr><td><code>CLCARDREF</code></td><td>Customer/vendor account reference (if the supply method is &#x27;Order&#x27;)</td><td>int</td></tr>
+<tr><td><code>PLNSTFICHEREF</code></td><td>Planned material slip reference</td><td>int</td></tr>
+<tr><td><code>PLNSTLINEREF</code></td><td>Planned material slip line reference</td><td>int</td></tr>
+<tr><td><code>UINFO1</code></td><td>Alternative material unit conversion factor</td><td>float</td></tr>
+<tr><td><code>UINFO2</code></td><td>Alternative material unit conversion factor</td><td>float</td></tr>
+<tr><td><code>UINFO3 … UINFO8</code></td><td>Alternative material unit dimension coefficient (6 fields)</td><td>float</td></tr>
+<tr><td><code>ITEMALTER</code></td><td>Supply with an alternative material</td><td>smallint</td></tr>
+<tr><td><code>ITEMTEMP</code></td><td>Supply with a consignment material</td><td>smallint</td></tr>
+<tr><td><code>MAINUINFO1 … MAINUINFO8</code></td><td>Main material unit conversion factor (8 fields)</td><td>float</td></tr>
+<tr><td><code>GROSSUINFO1</code></td><td>Gross alternative material unit conversion factor 1</td><td>float</td></tr>
+<tr><td><code>GROSSUINFO2</code></td><td>Gross alternative material unit conversion factor 2</td><td>float</td></tr>
+<tr><td><code>GROSSMAINUINFO1</code></td><td>Gross main material unit conversion factor 1</td><td>float</td></tr>
+<tr><td><code>GROSSMAINUINFO2</code></td><td>Gross main material unit conversion factor 2</td><td>float</td></tr>
+<tr><td><code>CONVERTED</code></td><td>Data update</td><td>smallint</td></tr>
+<tr><td><code>VARIANTREF</code></td><td>Variant reference</td><td>int</td></tr>
+<tr><td><code>MAINVARIANTREF</code></td><td>Main variant reference *</td><td>int</td></tr>
+<tr><td><code>PRODORDTYP</code></td><td>Production order type *</td><td>smallint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PRODORDREF</code></td><td><a href="LG_XXX_PRODORD.html"><code>LG_XXX_PRODORD</code></a></td><td></td></tr>
+<tr><td><code>POLINEREF</code></td><td><a href="LG_XXX_POLINE.html"><code>LG_XXX_POLINE</code></a></td><td></td></tr>
+<tr><td><code>DISPLINEREF</code></td><td><a href="LG_XXX_DISPLINE.html"><code>LG_XXX_DISPLINE</code></a></td><td></td></tr>
+<tr><td><code>ITEMREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>UOMREF</code></td><td><a href="LG_XXX_UNITSETL.html"><code>LG_XXX_UNITSETL</code></a></td><td></td></tr>
+<tr><td><code>MAINITEMREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>MAINUOMREF</code></td><td><a href="LG_XXX_UNITSETL.html"><code>LG_XXX_UNITSETL</code></a></td><td></td></tr>
+<tr><td><code>CLCARDREF</code></td><td><a href="LG_XXX_CLCARD.html"><code>LG_XXX_CLCARD</code></a></td><td></td></tr>
+<tr><td><code>PLNSTFICHEREF</code></td><td><a href="LG_XXX_XX_STFICHE.html"><code>LG_XXX_XX_STFICHE</code></a></td><td></td></tr>
+<tr><td><code>PLNSTLINEREF</code></td><td><a href="LG_XXX_XX_STLINE.html"><code>LG_XXX_XX_STLINE</code></a></td><td></td></tr>
+<tr><td><code>FICHEREF</code></td><td><a href="LG_XXX_XX_ORFICHE.html"><code>LG_XXX_XX_ORFICHE</code></a></td><td></td></tr>
+<tr><td><code>LOGICALREF</code></td><td><a href="LG_XXX_XX_ORFLINE.html"><code>LG_XXX_XX_ORFLINE</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<p>PRODORDREF; POLINEREF; PROCURETYPE + FICHEREF; PROCURETYPE + FICHELINEREF</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/en/modules/17-uretim-islemleri.md#lg_xxx_xx_procurement">Open on GitHub</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* interpreted from the name only. † appears only in an old version list. ‡ newer version field, check it in your version. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_XX_PROCUREMENT.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

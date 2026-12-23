@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_DISTORDLINE table: Distribution order lines | Logo Tiger</title>
+<meta name="description" content="Logo Tiger table LG_XXX_XX_DISTORDLINE: Distribution order lines. Descriptions and types of its 58 fields: LOGICALREF, DISTORDERREF, ITEMREF, LINETYPE, ORDFICHEREF, ORDLINEREF.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_DISTORDLINE.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_DISTORDLINE.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_DISTORDLINE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Table Guide", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_DISTORDLINE", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_DISTORDLINE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m21">Distribution and Shipping</a></nav>
+<h1><code>LG_XXX_XX_DISTORDLINE</code> table</h1>
+<p>Distribution order lines. Part of the Distribution and Shipping module in the Logo Tiger database.</p>
+<p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LG_001_01_DISTORDLINE</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>DISTORDERREF</code></td><td>Distribution order reference</td><td>int</td></tr>
+<tr><td><code>ITEMREF</code></td><td>Material reference</td><td>int</td></tr>
+<tr><td><code>LINETYPE</code></td><td>Line type (1: Discount; 2: Promotion; 7: Mixed package)</td><td>smallint</td></tr>
+<tr><td><code>ORDFICHEREF</code></td><td>Order slip reference</td><td>int</td></tr>
+<tr><td><code>ORDLINEREF</code></td><td>Order slip line reference</td><td>int</td></tr>
+<tr><td><code>CLIENTREF</code></td><td>Customer reference</td><td>int</td></tr>
+<tr><td><code>SALESMAN</code></td><td>Salesperson reference</td><td>int</td></tr>
+<tr><td><code>DATE_</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>DUEDATE</code></td><td>Shipping date</td><td>datetime</td></tr>
+<tr><td><code>ORDERAMOUNT</code></td><td>Remaining quantity on the order line</td><td>float</td></tr>
+<tr><td><code>SHIPAMOUNT</code></td><td>Shipping quantity</td><td>float</td></tr>
+<tr><td><code>REMAMOUNT</code></td><td>Distribution remaining quantity</td><td>float</td></tr>
+<tr><td><code>UOMREF</code></td><td>Unit reference</td><td>int</td></tr>
+<tr><td><code>COUNTRYCODE</code></td><td>Country code</td><td>varchar (13)</td></tr>
+<tr><td><code>CITYCODE</code></td><td>City code</td><td>varchar (13)</td></tr>
+<tr><td><code>TOWNCODE</code></td><td>District code</td><td>varchar (13)</td></tr>
+<tr><td><code>DISTRICTCODE</code></td><td>Neighborhood code</td><td>varchar (13)</td></tr>
+<tr><td><code>BRANCH</code></td><td>Division</td><td>smallint</td></tr>
+<tr><td><code>DEPARTMENT</code></td><td>Department</td><td>smallint</td></tr>
+<tr><td><code>FACTORY</code></td><td>Factory number</td><td>smallint</td></tr>
+<tr><td><code>SOURCEINDEX</code></td><td>Warehouse number</td><td>smallint</td></tr>
+<tr><td><code>RISKSTATUS</code></td><td>Risk status (0: No risk; 1: Risky; 2: Insufficient stock)</td><td>smallint</td></tr>
+<tr><td><code>CAMPAIGNREFS1 … CAMPAIGNREFS5</code></td><td>Campaign card reference (5 fields)</td><td>int</td></tr>
+<tr><td><code>POINTCAMPREF</code></td><td>Campaign points reference</td><td>int</td></tr>
+<tr><td><code>ITEMTRACKTYPE</code></td><td>Material tracking type</td><td>smallint</td></tr>
+<tr><td><code>LOCTRACKING</code></td><td>Storage location tracking</td><td>smallint</td></tr>
+<tr><td><code>LINENR</code></td><td>Line number</td><td>smallint</td></tr>
+<tr><td><code>REASONFORNOTSHP</code></td><td>Reason it cannot be shipped</td><td>smallint</td></tr>
+<tr><td><code>CMPGLINEREF</code></td><td>Campaign line reference</td><td>int</td></tr>
+<tr><td><code>DORDSTATUS</code></td><td>Distribution order status</td><td>smallint</td></tr>
+<tr><td><code>DORDGODATE</code></td><td>Distribution order shipping date</td><td>datetime</td></tr>
+<tr><td><code>DORDRETURNDATE</code></td><td>Distribution order return date</td><td>datetime</td></tr>
+<tr><td><code>UINFO1</code></td><td>Conversion factor</td><td>float</td></tr>
+<tr><td><code>UINFO2</code></td><td>Conversion factor</td><td>float</td></tr>
+<tr><td><code>UINFO3 … UINFO8</code></td><td>Dimension coefficient (6 fields)</td><td>float</td></tr>
+<tr><td><code>GROSSUINFO1</code></td><td>Gross conversion factor 1</td><td>float</td></tr>
+<tr><td><code>GROSSUINFO2</code></td><td>Gross conversion factor 2</td><td>float</td></tr>
+<tr><td><code>ORDLNWITHPAY</code></td><td>Order line with payment</td><td>smallint</td></tr>
+<tr><td><code>POINTCAMPREFS1</code></td><td>Points campaign card reference 1</td><td>int</td></tr>
+<tr><td><code>POINTCAMPREFS2</code></td><td>Points campaign card reference 2</td><td>int</td></tr>
+<tr><td><code>POINTCAMPREFS3</code></td><td>Points campaign card reference 3</td><td>int</td></tr>
+<tr><td><code>POINTCAMPREFS4</code></td><td>Points campaign card reference 4</td><td>int</td></tr>
+<tr><td><code>CMPGLINEREFS1</code></td><td>Campaign line reference 1</td><td>int</td></tr>
+<tr><td><code>CMPGLINEREFS2</code></td><td>Campaign line reference 2</td><td>int</td></tr>
+<tr><td><code>CMPGLINEREFS3</code></td><td>Campaign line reference 3</td><td>int</td></tr>
+<tr><td><code>CMPGLINEREFS4</code></td><td>Campaign line reference 4</td><td>int</td></tr>
+<tr><td><code>AFFECTCOLLATRL</code></td><td>Affects collateral risk (0: Does not affect, 1: Affects)</td><td>smallint</td></tr>
+<tr><td><code>VARIANTREF</code></td><td>Variant reference</td><td>int</td></tr>
+<tr><td><code>AFFECTRISK</code></td><td>Affects risk</td><td>smallint</td></tr>
+<tr><td><code>PLNSHIPDAY</code></td><td>Planned shipping day *</td><td>smallint</td></tr>
+<tr><td><code>PLNSHIPTIME</code></td><td>Planned shipping hour *</td><td>int</td></tr>
+<tr><td><code>ACTSHIPDAY</code></td><td>Actual shipping day *</td><td>smallint</td></tr>
+<tr><td><code>ACTSHIPTIME</code></td><td>Actual shipping hour *</td><td>int</td></tr>
+<tr><td><code>DISTANCE</code></td><td>Distance *</td><td>float</td></tr>
+<tr><td><code>PREPSTATUS</code></td><td>Preparation status *</td><td>smallint</td></tr>
+<tr><td><code>DISTROUTELNREF</code></td><td>Distribution route line reference *</td><td>int</td></tr>
+<tr><td><code>GUID</code></td><td>Unique record identifier (GUID)</td><td>varchar</td></tr>
+</tbody></table>
+<p>System fields: <code>SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>DISTORDERREF</code></td><td><a href="LG_XXX_XX_DISTORD.html"><code>LG_XXX_XX_DISTORD</code></a></td><td></td></tr>
+<tr><td><code>ITEMREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>ORDFICHEREF</code></td><td><a href="LG_XXX_XX_ORFICHE.html"><code>LG_XXX_XX_ORFICHE</code></a></td><td></td></tr>
+<tr><td><code>ORDLINEREF</code></td><td><a href="LG_XXX_XX_ORFLINE.html"><code>LG_XXX_XX_ORFLINE</code></a></td><td></td></tr>
+<tr><td><code>CLIENTREF</code></td><td><a href="LG_XXX_CLCARD.html"><code>LG_XXX_CLCARD</code></a></td><td></td></tr>
+<tr><td><code>UOMREF</code></td><td><a href="LG_XXX_UNITSETL.html"><code>LG_XXX_UNITSETL</code></a></td><td></td></tr>
+<tr><td><code>SALESMAN</code></td><td><a href="LG_XXX_SLSMAN.html"><code>LG_XXX_SLSMAN</code></a></td><td></td></tr>
+<tr><td><code>CAMPAIGNREFS1</code></td><td><a href="LG_XXX_CAMPAIGN.html"><code>LG_XXX_CAMPAIGN</code></a></td><td></td></tr>
+<tr><td><code>CAMPAIGNREFS2</code></td><td><a href="LG_XXX_CAMPAIGN.html"><code>LG_XXX_CAMPAIGN</code></a></td><td></td></tr>
+<tr><td><code>CAMPAIGNREFS3</code></td><td><a href="LG_XXX_CAMPAIGN.html"><code>LG_XXX_CAMPAIGN</code></a></td><td></td></tr>
+<tr><td><code>CAMPAIGNREFS4</code></td><td><a href="LG_XXX_CAMPAIGN.html"><code>LG_XXX_CAMPAIGN</code></a></td><td></td></tr>
+<tr><td><code>CAMPAIGNREFS5</code></td><td><a href="LG_XXX_CAMPAIGN.html"><code>LG_XXX_CAMPAIGN</code></a></td><td></td></tr>
+<tr><td><code>POINTCAMPREF</code></td><td><a href="LG_XXX_CAMPAIGN.html"><code>LG_XXX_CAMPAIGN</code></a></td><td></td></tr>
+<tr><td><code>CMPGLINEREF</code></td><td><a href="LG_XXX_CMPGNLINE.html"><code>LG_XXX_CMPGNLINE</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="LG_XXX_XX_STLINE.html"><code>LG_XXX_XX_STLINE</code></a>, <a href="LG_XXX_XX_SLTRANS.html"><code>LG_XXX_XX_SLTRANS</code></a></p>
+<h2>Indexes</h2>
+<p>DISTORDERREF; ORDFICHEREF; ORDLINEREF + CLIENTREF; DUEDATE; DISTORDERREF + ITEMREF + VARIANTREF + LINETYPE</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/en/modules/22-dagitim-ve-sevkiyat.md#lg_xxx_xx_distordline">Open on GitHub</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* interpreted from the name only. † appears only in an old version list. ‡ newer version field, check it in your version. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_XX_DISTORDLINE.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

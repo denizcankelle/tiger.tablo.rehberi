@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_PRVOPASG table: Links to previous operations in routings | Logo Tiger</title>
+<meta name="description" content="Logo Tiger table LG_XXX_PRVOPASG: Links to previous operations in routings. Descriptions and types of its 6 fields: LOGICALREF, ROUTINGREF, ROUTLINEREF, LINEOPREF, PREVOPREF, OVERLAPPER.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_PRVOPASG.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_PRVOPASG.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_PRVOPASG.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Table Guide", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_PRVOPASG", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_PRVOPASG.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m15">Production Definitions</a></nav>
+<h1><code>LG_XXX_PRVOPASG</code> table</h1>
+<p>Links to previous operations in routings. Part of the Production Definitions module in the Logo Tiger database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_PRVOPASG</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>ROUTINGREF</code></td><td>Production routing reference</td><td>int</td></tr>
+<tr><td><code>ROUTLINEREF</code></td><td>Routing line reference</td><td>int</td></tr>
+<tr><td><code>LINEOPREF</code></td><td>Line operation reference</td><td>int</td></tr>
+<tr><td><code>PREVOPREF</code></td><td>Previous operation reference</td><td>int</td></tr>
+<tr><td><code>OVERLAPPER</code></td><td>Overlap rate</td><td>float</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ROUTINGREF</code></td><td><a href="LG_XXX_ROUTING.html"><code>LG_XXX_ROUTING</code></a></td><td></td></tr>
+<tr><td><code>ROUTLINEREF</code></td><td><a href="LG_XXX_RTNGLINE.html"><code>LG_XXX_RTNGLINE</code></a></td><td></td></tr>
+<tr><td><code>LINEOPREF</code></td><td><a href="LG_XXX_OPERTION.html"><code>LG_XXX_OPERTION</code></a></td><td></td></tr>
+<tr><td><code>PREVOPREF</code></td><td><a href="LG_XXX_OPERTION.html"><code>LG_XXX_OPERTION</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<p>ROUTINGREF + PREVOPREF + LOGICALREF; ROUTLINEREF + PREVOPREF + LOGICALREF; PREVOPREF + ROUTLINEREF</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/en/modules/16-uretim-tanimlari.md#lg_xxx_prvopasg">Open on GitHub</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* interpreted from the name only. † appears only in an old version list. ‡ newer version field, check it in your version. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_PRVOPASG.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

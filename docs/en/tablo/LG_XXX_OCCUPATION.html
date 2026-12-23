@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_OCCUPATION table: Resource usage of work orders | Logo Tiger</title>
+<meta name="description" content="Logo Tiger table LG_XXX_OCCUPATION: Resource usage of work orders. Descriptions and types of its 27 fields: LOGICALREF, PRODORDREF, DISPLINEREF, OCCSTATUS, OCCTYPE, LABORREQREF.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_OCCUPATION.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_OCCUPATION.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_OCCUPATION.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Table Guide", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_OCCUPATION", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_OCCUPATION.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m16">Production Operations</a></nav>
+<h1><code>LG_XXX_OCCUPATION</code> table</h1>
+<p>Resource usage of work orders. Part of the Production Operations module in the Logo Tiger database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_OCCUPATION</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>PRODORDREF</code></td><td>Production order reference</td><td>int</td></tr>
+<tr><td><code>DISPLINEREF</code></td><td>Work order reference</td><td>int</td></tr>
+<tr><td><code>OCCSTATUS</code></td><td>Resource status (1: Planned; 2: Actual)</td><td>smallint</td></tr>
+<tr><td><code>OCCTYPE</code></td><td>Source type</td><td>smallint</td></tr>
+<tr><td><code>LABORREQREF</code></td><td>Labor requirement reference</td><td>int</td></tr>
+<tr><td><code>EMPREF</code></td><td>Employee reference</td><td>int</td></tr>
+<tr><td><code>TOOLREQREF</code></td><td>Tool requirement reference</td><td>int</td></tr>
+<tr><td><code>TOOLREF</code></td><td>Tool reference</td><td>int</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Quantity</td><td>float</td></tr>
+<tr><td><code>BEGDATE</code></td><td>Start date (OCCSTATUS)</td><td>datetime</td></tr>
+<tr><td><code>BEGTIME</code></td><td>Start time (OCCSTATUS)</td><td>int</td></tr>
+<tr><td><code>ENDDATE</code></td><td>End date</td><td>datetime</td></tr>
+<tr><td><code>ENDTIME</code></td><td>End date</td><td>int</td></tr>
+<tr><td><code>DURATION</code></td><td>Duration (OCCSTATUS)</td><td>float</td></tr>
+<tr><td><code>WIZENTRY</code></td><td>User entry</td><td>smallint</td></tr>
+<tr><td><code>COSTFACTOR</code></td><td>Cost coefficient</td><td>float</td></tr>
+<tr><td><code>OPDURATION</code></td><td>Operation time</td><td>float</td></tr>
+<tr><td><code>OPAMOUNT</code></td><td>Operation quantity</td><td>float</td></tr>
+<tr><td><code>SETUPTIME</code></td><td>Setup time</td><td>int</td></tr>
+<tr><td><code>RUNBATCH</code></td><td>Operation batch</td><td>float</td></tr>
+<tr><td><code>RUNTIME</code></td><td>Operation time</td><td>int</td></tr>
+<tr><td><code>MOVEBATCH</code></td><td>Transfer batch</td><td>float</td></tr>
+<tr><td><code>MOVETIME</code></td><td>Transfer time</td><td>int</td></tr>
+<tr><td><code>CALCTYP</code></td><td>Operation time calculation type</td><td>smallint</td></tr>
+<tr><td><code>WAITBATCH</code></td><td>Waiting batch quantity *</td><td>float</td></tr>
+<tr><td><code>WAITTIME</code></td><td>Waiting time *</td><td>int</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PRODORDREF</code></td><td><a href="LG_XXX_PRODORD.html"><code>LG_XXX_PRODORD</code></a></td><td></td></tr>
+<tr><td><code>DISPLINEREF</code></td><td><a href="LG_XXX_DISPLINE.html"><code>LG_XXX_DISPLINE</code></a></td><td></td></tr>
+<tr><td><code>LABORREQREF</code></td><td><a href="LG_XXX_LABORREQ.html"><code>LG_XXX_LABORREQ</code></a></td><td></td></tr>
+<tr><td><code>EMPREF</code></td><td><a href="LG_XXX_EMPLOYEE.html"><code>LG_XXX_EMPLOYEE</code></a></td><td></td></tr>
+<tr><td><code>TOOLREQREF</code></td><td><a href="LG_XXX_TOOLREQ.html"><code>LG_XXX_TOOLREQ</code></a></td><td></td></tr>
+<tr><td><code>TOOLREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<p>PRODORDREF; DISPLINEREF; EMPREF; PRODORDREF + DISPLINEREF; OCCTYPE + EMPREF + OCCSTATUS + WIZENTRY + PRODORDREF + DISPLINEREF</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/en/modules/17-uretim-islemleri.md#lg_xxx_occupation">Open on GitHub</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* interpreted from the name only. † appears only in an old version list. ‡ newer version field, check it in your version. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_OCCUPATION.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

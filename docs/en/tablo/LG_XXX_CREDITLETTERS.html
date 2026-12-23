@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_CREDITLETTERS table: Letters of credit | Logo Tiger</title>
+<meta name="description" content="Logo Tiger table LG_XXX_CREDITLETTERS: Letters of credit. Descriptions and types of its 59 fields: LOGICALREF, TYP, LETTERNR, ISSUEDATE, DUEDATE, DOCDELIVERYDATE.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_CREDITLETTERS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_CREDITLETTERS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_CREDITLETTERS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Table Guide", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_CREDITLETTERS", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_CREDITLETTERS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m9">Banking and Loans</a></nav>
+<h1><code>LG_XXX_CREDITLETTERS</code> table</h1>
+<p>Letters of credit *. Part of the Banking and Loans module in the Logo Tiger database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_CREDITLETTERS</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>TYP</code></td><td>Type</td><td>smallint</td></tr>
+<tr><td><code>LETTERNR</code></td><td>Letter of credit number *</td><td>varchar</td></tr>
+<tr><td><code>ISSUEDATE</code></td><td>Date issued *</td><td>datetime</td></tr>
+<tr><td><code>DUEDATE</code></td><td>Due date</td><td>datetime</td></tr>
+<tr><td><code>DOCDELIVERYDATE</code></td><td>Document delivery date *</td><td>datetime</td></tr>
+<tr><td><code>POLICYDUE</code></td><td>Bill of exchange maturity *</td><td>datetime</td></tr>
+<tr><td><code>SPECODE</code></td><td>Special code</td><td>varchar</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Authorization code</td><td>varchar</td></tr>
+<tr><td><code>EXPLAIN</code></td><td>Description</td><td>varchar</td></tr>
+<tr><td><code>EXIMFICHEREF</code></td><td>Foreign trade slip reference *</td><td>int</td></tr>
+<tr><td><code>CURRENCYTYPE</code></td><td>Currency type *</td><td>smallint</td></tr>
+<tr><td><code>CURRENCYRATE</code></td><td>Currency exchange rate *</td><td>float</td></tr>
+<tr><td><code>CURRTOTAL</code></td><td>Foreign currency amount *</td><td>float</td></tr>
+<tr><td><code>REPORTRATE</code></td><td>RC exchange rate</td><td>float</td></tr>
+<tr><td><code>REPORTNET</code></td><td>RC amount</td><td>float</td></tr>
+<tr><td><code>TOTAL</code></td><td>Total</td><td>float</td></tr>
+<tr><td><code>SENDLTDFLAG</code></td><td>Shipment limit flag *</td><td>smallint</td></tr>
+<tr><td><code>TRANSFERFLAG</code></td><td>Transferable *</td><td>smallint</td></tr>
+<tr><td><code>RETURNFLAG</code></td><td>Return flag *</td><td>smallint</td></tr>
+<tr><td><code>CONFIRMFLAG</code></td><td>Confirmed *</td><td>smallint</td></tr>
+<tr><td><code>INSURANCERANGE</code></td><td>Insurance coverage *</td><td>smallint</td></tr>
+<tr><td><code>USAGETYPE</code></td><td>Usage type *</td><td>smallint</td></tr>
+<tr><td><code>BANKREF</code></td><td>Bank reference</td><td>int</td></tr>
+<tr><td><code>BNACCREF</code></td><td>Bank account reference</td><td>int</td></tr>
+<tr><td><code>REFERENCENR</code></td><td>Reference number *</td><td>varchar</td></tr>
+<tr><td><code>INFOBANKNAME</code></td><td>Advising bank name *</td><td>varchar</td></tr>
+<tr><td><code>INFOBANKADDR1</code></td><td>Advising bank address 1 *</td><td>varchar</td></tr>
+<tr><td><code>INFOBANKADDR2</code></td><td>Advising bank address 2 *</td><td>varchar</td></tr>
+<tr><td><code>CONFBANKNAME</code></td><td>Confirming bank name *</td><td>varchar</td></tr>
+<tr><td><code>CONFBANKADDR1</code></td><td>Confirming bank address 1 *</td><td>varchar</td></tr>
+<tr><td><code>CONFBANKADDR2</code></td><td>Confirming bank address 2 *</td><td>varchar</td></tr>
+<tr><td><code>PAYMENTTYPE</code></td><td>Payment type</td><td>smallint</td></tr>
+<tr><td><code>RAMSBANKNAME</code></td><td>Reimbursing bank name *</td><td>varchar</td></tr>
+<tr><td><code>RAMSBANKADDR1</code></td><td>Reimbursing bank address 1 *</td><td>varchar</td></tr>
+<tr><td><code>RAMSBANKADDR2</code></td><td>Reimbursing bank address 2 *</td><td>varchar</td></tr>
+<tr><td><code>EXPINFLAG</code></td><td>Domestic expense flag *</td><td>smallint</td></tr>
+<tr><td><code>EXPOUTFLAG</code></td><td>Foreign expense flag *</td><td>smallint</td></tr>
+<tr><td><code>INFOBANKCOMMFLAG</code></td><td>Advising bank commission flag *</td><td>smallint</td></tr>
+<tr><td><code>COMMASTBANK</code></td><td>Issuing bank commission *</td><td>float</td></tr>
+<tr><td><code>COMINFOBANK</code></td><td>Advising bank commission *</td><td>float</td></tr>
+<tr><td><code>DELIVERYPLACE</code></td><td>Place of delivery *</td><td>varchar</td></tr>
+<tr><td><code>DELIVERYDATE</code></td><td>Date of delivery *</td><td>datetime</td></tr>
+<tr><td><code>DELIVERYADDR</code></td><td>Delivery address *</td><td>varchar</td></tr>
+<tr><td><code>CREDITREF</code></td><td>Loan reference *</td><td>int</td></tr>
+<tr><td><code>CREDITTOTAL</code></td><td>Loan amount *</td><td>float</td></tr>
+<tr><td><code>CREDITCRATE</code></td><td>Loan commission rate *</td><td>float</td></tr>
+<tr><td><code>FRGTYPCOD</code></td><td>Transport type code</td><td>varchar</td></tr>
+<tr><td><code>STATUS</code></td><td>Status</td><td>smallint</td></tr>
+<tr><td><code>REVOLVING</code></td><td>Revolving letter of credit *</td><td>smallint</td></tr>
+<tr><td><code>BACKTOBACK</code></td><td>Back-to-back letter of credit *</td><td>smallint</td></tr>
+<tr><td><code>STANDBY</code></td><td>Standby letter of credit *</td><td>smallint</td></tr>
+<tr><td><code>REDCLAUSE</code></td><td>Red clause letter of credit *</td><td>smallint</td></tr>
+<tr><td><code>GREENCLAUSE</code></td><td>Green clause letter of credit *</td><td>smallint</td></tr>
+<tr><td><code>TEXTINC</code></td><td>Has a detailed description</td><td>smallint</td></tr>
+<tr><td><code>GUID</code></td><td>Unique record identifier (GUID)</td><td>varchar</td></tr>
+<tr><td><code>INSTALLDATE</code></td><td>Installation date *</td><td>datetime</td></tr>
+<tr><td><code>LASTINSTALLDATE</code></td><td>Last installation date *</td><td>datetime</td></tr>
+<tr><td><code>CLIENTREF</code></td><td>Customer/vendor account reference</td><td>int</td></tr>
+</tbody></table>
+<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Indexes</h2>
+<p>TYP + LETTERNR</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/en/modules/10-banka.md#lg_xxx_creditletters">Open on GitHub</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* interpreted from the name only. † appears only in an old version list. ‡ newer version field, check it in your version. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_CREDITLETTERS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

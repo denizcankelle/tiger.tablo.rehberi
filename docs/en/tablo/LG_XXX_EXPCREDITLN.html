@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_EXPCREDITLN table: Export loan lines | Logo Tiger</title>
+<meta name="description" content="Logo Tiger table LG_XXX_EXPCREDITLN: Export loan lines. Descriptions and types of its 11 fields: LOGICALREF, EXCREDITREF, GTIPCODE, UNITSETREF, UOMREF, AMOUNT.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_EXPCREDITLN.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_EXPCREDITLN.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_EXPCREDITLN.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Table Guide", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_EXPCREDITLN", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_EXPCREDITLN.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m22">Foreign Trade</a></nav>
+<h1><code>LG_XXX_EXPCREDITLN</code> table</h1>
+<p>Export loan lines. Part of the Foreign Trade module in the Logo Tiger database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_EXPCREDITLN</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>EXCREDITREF</code></td><td>Export loan reference</td><td>int</td></tr>
+<tr><td><code>GTIPCODE</code></td><td>GTIP code (Turkish customs tariff number)</td><td>varchar (25)</td></tr>
+<tr><td><code>UNITSETREF</code></td><td>Unit set reference</td><td>int</td></tr>
+<tr><td><code>UOMREF</code></td><td>Unit reference</td><td>int</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Amount</td><td>float</td></tr>
+<tr><td><code>TRCURR</code></td><td>TC type</td><td>smallint</td></tr>
+<tr><td><code>TRTOTAL</code></td><td>Credit (TC)</td><td>float</td></tr>
+<tr><td><code>TRRATE</code></td><td>TC exchange rate</td><td>float</td></tr>
+<tr><td><code>REPORTRATE</code></td><td>Exchange rate (reporting currency)</td><td>float</td></tr>
+<tr><td><code>LINENO_</code></td><td>Line number</td><td>smallint</td></tr>
+</tbody></table>
+<p>System fields: <code>SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Indexes</h2>
+<p>EXCREDITREF + LINENO_</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/en/modules/23-dis-ticaret.md#lg_xxx_expcreditln">Open on GitHub</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* interpreted from the name only. † appears only in an old version list. ‡ newer version field, check it in your version. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_EXPCREDITLN.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

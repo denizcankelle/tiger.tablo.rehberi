@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_STDUNITCOST table: Standard unit costs | Logo Tiger</title>
+<meta name="description" content="Logo Tiger table LG_XXX_STDUNITCOST: Standard unit costs. Descriptions and types of its 12 fields: LOGICALREF, CARDTYPE, CARDREF, PERIODREF, FACTORYNR, UNITCOST.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_STDUNITCOST.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_STDUNITCOST.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_STDUNITCOST.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Table Guide", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_STDUNITCOST", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_STDUNITCOST.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m18">Costing and Overheads</a></nav>
+<h1><code>LG_XXX_STDUNITCOST</code> table</h1>
+<p>Standard unit costs. Part of the Costing and Overheads module in the Logo Tiger database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_STDUNITCOST</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>CARDTYPE</code></td><td>Card type</td><td>smallint</td></tr>
+<tr><td><code>CARDREF</code></td><td>Card reference</td><td>int</td></tr>
+<tr><td><code>PERIODREF</code></td><td>Period reference</td><td>int</td></tr>
+<tr><td><code>FACTORYNR</code></td><td>Factory number</td><td>smallint</td></tr>
+<tr><td><code>UNITCOST</code></td><td>Unit cost</td><td>float</td></tr>
+<tr><td><code>REPUNITCOST</code></td><td>RC unit cost</td><td>float</td></tr>
+<tr><td><code>TRUNITCOST</code></td><td>TC unit cost</td><td>float</td></tr>
+<tr><td><code>TRCURR</code></td><td>TC type</td><td>smallint</td></tr>
+<tr><td><code>TRRATE</code></td><td>Transaction currency exchange rate</td><td>float</td></tr>
+<tr><td><code>REPORTRATE</code></td><td>RC exchange rate</td><td>float</td></tr>
+<tr><td><code>LINENO_</code></td><td>Line number</td><td>int</td></tr>
+</tbody></table>
+<p>System fields: <code>SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>CARDREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td>CARDTYPE = 1</td></tr>
+<tr><td><code>CARDREF</code></td><td><a href="LG_XXX_WORKSTAT.html"><code>LG_XXX_WORKSTAT</code></a></td><td>CARDTYPE = 2</td></tr>
+<tr><td><code>CARDREF</code></td><td><a href="LG_XXX_EMPLOYEE.html"><code>LG_XXX_EMPLOYEE</code></a></td><td>CARDTYPE = 3</td></tr>
+<tr><td><code>PERIODREF</code></td><td><a href="LG_XXX_STDCOSTPERIOD.html"><code>LG_XXX_STDCOSTPERIOD</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<p>CARDTYPE + CARDREF + PERIODREF + FACTORYNR; PERIODREF</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/en/modules/19-maliyet.md#lg_xxx_stdunitcost">Open on GitHub</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* interpreted from the name only. † appears only in an old version list. ‡ newer version field, check it in your version. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_STDUNITCOST.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>
