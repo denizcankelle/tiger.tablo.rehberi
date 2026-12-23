@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_SLSFILES tablosu: Faaliyet dosyaları | Logo Tiger</title>
+<meta name="description" content="Logo Tiger LG_SLSFILES tablosu: Faaliyet dosyaları. 6 alanın Türkçe açıklaması ve tipi: LOGICALREF, PATH, FILENAME_, FILETYPE, INDISK, ACTREF.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_SLSFILES.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Tablo Rehberi", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_SLSFILES", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_SLSFILES.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Tablo Rehberi</a> / <a href="../tablolar.html#m26">CRM</a></nav>
+<h1><code>LG_SLSFILES</code> tablosu</h1>
+<p>Faaliyet dosyaları. Logo Tiger veritabanında, CRM modülünde yer alır.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
+<tr><td><code>PATH</code></td><td>Dosya yolu</td><td>varchar (101)</td></tr>
+<tr><td><code>FILENAME_</code></td><td>Dosya Adı</td><td>varchar (101)</td></tr>
+<tr><td><code>FILETYPE</code></td><td>Dosya Türü</td><td>int</td></tr>
+<tr><td><code>INDISK</code></td><td>Diske kaydedilecek</td><td>smallint</td></tr>
+<tr><td><code>ACTREF</code></td><td>Aktivite Referansı</td><td>int</td></tr>
+</tbody></table>
+<p>Sistem alanları: <code>SITEID, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, RECSTATUS</code></p>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>ACTREF</code></td><td><a href="LG_SLSACTIV.html"><code>LG_SLSACTIV</code></a></td><td></td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<p>ACTREF + FILENAME_</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/moduller/27-crm.md#lg_slsfiles">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* yalnızca adına bakılarak yorumlandı. † yalnızca eski sürüm listesinde geçiyor. ‡ yeni sürüm alanı, sürümünüzde kontrol edin. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

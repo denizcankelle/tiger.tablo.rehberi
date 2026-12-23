@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_PROCUREMENT tablosu: Üretimin malzeme karşılama kayıtları | Logo Tiger</title>
+<meta name="description" content="Logo Tiger LG_XXX_XX_PROCUREMENT tablosu: Üretimin malzeme karşılama kayıtları. 31 alanın Türkçe açıklaması ve tipi: LOGICALREF, PRODORDREF, POLINEREF, DISPLINEREF, INVENNR, ITEMREF.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_PROCUREMENT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Tablo Rehberi", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_PROCUREMENT", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_PROCUREMENT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Tablo Rehberi</a> / <a href="../tablolar.html#m16">Üretim İşlemleri</a></nav>
+<h1><code>LG_XXX_XX_PROCUREMENT</code> tablosu</h1>
+<p>Üretimin malzeme karşılama kayıtları. Logo Tiger veritabanında, Üretim İşlemleri modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma, <code>XX</code> dönem numarasıdır. Örneğin 001 numaralı firmada ve 01 döneminde <code>LG_001_01_PROCUREMENT</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
+<tr><td><code>PRODORDREF</code></td><td>Üretim Emri Referansı</td><td>int</td></tr>
+<tr><td><code>POLINEREF</code></td><td>Üretim Emri Satır referansı</td><td>int</td></tr>
+<tr><td><code>DISPLINEREF</code></td><td>İş emri referansı</td><td>int</td></tr>
+<tr><td><code>INVENNR</code></td><td>Hedef Ambar Numarası (Tedarik)</td><td>smallint</td></tr>
+<tr><td><code>ITEMREF</code></td><td>Temin edilen malzeme referansı</td><td>int</td></tr>
+<tr><td><code>UOMREF</code></td><td>Birim referansı</td><td>int</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Miktar</td><td>float</td></tr>
+<tr><td><code>MAINITEMREF</code></td><td>Ana Malzeme referansı</td><td>int</td></tr>
+<tr><td><code>MAINUOMREF</code></td><td>Ana Birim referansı</td><td>int</td></tr>
+<tr><td><code>MAINAMOUNT</code></td><td>Ana miktar</td><td>float</td></tr>
+<tr><td><code>PROCURETYPE</code></td><td>Temin türü</td><td>smallint</td></tr>
+<tr><td><code>FICHEREF</code></td><td>Fiş referansı</td><td>int</td></tr>
+<tr><td><code>FICHELINEREF</code></td><td>Fiş satırı referansı</td><td>int</td></tr>
+<tr><td><code>CLCARDREF</code></td><td>Cari Hesap referansı (Temin Şekli &#x27;Sipariş&#x27; ise)</td><td>int</td></tr>
+<tr><td><code>PLNSTFICHEREF</code></td><td>Planlanan malzeme fişi referansı</td><td>int</td></tr>
+<tr><td><code>PLNSTLINEREF</code></td><td>Planlanan malzeme fişi satırı referansı</td><td>int</td></tr>
+<tr><td><code>UINFO1</code></td><td>Alternatif Malzeme Birim Çevrim Katsayısı</td><td>float</td></tr>
+<tr><td><code>UINFO2</code></td><td>Alternatif Malzeme Birim Çevrim Katsayısı</td><td>float</td></tr>
+<tr><td><code>UINFO3 … UINFO8</code></td><td>Alternatif Malzeme Birim Boyut Katsayısı (6 alan)</td><td>float</td></tr>
+<tr><td><code>ITEMALTER</code></td><td>Alternatif malzemeyle temin</td><td>smallint</td></tr>
+<tr><td><code>ITEMTEMP</code></td><td>Konsinye malzemeyle temin</td><td>smallint</td></tr>
+<tr><td><code>MAINUINFO1 … MAINUINFO8</code></td><td>Ana Malzeme Birimi Çevrim Katsayısı (8 alan)</td><td>float</td></tr>
+<tr><td><code>GROSSUINFO1</code></td><td>Brüt Alternatif Malzeme Birimi Çevrim Katsayısı 1</td><td>float</td></tr>
+<tr><td><code>GROSSUINFO2</code></td><td>Brüt Alternatif Malzeme Birimi Çevrim Katsayısı 2</td><td>float</td></tr>
+<tr><td><code>GROSSMAINUINFO1</code></td><td>Brüt Ana Malzeme Birimi Çevrim Katsayısı 1</td><td>float</td></tr>
+<tr><td><code>GROSSMAINUINFO2</code></td><td>Brüt Ana Malzeme Birimi Çevrim Katsayısı 2</td><td>float</td></tr>
+<tr><td><code>CONVERTED</code></td><td>Veri Güncelleme</td><td>smallint</td></tr>
+<tr><td><code>VARIANTREF</code></td><td>Varyant referansı</td><td>int</td></tr>
+<tr><td><code>MAINVARIANTREF</code></td><td>Ana varyant referansı *</td><td>int</td></tr>
+<tr><td><code>PRODORDTYP</code></td><td>Üretim emri türü *</td><td>smallint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>PRODORDREF</code></td><td><a href="LG_XXX_PRODORD.html"><code>LG_XXX_PRODORD</code></a></td><td></td></tr>
+<tr><td><code>POLINEREF</code></td><td><a href="LG_XXX_POLINE.html"><code>LG_XXX_POLINE</code></a></td><td></td></tr>
+<tr><td><code>DISPLINEREF</code></td><td><a href="LG_XXX_DISPLINE.html"><code>LG_XXX_DISPLINE</code></a></td><td></td></tr>
+<tr><td><code>ITEMREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>UOMREF</code></td><td><a href="LG_XXX_UNITSETL.html"><code>LG_XXX_UNITSETL</code></a></td><td></td></tr>
+<tr><td><code>MAINITEMREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>MAINUOMREF</code></td><td><a href="LG_XXX_UNITSETL.html"><code>LG_XXX_UNITSETL</code></a></td><td></td></tr>
+<tr><td><code>CLCARDREF</code></td><td><a href="LG_XXX_CLCARD.html"><code>LG_XXX_CLCARD</code></a></td><td></td></tr>
+<tr><td><code>PLNSTFICHEREF</code></td><td><a href="LG_XXX_XX_STFICHE.html"><code>LG_XXX_XX_STFICHE</code></a></td><td></td></tr>
+<tr><td><code>PLNSTLINEREF</code></td><td><a href="LG_XXX_XX_STLINE.html"><code>LG_XXX_XX_STLINE</code></a></td><td></td></tr>
+<tr><td><code>FICHEREF</code></td><td><a href="LG_XXX_XX_ORFICHE.html"><code>LG_XXX_XX_ORFICHE</code></a></td><td></td></tr>
+<tr><td><code>LOGICALREF</code></td><td><a href="LG_XXX_XX_ORFLINE.html"><code>LG_XXX_XX_ORFLINE</code></a></td><td></td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<p>PRODORDREF; POLINEREF; PROCURETYPE + FICHEREF; PROCURETYPE + FICHELINEREF</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/moduller/17-uretim-islemleri.md#lg_xxx_xx_procurement">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* yalnızca adına bakılarak yorumlandı. † yalnızca eski sürüm listesinde geçiyor. ‡ yeni sürüm alanı, sürümünüzde kontrol edin. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

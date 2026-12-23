@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_DISPLINE tablosu: İş emirleri | Logo Tiger</title>
+<meta name="description" content="Logo Tiger LG_XXX_DISPLINE tablosu: İş emirleri. 73 alanın Türkçe açıklaması ve tipi: LOGICALREF, PRODORDREF, LINENO_, ROUTLINEREF, OPERATIONREF, QCOPOK.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_DISPLINE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Tablo Rehberi", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_DISPLINE", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_DISPLINE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Tablo Rehberi</a> / <a href="../tablolar.html#m16">Üretim İşlemleri</a></nav>
+<h1><code>LG_XXX_DISPLINE</code> tablosu</h1>
+<p>İş emirleri. Logo Tiger veritabanında, Üretim İşlemleri modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma numarasıdır. Örneğin 001 numaralı firmada <code>LG_001_DISPLINE</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
+<tr><td><code>PRODORDREF</code></td><td>Üretim Emri Referansı</td><td>int</td></tr>
+<tr><td><code>LINENO_</code></td><td>Satır Numarası</td><td>varchar (25)</td></tr>
+<tr><td><code>ROUTLINEREF</code></td><td>Üretim rota satırı referansı</td><td>int</td></tr>
+<tr><td><code>OPERATIONREF</code></td><td>İşlem referansı</td><td>int</td></tr>
+<tr><td><code>QCOPOK</code></td><td>Kalite Kontrol Sonucu Uygun</td><td>smallint</td></tr>
+<tr><td><code>OPREQREF</code></td><td>Operasyon İhtiyaçları referansı</td><td>int</td></tr>
+<tr><td><code>WSREF</code></td><td>İş İstasyonu referansı</td><td>int</td></tr>
+<tr><td><code>WSDAILYOPTIME</code></td><td>İş İstasyonu Günlük Çalışma Saati</td><td>int</td></tr>
+<tr><td><code>WSWORKINGDAYS</code></td><td>İş İstasyonu Çalışma Günleri</td><td>smallint</td></tr>
+<tr><td><code>SCHEDULED</code></td><td>Çizelgelenen</td><td>smallint</td></tr>
+<tr><td><code>RELEASED</code></td><td>Serbest bırakılmış</td><td>smallint</td></tr>
+<tr><td><code>OPBEGDATE</code></td><td>Planlanan işlem başlangıç tarihi</td><td>datetime</td></tr>
+<tr><td><code>OPBEGTIME</code></td><td>Planlanan işlem başlangıç zamanı</td><td>int</td></tr>
+<tr><td><code>OPDUEDATE</code></td><td>Planlanan işlem bitiş tarihi</td><td>datetime</td></tr>
+<tr><td><code>OPDUETIME</code></td><td>Planlanan işlem bitiş zamanı</td><td>int</td></tr>
+<tr><td><code>SETUPTIME</code></td><td>Kurulum süresi</td><td>float</td></tr>
+<tr><td><code>RUNTIME</code></td><td>İşlem süresi</td><td>float</td></tr>
+<tr><td><code>ACTBEGDATE</code></td><td>Gerçekleşen İşlem Başlangıç Tarihi</td><td>datetime</td></tr>
+<tr><td><code>ACTBEGTIME</code></td><td>Gerçekleşen İşlem Başlangıç Zamanı</td><td>int</td></tr>
+<tr><td><code>ACTDUEDATE</code></td><td>Gerçekleşen İşlem Bitiş Tarihi</td><td>datetime</td></tr>
+<tr><td><code>ACTDUETIME</code></td><td>Gerçekleşen İşlem Bitiş Zamanı</td><td>int</td></tr>
+<tr><td><code>ACTDURATION</code></td><td>Gerçekleşen Süre</td><td>float</td></tr>
+<tr><td><code>LINESTATUS</code></td><td>Durumu (0: Başlamadı, 1: Devam Ediyor, 2: Durduruldu, 3: Tamamlandı, 4: Kapandı)</td><td>smallint</td></tr>
+<tr><td><code>STDMATERIALCOST</code></td><td>Standart malzeme maliyeti</td><td>float</td></tr>
+<tr><td><code>STDEQUIPTCOST</code></td><td>Standart araç maliyeti</td><td>float</td></tr>
+<tr><td><code>STDWSCOST</code></td><td>Standart iş istasyonu maliyeti</td><td>float</td></tr>
+<tr><td><code>STDLABORCOST</code></td><td>Standart işgücü maliyeti</td><td>float</td></tr>
+<tr><td><code>STDOVERHCOST</code></td><td>Standart genel gider payı</td><td>float</td></tr>
+<tr><td><code>STDTOTALCOST</code></td><td>Standart toplam maliyet</td><td>float</td></tr>
+<tr><td><code>ACTMATERIALCOST</code></td><td>Gerçekleşen Malzeme Maliyeti</td><td>float</td></tr>
+<tr><td><code>ACTEQUIPTCOST</code></td><td>Gerçekleşen Araç Maliyeti</td><td>float</td></tr>
+<tr><td><code>ACTWSCOST</code></td><td>Gerçekleşen İş İstasyonu Maliyeti</td><td>float</td></tr>
+<tr><td><code>ACTLABORCOST</code></td><td>Gerçekleşen Çalışan Maliyeti</td><td>float</td></tr>
+<tr><td><code>ACTOVERHCOST</code></td><td>Gerçekleşen Genel Gider Payı</td><td>float</td></tr>
+<tr><td><code>ACTTOTALCOST</code></td><td>Gerçekleşen Toplam Maliyet</td><td>float</td></tr>
+<tr><td><code>BOMLEVEL</code></td><td>Ürün Reçetesi Seviyesi †</td><td>smallint</td></tr>
+<tr><td><code>REVREF</code></td><td>Ürün Reçetesi Revizyonu Referansı †</td><td>int</td></tr>
+<tr><td><code>QUEUETIME</code></td><td>Kuyruk süresi †</td><td>int</td></tr>
+<tr><td><code>RUNBATCH</code></td><td>İşlem partisi †</td><td>float</td></tr>
+<tr><td><code>MOVEBATCH</code></td><td>Taşıma partisi †</td><td>float</td></tr>
+<tr><td><code>MOVETIME</code></td><td>Taşıma süresi †</td><td>int</td></tr>
+<tr><td><code>INSPTIME</code></td><td>Kontrol Zamanı †</td><td>int</td></tr>
+<tr><td><code>HEADTIME</code></td><td>Operasyon öncesi bekleme süresi †</td><td>int</td></tr>
+<tr><td><code>TAILTIME</code></td><td>Operasyon sonrası bekleme süresi †</td><td>int</td></tr>
+<tr><td><code>PLNDURATION</code></td><td>Planlanan süre †</td><td>float</td></tr>
+<tr><td><code>STDMATERIALRPCOST</code></td><td>RD standart malzeme maliyeti †</td><td>float</td></tr>
+<tr><td><code>STDEQUIPTRPCOST</code></td><td>RD standart araç maliyeti †</td><td>float</td></tr>
+<tr><td><code>STDWSRPCOST</code></td><td>RD standart iş istasyonu maliyeti †</td><td>float</td></tr>
+<tr><td><code>STDLABORRPCOST</code></td><td>RD standart işgücü maliyeti †</td><td>float</td></tr>
+<tr><td><code>STDOVERHRPCOST</code></td><td>RD standart genel gider payı †</td><td>float</td></tr>
+<tr><td><code>STDTOTALRPCOST</code></td><td>RD standart toplam maliyet †</td><td>float</td></tr>
+<tr><td><code>ACTMATERIALRPCOST</code></td><td>Raporlama dövizi gerçekleşen malzeme maliyeti †</td><td>float</td></tr>
+<tr><td><code>ACTEQUIPTRPCOST</code></td><td>Raporlama dövizi gerçekleşen araç maliyeti †</td><td>float</td></tr>
+<tr><td><code>ACTWSRPCOST</code></td><td>Raporlama dövizi gerçekleşen ambar maliyeti †</td><td>float</td></tr>
+<tr><td><code>ACTLABORRPCOST</code></td><td>Raporlama dövizi gerçekleşen işgücü maliyeti †</td><td>float</td></tr>
+<tr><td><code>ACTOVERHRPCOST</code></td><td>Raporlama dövizi gerçekleşen genel gider payı †</td><td>float</td></tr>
+<tr><td><code>ACTTOTALRPCOST</code></td><td>Raporlama dövizi gerçekleşen toplam maliyet †</td><td>float</td></tr>
+<tr><td><code>STDOVHDFORMULA</code></td><td>Standart genel gider formülü †</td><td>varchar (121)</td></tr>
+<tr><td><code>STDOVHDRPFORMULA</code></td><td>RD standart genel gider formülü †</td><td>varchar (121)</td></tr>
+<tr><td><code>ACTOVHDFORMULA</code></td><td>Gerçekleşen Genel Gider Formülü †</td><td>varchar (121)</td></tr>
+<tr><td><code>ACTOVHDRPFORMULA</code></td><td>Raporlama dövizi gerçekleşen genel gider formülü †</td><td>varchar (121)</td></tr>
+<tr><td><code>ITEMREF</code></td><td>Malzeme Kartı Referansı †</td><td>int</td></tr>
+<tr><td><code>OPWSBEGDATE</code></td><td>İş İstasyonu Başlangıç Tarihi †</td><td>datetime</td></tr>
+<tr><td><code>BOMMASTERREF</code></td><td>Ürün Reçetesi Referansı †</td><td>int</td></tr>
+<tr><td><code>STPDURATION</code></td><td>Durma süresi †</td><td>float</td></tr>
+<tr><td><code>STPCOSTDURATION</code></td><td>Durma süresi †</td><td>float</td></tr>
+<tr><td><code>DOCODE</code></td><td>Belge Numarası †</td><td>varchar (25)</td></tr>
+<tr><td><code>SPECODE</code></td><td>Özel Kod †</td><td>varchar (11)</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Yetki Kodu †</td><td>varchar (11)</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil †</td><td>int</td></tr>
+<tr><td><code>PRINTCNT</code></td><td>Basılmış Toplam Hesap †</td><td>smallint</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Proje Referansı †</td><td>int</td></tr>
+</tbody></table>
+<p>Sistem alanları: <code>SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>PRODORDREF</code></td><td><a href="LG_XXX_PRODORD.html"><code>LG_XXX_PRODORD</code></a></td><td></td></tr>
+<tr><td><code>REVREF</code></td><td><a href="LG_XXX_BOMREVSN.html"><code>LG_XXX_BOMREVSN</code></a></td><td></td></tr>
+<tr><td><code>ROUTLINEREF</code></td><td><a href="LG_XXX_RTNGLINE.html"><code>LG_XXX_RTNGLINE</code></a></td><td></td></tr>
+<tr><td><code>OPERATIONREF</code></td><td><a href="LG_XXX_OPERTION.html"><code>LG_XXX_OPERTION</code></a></td><td></td></tr>
+<tr><td><code>OPREQREF</code></td><td><a href="LG_XXX_OPRTREQ.html"><code>LG_XXX_OPRTREQ</code></a></td><td></td></tr>
+<tr><td><code>WSREF</code></td><td><a href="LG_XXX_WORKSTAT.html"><code>LG_XXX_WORKSTAT</code></a></td><td></td></tr>
+<tr><td><code>ITEMREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>BOMMASTERREF</code></td><td><a href="LG_XXX_BOMASTER.html"><code>LG_XXX_BOMASTER</code></a></td><td></td></tr>
+<tr><td><code>PROJECTREF</code></td><td><a href="LG_XXX_PROJECT.html"><code>LG_XXX_PROJECT</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="LG_XXX_XX_STFICHE.html"><code>LG_XXX_XX_STFICHE</code></a>, <a href="LG_XXX_XX_STLINE.html"><code>LG_XXX_XX_STLINE</code></a>, <a href="LG_XXX_PREVDISPLINE.html"><code>LG_XXX_PREVDISPLINE</code></a>, <a href="LG_XXX_POLINE.html"><code>LG_XXX_POLINE</code></a>, <a href="LG_XXX_PEGGING.html"><code>LG_XXX_PEGGING</code></a>, <a href="LG_XXX_XX_PROCUREMENT.html"><code>LG_XXX_XX_PROCUREMENT</code></a>, <a href="LG_XXX_OCCUPATION.html"><code>LG_XXX_OCCUPATION</code></a>, <a href="LG_XXX_STOPTRANS.html"><code>LG_XXX_STOPTRANS</code></a>, <a href="LG_XXX_OVHDTRANS.html"><code>LG_XXX_OVHDTRANS</code></a>, <a href="LG_XXX_ACTIVITYAMNT.html"><code>LG_XXX_ACTIVITYAMNT</code></a>, <a href="LG_XXX_XX_SLQCASGN.html"><code>LG_XXX_XX_SLQCASGN</code></a></p>
+<h2>İndeksler</h2>
+<p>PRODORDREF + LINENO_; PRODORDREF + ROUTLINEREF + LOGICALREF; PRODORDREF + LINENO_ + OPBEGDATE + OPBEGTIME + LOGICALREF</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/moduller/17-uretim-islemleri.md#lg_xxx_displine">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* yalnızca adına bakılarak yorumlandı. † yalnızca eski sürüm listesinde geçiyor. ‡ yeni sürüm alanı, sürümünüzde kontrol edin. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

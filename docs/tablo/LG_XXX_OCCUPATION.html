@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_OCCUPATION tablosu: İş emirlerinin kaynak kullanımları | Logo Tiger</title>
+<meta name="description" content="Logo Tiger LG_XXX_OCCUPATION tablosu: İş emirlerinin kaynak kullanımları. 27 alanın Türkçe açıklaması ve tipi: LOGICALREF, PRODORDREF, DISPLINEREF, OCCSTATUS, OCCTYPE, LABORREQREF.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_OCCUPATION.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Tablo Rehberi", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_OCCUPATION", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_OCCUPATION.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Tablo Rehberi</a> / <a href="../tablolar.html#m16">Üretim İşlemleri</a></nav>
+<h1><code>LG_XXX_OCCUPATION</code> tablosu</h1>
+<p>İş emirlerinin kaynak kullanımları. Logo Tiger veritabanında, Üretim İşlemleri modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma numarasıdır. Örneğin 001 numaralı firmada <code>LG_001_OCCUPATION</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
+<tr><td><code>PRODORDREF</code></td><td>Üretim Emri Referansı</td><td>int</td></tr>
+<tr><td><code>DISPLINEREF</code></td><td>İş emri referansı</td><td>int</td></tr>
+<tr><td><code>OCCSTATUS</code></td><td>Kaynak durumu (1: Planlanan; 2: Gerçekleşen)</td><td>smallint</td></tr>
+<tr><td><code>OCCTYPE</code></td><td>Kaynak Tipi</td><td>smallint</td></tr>
+<tr><td><code>LABORREQREF</code></td><td>İşgücü İhtiyacı referansı</td><td>int</td></tr>
+<tr><td><code>EMPREF</code></td><td>Çalışan referansı</td><td>int</td></tr>
+<tr><td><code>TOOLREQREF</code></td><td>Araç gereksinimi referansı</td><td>int</td></tr>
+<tr><td><code>TOOLREF</code></td><td>Araç referansı</td><td>int</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Miktar</td><td>float</td></tr>
+<tr><td><code>BEGDATE</code></td><td>Başlangıç tarihi (OCCSTATUS)</td><td>datetime</td></tr>
+<tr><td><code>BEGTIME</code></td><td>Başlangıç zamanı (OCCSTATUS)</td><td>int</td></tr>
+<tr><td><code>ENDDATE</code></td><td>Bitiş Tarihi</td><td>datetime</td></tr>
+<tr><td><code>ENDTIME</code></td><td>Bitiş Tarihi</td><td>int</td></tr>
+<tr><td><code>DURATION</code></td><td>Süre (OCCSTATUS)</td><td>float</td></tr>
+<tr><td><code>WIZENTRY</code></td><td>Kullanıcı girişi</td><td>smallint</td></tr>
+<tr><td><code>COSTFACTOR</code></td><td>Maliyet Katsayısı</td><td>float</td></tr>
+<tr><td><code>OPDURATION</code></td><td>İşlem süresi</td><td>float</td></tr>
+<tr><td><code>OPAMOUNT</code></td><td>İşlem miktarı</td><td>float</td></tr>
+<tr><td><code>SETUPTIME</code></td><td>Kurulum Zamanı</td><td>int</td></tr>
+<tr><td><code>RUNBATCH</code></td><td>İşlem partisi</td><td>float</td></tr>
+<tr><td><code>RUNTIME</code></td><td>İşlem süresi</td><td>int</td></tr>
+<tr><td><code>MOVEBATCH</code></td><td>Taşıma partisi</td><td>float</td></tr>
+<tr><td><code>MOVETIME</code></td><td>Taşıma süresi</td><td>int</td></tr>
+<tr><td><code>CALCTYP</code></td><td>İşlem süresi hesaplama türü</td><td>smallint</td></tr>
+<tr><td><code>WAITBATCH</code></td><td>Bekleme parti miktarı *</td><td>float</td></tr>
+<tr><td><code>WAITTIME</code></td><td>Bekleme süresi *</td><td>int</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>PRODORDREF</code></td><td><a href="LG_XXX_PRODORD.html"><code>LG_XXX_PRODORD</code></a></td><td></td></tr>
+<tr><td><code>DISPLINEREF</code></td><td><a href="LG_XXX_DISPLINE.html"><code>LG_XXX_DISPLINE</code></a></td><td></td></tr>
+<tr><td><code>LABORREQREF</code></td><td><a href="LG_XXX_LABORREQ.html"><code>LG_XXX_LABORREQ</code></a></td><td></td></tr>
+<tr><td><code>EMPREF</code></td><td><a href="LG_XXX_EMPLOYEE.html"><code>LG_XXX_EMPLOYEE</code></a></td><td></td></tr>
+<tr><td><code>TOOLREQREF</code></td><td><a href="LG_XXX_TOOLREQ.html"><code>LG_XXX_TOOLREQ</code></a></td><td></td></tr>
+<tr><td><code>TOOLREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<p>PRODORDREF; DISPLINEREF; EMPREF; PRODORDREF + DISPLINEREF; OCCTYPE + EMPREF + OCCSTATUS + WIZENTRY + PRODORDREF + DISPLINEREF</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/moduller/17-uretim-islemleri.md#lg_xxx_occupation">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* yalnızca adına bakılarak yorumlandı. † yalnızca eski sürüm listesinde geçiyor. ‡ yeni sürüm alanı, sürümünüzde kontrol edin. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

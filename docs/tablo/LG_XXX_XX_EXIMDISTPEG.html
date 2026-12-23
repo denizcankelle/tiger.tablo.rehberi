@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_EXIMDISTPEG tablosu: İthalatta dağıtılan masrafların hareket bağlantıları | Logo Tiger</title>
+<meta name="description" content="Logo Tiger LG_XXX_XX_EXIMDISTPEG tablosu: İthalatta dağıtılan masrafların hareket bağlantıları. 25 alanın Türkçe açıklaması ve tipi: LOGICALREF, EXIMINFOREF, EXIMDISTFCREF, EXIMDISTLNREF, PROCESSNR, SRVTRANSREF.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_EXIMDISTPEG.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Tablo Rehberi", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_EXIMDISTPEG", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_EXIMDISTPEG.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Tablo Rehberi</a> / <a href="../tablolar.html#m22">Dış Ticaret</a></nav>
+<h1><code>LG_XXX_XX_EXIMDISTPEG</code> tablosu</h1>
+<p>İthalatta dağıtılan masrafların hareket bağlantıları. Logo Tiger veritabanında, Dış Ticaret modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma, <code>XX</code> dönem numarasıdır. Örneğin 001 numaralı firmada ve 01 döneminde <code>LG_001_01_EXIMDISTPEG</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
+<tr><td><code>EXIMINFOREF</code></td><td>INVEXIMINFO referansı</td><td>int</td></tr>
+<tr><td><code>EXIMDISTFCREF</code></td><td>EXIMDISTFC referansı</td><td>int</td></tr>
+<tr><td><code>EXIMDISTLNREF</code></td><td>EXIMDISTLN referansı</td><td>int</td></tr>
+<tr><td><code>PROCESSNR</code></td><td>İşlem Sırası</td><td>smallint</td></tr>
+<tr><td><code>SRVTRANSREF</code></td><td>Malzeme Hareketleri referansı</td><td>int</td></tr>
+<tr><td><code>STTRANSREF</code></td><td>Malzeme Hareketleri referansı</td><td>int</td></tr>
+<tr><td><code>LINENR</code></td><td>Satır Numarası</td><td>smallint</td></tr>
+<tr><td><code>ITEMREF</code></td><td>Malzeme Kartları Referansı</td><td>int</td></tr>
+<tr><td><code>TOTALAMNT</code></td><td>Miktar</td><td>float</td></tr>
+<tr><td><code>UNITPRICE</code></td><td>Birim fiyat</td><td>float</td></tr>
+<tr><td><code>UNITRPPRICE</code></td><td>Birim fiyat (RD)</td><td>float</td></tr>
+<tr><td><code>ADDEXPENSE</code></td><td>Dağıtılan Masraf</td><td>float</td></tr>
+<tr><td><code>ADDRPEXPENSE</code></td><td>Dağıtılan Masraf (RD)</td><td>float</td></tr>
+<tr><td><code>ISDISTRIBUTED</code></td><td>0: Maliyetler Dağıtılmayacak 1: Maliyetler Dağıtılacak</td><td>smallint</td></tr>
+<tr><td><code>DISTRATE</code></td><td>Dağıtım Oranı</td><td>float</td></tr>
+<tr><td><code>DISTTOTAL</code></td><td>Dağıtım Tutarı</td><td>float</td></tr>
+<tr><td><code>STACCREF</code></td><td>Genel Muhasebe Hesapları Referansı</td><td>int</td></tr>
+<tr><td><code>STCENTERREF</code></td><td>Masraf Merkezi Referansı</td><td>int</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil</td><td>int</td></tr>
+<tr><td><code>IMPPRICE</code></td><td>İthalat fiyatı *</td><td>float</td></tr>
+<tr><td><code>VARIANTREF</code></td><td>Varyant referansı</td><td>int</td></tr>
+<tr><td><code>ADDEXPENSEUFRS</code></td><td>Dağıtılan masraf (UFRS) *</td><td>float</td></tr>
+<tr><td><code>ADDRPEXPENSEUFRS</code></td><td>Dağıtılan masraf (UFRS, RD) *</td><td>float</td></tr>
+<tr><td><code>DISTTOTALUFRS</code></td><td>Dağıtılan toplam (UFRS) *</td><td>float</td></tr>
+</tbody></table>
+<p>Sistem alanları: <code>SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>İndeksler</h2>
+<p>EXIMDISTFCREF + EXIMDISTLNREF; EXIMDISTLNREF + LINENR; EXIMINFOREF; STTRANSREF</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/moduller/23-dis-ticaret.md#lg_xxx_xx_eximdistpeg">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* yalnızca adına bakılarak yorumlandı. † yalnızca eski sürüm listesinde geçiyor. ‡ yeni sürüm alanı, sürümünüzde kontrol edin. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

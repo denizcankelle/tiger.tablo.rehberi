@@ -46,6 +46,8 @@ Logo Tiger veritabanındaki tablolar için modüllere ayrılmış Türkçe başv
 
 ## Diğer dosyalar
 
+- [Bütün tabloların listesi](https://denizcankelle.github.io/tiger.tablo.rehberi/tablolar.html): her tablo için ayrı sayfa
+- [Sürüm ve değişiklikler](DEGISIKLIKLER.md)
 - [Hızlı başlangıç: sık kullanılan tablolar ve kodlar](tiger/tablolar.md)
 - [Hazır raporlar](tiger/raporlar/README.md): yaşlandırma, vadesi geçenler, ambar stoku, kârlılık, KDV ve diğerleri
 - [Örnek sorgular](tiger/ornek-sorgular.sql)
@@ -54,6 +56,8 @@ Logo Tiger veritabanındaki tablolar için modüllere ayrılmış Türkçe başv
 - [Kendi veritabanınızla doğrulama](dogrulama/README.md)
 
 Diğer rehberler: [Netsis](https://github.com/denizcankelle/netsis.tablo.rehberi), [SAP S/4HANA](https://github.com/denizcankelle/sap.hana.tablo.rehberi)
+
+Üç programda birden arama ve tablo karşılıkları: [ERP Tablo Rehberi](https://denizcankelle.github.io/erp.tablo.rehberi/)
 
 ## Okuma notları
 
@@ -91,7 +95,7 @@ Bu rehber aşağıdaki açık kaynak projelerden derlendi. Metinler birleştiril
 
 ## Katkı
 
-Eksik veya hatalı bir açıklama görürseniz [düzeltme formunu](https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml) doldurun ya da Pull Request açın. Gerçek müşteri verisi, şifre veya bağlantı bilgisi paylaşmayın. Modül sayfalarını veya raporları değiştirdikten sonra `python arac/veri_uret.py` komutuyla arama verisini yenileyin.
+Eksik veya hatalı bir açıklama görürseniz [düzeltme formunu](https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml) doldurun ya da Pull Request açın. Gerçek müşteri verisi, şifre veya bağlantı bilgisi paylaşmayın. Modül sayfalarını veya raporları değiştirdikten sonra `python arac/veri_uret.py`, `python arac/sayfa_uret.py` ve `python arac/denetle.py` komutlarını sırayla çalıştırın; aynı denetim GitHub'da da kendiliğinden yapılır. Değişikliği [DEGISIKLIKLER.md](DEGISIKLIKLER.md) dosyasına yazın.
 
 ## Lisans
 

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_EXIMWHTRANS tablosu: İthalat/ihracat ambar hareketleri | Logo Tiger</title>
+<meta name="description" content="Logo Tiger LG_XXX_XX_EXIMWHTRANS tablosu: İthalat/ihracat ambar hareketleri. 61 alanın Türkçe açıklaması ve tipi: LOGICALREF, EXIMWHFCREF, TRCODE, ITEMREF, DATE_, FTIME.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_EXIMWHTRANS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Tablo Rehberi", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_EXIMWHTRANS", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_EXIMWHTRANS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Tablo Rehberi</a> / <a href="../tablolar.html#m22">Dış Ticaret</a></nav>
+<h1><code>LG_XXX_XX_EXIMWHTRANS</code> tablosu</h1>
+<p>İthalat/ihracat ambar hareketleri. Logo Tiger veritabanında, Dış Ticaret modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma, <code>XX</code> dönem numarasıdır. Örneğin 001 numaralı firmada ve 01 döneminde <code>LG_001_01_EXIMWHTRANS</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
+<tr><td><code>EXIMWHFCREF</code></td><td>İthalat / İhracat Ambar Fişi Referansı</td><td>int</td></tr>
+<tr><td><code>TRCODE</code></td><td>Kullanımda Değil</td><td>smallint</td></tr>
+<tr><td><code>ITEMREF</code></td><td>Malzeme Kartları Referansı</td><td>int</td></tr>
+<tr><td><code>DATE_</code></td><td>Tarih</td><td>datetime</td></tr>
+<tr><td><code>FTIME</code></td><td>Saat</td><td>int</td></tr>
+<tr><td><code>FACTORY</code></td><td>Fabrika</td><td>smallint</td></tr>
+<tr><td><code>SOURCEINDEX</code></td><td>Ambar</td><td>smallint</td></tr>
+<tr><td><code>DESTINDEX</code></td><td>Hedef Ambar Numarası</td><td>smallint</td></tr>
+<tr><td><code>UOMREF</code></td><td>Birim referansı</td><td>int</td></tr>
+<tr><td><code>USREF</code></td><td>Birim Seti Referansı</td><td>int</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Hareket Miktarı</td><td>float</td></tr>
+<tr><td><code>PRICE</code></td><td>Birim fiyat</td><td>float</td></tr>
+<tr><td><code>TOTAL</code></td><td>İD Türü</td><td>float</td></tr>
+<tr><td><code>TRCURR</code></td><td>İD Kuru</td><td>smallint</td></tr>
+<tr><td><code>TRRATE</code></td><td>İD Kuru</td><td>float</td></tr>
+<tr><td><code>REPORTRATE</code></td><td>RD oranı</td><td>float</td></tr>
+<tr><td><code>SPECODE</code></td><td>Hareket özel kodu</td><td>varchar (11)</td></tr>
+<tr><td><code>LINEEXP</code></td><td>Satır Açıklaması</td><td>varchar (51)</td></tr>
+<tr><td><code>LINENO_</code></td><td>Satır Numarası</td><td>smallint</td></tr>
+<tr><td><code>AVAMOUNT</code></td><td>Kullanılabilir Miktar</td><td>float</td></tr>
+<tr><td><code>UINFO1</code></td><td>Çevrim Katsayısı 1</td><td>float</td></tr>
+<tr><td><code>UINFO2</code></td><td>Çevrim Katsayısı 2</td><td>float</td></tr>
+<tr><td><code>UINFO3</code></td><td>Boyut Katsayısı3</td><td>float</td></tr>
+<tr><td><code>UINFO4</code></td><td>Boyut Katsayısı4</td><td>float</td></tr>
+<tr><td><code>UINFO5</code></td><td>Boyut Katsayısı5</td><td>float</td></tr>
+<tr><td><code>UINFO6</code></td><td>Boyut Katsayısı6</td><td>float</td></tr>
+<tr><td><code>UINFO7</code></td><td>Boyut Katsayısı7</td><td>float</td></tr>
+<tr><td><code>UINFO8</code></td><td>Boyut Katsayısı8</td><td>float</td></tr>
+<tr><td><code>GROSSUINFO1</code></td><td>Brüt Çevrim Katsayısı 1</td><td>float</td></tr>
+<tr><td><code>GROSSUINFO2</code></td><td>Brüt Çevrim Katsayısı 2</td><td>float</td></tr>
+<tr><td><code>LINETYPE</code></td><td>Satır türü (0: Malzeme; 1: Promosyon; 2: İndirim; 3: Masraf; 4: Hizmet; 5: Depozito; 6: Karma koli; 7: Karma koli satırı; 8: Sabit kıymet; 9: Ek malzeme; 10: Malzeme sınıfı; 11: Fason)</td><td>smallint</td></tr>
+<tr><td><code>PREVLINEREF</code></td><td>İthalat / İhracat Ambar Hareketi Referansı</td><td>int</td></tr>
+<tr><td><code>PREVLINENO</code></td><td>Üst Malzeme Sınıfı Satır Numarası</td><td>smallint</td></tr>
+<tr><td><code>DETLINE</code></td><td>Malzeme Sınıfı Satır Ayrıntısı (1: Evet, 0: Hayır)</td><td>smallint</td></tr>
+<tr><td><code>PRCURR</code></td><td>Fiyatlandırma dövizi türü</td><td>smallint</td></tr>
+<tr><td><code>PRRATE</code></td><td>Fiyatlandırma dövizi kuru</td><td>float</td></tr>
+<tr><td><code>PRPRICE</code></td><td>Fiyat (Fiyatlandırma dövizi)</td><td>float</td></tr>
+<tr><td><code>SRCACCREF</code></td><td>İthalat / İhracat Ambar Hareketi Referansı</td><td>int</td></tr>
+<tr><td><code>SRCCENTERREF</code></td><td>Masraf Merkezi Referansı</td><td>int</td></tr>
+<tr><td><code>DSTACCREF</code></td><td>Genel Muhasebe Hesapları Referansı</td><td>int</td></tr>
+<tr><td><code>DSTCENTERREF</code></td><td>Masraf Merkezi Referansı</td><td>int</td></tr>
+<tr><td><code>IMPPRICE</code></td><td>İthalat fiyatı *</td><td>float</td></tr>
+<tr><td><code>UNITEXPENSE</code></td><td>Birim masraf *</td><td>float</td></tr>
+<tr><td><code>IMPCURR</code></td><td>İthalat dövizi *</td><td>smallint</td></tr>
+<tr><td><code>IMPRATE</code></td><td>İthalat kuru *</td><td>float</td></tr>
+<tr><td><code>TEXTINC</code></td><td>Ayrıntılı açıklama var</td><td>smallint</td></tr>
+<tr><td><code>VARIANTREF</code></td><td>Varyant referansı</td><td>int</td></tr>
+<tr><td><code>FAREGREF</code></td><td>Sabit Kıymet Kaydı referansı</td><td>int</td></tr>
+<tr><td><code>ADJPRICEUFRS</code></td><td>UFRS farkı</td><td>float</td></tr>
+<tr><td><code>ADJREPPRICEUFRS</code></td><td>UFRS farkı (RD)</td><td>float</td></tr>
+<tr><td><code>SPECODE2</code></td><td>Özel kod 2</td><td>varchar</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Proje Referansı</td><td>int</td></tr>
+<tr><td><code>EXIMFILEREF</code></td><td>Dış ticaret operasyon fişi referansı</td><td>int</td></tr>
+<tr><td><code>EXIMPROCNR</code></td><td>Dış ticaret işlem numarası</td><td>smallint</td></tr>
+<tr><td><code>ORIGINCNTRREF</code></td><td>Menşe ülke referansı *</td><td>int</td></tr>
+<tr><td><code>STATUS</code></td><td>Durum</td><td>smallint</td></tr>
+<tr><td><code>SRCEXPACCREF</code></td><td>Kaynak gider hesabı referansı *</td><td>int</td></tr>
+<tr><td><code>SRCEXPCENREF</code></td><td>Kaynak masraf merkezi referansı *</td><td>int</td></tr>
+<tr><td><code>DSTEXPACCREF</code></td><td>Hedef gider hesabı referansı *</td><td>int</td></tr>
+<tr><td><code>DSTEXPCENREF</code></td><td>Hedef masraf merkezi referansı *</td><td>int</td></tr>
+</tbody></table>
+<p>Sistem alanları: <code>SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>İndeksler</h2>
+<p>LOGICALREF + LINENO_</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/moduller/23-dis-ticaret.md#lg_xxx_xx_eximwhtrans">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* yalnızca adına bakılarak yorumlandı. † yalnızca eski sürüm listesinde geçiyor. ‡ yeni sürüm alanı, sürümünüzde kontrol edin. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

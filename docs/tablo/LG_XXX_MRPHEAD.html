@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_MRPHEAD tablosu: MRP ve MPS başlıkları | Logo Tiger</title>
+<meta name="description" content="Logo Tiger LG_XXX_MRPHEAD tablosu: MRP ve MPS başlıkları. 42 alanın Türkçe açıklaması ve tipi: LOGICALREF, CODE, DEFINITION_, RUNTYPE, RUNDATE, USERNO.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_MRPHEAD.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Tablo Rehberi", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_MRPHEAD", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_MRPHEAD.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Tablo Rehberi</a> / <a href="../tablolar.html#m17">MRP ve Planlama</a></nav>
+<h1><code>LG_XXX_MRPHEAD</code> tablosu</h1>
+<p>MRP ve MPS başlıkları. Logo Tiger veritabanında, MRP ve Planlama modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma numarasıdır. Örneğin 001 numaralı firmada <code>LG_001_MRPHEAD</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
+<tr><td><code>CODE</code></td><td>Kod</td><td>varchar (25)</td></tr>
+<tr><td><code>DEFINITION_</code></td><td>Açıklama</td><td>varchar (51)</td></tr>
+<tr><td><code>RUNTYPE</code></td><td>Planlama türü (1: MPS; 2: MRP)</td><td>smallint</td></tr>
+<tr><td><code>RUNDATE</code></td><td>Planlama tarihi</td><td>datetime</td></tr>
+<tr><td><code>USERNO</code></td><td>Kullanıcı numarası</td><td>smallint</td></tr>
+<tr><td><code>FACTNO</code></td><td>Fabrika Numarası</td><td>smallint</td></tr>
+<tr><td><code>BEGDATE</code></td><td>Başlangıç Tarihi</td><td>datetime</td></tr>
+<tr><td><code>ENDDATE</code></td><td>Bitiş Tarihi</td><td>datetime</td></tr>
+<tr><td><code>ACTIVE</code></td><td>Kullanım durumu</td><td>smallint</td></tr>
+<tr><td><code>DAYCNT</code></td><td>Gün sayısı</td><td>smallint</td></tr>
+<tr><td><code>WEEKCNT</code></td><td>Hafta sayısı</td><td>smallint</td></tr>
+<tr><td><code>MONTHCNT</code></td><td>Ay sayısı</td><td>smallint</td></tr>
+<tr><td><code>FROZCNT</code></td><td>Sabitlenecek Günler</td><td>smallint</td></tr>
+<tr><td><code>CHANGEFROZ</code></td><td>Kesinleşen Günler Değişim Durumu</td><td>smallint</td></tr>
+<tr><td><code>WKDYPAR</code></td><td>Haftadan Günlere Dağıtım Parametreleri</td><td>smallint</td></tr>
+<tr><td><code>MODYPAR</code></td><td>Aydan Günlere Dağıtım Parametreleri</td><td>smallint</td></tr>
+<tr><td><code>TMPINPAR</code></td><td>Konsinye Girişleri Eklenecek</td><td>smallint</td></tr>
+<tr><td><code>SALORDPAR</code></td><td>İndirilecek Alınan Siparişler</td><td>smallint</td></tr>
+<tr><td><code>PURORDPAR</code></td><td>Verilen siparişler eklenecek</td><td>smallint</td></tr>
+<tr><td><code>PLNINPAR</code></td><td>Planlanan girişler eklenecek</td><td>smallint</td></tr>
+<tr><td><code>PLNOUTPAR</code></td><td>İndirilecek planlanan çıkışlar</td><td>smallint</td></tr>
+<tr><td><code>SALREZPAR</code></td><td>Sadece rezerve satış siparişleri indirilecektir</td><td>smallint</td></tr>
+<tr><td><code>WHLIST1</code></td><td>Ambar listesi 1</td><td>varchar (251)</td></tr>
+<tr><td><code>WHLIST2</code></td><td>Ambar listesi 2</td><td>varchar (251)</td></tr>
+<tr><td><code>WHLIST3</code></td><td>Ambar listesi 3</td><td>varchar (251)</td></tr>
+<tr><td><code>WHLIST4</code></td><td>Ambar listesi 4</td><td>varchar (251)</td></tr>
+<tr><td><code>MPSFORSORD</code></td><td>Siparişler için MPS</td><td>smallint</td></tr>
+<tr><td><code>DEMFICHEPAR</code></td><td>Talep Fişleri Silinecek</td><td>smallint</td></tr>
+<tr><td><code>DEPMPS</code></td><td>Bağımlı/Bağımsız MRP (0: Bağımsız; 1: Bağımlı)</td><td>smallint</td></tr>
+<tr><td><code>CHKRESOCC</code></td><td>Kaynak kullanımı (0: Bakılmasın; 1: Bakılsın)</td><td>smallint</td></tr>
+<tr><td><code>WHLIST5</code></td><td>Listedeki ambar 5 *</td><td>varchar (251)</td></tr>
+<tr><td><code>WHLIST6</code></td><td>Listedeki ambar 6 *</td><td>varchar (251)</td></tr>
+<tr><td><code>WHLIST7</code></td><td>Listedeki ambar 7 *</td><td>varchar (251)</td></tr>
+<tr><td><code>WHLIST8</code></td><td>Listedeki ambar 8 *</td><td>varchar (251)</td></tr>
+<tr><td><code>WHLIST9 … WHLIST40</code></td><td>Listedeki ambar * (32 alan)</td><td>varchar</td></tr>
+<tr><td><code>MEETPLNINPAR</code></td><td>Planlanan girişle karşılama parametresi *</td><td>smallint</td></tr>
+<tr><td><code>BEGTIME</code></td><td>Başlangıç saati</td><td>int</td></tr>
+<tr><td><code>MPSFORDEM</code></td><td>Talepler için MPS *</td><td>smallint</td></tr>
+<tr><td><code>SAFETYSTOCKLEVEL</code></td><td>Güvenlik stoku seviyesi *</td><td>smallint</td></tr>
+<tr><td><code>FORECASTFORDEM</code></td><td>Talepler için tahmin *</td><td>smallint</td></tr>
+<tr><td><code>PURORDPROPOSPAR</code></td><td>Satınalma siparişi öneri parametresi *</td><td>smallint</td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="LG_XXX_XX_DEMANDFICHE.html"><code>LG_XXX_XX_DEMANDFICHE</code></a>, <a href="LG_XXX_XX_DEMANDPEGGING.html"><code>LG_XXX_XX_DEMANDPEGGING</code></a>, <a href="LG_XXX_MRPLINE.html"><code>LG_XXX_MRPLINE</code></a>, <a href="LG_XXX_MRPPROPOSAL.html"><code>LG_XXX_MRPPROPOSAL</code></a></p>
+<h2>İndeksler</h2>
+<p>RUNTYPE + CODE; RUNTYPE + DEFINITION_; RUNTYPE + FACTNO + RUNDATE</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/moduller/18-mrp.md#lg_xxx_mrphead">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* yalnızca adına bakılarak yorumlandı. † yalnızca eski sürüm listesinde geçiyor. ‡ yeni sürüm alanı, sürümünüzde kontrol edin. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

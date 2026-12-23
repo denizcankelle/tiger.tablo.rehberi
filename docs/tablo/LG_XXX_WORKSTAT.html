@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_WORKSTAT tablosu: İş istasyonları | Logo Tiger</title>
+<meta name="description" content="Logo Tiger LG_XXX_WORKSTAT tablosu: İş istasyonları. 26 alanın Türkçe açıklaması ve tipi: LOGICALREF, CODE, NAME, SPECODE, CYPHCODE, FACTORYDIVNR.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_WORKSTAT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Tablo Rehberi", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_WORKSTAT", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_WORKSTAT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Tablo Rehberi</a> / <a href="../tablolar.html#m15">Üretim Tanımları</a></nav>
+<h1><code>LG_XXX_WORKSTAT</code> tablosu</h1>
+<p>İş istasyonları. Logo Tiger veritabanında, Üretim Tanımları modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma numarasıdır. Örneğin 001 numaralı firmada <code>LG_001_WORKSTAT</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
+<tr><td><code>CODE</code></td><td>İş İstasyonu Kodu</td><td>varchar (25)</td></tr>
+<tr><td><code>NAME</code></td><td>İş İstasyonu Açıklaması</td><td>varchar (51)</td></tr>
+<tr><td><code>SPECODE</code></td><td>Özel Kod</td><td>varchar (11)</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Yetki Kodu</td><td>varchar (11)</td></tr>
+<tr><td><code>FACTORYDIVNR</code></td><td>Fabrika İşyeri Numarası</td><td>smallint</td></tr>
+<tr><td><code>FACTORYNR</code></td><td>Fabrika Numarası</td><td>smallint</td></tr>
+<tr><td><code>CALENDARREF</code></td><td>Takvim Referansı</td><td>int</td></tr>
+<tr><td><code>APPROVED</code></td><td>Onay durumu. Kaynakta 0: onaylı, 1: onaysız yazıyor; ters olabilir, doğrulayın</td><td>smallint</td></tr>
+<tr><td><code>OPERATIONTIME</code></td><td>Günlük Çalışma Saati</td><td>int</td></tr>
+<tr><td><code>HOURLYSTDCOST</code></td><td>Saatlik Maliyet</td><td>float</td></tr>
+<tr><td><code>HOURLYSTDRPCOST</code></td><td>Saatlik Maliyet (RD)</td><td>float</td></tr>
+<tr><td><code>ACCOUNTREF</code></td><td>Genel Muhasebe Hesabı referansı</td><td>int</td></tr>
+<tr><td><code>CENTERREF</code></td><td>Masraf Merkezi referansı</td><td>int</td></tr>
+<tr><td><code>ACTIVE</code></td><td>Kullanım durumu (0: Kullanımda, 1: Kullanım dışı)</td><td>smallint</td></tr>
+<tr><td><code>TEXTINC</code></td><td>Detay açıklama var (0: Hayır, 1: Evet)</td><td>smallint</td></tr>
+<tr><td><code>IMAGEINC</code></td><td>Resim İçeriyor †</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil †</td><td>int</td></tr>
+<tr><td><code>ININVENNR</code></td><td>Mamül/Yarı Mamül Ambar Numarası †</td><td>smallint</td></tr>
+<tr><td><code>OUTINVENNR</code></td><td>Hammadde ambar numarası †</td><td>smallint</td></tr>
+<tr><td><code>SHFTGRPREF</code></td><td>Vardiya Tarafından Kullanılan İş İstasyonu Grubu referansı †</td><td>int</td></tr>
+<tr><td><code>HOURDIFFACCREF</code></td><td>Zaman farkı muhasebe hesabı referansı †</td><td>int</td></tr>
+<tr><td><code>HOURDIFFCENTER</code></td><td>Zaman farkı masraf merkezi referansı †</td><td>int</td></tr>
+<tr><td><code>PAYDIFFACCREF</code></td><td>Ödeme fark hesabı referansı †</td><td>int</td></tr>
+<tr><td><code>PAYDIFFCENTER</code></td><td>Ödeme farkları masraf merkezi referansı †</td><td>int</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Proje Referansı †</td><td>int</td></tr>
+</tbody></table>
+<p>Sistem alanları: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, RECSTATUS</code></p>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>ACCOUNTREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>CENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>SHFTGRPREF</code></td><td><a href="LG_XXX_WSGRPF.html"><code>LG_XXX_WSGRPF</code></a></td><td></td></tr>
+<tr><td><code>HOURDIFFACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>HOURDIFFCENTER</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>PAYDIFFACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>PAYDIFFCENTER</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>PROJECTREF</code></td><td><a href="LG_XXX_PROJECT.html"><code>LG_XXX_PROJECT</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="LG_XXX_XX_STFICHE.html"><code>LG_XXX_XX_STFICHE</code></a>, <a href="LG_XXX_XX_STLINE.html"><code>LG_XXX_XX_STLINE</code></a>, <a href="LG_XXX_XX_SLTRANS.html"><code>LG_XXX_XX_SLTRANS</code></a>, <a href="LG_XXX_XX_FCACCREF.html"><code>LG_XXX_XX_FCACCREF</code></a>, <a href="LG_XXX_ITMWSDEF.html"><code>LG_XXX_ITMWSDEF</code></a>, <a href="LG_XXX_OPRTREQ.html"><code>LG_XXX_OPRTREQ</code></a>, <a href="LG_XXX_WSGRPASS.html"><code>LG_XXX_WSGRPASS</code></a>, <a href="LG_XXX_WSATTASG.html"><code>LG_XXX_WSATTASG</code></a>, <a href="LG_XXX_SHFTASGN.html"><code>LG_XXX_SHFTASGN</code></a>, <a href="LG_XXX_EXCEPT.html"><code>LG_XXX_EXCEPT</code></a>, <a href="LG_XXX_STOPASGN.html"><code>LG_XXX_STOPASGN</code></a>, <a href="LG_XXX_DISPLINE.html"><code>LG_XXX_DISPLINE</code></a>, <a href="LG_XXX_STOPTRANS.html"><code>LG_XXX_STOPTRANS</code></a>, <a href="LG_XXX_XX_PRDCOST.html"><code>LG_XXX_XX_PRDCOST</code></a>, <a href="LG_XXX_STDCOST.html"><code>LG_XXX_STDCOST</code></a>, <a href="LG_XXX_STDUNITCOST.html"><code>LG_XXX_STDUNITCOST</code></a>, <a href="LG_XXX_WSOVHCASGN.html"><code>LG_XXX_WSOVHCASGN</code></a></p>
+<h2>İndeksler</h2>
+<p>CODE; NAME + LOGICALREF; ACTIVE + CODE; ACTIVE + NAME + LOGICALREF; SITEID + ORGLOGICREF + LOGICALREF</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/moduller/16-uretim-tanimlari.md#lg_xxx_workstat">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* yalnızca adına bakılarak yorumlandı. † yalnızca eski sürüm listesinde geçiyor. ‡ yeni sürüm alanı, sürümünüzde kontrol edin. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

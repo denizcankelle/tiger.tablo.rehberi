@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_DISPLINECOST tablosu: İş emri maliyetleri | Logo Tiger</title>
+<meta name="description" content="Logo Tiger LG_XXX_DISPLINECOST tablosu: İş emri maliyetleri. 19 alanın Türkçe açıklaması ve tipi: LOGICALREF, PRODORDREF, DISPLINEREF, PRDREF, COSTTYPE, MATERIALCOST.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_DISPLINECOST.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Tablo Rehberi", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_DISPLINECOST", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_DISPLINECOST.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Tablo Rehberi</a> / <a href="../tablolar.html#m18">Maliyet ve Genel Gider</a></nav>
+<h1><code>LG_XXX_DISPLINECOST</code> tablosu</h1>
+<p>İş emri maliyetleri *. Logo Tiger veritabanında, Maliyet ve Genel Gider modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma numarasıdır. Örneğin 001 numaralı firmada <code>LG_001_DISPLINECOST</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
+<tr><td><code>PRODORDREF</code></td><td>Üretim Emri Referansı</td><td>int</td></tr>
+<tr><td><code>DISPLINEREF</code></td><td>İş emri referansı</td><td>int</td></tr>
+<tr><td><code>PRDREF</code></td><td>Dönem referansı *</td><td>int</td></tr>
+<tr><td><code>COSTTYPE</code></td><td>Maliyet türü *</td><td>smallint</td></tr>
+<tr><td><code>MATERIALCOST</code></td><td>Malzeme maliyeti *</td><td>float</td></tr>
+<tr><td><code>EQUIPTCOST</code></td><td>Ekipman maliyeti *</td><td>float</td></tr>
+<tr><td><code>WSCOST</code></td><td>İş istasyonu maliyeti *</td><td>float</td></tr>
+<tr><td><code>LABORCOST</code></td><td>İşçilik maliyeti *</td><td>float</td></tr>
+<tr><td><code>OVERHCOST</code></td><td>Genel gider maliyeti *</td><td>float</td></tr>
+<tr><td><code>TOTALCOST</code></td><td>Toplam maliyet *</td><td>float</td></tr>
+<tr><td><code>MATERIALRPCOST</code></td><td>Malzeme maliyeti (RD) *</td><td>float</td></tr>
+<tr><td><code>EQUIPTRPCOST</code></td><td>Ekipman maliyeti (RD) *</td><td>float</td></tr>
+<tr><td><code>WSRPCOST</code></td><td>İş istasyonu maliyeti (RD) *</td><td>float</td></tr>
+<tr><td><code>LABORRPCOST</code></td><td>İşçilik maliyeti (RD) *</td><td>float</td></tr>
+<tr><td><code>OVERHRPCOST</code></td><td>Genel gider maliyeti (RD) *</td><td>float</td></tr>
+<tr><td><code>TOTALRPCOST</code></td><td>Toplam maliyet (RD) *</td><td>float</td></tr>
+<tr><td><code>OVERHCOSTG1 … OVERHCOSTG10</code></td><td>Genel gider maliyeti, grup * (10 alan)</td><td>float</td></tr>
+<tr><td><code>OVERHRPCOSTG1 … OVERHRPCOSTG10</code></td><td>Genel gider maliyeti, grup (RD) * (10 alan)</td><td>float</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<p>DISPLINEREF + PRDREF; DISPLINEREF + PRDREF + COSTTYPE; DISPLINEREF + COSTTYPE; PRODORDREF + DISPLINEREF + PRDREF + COSTTYPE</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/moduller/19-maliyet.md#lg_xxx_displinecost">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* yalnızca adına bakılarak yorumlandı. † yalnızca eski sürüm listesinde geçiyor. ‡ yeni sürüm alanı, sürümünüzde kontrol edin. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

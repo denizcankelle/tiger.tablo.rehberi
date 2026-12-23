@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_SATI tablosu: Satış faaliyetleri ağacı | Logo Tiger</title>
+<meta name="description" content="Logo Tiger LG_SATI tablosu: Satış faaliyetleri ağacı. 8 alanın Türkçe açıklaması ve tipi: LOGICALREF, USERID, CUSTOM, ITEMTYP, ITEMEXP, PARENTREF.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_SATI.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Tablo Rehberi", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_SATI", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_SATI.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Tablo Rehberi</a> / <a href="../tablolar.html#m26">CRM</a></nav>
+<h1><code>LG_SATI</code> tablosu</h1>
+<p>Satış faaliyetleri ağacı. Logo Tiger veritabanında, CRM modülünde yer alır.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
+<tr><td><code>USERID</code></td><td>Kullanıcı numarası</td><td>int</td></tr>
+<tr><td><code>CUSTOM</code></td><td>Genel / Kişisel</td><td>smallint</td></tr>
+<tr><td><code>ITEMTYP</code></td><td>Malzeme Türü</td><td>smallint</td></tr>
+<tr><td><code>ITEMEXP</code></td><td>Malzeme Açıklaması</td><td>varchar (25)</td></tr>
+<tr><td><code>PARENTREF</code></td><td>Satış etkinlikleri ağacı malzeme referansı</td><td>int</td></tr>
+<tr><td><code>HASCHILD</code></td><td>Alt Malzeme</td><td>smallint</td></tr>
+<tr><td><code>FILTERREF</code></td><td>Satış etkinlikleri ağacı malzeme filtreleri referansı</td><td>int</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>USERID</code></td><td><a href="LG_XXX_SLSMAN.html"><code>LG_XXX_SLSMAN</code></a></td><td></td></tr>
+<tr><td><code>PARENTREF</code></td><td><a href="LG_SATI.html"><code>LG_SATI</code></a></td><td></td></tr>
+<tr><td><code>FILTERREF</code></td><td><a href="LG_SATIFILTER.html"><code>LG_SATIFILTER</code></a></td><td></td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<p>USERID + ITEMTYP; USERID + ITEMEXP</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/moduller/27-crm.md#lg_sati">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* yalnızca adına bakılarak yorumlandı. † yalnızca eski sürüm listesinde geçiyor. ‡ yeni sürüm alanı, sürümünüzde kontrol edin. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_OVRHDCENTERLN tablosu: Genel gider yeri satırları | Logo Tiger</title>
+<meta name="description" content="Logo Tiger LG_XXX_OVRHDCENTERLN tablosu: Genel gider yeri satırları. 15 alanın Türkçe açıklaması ve tipi: LOGICALREF, OVRHDCENTERREF, COSTPRDREF, OVERHEADREF, CAPACITY, TOTAL.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_OVRHDCENTERLN.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Tablo Rehberi", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_OVRHDCENTERLN", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_OVRHDCENTERLN.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Tablo Rehberi</a> / <a href="../tablolar.html#m18">Maliyet ve Genel Gider</a></nav>
+<h1><code>LG_XXX_OVRHDCENTERLN</code> tablosu</h1>
+<p>Genel gider yeri satırları. Logo Tiger veritabanında, Maliyet ve Genel Gider modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma numarasıdır. Örneğin 001 numaralı firmada <code>LG_001_OVRHDCENTERLN</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
+<tr><td><code>OVRHDCENTERREF</code></td><td>Genel gider - Malzeme referansı</td><td>int</td></tr>
+<tr><td><code>COSTPRDREF</code></td><td>Maliyet Periyodu referansı</td><td>int</td></tr>
+<tr><td><code>OVERHEADREF</code></td><td>Genel gider (çıkış) kart referansı</td><td>int</td></tr>
+<tr><td><code>CAPACITY</code></td><td>Kapasite</td><td>float</td></tr>
+<tr><td><code>TOTAL</code></td><td>Toplam</td><td>float</td></tr>
+<tr><td><code>REPORTRATE</code></td><td>RD Kuru</td><td>float</td></tr>
+<tr><td><code>ACTIVITYAMOUNT</code></td><td>Aktivite Kapasitesi</td><td>float</td></tr>
+<tr><td><code>OVHDSTDUNITCOST</code></td><td>Genel gider standart birim maliyeti</td><td>float</td></tr>
+<tr><td><code>PRDLINENR</code></td><td>Periyot satır numarası</td><td>smallint</td></tr>
+<tr><td><code>LINENR</code></td><td>Satır Numarası</td><td>smallint</td></tr>
+<tr><td><code>LINETYPE</code></td><td>Satır Tipi (0: Direct, 1: Indirect)</td><td>smallint</td></tr>
+<tr><td><code>INDIRECTREF</code></td><td>Üst satır referansı</td><td>int</td></tr>
+<tr><td><code>DISTRATEREF</code></td><td>Hizmet dağıtım referansı</td><td>int</td></tr>
+<tr><td><code>RDTOTAL</code></td><td>Raporlama dövizi - Toplam</td><td>float</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>OVRHDCENTERREF</code></td><td><a href="LG_XXX_OVRHDCENTER.html"><code>LG_XXX_OVRHDCENTER</code></a></td><td></td></tr>
+<tr><td><code>COSTPRDREF</code></td><td><a href="LG_XXX_STDCOSTPERIOD.html"><code>LG_XXX_STDCOSTPERIOD</code></a></td><td></td></tr>
+<tr><td><code>OVERHEADREF</code></td><td><a href="LG_XXX_OVERHEADS.html"><code>LG_XXX_OVERHEADS</code></a></td><td></td></tr>
+<tr><td><code>INDIRECTREF</code></td><td><a href="LG_XXX_OVRHDCENTERLN.html"><code>LG_XXX_OVRHDCENTERLN</code></a></td><td></td></tr>
+<tr><td><code>DISTRATEREF</code></td><td><a href="LG_XXX_OVHCDISTRATE.html"><code>LG_XXX_OVHCDISTRATE</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="LG_XXX_OVHDTRANS.html"><code>LG_XXX_OVHDTRANS</code></a>, <a href="LG_XXX_ACTOVRHDDIST.html"><code>LG_XXX_ACTOVRHDDIST</code></a></p>
+<h2>İndeksler</h2>
+<p>OVRHDCENTERREF + COSTPRDREF + OVERHEADREF; INDIRECTREF + DISTRATEREF</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/moduller/19-maliyet.md#lg_xxx_ovrhdcenterln">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* yalnızca adına bakılarak yorumlandı. † yalnızca eski sürüm listesinde geçiyor. ‡ yeni sürüm alanı, sürümünüzde kontrol edin. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

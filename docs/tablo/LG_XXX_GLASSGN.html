@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_GLASSGN tablosu: Hareketlerin muhasebe atamaları | Logo Tiger</title>
+<meta name="description" content="Logo Tiger LG_XXX_GLASSGN tablosu: Hareketlerin muhasebe atamaları. 9 alanın Türkçe açıklaması ve tipi: LOGICALREF, MODULENR, TRANTYPE, TRANREF, ACCREF, CCENTERREF.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_GLASSGN.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Tablo Rehberi", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_GLASSGN", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_GLASSGN.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Tablo Rehberi</a> / <a href="../tablolar.html#m12">Genel Muhasebe</a></nav>
+<h1><code>LG_XXX_GLASSGN</code> tablosu</h1>
+<p>Hareketlerin muhasebe atamaları *. Logo Tiger veritabanında, Genel Muhasebe modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma numarasıdır. Örneğin 001 numaralı firmada <code>LG_001_GLASSGN</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
+<tr><td><code>MODULENR</code></td><td>Modül Numarası (5: Cari Hesap; 6: Çek/Senet; 7: Banka; 9: Hesap; 10: Kasa)</td><td>smallint</td></tr>
+<tr><td><code>TRANTYPE</code></td><td>Hareket türü (ModuleNr 5 =&gt; TranType = Cari hareketleri; ModuleNr 6 =&gt; TranType = Çek/Senet; ModuleNr 7 =&gt; TranType = Banka; ModuleNr 9 =&gt; TranType = Hesap; ModuleNr 10 =&gt; TranType = Kasa)</td><td>smallint</td></tr>
+<tr><td><code>TRANREF</code></td><td>Malzeme Fişleri Referansı</td><td>int</td></tr>
+<tr><td><code>ACCREF</code></td><td>Genel Muhasebe Hesapları Referansı</td><td>int</td></tr>
+<tr><td><code>CCENTERREF</code></td><td>Masraf Merkezi Referansı</td><td>int</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Proje Referansı</td><td>int</td></tr>
+<tr><td><code>ACCDISTTEMPREF</code></td><td>Hesap Dağıtım Şablonu Referansı</td><td>int</td></tr>
+<tr><td><code>EXPLAIN</code></td><td>Mahsup Fişi Satır Açıklaması</td><td>varchar (51)</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>ACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>CCENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>PROJECTREF</code></td><td><a href="LG_XXX_PROJECT.html"><code>LG_XXX_PROJECT</code></a></td><td></td></tr>
+<tr><td><code>ACCDISTTEMPREF</code></td><td><a href="LG_XXX_ACCDISTTEMP.html"><code>LG_XXX_ACCDISTTEMP</code></a></td><td></td></tr>
+<tr><td><code>TRANREF</code></td><td><a href="LG_XXX_XX_STFICHE.html"><code>LG_XXX_XX_STFICHE</code></a></td><td>ModuleNr=25</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<p>MODULENR + TRANTYPE + TRANREF; MODULENR + TRANREF + TRANTYPE</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/moduller/13-muhasebe.md#lg_xxx_glassgn">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* yalnızca adına bakılarak yorumlandı. † yalnızca eski sürüm listesinde geçiyor. ‡ yeni sürüm alanı, sürümünüzde kontrol edin. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

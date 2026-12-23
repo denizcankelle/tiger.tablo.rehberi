@@ -65,7 +65,8 @@ td:nth-child(3){color:var(--mut);white-space:nowrap}
 <p id="d" role="status">Yükleniyor…</p>
 <div id="s"></div>
 <p>* yalnızca adına bakılarak yorumlandı. † yalnızca eski sürüm listesinde geçiyor. ‡ yeni sürüm alanı, sürümünüzde kontrol edin. RD raporlama dövizi, İD işlem dövizi demektir. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
-<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub deposu</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a>, <a href="https://denizcankelle.github.io/netsis.tablo.rehberi/">Netsis tablo rehberi</a>, <a href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/">SAP tablo rehberi</a></p>
+<p><a href="tablolar.html">Bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/">üç programda birden ara</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub deposu</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a>, <a href="https://denizcankelle.github.io/netsis.tablo.rehberi/">Netsis tablo rehberi</a>, <a href="https://denizcankelle.github.io/sap.hana.tablo.rehberi/">SAP tablo rehberi</a></p>
+<p><a id="sur" href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/DEGISIKLIKLER.md">Sürüm ve değişiklikler</a></p>
 </main>
 <script>
 const $=i=>document.getElementById(i),SINIR=50,DEPO='https://github.com/denizcankelle/tiger.tablo.rehberi';let V,T=[],R=[],gor='t',tekil='';
@@ -76,10 +77,14 @@ const firma=()=>$('f').value?$('f').value.padStart(3,'0'):'',donem=()=>$('n').va
 // LG_XXX_XX_INVOICE -> LG_001_01_INVOICE
 const tad=t=>t.replace(/^LG_XXX_XX_/,`LG_${firma()||'XXX'}_${donem()||'XX'}_`).replace(/^LG_(NET_)?XXX/,(_,a)=>`LG_${a||''}${firma()||'XXX'}`);
 const sorgu=s=>s.replace(/LG_001_01_/g,`LG_${firma()||'001'}_${donem()||'01'}_`).replace(/LG_001_/g,`LG_${firma()||'001'}_`).replace(/FIRMNR = 1\b/g,`FIRMNR = ${+(firma()||1)}`);
+// Açıklaması eşleşen ana tablolar öne alınır.
+const ANA=new Set('CLCARD CLFLINE ITEMS STLINE STFICHE GNTOTST INVOICE ORFICHE ORFLINE EMUHACC EMFICHE EMFLINE KSCARD KSLINES BNCARD BANKACC BNFLINE CSCARD CSTRANS PAYTRANS PAYPLANS PRCLIST SLSMAN UNITBARCODE SERILOTN SLTRANS BOMASTER BOMLINE PRODORD FAREGIST EMCENTER PROJECT SRVCARD SHIPINFO EMPLOYEE'.split(' '));
 // Eş anlamlılar: Tiger'ın kullanmadığı günlük kelimeler de sonuç versin.
 const ES=[['personel','calisan','isci'],['depo','ambar'],['urun','malzeme','stok'],['musteri','cari','alici'],['tedarikci','satici'],['demirbas','sabit kiymet'],['kur','doviz'],['plasiyer','satis elemani','satis temsilcisi'],['recete','bom'],['kargo','tasiyici','sevkiyat'],['tc','kimlik'],['vkn','vergi numarasi'],['mizan','muhasebe'],['iskonto','indirim'],['no','numara'],['sube','isyeri'],['vade','odeme'],['yevmiye','muhasebe fis']];
+// "ürün ağacı" gibi iki kelimelik eş anlamlılar aramada bölünmesin.
+const CIFT=ES.flat().filter(x=>x.includes(' ')),ifade=s=>CIFT.reduce((a,x)=>a.replaceAll(x,x.replace(/ /g,'_')),s);
 const kok=w=>w.length>4&&/[iu]$/.test(w)?w.replace(/(s[iu]|[iu])$/,''):w;
-const kars=w=>[...new Set([w,kok(w),...ES.filter(g=>g.includes(w)||g.includes(kok(w))).flat()])];
+const kars=v=>{const w=CIFT.find(x=>v.startsWith(x.replace(/ /g,'_')))?v.replace(/_/g,' '):v;return [...new Set([w,kok(w),...ES.filter(g=>g.includes(w)||g.includes(kok(w))).flat()])]};
 const var_=(k,s)=>k.every(a=>a.some(w=>s.includes(w)));
 function vurgu(s,k){const n=[...s].map(sade);if(n.some(x=>x.length!==1)||!k.length)return kac(s);
  const d=n.join(''),a=[...s],i=new Set();
@@ -93,14 +98,14 @@ function git(t){tekil=t;$('q').value=t.replace(/^LG_XXX_XX_|^LG_XXX_/,'');$('m')
 function tabloKart(t,a,k,p){
  const ek=a.length&&p>=1.5?`<span>Eşleşen alanlar: ${a.slice(0,6).map(x=>'<code>'+vurgu(x.v[0],k)+'</code>').join(', ')}${a.length>6?` ve ${a.length-6} alan daha`:''}</span>`:'';
  return kart(`<code>${vurgu(tad(t.t),k)}</code><span>${vurgu(t.d,k)} (${kac(V.m[t.m][0])})</span>${ek}`,c=>{
-  c.innerHTML=`<div class="ust"><button type="button" class="kp">Tablo adını kopyala</button><a href="${DEPO}/blob/main/moduller/${V.m[t.m][1]}#${t.t.toLowerCase()}">GitHub'da aç</a></div>
+  c.innerHTML=`<div class="ust"><button type="button" class="kp">Tablo adını kopyala</button><a href="${'tablo/'+t.t.replace(/^\/|\/$/g,'').replace(/\W+/g,'_')+'.html'}">Tablonun sayfası</a><a href="${DEPO}/blob/main/moduller/${V.m[t.m][1]}#${t.t.toLowerCase()}">GitHub'da aç</a></div>
   <table><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>${t.a.map(({v})=>`<tr><td><code>${vurgu(v[0],k)}</code></td><td>${vurgu(v[3],k)}</td><td>${kac(v[1])}${v[2]?` (${kac(v[2])})`:''}</td></tr>`).join('')}</tbody></table>`
   +(t.i.length?`<h2>Bağlandığı tablolar</h2><table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>${t.i.map(x=>`<tr><td><code>${kac(x[0])}</code></td><td><button type="button" class="bag" data-t="${x[1]}"><code>${tad(x[1])}</code></button></td><td style="white-space:normal">${kac(x[2])}</td></tr>`).join('')}</tbody></table>`:'')
   +(t.x?`<h2>İndeksler</h2><p><code>${kac(t.x)}</code></p>`:'')+(t.y?`<h2>Sistem alanları</h2><p><code>${kac(t.y)}</code></p>`:'');
   c.querySelector('.kp').onclick=e=>kopya(e.target,tad(t.t));
   c.querySelectorAll('.bag').forEach(b=>b.onclick=()=>git(b.dataset.t))})}
 function ara(){
- const ham=$('q').value.trim(),k=sade(ham).split(/\s+/).filter(Boolean),m=$('m').value;
+ const ham=$('q').value.trim(),k=ifade(sade(ham)).split(/\s+/).filter(Boolean),m=$('m').value;
  $('m').hidden=gor==='r';$('gt').setAttribute('aria-pressed',gor==='t');$('gr').setAttribute('aria-pressed',gor==='r');
  $('q').placeholder=gor==='t'?'Tablo veya alan ara':'Sorgu ara';
  const u=new URLSearchParams({...(gor==='r'&&{g:'sorgular'}),...(ham&&{q:ham}),...(m&&gor==='t'&&{m:V.m[m][0]})}).toString();
@@ -118,7 +123,8 @@ function ara(){
   // Gerçek firma/dönem numarasıyla yazılan adlar da bulunur.
   const w1=k.map(w=>w.replace(/^lg_\d{3}_(\d{2}_)?/,'')||w),w2=w1.map(kars);
   const a=t.a.filter(x=>var_(w2,x.s));
-  const p=tekil===t.t||t.kis===w1.join('')||t.ad===w1.join('')?0:w1.every(w=>t.ad.includes(w))?1:w1.every(w=>t.s.includes(w))?1.5:var_(w2,t.s)?2:a.length?3:var_(w2,t.s+' '+t.h)?4:-1;
+  let p=tekil===t.t||t.kis===w1.join('')||t.ad===w1.join('')?0:w1.every(w=>t.ad.includes(w))?1:w1.every(w=>t.s.includes(w))?1.5:var_(w2,t.s)?2:a.length?3:var_(w2,t.s+' '+t.h)?4:-1;
+  if(p>1&&ANA.has(t.t.replace(/^LG_XXX_(XX_)?/,''))&&var_(w2,t.s))p=.9;
   if(p>=0)r.push([tekil===t.t?-1:p,t,a]);
  }
  r.sort((x,y)=>x[0]-y[0]);
@@ -127,7 +133,7 @@ function ara(){
  tekil='';
 }
 fetch('veri.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(v=>{
- V=v;T=v.t.map(([t,m,d,c,i,x,y])=>{const a=c.map(x=>({v:x,s:sade(x[0]+' '+x[3])}));return{t,m,d,a,i,x,y,ad:sade(t),kis:sade(t.replace(/^LG_XXX_XX_|^LG_XXX_|^LG_|^L_/,'')),s:sade(t+' '+d),h:a.map(x=>x.s).join(' ')}});
+ V=v;if(v.s)$('sur').textContent=`Sürüm ${v.s} ve değişiklikler`;T=v.t.map(([t,m,d,c,i,x,y])=>{const a=c.map(x=>({v:x,s:sade(x[0]+' '+x[3])}));return{t,m,d,a,i,x,y,ad:sade(t),kis:sade(t.replace(/^LG_XXX_XX_|^LG_XXX_|^LG_|^L_/,'')),s:sade(t+' '+d),h:a.map(x=>x.s).join(' ')}});
  R=v.r.map(x=>({v:x,s:sade(x.join(' '))}));
  v.m.forEach((x,i)=>$('m').add(new Option(x[0],i)));
  const u=new URLSearchParams(location.search);$('q').value=u.get('q')||'';const i=v.m.findIndex(x=>x[0]===u.get('m'));if(i>=0)$('m').value=i;if(u.get('g')==='sorgular')gor='r';

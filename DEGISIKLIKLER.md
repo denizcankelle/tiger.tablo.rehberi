@@ -1,0 +1,24 @@
+# Değişiklikler
+
+Sürüm numarası: ilk sayı yapı değişince, ikinci sayı içerik eklenince, üçüncü sayı küçük düzeltmelerde artar.
+
+## 1.3.0 (2026-12-23)
+
+- Her tabloya ayrı bir sayfa, bütün tabloların listesi ve site haritası eklendi
+- Tiger, Netsis ve SAP için ortak arama ve karşılaştırma sitesine bağlantı verildi
+- Her değişiklikte kırık bağlantı, yinelenen tablo ve boş açıklama denetimi yapılıyor
+- Sürüm numarası ve değişiklik listesi eklendi
+
+## 1.2.0 (2026-12-23)
+
+- Yeni sürüm alanları, vadeye göre yaşlandırma raporu, doğrulama aracı, ilişki şeması ve sık yapılan hatalar eklendi
+- Aramada eş anlamlı kelimeler de sonuç veriyor
+
+## 1.1.0 (2026-12-23)
+
+- Arama sayfası, 8 hazır rapor, Apache 2.0 lisansı ve düzeltme formu eklendi
+- Boş kalan 621 alanın açıklaması yazıldı
+
+## 1.0.0 (2026-12-23)
+
+- İlk sürüm: 33 modül, 557 tablo
