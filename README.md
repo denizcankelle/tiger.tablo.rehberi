@@ -2,7 +2,7 @@
 
 # Logo Tiger Tabloları
 
-Logo Tiger veritabanındaki tablolar için modüllere ayrılmış Türkçe başvuru kaynağı. 575 tablo ve 14.127 alan; tipleri, açıklamaları, ilişkileri ve indeksleriyle burada. Ayrıca 95 bordro tablosunun adı ve ne işe yaradığı da listelenir.
+Logo Tiger veritabanındaki tablolar için modüllere ayrılmış Türkçe başvuru kaynağı. 577 tablo ve 14.136 alan; tipleri, açıklamaları, ilişkileri ve indeksleriyle burada. Ayrıca 93 bordro tablosunun adı ve ne işe yaradığı da listelenir.
 
 > **Not:** Açıklamaların bir bölümü yapay zekâ yardımıyla hazırlanmıştır. Bu proje Logo Yazılım'ın resmî dokümanı değildir ve hata içerebilir. Tablolar sürüme göre değişebilir; kullanmadan önce kendi veritabanınızda kontrol edin.
 
