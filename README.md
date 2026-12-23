@@ -53,7 +53,7 @@ Logo Tiger veritabanındaki tablolar için modüllere ayrılmış Türkçe başv
 - [Sık yapılan hatalar](tiger/sik-yapilan-hatalar.md)
 - [Kendi veritabanınızla doğrulama](dogrulama/README.md)
 
-Netsis kullanıyorsanız: [Netsis Tablo Rehberi](https://github.com/denizcankelle/netsis.tablo.rehberi)
+Diğer rehberler: [Netsis](https://github.com/denizcankelle/netsis.tablo.rehberi), [SAP S/4HANA](https://github.com/denizcankelle/sap.hana.tablo.rehberi)
 
 ## Okuma notları
 
