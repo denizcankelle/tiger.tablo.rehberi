@@ -57,7 +57,7 @@ Logo Tiger veritabanındaki tablolar için modüllere ayrılmış Türkçe başv
 
 Diğer rehberler: [Netsis](https://github.com/denizcankelle/netsis.tablo.rehberi), [SAP S/4HANA](https://github.com/denizcankelle/sap.hana.tablo.rehberi)
 
-Üç programda birden arama ve tablo karşılıkları: [ERP Tablo Rehberi](https://denizcankelle.github.io/erp.tablo.rehberi/)
+On programda birden arama ve tablo karşılıkları: [ERP Tablo Rehberi](https://denizcankelle.github.io/erp.tablo.rehberi/)
 
 ## Okuma notları
 
