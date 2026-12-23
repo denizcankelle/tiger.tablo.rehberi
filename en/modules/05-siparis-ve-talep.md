@@ -636,7 +636,7 @@ Purchase quotations and contracts *
 | `OFFALTREF` | int |  | Quotation reference |
 | `TYP` | smallint |  | Type |
 | `ALTNR` | smallint |  | Alternative number |
-| `ADVANCEPAYM` | float |  | Advance |
+| `ADVANCEPAYM` | float |  | Advance payment |
 | `TRCURR` | smallint |  | TC type |
 | `TRRATE` | float |  | Transaction currency exchange rate |
 | `TRNET` | float |  | Transaction currency amount |

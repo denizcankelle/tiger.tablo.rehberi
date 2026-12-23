@@ -1,6 +1,6 @@
 # CRM
 
-[← Home](../README.md) · [Türkçe](../../moduller/27-crm.md) · 19 tables
+[← Home](../README.md) · [Türkçe](../../moduller/27-crm.md) · 22 tables
 
 | Table | Description |
 |---|---|
@@ -23,6 +23,9 @@
 | [`LG_XXX_SECTORSUB`](#lg_xxx_sectorsub) | Subsectors * |
 | [`LG_XXX_MBSCRMRELF`](#lg_xxx_mbscrmrelf) | CRM matching records (by company) |
 | [`LG_XXX_XX_MBSCRMRELP`](#lg_xxx_xx_mbscrmrelp) | CRM matching records (by period) |
+| [`LG_OFFER`](#lg_offer) | Offers † |
+| [`LG_OFFALTER`](#lg_offalter) | Offer alternatives (with amounts and terms) † |
+| [`LG_OFFTRNS`](#lg_offtrns) | Offer lines † |
 
 ## LG_CSTVND
 
@@ -531,3 +534,254 @@ CRM matching records (by period)
 | `CRMMODIFIEDHOUR` | smallint |  | Modification hour (CRM) |
 | `CRMMODIFIEDMIN` | smallint |  | Modification minute (CRM) |
 | `CRMMODIFIEDSEC` | smallint |  | Modification second (CRM) |
+
+## LG_OFFER
+
+Offers †
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Record number |
+| `TYP` | smallint |  | Offer type (1: Sales, 2: Purchase) |
+| `TRCODE` | smallint |  | Offer type (1: Sales, 2: Purchase) |
+| `VALIDITY` | int |  | Validity |
+| `REVISNR` | varchar | 11 | Revision number |
+| `REVISREF` | int |  | Revision reference |
+| `CUSTVNDREF` | int |  | Customer or vendor reference |
+| `CUSTREFNO` | varchar | 11 | Customer's reference number |
+| `ACTIVITYREF` | int |  | Sales activity reference |
+| `SALESMANREF` | int |  | Salesperson reference |
+| `SHPTYPCOD` | varchar | 13 | Delivery method |
+| `SHPAGNCOD` | varchar | 13 | Carrier code |
+| `TRADINGGRP` | varchar | 17 | Trading group |
+| `APPROVAL` | smallint |  | Offer status |
+| `VALIDALTNR` | smallint |  | Number of the valid alternative |
+| `OPPORREF` | int |  | Sales opportunity reference |
+
+System fields: `SITEID, ORGLOGICREF, RECSTATUS`
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CUSTVNDREF` | [`LG_CSTVND`](#lg_cstvnd) |  |
+| `ACTIVITYREF` | [`LG_SLSACTIV`](#lg_slsactiv) |  |
+| `SALESMANREF` | [`LG_XXX_SLSMAN`](06-satis-ve-fiyat.md#lg_xxx_slsman) |  |
+| `OPPORREF` | [`LG_SLSOPPOR`](#lg_slsoppor) |  |
+
+## LG_OFFALTER
+
+Offer alternatives (with amounts and terms) †
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Record number |
+| `TRCODE` | smallint |  | Not in use |
+| `FICHENO` | varchar | 9 | Offer number |
+| `DATE_` | datetime |  | Date |
+| `TIME_` | int |  | Time |
+| `DOCODE` | varchar | 9 | Document number |
+| `SPECODE` | varchar | 11 | Special code |
+| `CYPHCODE` | varchar | 11 | Authorization code |
+| `CLIENTREF` | int |  | Not in use |
+| `RECVREF` | int |  | Not in use |
+| `ACCOUNTREF` | int |  | Not in use |
+| `CENTERREF` | int |  | Not in use |
+| `SOURCEINDEX` | smallint |  | Warehouse number |
+| `SOURCECOSTGRP` | smallint |  | Source warehouse cost group |
+| `UPDCURR` | smallint |  | Pricing currency is updated when transferred to a delivery note or invoice |
+| `ADDDISCOUNTS` | float |  | Additional discounts |
+| `TOTALDISCOUNTS` | float |  | Total discounts |
+| `TOTALDISCOUNTED` | float |  | Line total of discounts |
+| `ADDEXPENSES` | float |  | Additional expenses |
+| `TOTALEXPENSES` | float |  | Total expenses |
+| `TOTALPROMOTIONS` | float |  | Total promotions |
+| `TOTALVAT` | float |  | Total VAT |
+| `GROSSTOTAL` | float |  | Total |
+| `NETTOTAL` | float |  | Net total |
+| `REPORTRATE` | float |  | RC exchange rate |
+| `REPORTNET` | float |  | RC amount |
+| `GENEXP1` | varchar | 51 | General description 1 |
+| `GENEXP2` | varchar | 51 | General description 2 |
+| `GENEXP3` | varchar | 51 | General description 3 |
+| `GENEXP4` | varchar | 51 | General description 4 |
+| `EXTENREF` | int |  | Not in use |
+| `PAYDEFREF` | int |  | Payment plan reference |
+| `PRINTCNT` | smallint |  | Number of times printed |
+| `BRANCH` | smallint |  | Division |
+| `DEPARTMENT` | smallint |  | Department |
+| `STATUS` | smallint |  | Offer status |
+| `SALESMANREF` | int |  | Salesperson reference |
+| `SHPTYPCOD` | varchar | 13 | Delivery method |
+| `SHPAGNCOD` | varchar | 13 | Carrier code |
+| `GENEXCTYP` | smallint |  | Currency type (general) |
+| `LINEEXCTYP` | smallint |  | Currency type (line) |
+| `TRADINGGRP` | varchar | 17 | Trading group |
+| `TEXTINC` | smallint |  | Contains a detailed description |
+| `FACTORYNR` | smallint |  | Factory number |
+| `WFSTATUS` | int |  | Not in use |
+| `SHIPINFOREF` | int |  | Delivery information reference |
+| `CUSTORDNO` | varchar | 25 | Customer order slip number |
+| `SENDCNT` | smallint |  | Number sent |
+| `DLVCLIENT` | smallint |  | Delivery address customer type |
+| `DOCTRACKINGNR` | varchar | 21 | Document tracking number |
+| `CANCELLED` | smallint |  | Canceled |
+| `ORGLOGOID` | varchar | 25 | Source data center record |
+| `OFFERREF` | int |  | Linked offer |
+| `OFFALTREF` | int |  | Linked offer alternative reference * |
+| `TYP` | smallint |  | Offer type (1: Sales, 2: Purchase) * |
+| `ALTNR` | smallint |  | Alternative number |
+| `ADVANCEPAYM` | float |  | Advance payment |
+| `TRCURR` | smallint |  | TC type |
+| `TRRATE` | float |  | Transaction currency exchange rate |
+| `TRNET` | float |  | Transaction currency amount |
+| `PAYMENTTYPE` | smallint |  | Payment type |
+| `ONLYONEPAYLINE` | smallint |  | Single-line payment plan |
+| `OPSTAT` | smallint |  | Transaction status |
+| `WITHPAYTRANS` | smallint |  | With / without payment? |
+| `PROJECTREF` | int |  | Project reference |
+| `WFLOWCRDREF` | int |  | Workflow card reference |
+
+System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF`
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `OFFERREF` | [`LG_OFFER`](#lg_offer) |  |
+| `PAYDEFREF` | [`LG_XXX_PAYPLANS`](11-odeme-ve-nakit-akisi.md#lg_xxx_payplans) |  |
+| `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) |  |
+
+## LG_OFFTRNS
+
+Offer lines †
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Record number |
+| `STOCKREF` | int |  | Card on the line; its type is set by LINETYPE |
+| `ORDFICHEREF` | int |  | Offer alternative reference * |
+| `CLIENTREF` | int |  | Offer alternative reference |
+| `LINETYPE` | smallint |  | Line type (0: Item, 1: Promotion, 2: Discount, 3: Surcharge, 4: Service, 5: Deposit, 6: Mixed case, 7: Mixed case detail, 8: Fixed asset) |
+| `PREVLINEREF` | int |  | Parent material class line reference |
+| `PREVLINENO` | smallint |  | Parent material class line number |
+| `DETLINE` | smallint |  | Detail line |
+| `LINENO_` | smallint |  | Line number |
+| `TRCODE` | smallint |  | Offer type (1: Sales, 2: Purchase) |
+| `DATE_` | datetime |  | Date |
+| `TIME_` | int |  | Time |
+| `GLOBTRANS` | smallint |  | Scope of the discount, surcharge or promotion (0: Line, 1: General) |
+| `CALCTYPE` | smallint |  | Amount calculation |
+| `CENTERREF` | int |  | Not in use |
+| `ACCOUNTREF` | int |  | Not in use |
+| `VATACCREF` | int |  | Not in use |
+| `VATCENTERREF` | int |  | Not in use |
+| `PRACCREF` | int |  | Not in use |
+| `PRCENTERREF` | int |  | Not in use |
+| `PRVATACCREF` | int |  | Not in use |
+| `PRVATCENREF` | int |  | Not in use |
+| `PROMREF` | int |  | Promotion card reference |
+| `SPECODE` | varchar | 17 | Special code |
+| `DELVRYCODE` | varchar | 5 | Delivery code |
+| `AMOUNT` | float |  | Amount |
+| `PRICE` | float |  | Price |
+| `TOTAL` | float |  | Total |
+| `SHIPPEDAMOUNT` | float |  | Shipped quantity |
+| `DISCPER` | float |  | Discount percentage |
+| `DISTCOST` | float |  | Cost distributed to the line |
+| `DISTDISC` | float |  | Discount distributed to the line |
+| `DISTEXP` | float |  | Expense distributed to the line |
+| `DISTPROM` | float |  | Promotion distributed to the line |
+| `VAT` | float |  | KDV |
+| `VATAMNT` | float |  | Net VAT amount |
+| `VATMATRAH` | float |  | VAT base |
+| `LINEEXP` | varchar | 31 | Line description |
+| `UOMREF` | int |  | Unit reference |
+| `USREF` | int |  | Unit set reference |
+| `UINFO1` | float |  | Conversion factor |
+| `UINFO2` | float |  | Conversion factor |
+| `UINFO3` | float |  | Dimension coefficient 3 |
+| `UINFO4` | float |  | Dimension coefficient 4 |
+| `UINFO5` | float |  | Dimension coefficient 5 |
+| `UINFO6` | float |  | Dimension coefficient 6 |
+| `UINFO7` | float |  | Dimension coefficient 7 |
+| `UINFO8` | float |  | Dimension coefficient 8 |
+| `VATINC` | smallint |  | VAT included / excluded |
+| `CLOSED` | smallint |  | Offer is closed |
+| `DORESERVE` | smallint |  | Material will be reserved |
+| `INUSE` | smallint |  | In use |
+| `DUEDATE` | datetime |  | Delivery date |
+| `PRCURR` | smallint |  | Pricing currency type |
+| `PRPRICE` | float |  | Price (pricing currency) |
+| `REPORTRATE` | float |  | Reporting currency rate * |
+| `BILLEDITEM` | int |  | Not in use |
+| `PAYDEFREF` | int |  | Payment plan reference |
+| `EXTENREF` | int |  | Not in use |
+| `CPSTFLAG` | smallint |  | Mixed package line |
+| `SOURCEINDEX` | smallint |  | Warehouse number |
+| `SOURCECOSTGRP` | smallint |  | Source warehouse cost group |
+| `BRANCH` | smallint |  | Division |
+| `DEPARTMENT` | smallint |  | Department |
+| `LINENET` | float |  | Net line total |
+| `SALESMANREF` | int |  | Salesperson reference |
+| `STATUS` | smallint |  | Not in use |
+| `DREF` | int |  | Distribution template reference |
+| `TRGFLAG` | smallint |  | Not in use |
+| `FACTORYNR` | smallint |  | Not in use |
+| `WFSTATUS` | int |  | Not in use |
+| `NETDISCFLAG` | smallint |  | Net discount line and amount flag |
+| `NETDISCPERC` | float |  | Net discount rate (%) |
+| `NETDISCAMNT` | float |  | Net discount amount |
+| `CONDITIONREF` | int |  | Not in use |
+| `DISTRESERVED` | float |  | Not in use |
+| `ONVEHICLE` | float |  | Not in use |
+| `CAMPAIGNREFS1` | int |  | Campaign card reference 1 |
+| `CAMPAIGNREFS2` | int |  | Campaign card reference 2 |
+| `CAMPAIGNREFS3` | int |  | Campaign card reference 3 |
+| `CAMPAIGNREFS4` | int |  | Campaign card reference 4 |
+| `CAMPAIGNREFS5` | int |  | Campaign card reference 5 |
+| `POINTCAMPREF` | int |  | Campaign points reference |
+| `CAMPPOINT` | float |  | Campaign points |
+| `PROMCLASITEMREF` | int |  | Promotion class reference (from the campaign) |
+| `REASONFORNOTSHP` | smallint |  | Reason it cannot be shipped |
+| `CMPGLINEREF` | int |  | Campaign line reference |
+| `PRRATE` | float |  | Pricing currency exchange rate |
+| `GROSSUINFO1` | float |  | Gross conversion factor 1 |
+| `GROSSUINFO2` | float |  | Gross conversion factor 2 |
+| `CANCELLED` | smallint |  | Canceled |
+| `DEMPEGGEDAMNT` | float |  | Quantity used in demand fulfillment |
+| `TEXTINC` | smallint |  | Contains a detailed description |
+| `OFFERREF` | int |  | Linked offer |
+| `ORDERPARAM` | smallint |  | Not in use |
+| `ITEMASGREF` | int |  | Not in use |
+| `EXIMAMOUNT` | float |  | Not in use |
+| `OFFTRANSREF` | int |  | Not in use |
+| `ORDEREDAMOUNT` | float |  | Quantity turned into orders |
+| `ORGLOGOID` | varchar | 25 | Source data center record |
+| `TRCURR` | smallint |  | TC type |
+| `TRRATE` | float |  | Transaction currency exchange rate |
+| `WITHPAYTRANS` | smallint |  | With / without payment? |
+
+System fields: `SITEID, RECSTATUS, ORGLOGICREF`
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `OFFERREF` | [`LG_OFFER`](#lg_offer) |  |
+| `CLIENTREF` | [`LG_OFFALTER`](#lg_offalter) |  |
+| `STOCKREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | LINETYPE = 0, 5, 6, 7 |
+| `STOCKREF` | [`LG_XXX_PRCARDS`](06-satis-ve-fiyat.md#lg_xxx_prcards) | LINETYPE = 1 |
+| `STOCKREF` | [`LG_XXX_DECARDS`](06-satis-ve-fiyat.md#lg_xxx_decards) | LINETYPE = 2, 3 |
+| `STOCKREF` | [`LG_XXX_SRVCARD`](07-hizmet.md#lg_xxx_srvcard) | LINETYPE = 4 |
+| `STOCKREF` | [`LG_XXX_FAREGIST`](15-sabit-kiymet.md#lg_xxx_faregist) | LINETYPE = 8 |
+| `SALESMANREF` | [`LG_XXX_SLSMAN`](06-satis-ve-fiyat.md#lg_xxx_slsman) |  |
+| `UOMREF` | [`LG_XXX_UNITSETL`](02-birim-ve-varyant.md#lg_xxx_unitsetl) |  |
+| `USREF` | [`LG_XXX_UNITSETF`](02-birim-ve-varyant.md#lg_xxx_unitsetf) |  |
+| `PAYDEFREF` | [`LG_XXX_PAYPLANS`](11-odeme-ve-nakit-akisi.md#lg_xxx_payplans) |  |

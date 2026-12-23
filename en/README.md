@@ -2,7 +2,7 @@
 
 # Logo Tiger Tables
 
-A reference to the tables of the Logo Tiger database, grouped by module. Logo Tiger is a Turkish ERP system that runs on SQL Server. 557 tables and 13,758 fields with their types, descriptions, relationships and indexes.
+A reference to the tables of the Logo Tiger database, grouped by module. Logo Tiger is a Turkish ERP system that runs on SQL Server. 575 tables and 14,127 fields with their types, descriptions, relationships and indexes. 95 more payroll tables are listed by name and purpose.
 
 > **Note:** Some of the descriptions were prepared with the help of AI. This project is not official Logo Yazılım documentation and may contain errors. Tables can change by version; check them in your own database before use.
 
@@ -38,13 +38,14 @@ A reference to the tables of the Logo Tiger database, grouped by module. Logo Ti
 | [e-Documents](modules/24-e-belge.md) | 23 |
 | [Taxes and Tax Returns](modules/25-vergi-ve-beyanname.md) | 10 |
 | [Vendors and Vendor Evaluation](modules/26-tedarikci-degerlendirme.md) | 11 |
-| [CRM](modules/27-crm.md) | 19 |
+| [CRM](modules/27-crm.md) | 22 |
 | [Workflow and Approval](modules/28-is-akisi-ve-onay.md) | 13 |
 | [Project](modules/29-proje.md) | 1 |
 | [General Definitions](modules/30-genel-tanimlar.md) | 22 |
 | [Documents, History and Design](modules/31-dokuman-ve-gecmis.md) | 30 |
 | [Reporting](modules/32-raporlama.md) | 11 |
 | [System and Administration](modules/33-sistem.md) | 68 |
+| [Payroll and Human Resources (Bordro Plus)](modules/34-bordro.md) | 110 |
 
 ## Other files
 
@@ -111,6 +112,7 @@ This guide was compiled from the open source projects below. The texts were merg
 
 - [canberkdoger/logo-tiger-araclar](https://github.com/canberkdoger/logo-tiger-araclar), MIT ([license text](../lisanslar/MIT-logo-tiger-araclar.txt))
 - [ugurozpinar/Logo](https://github.com/ugurozpinar/Logo), Apache 2.0 ([license text](../lisanslar/Apache-2.0.txt))
+- [serkansonmez/LogoSQL](https://github.com/serkansonmez/LogoSQL), GPL 3.0: used to check field names and codes in the payroll tables; no text or code was taken
 
 ## Contributing
 

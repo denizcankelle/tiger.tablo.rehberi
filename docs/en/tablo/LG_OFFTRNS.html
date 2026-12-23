@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_OFFTRNS table: Offer lines | Logo Tiger</title>
+<meta name="description" content="Logo Tiger table LG_OFFTRNS: Offer lines. Descriptions and types of its 103 fields: LOGICALREF, STOCKREF, ORDFICHEREF, CLIENTREF, LINETYPE, PREVLINEREF.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_OFFTRNS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_OFFTRNS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_OFFTRNS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Table Guide", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_OFFTRNS", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_OFFTRNS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m26">CRM</a></nav>
+<h1><code>LG_OFFTRNS</code> table</h1>
+<p>Offer lines †. Part of the CRM module in the Logo Tiger database.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>STOCKREF</code></td><td>Card on the line; its type is set by LINETYPE</td><td>int</td></tr>
+<tr><td><code>ORDFICHEREF</code></td><td>Offer alternative reference *</td><td>int</td></tr>
+<tr><td><code>CLIENTREF</code></td><td>Offer alternative reference</td><td>int</td></tr>
+<tr><td><code>LINETYPE</code></td><td>Line type (0: Item, 1: Promotion, 2: Discount, 3: Surcharge, 4: Service, 5: Deposit, 6: Mixed case, 7: Mixed case detail, 8: Fixed asset)</td><td>smallint</td></tr>
+<tr><td><code>PREVLINEREF</code></td><td>Parent material class line reference</td><td>int</td></tr>
+<tr><td><code>PREVLINENO</code></td><td>Parent material class line number</td><td>smallint</td></tr>
+<tr><td><code>DETLINE</code></td><td>Detail line</td><td>smallint</td></tr>
+<tr><td><code>LINENO_</code></td><td>Line number</td><td>smallint</td></tr>
+<tr><td><code>TRCODE</code></td><td>Offer type (1: Sales, 2: Purchase)</td><td>smallint</td></tr>
+<tr><td><code>DATE_</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>TIME_</code></td><td>Time</td><td>int</td></tr>
+<tr><td><code>GLOBTRANS</code></td><td>Scope of the discount, surcharge or promotion (0: Line, 1: General)</td><td>smallint</td></tr>
+<tr><td><code>CALCTYPE</code></td><td>Amount calculation</td><td>smallint</td></tr>
+<tr><td><code>CENTERREF</code></td><td>Not in use</td><td>int</td></tr>
+<tr><td><code>ACCOUNTREF</code></td><td>Not in use</td><td>int</td></tr>
+<tr><td><code>VATACCREF</code></td><td>Not in use</td><td>int</td></tr>
+<tr><td><code>VATCENTERREF</code></td><td>Not in use</td><td>int</td></tr>
+<tr><td><code>PRACCREF</code></td><td>Not in use</td><td>int</td></tr>
+<tr><td><code>PRCENTERREF</code></td><td>Not in use</td><td>int</td></tr>
+<tr><td><code>PRVATACCREF</code></td><td>Not in use</td><td>int</td></tr>
+<tr><td><code>PRVATCENREF</code></td><td>Not in use</td><td>int</td></tr>
+<tr><td><code>PROMREF</code></td><td>Promotion card reference</td><td>int</td></tr>
+<tr><td><code>SPECODE</code></td><td>Special code</td><td>varchar (17)</td></tr>
+<tr><td><code>DELVRYCODE</code></td><td>Delivery code</td><td>varchar (5)</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Amount</td><td>float</td></tr>
+<tr><td><code>PRICE</code></td><td>Price</td><td>float</td></tr>
+<tr><td><code>TOTAL</code></td><td>Total</td><td>float</td></tr>
+<tr><td><code>SHIPPEDAMOUNT</code></td><td>Shipped quantity</td><td>float</td></tr>
+<tr><td><code>DISCPER</code></td><td>Discount percentage</td><td>float</td></tr>
+<tr><td><code>DISTCOST</code></td><td>Cost distributed to the line</td><td>float</td></tr>
+<tr><td><code>DISTDISC</code></td><td>Discount distributed to the line</td><td>float</td></tr>
+<tr><td><code>DISTEXP</code></td><td>Expense distributed to the line</td><td>float</td></tr>
+<tr><td><code>DISTPROM</code></td><td>Promotion distributed to the line</td><td>float</td></tr>
+<tr><td><code>VAT</code></td><td>KDV</td><td>float</td></tr>
+<tr><td><code>VATAMNT</code></td><td>Net VAT amount</td><td>float</td></tr>
+<tr><td><code>VATMATRAH</code></td><td>VAT base</td><td>float</td></tr>
+<tr><td><code>LINEEXP</code></td><td>Line description</td><td>varchar (31)</td></tr>
+<tr><td><code>UOMREF</code></td><td>Unit reference</td><td>int</td></tr>
+<tr><td><code>USREF</code></td><td>Unit set reference</td><td>int</td></tr>
+<tr><td><code>UINFO1</code></td><td>Conversion factor</td><td>float</td></tr>
+<tr><td><code>UINFO2</code></td><td>Conversion factor</td><td>float</td></tr>
+<tr><td><code>UINFO3</code></td><td>Dimension coefficient 3</td><td>float</td></tr>
+<tr><td><code>UINFO4</code></td><td>Dimension coefficient 4</td><td>float</td></tr>
+<tr><td><code>UINFO5</code></td><td>Dimension coefficient 5</td><td>float</td></tr>
+<tr><td><code>UINFO6</code></td><td>Dimension coefficient 6</td><td>float</td></tr>
+<tr><td><code>UINFO7</code></td><td>Dimension coefficient 7</td><td>float</td></tr>
+<tr><td><code>UINFO8</code></td><td>Dimension coefficient 8</td><td>float</td></tr>
+<tr><td><code>VATINC</code></td><td>VAT included / excluded</td><td>smallint</td></tr>
+<tr><td><code>CLOSED</code></td><td>Offer is closed</td><td>smallint</td></tr>
+<tr><td><code>DORESERVE</code></td><td>Material will be reserved</td><td>smallint</td></tr>
+<tr><td><code>INUSE</code></td><td>In use</td><td>smallint</td></tr>
+<tr><td><code>DUEDATE</code></td><td>Delivery date</td><td>datetime</td></tr>
+<tr><td><code>PRCURR</code></td><td>Pricing currency type</td><td>smallint</td></tr>
+<tr><td><code>PRPRICE</code></td><td>Price (pricing currency)</td><td>float</td></tr>
+<tr><td><code>REPORTRATE</code></td><td>Reporting currency rate *</td><td>float</td></tr>
+<tr><td><code>BILLEDITEM</code></td><td>Not in use</td><td>int</td></tr>
+<tr><td><code>PAYDEFREF</code></td><td>Payment plan reference</td><td>int</td></tr>
+<tr><td><code>EXTENREF</code></td><td>Not in use</td><td>int</td></tr>
+<tr><td><code>CPSTFLAG</code></td><td>Mixed package line</td><td>smallint</td></tr>
+<tr><td><code>SOURCEINDEX</code></td><td>Warehouse number</td><td>smallint</td></tr>
+<tr><td><code>SOURCECOSTGRP</code></td><td>Source warehouse cost group</td><td>smallint</td></tr>
+<tr><td><code>BRANCH</code></td><td>Division</td><td>smallint</td></tr>
+<tr><td><code>DEPARTMENT</code></td><td>Department</td><td>smallint</td></tr>
+<tr><td><code>LINENET</code></td><td>Net line total</td><td>float</td></tr>
+<tr><td><code>SALESMANREF</code></td><td>Salesperson reference</td><td>int</td></tr>
+<tr><td><code>STATUS</code></td><td>Not in use</td><td>smallint</td></tr>
+<tr><td><code>DREF</code></td><td>Distribution template reference</td><td>int</td></tr>
+<tr><td><code>TRGFLAG</code></td><td>Not in use</td><td>smallint</td></tr>
+<tr><td><code>FACTORYNR</code></td><td>Not in use</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Not in use</td><td>int</td></tr>
+<tr><td><code>NETDISCFLAG</code></td><td>Net discount line and amount flag</td><td>smallint</td></tr>
+<tr><td><code>NETDISCPERC</code></td><td>Net discount rate (%)</td><td>float</td></tr>
+<tr><td><code>NETDISCAMNT</code></td><td>Net discount amount</td><td>float</td></tr>
+<tr><td><code>CONDITIONREF</code></td><td>Not in use</td><td>int</td></tr>
+<tr><td><code>DISTRESERVED</code></td><td>Not in use</td><td>float</td></tr>
+<tr><td><code>ONVEHICLE</code></td><td>Not in use</td><td>float</td></tr>
+<tr><td><code>CAMPAIGNREFS1</code></td><td>Campaign card reference 1</td><td>int</td></tr>
+<tr><td><code>CAMPAIGNREFS2</code></td><td>Campaign card reference 2</td><td>int</td></tr>
+<tr><td><code>CAMPAIGNREFS3</code></td><td>Campaign card reference 3</td><td>int</td></tr>
+<tr><td><code>CAMPAIGNREFS4</code></td><td>Campaign card reference 4</td><td>int</td></tr>
+<tr><td><code>CAMPAIGNREFS5</code></td><td>Campaign card reference 5</td><td>int</td></tr>
+<tr><td><code>POINTCAMPREF</code></td><td>Campaign points reference</td><td>int</td></tr>
+<tr><td><code>CAMPPOINT</code></td><td>Campaign points</td><td>float</td></tr>
+<tr><td><code>PROMCLASITEMREF</code></td><td>Promotion class reference (from the campaign)</td><td>int</td></tr>
+<tr><td><code>REASONFORNOTSHP</code></td><td>Reason it cannot be shipped</td><td>smallint</td></tr>
+<tr><td><code>CMPGLINEREF</code></td><td>Campaign line reference</td><td>int</td></tr>
+<tr><td><code>PRRATE</code></td><td>Pricing currency exchange rate</td><td>float</td></tr>
+<tr><td><code>GROSSUINFO1</code></td><td>Gross conversion factor 1</td><td>float</td></tr>
+<tr><td><code>GROSSUINFO2</code></td><td>Gross conversion factor 2</td><td>float</td></tr>
+<tr><td><code>CANCELLED</code></td><td>Canceled</td><td>smallint</td></tr>
+<tr><td><code>DEMPEGGEDAMNT</code></td><td>Quantity used in demand fulfillment</td><td>float</td></tr>
+<tr><td><code>TEXTINC</code></td><td>Contains a detailed description</td><td>smallint</td></tr>
+<tr><td><code>OFFERREF</code></td><td>Linked offer</td><td>int</td></tr>
+<tr><td><code>ORDERPARAM</code></td><td>Not in use</td><td>smallint</td></tr>
+<tr><td><code>ITEMASGREF</code></td><td>Not in use</td><td>int</td></tr>
+<tr><td><code>EXIMAMOUNT</code></td><td>Not in use</td><td>float</td></tr>
+<tr><td><code>OFFTRANSREF</code></td><td>Not in use</td><td>int</td></tr>
+<tr><td><code>ORDEREDAMOUNT</code></td><td>Quantity turned into orders</td><td>float</td></tr>
+<tr><td><code>ORGLOGOID</code></td><td>Source data center record</td><td>varchar (25)</td></tr>
+<tr><td><code>TRCURR</code></td><td>TC type</td><td>smallint</td></tr>
+<tr><td><code>TRRATE</code></td><td>Transaction currency exchange rate</td><td>float</td></tr>
+<tr><td><code>WITHPAYTRANS</code></td><td>With / without payment?</td><td>smallint</td></tr>
+</tbody></table>
+<p>System fields: <code>SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>OFFERREF</code></td><td><a href="LG_OFFER.html"><code>LG_OFFER</code></a></td><td></td></tr>
+<tr><td><code>CLIENTREF</code></td><td><a href="LG_OFFALTER.html"><code>LG_OFFALTER</code></a></td><td></td></tr>
+<tr><td><code>STOCKREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td>LINETYPE = 0, 5, 6, 7</td></tr>
+<tr><td><code>STOCKREF</code></td><td><a href="LG_XXX_PRCARDS.html"><code>LG_XXX_PRCARDS</code></a></td><td>LINETYPE = 1</td></tr>
+<tr><td><code>STOCKREF</code></td><td><a href="LG_XXX_DECARDS.html"><code>LG_XXX_DECARDS</code></a></td><td>LINETYPE = 2, 3</td></tr>
+<tr><td><code>STOCKREF</code></td><td><a href="LG_XXX_SRVCARD.html"><code>LG_XXX_SRVCARD</code></a></td><td>LINETYPE = 4</td></tr>
+<tr><td><code>STOCKREF</code></td><td><a href="LG_XXX_FAREGIST.html"><code>LG_XXX_FAREGIST</code></a></td><td>LINETYPE = 8</td></tr>
+<tr><td><code>SALESMANREF</code></td><td><a href="LG_XXX_SLSMAN.html"><code>LG_XXX_SLSMAN</code></a></td><td></td></tr>
+<tr><td><code>UOMREF</code></td><td><a href="LG_XXX_UNITSETL.html"><code>LG_XXX_UNITSETL</code></a></td><td></td></tr>
+<tr><td><code>USREF</code></td><td><a href="LG_XXX_UNITSETF.html"><code>LG_XXX_UNITSETF</code></a></td><td></td></tr>
+<tr><td><code>PAYDEFREF</code></td><td><a href="LG_XXX_PAYPLANS.html"><code>LG_XXX_PAYPLANS</code></a></td><td></td></tr>
+</tbody></table>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/en/modules/27-crm.md#lg_offtrns">Open on GitHub</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* interpreted from the name only. † appears only in an old version list. ‡ newer version field, check it in your version. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_OFFTRNS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>
