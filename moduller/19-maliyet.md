@@ -230,7 +230,7 @@ Standart reçete maliyetleri
 | `STDUNITCOSTLOCAL` | float |  | Standart birim maliyeti (yerel para birimi) |
 | `STDUNITCOSTTRCURR` | float |  | Standart birim maliyeti (İD) |
 | `STDUNITCOSTREPCURR` | float |  | Standart birim maliyeti (RD) |
-| `VARIANTREF` | int |  | Varyant referansı * |
+| `VARIANTREF` | int |  | Varyant referansı |
 | `STDOVHDCOSTLOCAL2` … `STDOVHDCOSTLOCAL10` | float |  | Standart genel gider (yerel para) * (9 alan) |
 | `STDOVHDCOSTTRCURR2` … `STDOVHDCOSTTRCURR10` | float |  | Standart genel gider (işlem dövizi) * (9 alan) |
 | `STDOVHDCOSTREPCURR2` … `STDOVHDCOSTREPCURR10` | float |  | Standart genel gider (RD) * (9 alan) |
@@ -309,10 +309,10 @@ Maliyet dağıtım fişleri *
 | `ACCOUNTEDCNT` | smallint |  | Muhasebeleştirme sayısı |
 | `TEXTINC` | smallint |  | Ayrıntılı açıklama var |
 | `WFSTATUS` | int |  | İş akışı durumu |
-| `APPROVE` | smallint |  | Onay bilgisi * |
-| `APPROVEDATE` | datetime |  | Onay tarihi * |
+| `APPROVE` | smallint |  | Kilit/onay bilgisi |
+| `APPROVEDATE` | datetime |  | Kilit/onay tarihi |
 | `TRCODE` | smallint |  | Hareket türü |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 | `PARENTFCTYPE` | smallint |  | Üst fiş türü * |
 | `PARENTFCREF` | int |  | Üst fiş referansı * |
 | `PROJECTREF` | int |  | Proje Referansı |
@@ -389,7 +389,7 @@ Dağıtılan maliyetlerin hareket bağlantıları *
 | `STCENTERREF` | int |  | Masraf Merkezi Referansı |
 | `WFSTATUS` | int |  | İş akışı durumu |
 | `RECVSTTRANSREF` | int |  | Dağıtımı alan malzeme hareketi referansı * |
-| `VARIANTREF` | int |  | Varyant referansı * |
+| `VARIANTREF` | int |  | Varyant referansı |
 | `TRCODE` | smallint |  | Hareket türü |
 | `ADDEXPENSEUFRS` | float |  | Dağıtılan masraf (UFRS) * |
 | `ADDRPEXPENSEUFRS` | float |  | Dağıtılan masraf (UFRS, RD) * |
@@ -416,7 +416,7 @@ Maliyet kontrol tanımları *
 | `CONTROLTYPE` | smallint |  | Kontrol türü * |
 | `PRIORITY` | smallint |  | Öncelik |
 | `METHODNAME` | varchar |  | Yöntem adı * |
-| `CATEGORYNAME` | varchar |  | Kategori adı * |
+| `CATEGORYNAME` | varchar |  | Kategori adı |
 | `SUCCESSTYPE` | smallint |  | Başarı durumu * |
 | `ACTIONTYPE` | smallint |  | Hareket |
 | `ACTIVE` | smallint |  | Kullanım durumu (0: kullanımda, 1: kullanım dışı) |
@@ -452,7 +452,7 @@ Genel gider kartları
 | `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir |
 | `WFSTATUS` | int |  | Kullanımda Değil |
 | `GRPCODENR` | smallint |  | Grup kodu numarası * |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
@@ -513,7 +513,7 @@ Genel gider yerleri
 | `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir |
 | `WFSTATUS` | int |  | Kullanımda Değil |
 | `PRINTCNT` | smallint |  | Basılmış Olanların Sayısı |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 | `PRINTDATE` | datetime |  | Yazdırma tarihi * |
 | `EXPCENTERSPECODE` | varchar |  | Masraf merkezi özel kodu * |
 | `EXPBRANCH` | smallint |  | Masraf işyeri * |

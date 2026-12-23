@@ -33,7 +33,7 @@ Bakım şablonları *
 | `SPECODE` | varchar |  | Özel Kod |
 | `CYPHCODE` | varchar |  | Yetki Kodu |
 | `TEXTINC` | smallint |  | Ayrıntılı açıklama var |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
 
@@ -59,7 +59,7 @@ Bakım şablonu satırları *
 | `TMPLDURATION` | float |  | Şablon süresi * |
 | `TMPLDURATIONTYPE` | smallint |  | Şablon süre birimi * |
 | `ITEMREF` | int |  | Malzeme Kartı Referansı |
-| `VARIANTREF` | int |  | Varyant referansı * |
+| `VARIANTREF` | int |  | Varyant referansı |
 | `AMOUNT` | float |  | Miktar/tutar |
 | `UOMREF` | int |  | Birim referansı |
 | `USREF` | int |  | Birim Seti Referansı |
@@ -67,7 +67,7 @@ Bakım şablonu satırları *
 | `UINFO2` | float |  | Birim çevrim katsayısı 2 |
 | `UINFO3` … `UINFO8` | float |  | Boyut Katsayısı (6 alan) |
 | `LINENO_` | smallint |  | Satır numarası |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
@@ -96,7 +96,7 @@ Bakım şablonu atamaları *
 | `FACTORYNR` | smallint |  | Fabrika Numarası |
 | `PRIORITY` | smallint |  | Öncelik |
 | `LINENR` | smallint |  | Satır numarası |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
@@ -129,7 +129,7 @@ Bakım talep fişleri *
 | `WFLOWCRDREF` | int |  | İş Akış Kartı Referansı |
 | `PROJECTREF` | int |  | Proje Referansı |
 | `PERREF` | int |  | Çalışan referansı * |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 | `PRINTDATE` | datetime |  | Yazdırma tarihi * |
 | `FROMWHERE` | smallint |  | Kaynağı |
 
@@ -167,7 +167,7 @@ Bakım talep satırları *
 | `PERREF` | int |  | Çalışan referansı * |
 | `FICHEDATE` | datetime |  | Fiş tarihi |
 | `PROJECTREF` | int |  | Proje Referansı |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
@@ -224,10 +224,10 @@ Bakım emirleri *
 | `WFLOWCRDREF` | int |  | İş Akış Kartı Referansı |
 | `PROJECTREF` | int |  | Proje Referansı |
 | `PERREF` | int |  | Çalışan referansı * |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 | `PRINTDATE` | datetime |  | Yazdırma tarihi * |
-| `APPROVE` | smallint |  | Onay bilgisi * |
-| `APPROVEDATE` | datetime |  | Onay tarihi * |
+| `APPROVE` | smallint |  | Kilit/onay bilgisi |
+| `APPROVEDATE` | datetime |  | Kilit/onay tarihi |
 | `CANCELLED` | smallint |  | İptal Edilmiş |
 | `ACTMTRLRPCOST` | float |  | Gerçekleşen malzeme maliyeti (RD) * |
 | `ACTSRVRPCOST` | float |  | Gerçekleşen hizmet maliyeti (RD) * |
@@ -257,7 +257,7 @@ Bakım emri satırları *
 | `TMPLDURATION` | float |  | Şablon süresi * |
 | `TMPLDURATIONTYPE` | smallint |  | Şablon süre birimi * |
 | `ITEMREF` | int |  | Malzeme Kartı Referansı |
-| `VARIANTREF` | int |  | Varyant referansı * |
+| `VARIANTREF` | int |  | Varyant referansı |
 | `AMOUNT` | float |  | Miktar/tutar |
 | `UOMREF` | int |  | Birim referansı |
 | `USREF` | int |  | Birim Seti Referansı |
@@ -276,7 +276,7 @@ Bakım emri satırları *
 | `PERREF` | int |  | Çalışan referansı * |
 | `FICHEDATE` | datetime |  | Fiş tarihi |
 | `PROJECTREF` | int |  | Proje Referansı |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 | `CANCELLED` | smallint |  | İptal Edilmiş |
 | `OVERLAPPER` | float |  | Örtüşme oranı |
 
@@ -306,6 +306,6 @@ Bakım/kullanım ömrü geçmişi *
 | `LIFEVALUE` | float |  | Ömür değeri * |
 | `OLDUSAGELIFE` | float |  | Eski kullanım ömrü * |
 | `NEWUSAGELIFE` | float |  | Yeni kullanım ömrü * |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`

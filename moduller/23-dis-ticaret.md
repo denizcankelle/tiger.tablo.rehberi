@@ -168,9 +168,9 @@
 | `PRINTCNT` | smallint |  | Basılmış Toplam Hesap |
 | `EXPTOTAL` | float |  | Toplam masraf |
 | `EXIMTOTAL` | float |  | Dış ticaret toplamı * |
-| `APPROVE` | smallint |  | Onay bilgisi * |
-| `APPROVEDATE` | datetime |  | Onay tarihi * |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `APPROVE` | smallint |  | Kilit/onay bilgisi |
+| `APPROVEDATE` | datetime |  | Kilit/onay tarihi |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 | `PROJECTREF` | int |  | Proje Referansı |
 | `EISRVDSTTYP` | smallint |  | Hizmet dağıtım türü |
 | `PRINTDATE` | datetime |  | Yazdırma tarihi * |
@@ -228,7 +228,7 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 | `LINETYPE` | smallint |  | Satır türü (0: Malzeme; 1: Promosyon; 2: İndirim; 3: Masraf; 4: Hizmet; 5: Depozito; 6: Karma koli; 7: Karma koli satırı; 8: Sabit kıymet; 9: Ek malzeme; 10: Malzeme sınıfı; 11: Fason) |
 | `PREVLINEREF` | int |  | İthalat / İhracat Ambar Hareketi Referansı |
 | `PREVLINENO` | smallint |  | Üst Malzeme Sınıfı Satır Numarası |
-| `DETLINE` | smallint |  | Malzeme Sınıfı Satır Ayrıntısı (1: Evet, 0- Hayır) |
+| `DETLINE` | smallint |  | Malzeme Sınıfı Satır Ayrıntısı (1: Evet, 0: Hayır) |
 | `PRCURR` | smallint |  | Fiyatlandırma dövizi türü |
 | `PRRATE` | float |  | Fiyatlandırma dövizi kuru |
 | `PRPRICE` | float |  | Fiyat (Fiyatlandırma dövizi) |
@@ -241,11 +241,11 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 | `IMPCURR` | smallint |  | İthalat dövizi * |
 | `IMPRATE` | float |  | İthalat kuru * |
 | `TEXTINC` | smallint |  | Ayrıntılı açıklama var |
-| `VARIANTREF` | int |  | Varyant referansı * |
+| `VARIANTREF` | int |  | Varyant referansı |
 | `FAREGREF` | int |  | Sabit Kıymet Kaydı referansı |
-| `ADJPRICEUFRS` | float |  | Düzeltilmiş fiyat (UFRS) * |
-| `ADJREPPRICEUFRS` | float |  | Düzeltilmiş fiyat (UFRS, RD) * |
-| `SPECODE2` | varchar |  | Özel kod 2 * |
+| `ADJPRICEUFRS` | float |  | UFRS farkı |
+| `ADJREPPRICEUFRS` | float |  | UFRS farkı (RD) |
+| `SPECODE2` | varchar |  | Özel kod 2 |
 | `PROJECTREF` | int |  | Proje Referansı |
 | `EXIMFILEREF` | int |  | Dış ticaret operasyon fişi referansı |
 | `EXIMPROCNR` | smallint |  | Dış ticaret işlem numarası |
@@ -290,9 +290,9 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 | `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir |
 | `WFSTATUS` | int |  | Kullanımda Değil |
 | `EISRVDSTTYP` | smallint |  | Hizmet dağıtım türü |
-| `APPROVE` | smallint |  | Onay bilgisi * |
-| `APPROVEDATE` | datetime |  | Onay tarihi * |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `APPROVE` | smallint |  | Kilit/onay bilgisi |
+| `APPROVEDATE` | datetime |  | Kilit/onay tarihi |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 | `PRINTCNT` | smallint |  | Yazdırma sayısı |
 | `PRINTDATE` | datetime |  | Yazdırma tarihi * |
 | `GENEXP1` | varchar |  | Genel açıklama 1 |
@@ -371,7 +371,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 | `STCENTERREF` | int |  | Masraf Merkezi Referansı |
 | `WFSTATUS` | int |  | Kullanımda Değil |
 | `IMPPRICE` | float |  | İthalat fiyatı * |
-| `VARIANTREF` | int |  | Varyant referansı * |
+| `VARIANTREF` | int |  | Varyant referansı |
 | `ADDEXPENSEUFRS` | float |  | Dağıtılan masraf (UFRS) * |
 | `ADDRPEXPENSEUFRS` | float |  | Dağıtılan masraf (UFRS, RD) * |
 | `DISTTOTALUFRS` | float |  | Dağıtılan toplam (UFRS) * |
@@ -464,7 +464,7 @@ Dış ticaret iş türleri
 | `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir |
 | `BANKACCREF` | int |  | Banka Hesapları Referansı |
 | `BANKREF` | int |  | Masraf Merkezi Referansı |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
 
@@ -521,7 +521,7 @@ Dahilde işleme izin belgeleri (DİİB)
 | `PRINTCNT` | smallint |  | Basılmış Toplam Hesap |
 | `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir |
 | `FICHETYPE` | smallint |  | Fiş Türü (0=DIIB; 1= Geçici Kabul) |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 | `PRINTDATE` | datetime |  | Yazdırma tarihi * |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
@@ -683,7 +683,7 @@ Taşıma türleri *
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `CODE` | varchar |  | Kod |
 | `NAME` | varchar |  | Ad/açıklama |
-| `NAME2` | varchar |  | Açıklama 2 * |
+| `NAME2` | varchar |  | Açıklama 2 |
 
 **İndeksler:** `CODE`
 

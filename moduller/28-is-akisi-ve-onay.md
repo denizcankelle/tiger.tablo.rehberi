@@ -253,7 +253,7 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 | `MAILTYPE` | smallint |  | E-posta türü * |
 | `ISSMS` | smallint |  | SMS gönder * |
 | `SENDMAILREPORT` | smallint |  | Raporu e-postayla gönder * |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 | `USESMS` | smallint |  | SMS kullan * |
 | `ACTIVE` | smallint |  | Kullanım durumu (0: kullanımda, 1: kullanım dışı) |
 | `BEGTOTAL` | float |  | Başlangıç toplamı * |
@@ -429,7 +429,7 @@ Dönem/işyeri onayları *
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `BRANCHNR` | smallint |  | İşyeri numarası * |
 | `MODNR` | smallint |  | Modül numarası |
-| `APPROVEDATE` | datetime |  | Onay tarihi * |
+| `APPROVEDATE` | datetime |  | Kilit/onay tarihi |
 | `USERTYPE` | smallint |  | Kullanıcı türü * |
 | `USERNR` | smallint |  | Kullanıcı numarası |
 

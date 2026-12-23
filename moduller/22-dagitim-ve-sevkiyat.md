@@ -43,13 +43,13 @@ Dağıtım emirleri
 | `GODATE` | datetime |  | Dağıtım aracı başlangıç tarihi |
 | `RETURNDATE` | datetime |  | Dağıtım aracı iade tarihi |
 | `ORDFCWITHPAY` | smallint |  | Ödemeli sipariş fişi * |
-| `AFFECTCOLLATRL` | smallint |  | Teminat riskini etkiler * |
-| `AFFECTRISK` | smallint |  | Riski etkiler * |
+| `AFFECTCOLLATRL` | smallint |  | Teminat riskini etkiler (0: etkilemez, 1: etkiler) |
+| `AFFECTRISK` | smallint |  | Riski etkiler |
 | `BRANCH` | smallint |  | İşyeri |
 | `DEPARTMENT` | smallint |  | Bölüm |
 | `FACTORY` | smallint |  | Fabrika |
 | `PRINTCNT` | smallint |  | Yazdırma sayısı |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 | `PRINTDATE` | datetime |  | Yazdırma tarihi * |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
@@ -114,17 +114,17 @@ Dağıtım emri satırları
 | `GROSSUINFO1` | float |  | Brüt Çevrim Katsayısı 1 |
 | `GROSSUINFO2` | float |  | Brüt Çevrim Katsayısı 2 |
 | `ORDLNWITHPAY` | smallint |  | Ödemeli sipariş satırı |
-| `POINTCAMPREFS1` | int |  | Puan kampanyası referansı 1 * |
-| `POINTCAMPREFS2` | int |  | Puan kampanyası referansı 2 * |
-| `POINTCAMPREFS3` | int |  | Puan kampanyası referansı 3 * |
-| `POINTCAMPREFS4` | int |  | Puan kampanyası referansı 4 * |
-| `CMPGLINEREFS1` | int |  | Kampanya satırı referansı 1 * |
-| `CMPGLINEREFS2` | int |  | Kampanya satırı referansı 2 * |
-| `CMPGLINEREFS3` | int |  | Kampanya satırı referansı 3 * |
-| `CMPGLINEREFS4` | int |  | Kampanya satırı referansı 4 * |
-| `AFFECTCOLLATRL` | smallint |  | Teminat riskini etkiler * |
-| `VARIANTREF` | int |  | Varyant referansı * |
-| `AFFECTRISK` | smallint |  | Riski etkiler * |
+| `POINTCAMPREFS1` | int |  | Puan kampanyası kartı referansı 1 |
+| `POINTCAMPREFS2` | int |  | Puan kampanyası kartı referansı 2 |
+| `POINTCAMPREFS3` | int |  | Puan kampanyası kartı referansı 3 |
+| `POINTCAMPREFS4` | int |  | Puan kampanyası kartı referansı 4 |
+| `CMPGLINEREFS1` | int |  | Kampanya satırı referansı 1 |
+| `CMPGLINEREFS2` | int |  | Kampanya satırı referansı 2 |
+| `CMPGLINEREFS3` | int |  | Kampanya satırı referansı 3 |
+| `CMPGLINEREFS4` | int |  | Kampanya satırı referansı 4 |
+| `AFFECTCOLLATRL` | smallint |  | Teminat riskini etkiler (0: etkilemez, 1: etkiler) |
+| `VARIANTREF` | int |  | Varyant referansı |
+| `AFFECTRISK` | smallint |  | Riski etkiler |
 | `PLNSHIPDAY` | smallint |  | Planlanan sevk günü * |
 | `PLNSHIPTIME` | int |  | Planlanan sevk saati * |
 | `ACTSHIPDAY` | smallint |  | Gerçekleşen sevk günü * |
@@ -132,7 +132,7 @@ Dağıtım emri satırları
 | `DISTANCE` | float |  | Mesafe * |
 | `PREPSTATUS` | smallint |  | Hazırlık durumu * |
 | `DISTROUTELNREF` | int |  | Dağıtım rotası satırı referansı * |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
@@ -176,7 +176,7 @@ Dağıtım rotaları
 | `ACTIVE` | smallint |  | Kullanım durumu |
 | `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir |
 | `WFSTATUS` | int |  | Kullanımda Değil |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 

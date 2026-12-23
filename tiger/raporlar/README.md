@@ -4,7 +4,7 @@
 
 | Rapor | Ne gösterir |
 |---|---|
-| [Cari yaşlandırma](01-cari-yaslandirma.sql) | Açık alacağın 30/60/90 gün dağılımı |
+| [Cari yaşlandırma](01-cari-yaslandirma.sql) | Açık alacağın vadeye göre 30/60/90 gün dağılımı |
 | [Vadesi geçen alacaklar](02-vadesi-gecen-alacaklar.sql) | Vadesi geçmiş bakiyesi olan cariler |
 | [Ambar bazında stok](03-ambar-bazinda-stok.sql) | Her ambardaki fiili stok |
 | [Malzeme bazında kârlılık](04-malzeme-karliligi.sql) | Net satış, maliyet ve kâr yüzdesi |

@@ -1,6 +1,6 @@
 # Logo Tiger Tabloları
 
-Logo Tiger veritabanındaki tablolar için modüllere ayrılmış Türkçe başvuru kaynağı. 557 tablo ve 13.663 alan; tipleri, açıklamaları, ilişkileri ve indeksleriyle burada.
+Logo Tiger veritabanındaki tablolar için modüllere ayrılmış Türkçe başvuru kaynağı. 557 tablo ve 13.759 alan; tipleri, açıklamaları, ilişkileri ve indeksleriyle burada.
 
 > **Not:** Açıklamaların bir bölümü yapay zekâ yardımıyla hazırlanmıştır. Bu proje Logo Yazılım'ın resmî dokümanı değildir ve hata içerebilir. Tablolar sürüme göre değişebilir; kullanmadan önce kendi veritabanınızda kontrol edin.
 
@@ -49,6 +49,9 @@ Logo Tiger veritabanındaki tablolar için modüllere ayrılmış Türkçe başv
 - [Hızlı başlangıç: sık kullanılan tablolar ve kodlar](tiger/tablolar.md)
 - [Hazır raporlar](tiger/raporlar/README.md): yaşlandırma, vadesi geçenler, ambar stoku, kârlılık, KDV ve diğerleri
 - [Örnek sorgular](tiger/ornek-sorgular.sql)
+- [Tablo ilişki şeması](tiger/iliski-semasi.md)
+- [Sık yapılan hatalar](tiger/sik-yapilan-hatalar.md)
+- [Kendi veritabanınızla doğrulama](dogrulama/README.md)
 
 Netsis kullanıyorsanız: [Netsis Tablo Rehberi](https://github.com/denizcankelle/netsis.tablo.rehberi)
 
@@ -57,6 +60,7 @@ Netsis kullanıyorsanız: [Netsis Tablo Rehberi](https://github.com/denizcankell
 - Tablo adlarındaki `XXX` firma, `XX` dönem numarasıdır: `LG_XXX_XX_INVOICE` → `LG_001_01_INVOICE`.
 - Sonunda `*` olan açıklamalar yalnızca tablo veya alan adına bakılarak yorumlandı; kullanmadan önce doğrulayın.
 - Sonunda `†` olan alanlar yalnızca eski sürüm tablo listesinde geçiyor; sizin sürümünüzde olmayabilir.
+- Sonunda `‡` olan alanlar yeni sürümlerde bulunuyor; açık kaynak Tiger yazılımlarında kullanıldığı görülerek eklendi, tipi ve kodları kendi sürümünüzde kontrol edin.
 - Metin uzunlukları eski sürüm dokümanından alındı; yeni sürümlerde daha uzun olabilir.
 - RD raporlama dövizi, İD işlem dövizi demektir.
 - Adı `REF` ile biten alanlar genellikle başka bir tablonun `LOGICALREF` alanını gösterir.

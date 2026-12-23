@@ -176,7 +176,7 @@ Sistem alanları: `SITEID`, `ORGLOGICREF`, `RECSTATUS`
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `CODE` | varchar | 25 | Ürün Reçetesi Revizyon Kodu |
 | `NAME` | varchar | 51 | Ürün Reçetesi Revizyon Açıklaması |
-| `ACTIVE` | smallint |  | 0: Kullanım dışı, 1: Kullanım dışı |
+| `ACTIVE` | smallint |  | 0: Kullanımda, 1: Kullanım dışı |
 | `BOMMASTERREF` | int |  | Ürün Reçetesi Referansı |
 | `ROUTINGREF` | int |  | Üretim rotası referansı |
 | `ENGCHGREF` | int |  | Mühendislik Değişikliği Hareketleri referansı |
@@ -316,7 +316,7 @@ Mühendislik değişikliği işlemleri
 | `VALIDDATE` | datetime |  | Geçerlilik tarihi |
 | `VALIDSTATUS` | smallint |  | Geçerlilik durumu |
 | `APPROVED` | smallint |  | Onay Bilgisi |
-| `ACTIVE` | smallint |  | 0: Kullanım da, 1: Kullanım dışı |
+| `ACTIVE` | smallint |  | 0: Kullanımda, 1: Kullanım dışı |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
 
@@ -470,7 +470,7 @@ Malzemenin iş istasyonu bazındaki stok seviyeleri
 | `NAME` | varchar | 51 | Üretim rota açıklaması |
 | `SPECODE` | varchar | 11 | Özel Kod |
 | `CYPHCODE` | varchar | 11 | Yetki Kodu |
-| `APPROVED` | smallint |  | 0: Onaylı 1: Onaysız |
+| `APPROVED` | smallint |  | Onay durumu. Kaynakta 0: onaylı, 1: onaysız yazıyor; ters olabilir, doğrulayın |
 | `ACTIVE` | smallint |  | 0: Kullanımda, 1: Kullanım dışı |
 | `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir † |
 | `WFSTATUS` | int |  | Kullanımda Değil † |
@@ -795,7 +795,7 @@ Operasyonların araç ihtiyaçları
 | `FACTORYDIVNR` | smallint |  | Fabrika İşyeri Numarası |
 | `FACTORYNR` | smallint |  | Fabrika Numarası |
 | `CALENDARREF` | int |  | Takvim Referansı |
-| `APPROVED` | smallint |  | Onay durumu (0: Onaylı, 1: Onaysız) |
+| `APPROVED` | smallint |  | Onay durumu. Kaynakta 0: onaylı, 1: onaysız yazıyor; ters olabilir, doğrulayın |
 | `OPERATIONTIME` | int |  | Günlük Çalışma Saati |
 | `HOURLYSTDCOST` | float |  | Saatlik Maliyet |
 | `HOURLYSTDRPCOST` | float |  | Saatlik Maliyet (RD) |
@@ -871,7 +871,7 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 | `SPECODE` | varchar | 11 | Özel Kod |
 | `CYPHCODE` | varchar | 11 | Yetki Kodu |
 | `PLANTNR` | smallint |  | Fabrika No |
-| `APPROVED` | smallint |  | Onay durumu (0: Onaylı, 1: Onaysız) |
+| `APPROVED` | smallint |  | Onay durumu. Kaynakta 0: onaylı, 1: onaysız yazıyor; ters olabilir, doğrulayın |
 | `OPERATIONTIME` | int |  | Günlük Çalışma Saati |
 | `HOURLYSTDCOST` | float |  | Saatlik Maliyet |
 | `HOURLYSTDRPCOST` | float |  | Saatlik Maliyet (RD) |
@@ -940,7 +940,7 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 | `NAME` | varchar | 51 | İş İstasyonu Özellik Açıklaması |
 | `SPECODE` | varchar | 11 | Özel Kod |
 | `CYPHCODE` | varchar | 11 | Yetki Kodu |
-| `APPROVED` | smallint |  | Onay durumu (0: Onaylı, 1: Onaysız) |
+| `APPROVED` | smallint |  | Onay durumu. Kaynakta 0: onaylı, 1: onaysız yazıyor; ters olabilir, doğrulayın |
 | `ACTIVE` | smallint |  | Kullanım durumu (0: Kullanımda, 1: Kullanım dışı) |
 | `TEXTINC` | smallint |  | Detay açıklama var (0: Hayır, 1: Evet) |
 | `WFSTATUS` | int |  | Kullanımda Değil † |
@@ -1045,7 +1045,7 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 | `MAXCAPACHRS` | float |  | Azami Kapasite (saat) |
 | `MINCAPACHRS` | float |  | Asgari Kapasite (Saat) |
 | `WFSTATUS` | int |  | İş akışı durumu |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
@@ -1180,7 +1180,7 @@ Vardiyalar
 | `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir |
 | `COSTFACTOR` | float |  | Maliyet Katsayısı |
 | `WHOLEDAY` | smallint |  | Tam gün * |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 | `CARDTYPE` | smallint |  | Kart Türü |
 
 Sistem alanları: `SITEID`, `ORGLOGICREF`, `CAPIBLOCK_CREADEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `RECSTATUS`

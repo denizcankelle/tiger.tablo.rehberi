@@ -327,7 +327,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 | `GROSSUINFO2` | float |  | Brüt Birim Çevrim Katsayısı 2 |
 | `USESTDCOST` | smallint |  | Standart maliyet kullanımı |
 | `PROJECTREF` | int |  | Proje Referansı |
-| `VARIANTREF` | int |  | Varyant referansı * |
+| `VARIANTREF` | int |  | Varyant referansı |
 | `FORMULAVRNTREFS1` … `FORMULAVRNTREFS10` | int |  | Formül varyant referansı * (10 alan) |
 | `MEETTYPE` | smallint |  | Teslimat Şekli |
 | `INVUSEPARAM` | smallint |  | 0: Tüm Ambarlar Kontrol Edilecek 1: Seçilen Ambarlar Kontrol Edilecek |
@@ -471,7 +471,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 | `GROSSMAINUINFO1` | float |  | Brüt Ana Malzeme Birimi Çevrim Katsayısı 1 |
 | `GROSSMAINUINFO2` | float |  | Brüt Ana Malzeme Birimi Çevrim Katsayısı 2 |
 | `CONVERTED` | smallint |  | Veri Güncelleme |
-| `VARIANTREF` | int |  | Varyant referansı * |
+| `VARIANTREF` | int |  | Varyant referansı |
 | `MAINVARIANTREF` | int |  | Ana varyant referansı * |
 | `PRODORDTYP` | smallint |  | Üretim emri türü * |
 
@@ -600,7 +600,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 | `LINENO_` | smallint |  | Satır numarası |
 | `CONSUMPAMNT` | float |  | Sarf miktarı * |
 | `WASTEAMNT` | float |  | Fire miktarı * |
-| `VARIANTREF` | int |  | Varyant referansı * |
+| `VARIANTREF` | int |  | Varyant referansı |
 
 **İndeksler:** `PRODORDREF`; `DISPLINEREF`; `PARENTITEMREF` + `LINENO_`
 

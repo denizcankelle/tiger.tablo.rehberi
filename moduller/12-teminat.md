@@ -83,7 +83,7 @@ Teminat kartları
 | `MORTGADDR2` | varchar |  | İpotek adresi 2 * |
 | `REPAYPLANREF` | int |  | Geri Ödeme Planları Referansı |
 | `DEVIR` | smallint |  | Devir |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 | `PRINTCNT` | smallint |  | Yazdırma sayısı |
 | `PRINTDATE` | datetime |  | Yazdırma tarihi * |
 | `EXCSTAMPTAX` | smallint |  | Damga vergisinden muaf * |
@@ -140,10 +140,10 @@ Teminat bordroları
 | `TEXTINC` | smallint |  | Ayrıntılı açıklama var |
 | `WFSTATUS` | int |  | İş akışı durumu |
 | `PROJECTREF` | int |  | Proje Referansı |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) * |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 | `PRINTDATE` | datetime |  | Yazdırma tarihi * |
-| `APPROVE` | smallint |  | Onay bilgisi * |
-| `APPROVEDATE` | datetime |  | Onay tarihi * |
+| `APPROVE` | smallint |  | Kilit/onay bilgisi |
+| `APPROVEDATE` | datetime |  | Kilit/onay tarihi |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 

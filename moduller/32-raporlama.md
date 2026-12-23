@@ -383,7 +383,7 @@ Gösterge (grafik) parametreleri *
 | `VERTROTATE` | smallint |  | Dikey döndürme * |
 | `RATE3B` | smallint |  | Üç boyut oranı * |
 | `ENLARGERATE` | smallint |  | Büyütme oranı * |
-| `VARIANTREF` | int |  | Varyant referansı * |
+| `VARIANTREF` | int |  | Varyant referansı |
 
 **İndeksler:** `USERNR` + `GAUGTYPE`
 
