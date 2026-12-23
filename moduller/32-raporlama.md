@@ -1,0 +1,411 @@
+# Raporlama Modülü
+
+[← Ana sayfa](../README.md) · 11 tablo
+
+| Tablo | Açıklama | Alan |
+|---|---|---|
+| [`L_RPFILTS`](#l_rpfilts) | Rapor filtreleri | 23 |
+| [`L_RPFILTS001`](#l_rpfilts001) | Rapor filtreleri (001 numaralı firma) | 19 |
+| [`L_RPLAYS`](#l_rplays) | Rapor tasarımları | 23 |
+| [`L_RPLAYS_001`](#l_rplays_001) | Rapor tasarımları (001 numaralı firma) | 19 |
+| [`LOGRPFLT`](#logrpflt) | Logo rapor filtreleri * | 23 |
+| [`LOGRPLAYS`](#logrplays) | Logo rapor tasarımları * | 23 |
+| [`L_TABLELAYS`](#l_tablelays) | Tablo tasarımları * | 23 |
+| [`L_DYNREP`](#l_dynrep) | Dinamik raporlar * | 21 |
+| [`L_DYNREPUSRR`](#l_dynrepusrr) | Dinamik rapor kullanıcı yetkileri * | 7 |
+| [`LG_XXX_GAUGPARAM`](#lg_xxx_gaugparam) | Gösterge (grafik) parametreleri * | 51 |
+| [`LG_XXX_REPQUEUE`](#lg_xxx_repqueue) | Rapor kuyruğu * | 11 |
+
+## L_RPFILTS
+
+Rapor filtreleri
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `DATATYPE` | smallint |  | Veri türü |
+| `OWNERID` | int |  | Sahibi |
+| `INSTANCE` | int |  | Örnek |
+| `DEFAULTFLG` | smallint |  | Öndeğer |
+| `TEMPNAME` | varchar |  | Tasarım/filtre adı |
+| `EXPLANATION` | varchar |  | Açıklama |
+| `DATASIZE` | int |  | Veri boyutu |
+| `UPDATEINFO_CREATEDBY` | smallint |  | Oluşturan kullanıcı * |
+| `UPDATEINFO_CREATEDDATE` | datetime |  | Oluşturulma tarihi * |
+| `UPDATEINFO_CREATEDHOUR` | smallint |  | Oluşturulma saati * |
+| `UPDATEINFO_CREATEDMIN` | smallint |  | Oluşturulma dakikası * |
+| `UPDATEINFO_CREATEDSEC` | smallint |  | Oluşturulma saniyesi * |
+| `UPDATEINFO_MODIFIEDBY` | smallint |  | Değiştiren kullanıcı * |
+| `UPDATEINFO_MODIFIEDDATE` | datetime |  | Değiştirilme tarihi * |
+| `UPDATEINFO_MODIFIEDHOUR` | smallint |  | Değiştirilme saati * |
+| `UPDATEINFO_MODIFIEDMIN` | smallint |  | Değiştirilme dakikası * |
+| `UPDATEINFO_MODIFIEDSEC` | smallint |  | Değiştirilme saniyesi * |
+| `USERDEFAULT` | smallint |  | Kullanıcı öndeğeri |
+| `USERNR` | int |  | Kullanıcı numarası |
+| `AUTHCODE` | varchar |  | Yetki kodu * |
+| `WEBDEFFLG` | smallint |  | Web öndeğeri * |
+| `LDATA` | image |  | İkili veri içeriği * |
+
+**İndeksler:** `DATATYPE` + `OWNERID` + `INSTANCE` + `DEFAULTFLG`; `DATATYPE` + `OWNERID` + `INSTANCE` + `TEMPNAME`; `DATATYPE` + `OWNERID` + `INSTANCE` + `DEFAULTFLG`; `DATATYPE` + `OWNERID` + `INSTANCE` + `TEMPNAME`; `DATATYPE` + `OWNERID` + `INSTANCE` + `DEFAULTFLG`; `DATATYPE` + `OWNERID` + `INSTANCE` + `TEMPNAME`; `DATATYPE` + `OWNERID` + `INSTANCE` + `DEFAULTFLG`; `DATATYPE` + `OWNERID` + `INSTANCE` + `TEMPNAME`; `DATATYPE` + `OWNERID` + `INSTANCE` + `DEFAULTFLG`; `DATATYPE` + `OWNERID` + `INSTANCE` + `TEMPNAME`; `DATATYPE` + `OWNERID` + `INSTANCE` + `DEFAULTFLG`; `DATATYPE` + `OWNERID` + `INSTANCE` + `TEMPNAME`
+
+
+## L_RPFILTS001
+
+Rapor filtreleri (001 numaralı firma)
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `DATATYPE` | smallint |  | Tasarım tipi |
+| `OWNERID` | int |  | Tasarım no |
+| `INSTANCE` | int |  | Örnek no |
+| `DEFAULTFLG` | smallint |  | Default bayrağı 1: Default 0: Değil |
+| `TEMPNAME` | varchar |  | Tasarım adı |
+| `EXPLANATION` | varchar |  | Tasarım açıklaması |
+| `DATASIZE` | int |  | Veri uzunluğu |
+| `UPDATEINFO_CREATEDBY` | smallint |  | Kaydı Oluşturan Kullanıcının Kodu |
+| `UPDATEINFO_CREATEDDATE` | datetime |  | Kaydın Oluşturulduğu Tarih |
+| `UPDATEINFO_CREATEDHOUR` | smallint |  | Kaydın Oluşturulduğu Saat |
+| `UPDATEINFO_CREATEDMIN` | smallint |  | Kaydın Oluşturulduğu Dakika |
+| `UPDATEINFO_CREATEDSEC` | smallint |  | Kaydın Oluşturulduğu Saniye |
+| `UPDATEINFO_MODIFIEDBY` | smallint |  | Kaydı Değiştiren Kullanıcının Kodu |
+| `UPDATEINFO_MODIFIEDDATE` | datetime |  | Kaydın Değiştirildiği Tarih |
+| `UPDATEINFO_MODIFIEDHOUR` | smallint |  | Kaydın Değiştirildiği Saat |
+| `UPDATEINFO_MODIFIEDMIN` | smallint |  | Kaydın Değiştirildiği Dakika |
+| `UPDATEINFO_MODIFIEDSEC` | smallint |  | Kaydın Değiştirildiği Saniye |
+| `LDATA` | image |  | İç kullanım |
+
+**İndeksler:** `DATATYPE` + `OWNERID` + `INSTANCE` + `DEFAULTFLG` + `LOGICALREF`; `DATATYPE` + `OWNERID` + `INSTANCE` + `TEMPNAME` + `LOGICALREF`
+
+
+## L_RPLAYS
+
+Rapor tasarımları
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `DATATYPE` | smallint |  | Veri türü |
+| `OWNERID` | int |  | Sahibi |
+| `INSTANCE` | int |  | Örnek |
+| `DEFAULTFLG` | smallint |  | Öndeğer |
+| `TEMPNAME` | varchar |  | Tasarım/filtre adı |
+| `EXPLANATION` | varchar |  | Açıklama |
+| `DATASIZE` | int |  | Veri boyutu |
+| `UPDATEINFO_CREATEDBY` | smallint |  | Oluşturan kullanıcı * |
+| `UPDATEINFO_CREATEDDATE` | datetime |  | Oluşturulma tarihi * |
+| `UPDATEINFO_CREATEDHOUR` | smallint |  | Oluşturulma saati * |
+| `UPDATEINFO_CREATEDMIN` | smallint |  | Oluşturulma dakikası * |
+| `UPDATEINFO_CREATEDSEC` | smallint |  | Oluşturulma saniyesi * |
+| `UPDATEINFO_MODIFIEDBY` | smallint |  | Değiştiren kullanıcı * |
+| `UPDATEINFO_MODIFIEDDATE` | datetime |  | Değiştirilme tarihi * |
+| `UPDATEINFO_MODIFIEDHOUR` | smallint |  | Değiştirilme saati * |
+| `UPDATEINFO_MODIFIEDMIN` | smallint |  | Değiştirilme dakikası * |
+| `UPDATEINFO_MODIFIEDSEC` | smallint |  | Değiştirilme saniyesi * |
+| `USERDEFAULT` | smallint |  | Kullanıcı öndeğeri |
+| `USERNR` | int |  | Kullanıcı numarası |
+| `AUTHCODE` | varchar |  | Yetki kodu * |
+| `WEBDEFFLG` | smallint |  | Web öndeğeri * |
+| `LDATA` | image |  | İkili veri içeriği * |
+
+**İndeksler:** `DATATYPE` + `OWNERID` + `INSTANCE` + `DEFAULTFLG`; `DATATYPE` + `OWNERID` + `INSTANCE` + `TEMPNAME`; `DATATYPE` + `OWNERID` + `INSTANCE` + `DEFAULTFLG`; `DATATYPE` + `OWNERID` + `INSTANCE` + `TEMPNAME`; `DATATYPE` + `OWNERID` + `INSTANCE` + `DEFAULTFLG`; `DATATYPE` + `OWNERID` + `INSTANCE` + `TEMPNAME`; `DATATYPE` + `OWNERID` + `INSTANCE` + `DEFAULTFLG`; `DATATYPE` + `OWNERID` + `INSTANCE` + `TEMPNAME`; `DATATYPE` + `OWNERID` + `INSTANCE` + `DEFAULTFLG`; `DATATYPE` + `OWNERID` + `INSTANCE` + `TEMPNAME`; `DATATYPE` + `OWNERID` + `INSTANCE` + `DEFAULTFLG`; `DATATYPE` + `OWNERID` + `INSTANCE` + `TEMPNAME`
+
+
+## L_RPLAYS_001
+
+Rapor tasarımları (001 numaralı firma)
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `DATATYPE` | smallint |  | Tasarım tipi |
+| `OWNERID` | int |  | Tasarım no |
+| `INSTANCE` | int |  | Örnek no |
+| `DEFAULTFLG` | smallint |  | Default bayrağı 1: Default 0: Değil |
+| `TEMPNAME` | varchar |  | Tasarım adı |
+| `EXPLANATION` | varchar |  | Tasarım açıklaması |
+| `DATASIZE` | int |  | Veri uzunluğu |
+| `UPDATEINFO_CREATEDBY` | smallint |  | Kaydı Oluşturan Kullanıcının Kodu |
+| `UPDATEINFO_CREATEDDATE` | datetime |  | Kaydın Oluşturulduğu Tarih |
+| `UPDATEINFO_CREATEDHOUR` | smallint |  | Kaydın Oluşturulduğu Saat |
+| `UPDATEINFO_CREATEDMIN` | smallint |  | Kaydın Oluşturulduğu Dakika |
+| `UPDATEINFO_CREATEDSEC` | smallint |  | Kaydın Oluşturulduğu Saniye |
+| `UPDATEINFO_MODIFIEDBY` | smallint |  | Kaydı Değiştiren Kullanıcının Kodu |
+| `UPDATEINFO_MODIFIEDDATE` | datetime |  | Kaydın Değiştirildiği Tarih |
+| `UPDATEINFO_MODIFIEDHOUR` | smallint |  | Kaydın Değiştirildiği Saat |
+| `UPDATEINFO_MODIFIEDMIN` | smallint |  | Kaydın Değiştirildiği Dakika |
+| `UPDATEINFO_MODIFIEDSEC` | smallint |  | Kaydın Değiştirildiği Saniye |
+| `LDATA` | image |  | İç kullanım |
+
+**İndeksler:** `DATATYPE` + `OWNERID` + `INSTANCE` + `DEFAULTFLG` + `LOGICALREF`; `DATATYPE` + `OWNERID` + `INSTANCE` + `TEMPNAME` + `LOGICALREF`
+
+
+## LOGRPFLT
+
+Logo rapor filtreleri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `DATATYPE` | smallint |  | Veri türü |
+| `OWNERID` | int |  | Sahibi |
+| `INSTANCE` | int |  | Örnek |
+| `DEFAULTFLG` | smallint |  | Öndeğer |
+| `TEMPNAME` | varchar |  | Tasarım/filtre adı |
+| `EXPLANATION` | varchar |  | Açıklama |
+| `DATASIZE` | int |  | Veri boyutu |
+| `UPDATEINFO_CREATEDBY` | smallint |  | Oluşturan kullanıcı * |
+| `UPDATEINFO_CREATEDDATE` | datetime |  | Oluşturulma tarihi * |
+| `UPDATEINFO_CREATEDHOUR` | smallint |  | Oluşturulma saati * |
+| `UPDATEINFO_CREATEDMIN` | smallint |  | Oluşturulma dakikası * |
+| `UPDATEINFO_CREATEDSEC` | smallint |  | Oluşturulma saniyesi * |
+| `UPDATEINFO_MODIFIEDBY` | smallint |  | Değiştiren kullanıcı * |
+| `UPDATEINFO_MODIFIEDDATE` | datetime |  | Değiştirilme tarihi * |
+| `UPDATEINFO_MODIFIEDHOUR` | smallint |  | Değiştirilme saati * |
+| `UPDATEINFO_MODIFIEDMIN` | smallint |  | Değiştirilme dakikası * |
+| `UPDATEINFO_MODIFIEDSEC` | smallint |  | Değiştirilme saniyesi * |
+| `USERDEFAULT` | smallint |  | Kullanıcı öndeğeri |
+| `USERNR` | int |  | Kullanıcı numarası |
+| `AUTHCODE` | varchar |  | Yetki kodu * |
+| `WEBDEFFLG` | smallint |  | Web öndeğeri * |
+| `LDATA` | image |  | İkili veri içeriği * |
+
+**İndeksler:** `DATATYPE` + `OWNERID` + `INSTANCE` + `DEFAULTFLG`; `DATATYPE` + `OWNERID` + `INSTANCE` + `TEMPNAME`
+
+
+## LOGRPLAYS
+
+Logo rapor tasarımları *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `DATATYPE` | smallint |  | Veri türü |
+| `OWNERID` | int |  | Sahibi |
+| `INSTANCE` | int |  | Örnek |
+| `DEFAULTFLG` | smallint |  | Öndeğer |
+| `TEMPNAME` | varchar |  | Tasarım/filtre adı |
+| `EXPLANATION` | varchar |  | Açıklama |
+| `DATASIZE` | int |  | Veri boyutu |
+| `UPDATEINFO_CREATEDBY` | smallint |  | Oluşturan kullanıcı * |
+| `UPDATEINFO_CREATEDDATE` | datetime |  | Oluşturulma tarihi * |
+| `UPDATEINFO_CREATEDHOUR` | smallint |  | Oluşturulma saati * |
+| `UPDATEINFO_CREATEDMIN` | smallint |  | Oluşturulma dakikası * |
+| `UPDATEINFO_CREATEDSEC` | smallint |  | Oluşturulma saniyesi * |
+| `UPDATEINFO_MODIFIEDBY` | smallint |  | Değiştiren kullanıcı * |
+| `UPDATEINFO_MODIFIEDDATE` | datetime |  | Değiştirilme tarihi * |
+| `UPDATEINFO_MODIFIEDHOUR` | smallint |  | Değiştirilme saati * |
+| `UPDATEINFO_MODIFIEDMIN` | smallint |  | Değiştirilme dakikası * |
+| `UPDATEINFO_MODIFIEDSEC` | smallint |  | Değiştirilme saniyesi * |
+| `USERDEFAULT` | smallint |  | Kullanıcı öndeğeri |
+| `USERNR` | int |  | Kullanıcı numarası |
+| `AUTHCODE` | varchar |  | Yetki kodu * |
+| `WEBDEFFLG` | smallint |  | Web öndeğeri * |
+| `LDATA` | image |  | İkili veri içeriği * |
+
+**İndeksler:** `DATATYPE` + `OWNERID` + `INSTANCE` + `DEFAULTFLG`; `DATATYPE` + `OWNERID` + `INSTANCE` + `TEMPNAME`
+
+
+## L_TABLELAYS
+
+Tablo tasarımları *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `DATATYPE` | smallint |  | Veri türü |
+| `OWNERID` | int |  | Sahibi |
+| `INSTANCE` | int |  | Örnek |
+| `DEFAULTFLG` | smallint |  | Öndeğer |
+| `TEMPNAME` | varchar |  | Tasarım/filtre adı |
+| `EXPLANATION` | varchar |  | Açıklama |
+| `DATASIZE` | int |  | Veri boyutu |
+| `UPDATEINFO_CREATEDBY` | smallint |  | Oluşturan kullanıcı * |
+| `UPDATEINFO_CREATEDDATE` | datetime |  | Oluşturulma tarihi * |
+| `UPDATEINFO_CREATEDHOUR` | smallint |  | Oluşturulma saati * |
+| `UPDATEINFO_CREATEDMIN` | smallint |  | Oluşturulma dakikası * |
+| `UPDATEINFO_CREATEDSEC` | smallint |  | Oluşturulma saniyesi * |
+| `UPDATEINFO_MODIFIEDBY` | smallint |  | Değiştiren kullanıcı * |
+| `UPDATEINFO_MODIFIEDDATE` | datetime |  | Değiştirilme tarihi * |
+| `UPDATEINFO_MODIFIEDHOUR` | smallint |  | Değiştirilme saati * |
+| `UPDATEINFO_MODIFIEDMIN` | smallint |  | Değiştirilme dakikası * |
+| `UPDATEINFO_MODIFIEDSEC` | smallint |  | Değiştirilme saniyesi * |
+| `USERDEFAULT` | smallint |  | Kullanıcı öndeğeri |
+| `USERNR` | int |  | Kullanıcı numarası |
+| `AUTHCODE` | varchar |  | Yetki kodu * |
+| `WEBDEFFLG` | smallint |  | Web öndeğeri * |
+| `LDATA` | image |  | İkili veri içeriği * |
+
+**İndeksler:** `DATATYPE` + `OWNERID` + `INSTANCE` + `DEFAULTFLG`; `DATATYPE` + `OWNERID` + `INSTANCE` + `TEMPNAME`; `DATATYPE` + `OWNERID` + `INSTANCE` + `DEFAULTFLG`; `DATATYPE` + `OWNERID` + `INSTANCE` + `TEMPNAME`; `DATATYPE` + `OWNERID` + `INSTANCE` + `DEFAULTFLG`; `DATATYPE` + `OWNERID` + `INSTANCE` + `TEMPNAME`; `DATATYPE` + `OWNERID` + `INSTANCE` + `DEFAULTFLG`; `DATATYPE` + `OWNERID` + `INSTANCE` + `TEMPNAME`; `DATATYPE` + `OWNERID` + `INSTANCE` + `DEFAULTFLG`; `DATATYPE` + `OWNERID` + `INSTANCE` + `TEMPNAME`; `DATATYPE` + `OWNERID` + `INSTANCE` + `DEFAULTFLG`; `DATATYPE` + `OWNERID` + `INSTANCE` + `TEMPNAME`
+
+
+## L_DYNREP
+
+Dinamik raporlar *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `REPID` | int |  | Rapor kimliği * |
+| `MODULEID` | smallint |  | Modül kimliği * |
+| `REPORTGRPID` | smallint |  | Rapor grubu kimliği * |
+| `ACTIVE` | smallint |  | Kullanım durumu (0: kullanımda, 1: kullanım dışı) |
+| `REPORTOWNER` | smallint |  | Rapor sahibi * |
+| `REPORTTYPE` | smallint |  | Rapor türü * |
+| `GETTFROMFILTER` | smallint |  |  |
+| `PRNTTALLPAGES` | smallint |  |  |
+| `GETSHWDETFILTER` | smallint |  |  |
+| `ENGINEVER` | int |  | Rapor motoru sürümü * |
+| `REPORTVER` | varchar |  | Rapor sürümü * |
+| `DONTPRNTMSTRDETNOTEX` | smallint |  |  |
+| `NAME` | varchar |  | Ad/açıklama |
+| `NAME_LNGLISTID` | int |  |  |
+| `TITLE` | varchar |  | Unvan/başlık |
+| `TITLE_LNGLISTID` | int |  |  |
+| `DBTYPE` | smallint |  |  |
+| `USERCANSORTGRP` | smallint |  |  |
+| `FLNAMEFORNAV` | varchar |  |  |
+| `LDATA` | image |  | İkili veri içeriği * |
+
+**İndeksler:** `REPID`
+
+
+## L_DYNREPUSRR
+
+Dinamik rapor kullanıcı yetkileri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `USERNR` | smallint |  | Kullanıcı numarası |
+| `REPID` | int |  | Rapor kimliği * |
+| `ALLOWCUSTDSGN` | smallint |  |  |
+| `ALLOWCUSTDSGNSEL` | smallint |  |  |
+| `ALLOWUSEREPORT` | smallint |  |  |
+| `FIRMNR` | smallint |  | Firma Numarası |
+
+**İndeksler:** `USERNR` + `FIRMNR`
+
+
+## LG_XXX_GAUGPARAM
+
+Gösterge (grafik) parametreleri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `USERNR` | smallint |  | Kullanıcı numarası |
+| `GAUGTYPE` | smallint |  | Gösterge Türü |
+| `CARDREF` | int |  | Kart Referansı |
+| `BRANCH` | smallint |  | İşyeri |
+| `CURRTYPE` | smallint |  | Döviz Türü |
+| `CARDTYPE` | smallint |  | Kart Türü |
+| `ANTIALS` | smallint |  |  |
+| `SHOWMARGIN` | smallint |  | Kenar boşluğunu göster * |
+| `SHOWCIRCLES` | smallint |  | Daireleri göster * |
+| `SHOWMAINTICKS` | smallint |  | Ana çizgileri göster * |
+| `SHOWSUBTICKS` | smallint |  | Ara çizgileri göster * |
+| `SHOWINDICATORMIN` | smallint |  |  |
+| `SHOWINDICATORMID` | smallint |  |  |
+| `SHOWINDICATORMAX` | smallint |  |  |
+| `SHOWVALUES` | smallint |  | Değerleri göster * |
+| `SHOWCENTER` | smallint |  | Merkezi göster * |
+| `SHOWFRAME` | smallint |  | Çerçeveyi göster * |
+| `SHOW3D` | smallint |  | Üç boyutlu göster * |
+| `SHOWCAPTION` | smallint |  | Başlığı göster * |
+| `INDMIN` | int |  |  |
+| `INDMAX` | int |  |  |
+| `CENTRADIUS` | int |  |  |
+| `CIRCRADIUS` | int |  |  |
+| `SCALE` | int |  | Ölçek * |
+| `SCALEST` | int |  |  |
+| `ANGLE` | int |  | Açı * |
+| `AWIDTH` | int |  |  |
+| `NMAINT` | int |  |  |
+| `LMAINT` | int |  |  |
+| `LSUBT` | int |  |  |
+| `CAPT` | varchar |  |  |
+| `MINC` | int |  |  |
+| `MIDC` | int |  |  |
+| `MAXC` | int |  |  |
+| `FACEC` | int |  |  |
+| `TICKSC` | int |  |  |
+| `VALUEC` | int |  |  |
+| `CAPTIONC` | int |  |  |
+| `ARROWC` | int |  |  |
+| `MARGINC` | int |  |  |
+| `CENTERC` | int |  |  |
+| `CIRCLEC` | int |  |  |
+| `TIMEINTERVAL` | float |  | Zaman aralığı * |
+| `BEGDATE` | datetime |  | Başlangıç tarihi |
+| `ENDDATE` | datetime |  | Bitiş Tarihi |
+| `HORZROTATE` | smallint |  |  |
+| `VERTROTATE` | smallint |  |  |
+| `RATE3B` | smallint |  |  |
+| `ENLARGERATE` | smallint |  |  |
+| `VARIANTREF` | int |  | Varyant referansı * |
+
+**İndeksler:** `USERNR` + `GAUGTYPE`
+
+
+## LG_XXX_REPQUEUE
+
+Rapor kuyruğu *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `TASKID` | int |  | Görev kimliği * |
+| `QUEUEID` | varchar |  | Kuyruk kimliği * |
+| `DEVTYPE` | smallint |  |  |
+| `GRIDTYPE` | smallint |  |  |
+| `CUSTDSGREF` | int |  |  |
+| `FILTERREF` | int |  | Satış etkinlikleri ağacı malzeme filtreleri referansı |
+| `QUEUEDATE` | datetime |  | Kuyruğa alınma tarihi * |
+| `QUEUETIME` | int |  | Kuyruk süresi |
+| `STATUS` | smallint |  | Durum |
+| `RESULT` | smallint |  | Sonuç * |
