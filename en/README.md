@@ -52,7 +52,7 @@ A reference to the tables of the Logo Tiger database, grouped by module. Logo Ti
 - [List of all tables](https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablolar.html): a separate page for each table
 - [Versions and changes](CHANGELOG.md)
 - [Quick start: most used tables and codes](guide/tables.md)
-- [Ready-made reports](reports/README.md): aging, overdue receivables, stock by warehouse, profitability, VAT and more
+- [Ready-made reports](reports/README.md): aging, overdue receivables, stock by warehouse, profitability, VAT, inventory turnover, purchasing performance, VAT check and more
 - [Example queries](guide/example-queries.sql)
 - [Table relationships](guide/relations.md)
 - [Common mistakes](guide/common-mistakes.md)

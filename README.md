@@ -52,7 +52,7 @@ Logo Tiger veritabanındaki tablolar için modüllere ayrılmış Türkçe başv
 - [Bütün tabloların listesi](https://denizcankelle.github.io/tiger.tablo.rehberi/tablolar.html): her tablo için ayrı sayfa
 - [Sürüm ve değişiklikler](DEGISIKLIKLER.md)
 - [Hızlı başlangıç: sık kullanılan tablolar ve kodlar](tiger/tablolar.md)
-- [Hazır raporlar](tiger/raporlar/README.md): yaşlandırma, vadesi geçenler, ambar stoku, kârlılık, KDV ve diğerleri
+- [Hazır raporlar](tiger/raporlar/README.md): yaşlandırma, vadesi geçenler, ambar stoku, kârlılık, KDV, stok devir hızı, satınalma performansı, KDV kontrolü ve diğerleri
 - [Örnek sorgular](tiger/ornek-sorgular.sql)
 - [Tablo ilişki şeması](tiger/iliski-semasi.md)
 - [Sık yapılan hatalar](tiger/sik-yapilan-hatalar.md)
