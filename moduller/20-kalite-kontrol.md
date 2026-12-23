@@ -47,7 +47,7 @@ Kalite kontrol kriterleri
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `CODE` | varchar | 25 | Kalite Kontrol Satır Kodu |
-| `NAME` | varchar | 51 | Kalite Kontrol Satır aÃ§Ä±klamasÄ± |
+| `NAME` | varchar | 51 | Kalite kontrol satırı açıklaması |
 | `SETREF` | int |  | Kalite Kontrol Seti referansı |
 | `QTYPE` | smallint |  | Türü (0: Nicel, 1: Nitel) |
 | `QUNIT` | varchar | 11 | Kalite Kontrol Unit |
