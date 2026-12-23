@@ -7,7 +7,7 @@
 | [`LG_XXX_SRVCARD`](#lg_xxx_srvcard) | Alınan ve verilen hizmet kartları | 27 |
 | [`LG_XXX_SRVUNITA`](#lg_xxx_srvunita) | Hizmet kartına atanan birimler | 5 |
 | [`LG_XXX_XX_SRVTOT`](#lg_xxx_xx_srvtot) | Hizmet kartlarının aylık alış/satış toplamları | 9 |
-| [`LG_XXX_XX_SRVNUMS`](#lg_xxx_xx_srvnums) | Hizmet kartlarının toplamları | 8 |
+| [`LG_XXX_XX_SRVNUMS`](#lg_xxx_xx_srvnums) | Hizmet kartlarının toplamları | 7 |
 
 ## LG_XXX_SRVCARD
 
@@ -117,7 +117,6 @@ Hizmet kartlarının toplamları
 | `DURATION` | smallint |  | Süre |
 | `ORDERED` | float |  | Verilen sipariş miktarı |
 | `SHIPPED` | float |  | Sevkedilen Miktar |
-| `LAST TRDATE` | datetime |  | Hareket gördüğü son tarih |
 | `LASTTRDATE` | datetime |  | Son Hareket Tarihi † |
 
 **İlişkiler**

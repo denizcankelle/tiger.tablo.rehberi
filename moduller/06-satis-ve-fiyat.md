@@ -35,18 +35,18 @@ Alış ve satış fiyatları
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `CARDREF` | varchar |  | Kart Referansı |
+| `CARDREF` | int |  | Kart Referansı |
 | `CLIENTCODE` | varchar | 17 | Cari Hesap Kodu |
-| `CLSPECODE` | int |  | Cari Hesap Özel Kodu |
-| `PAYPLANREF` | float |  | Ödeme Planı Referansı |
-| `PRICE` | int |  | Birim fiyat |
-| `UOMREF` | smallint |  | Birim referansı |
-| `INCVAT` | smallint |  | KDV dahil / hariç |
+| `CLSPECODE` | varchar |  | Cari Hesap Özel Kodu |
+| `PAYPLANREF` | int |  | Ödeme Planı Referansı |
+| `PRICE` | float |  | Birim fiyat |
+| `UOMREF` | int |  | Birim referansı |
+| `INCVAT` | smallint |  | KDV (0: Hariç, 1: Dahil) |
 | `CURRENCY` | smallint |  | Döviz Türü |
-| `PRIORITY` | smallint |  | KDV (0: Hariç, 1: Dahil) |
-| `PTYPE` | smallint |  | Fiyat türü (1: Satınalam fiyatı; 2: Satış fiyatı) |
-| `MTRLTYPE` | int |  | Malzeme Türü |
-| `LEADTIME` | datetime |  | Fiyat türü (1: Alım fiyatları, 2: Satış fiyatları) |
+| `PRIORITY` | smallint |  | Öncelik |
+| `PTYPE` | smallint |  | Fiyat türü (1: Satınalma fiyatı; 2: Satış fiyatı) |
+| `MTRLTYPE` | smallint |  | Malzeme Türü |
+| `LEADTIME` | int |  | Temin süresi |
 | `BEGDATE` | datetime |  | Başlangıç tarihi |
 | `ENDDATE` | datetime |  | Bitiş Tarihi † |
 | `CONDITION` | varchar | 81 | Koşul † |
@@ -55,11 +55,11 @@ Alış ve satış fiyatları
 | `WFSTATUS` | int |  | Kullanımda Değil † |
 | `UNITCONVERT` | smallint |  | Birim çevrimi yapılacak † |
 | `EXTACCESSFLAGS` | int |  | 1. E-iş ortamında erişilebilir 2. Satış noktalarında erişilebilir † |
-| `CYPHCODE` | varchar | 11 | 1. E-iş ortamında geçerli 2. Satış noktalarında geçerli † |
+| `CYPHCODE` | varchar | 11 | Yetki Kodu † |
 | `ORGLOGOID` | varchar | 25 | Veri Merkezi † |
 | `TRADINGGRP` | varchar | 17 | Ticari İşlem Grubu † |
 | `BEGTIME` | int |  | Başlangıç Zamanı † |
-| `ENDTIME` | int |  | Bitiş Tarihi † |
+| `ENDTIME` | int |  | Bitiş Zamanı † |
 | `DEFINITION_` | varchar | 51 | Açıklama † |
 | `CODE` | varchar | 25 | Kod † |
 | `GRPCODE` | varchar | 17 | Grup Kodu † |

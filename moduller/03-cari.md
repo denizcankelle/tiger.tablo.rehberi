@@ -165,16 +165,16 @@ Cari hesap fişlerinin başlık bilgileri
 | `DATE_` | datetime |  | Tarih |
 | `DOCODE` | varchar | 9 | Belge Numarası |
 | `TRCODE` | smallint |  | Hareket türü (1: Nakit tahsilat, 2: Borç ödeme, 3: Borç dekontu, 4: Alacak dekontu, 5: Virman fişi, 6: Kur farkı fişi, 12: Özel fiş, 14: Açılış fişi, 41: Verilen vade farkı faturası, 42: Alınan vade farkı faturası) |
-| `SPECCODE` | varchar | 11 | Özel Kod |
+| `SPECCODE` | varchar | 11 | Özel Kod (yeni sürümde `SPECODE`) |
 | `CYPHCODE` | varchar | 11 | Yetki Kodu |
 | `BRANCH` | smallint |  | İşyeri |
-| `DEPARTMENT` | smallint |  | Bölüm |
+| `DEPARTMENT` | smallint |  | Bölüm (yeni sürümde `DEPARMENT`) |
 | `GENEXP1` | varchar | 51 | Açıklama |
 | `GENEXP2` | varchar | 51 | Açıklama |
 | `GENEXP3` | varchar | 51 | Açıklama |
 | `GENEXP4` | varchar | 51 | Açıklama |
-| `DEBIT` | float |  | Borç |
-| `CREDIT` | float |  | Alacak |
+| `DEBIT` | float |  | Borç (yeni sürümde `DEBITTOT`) |
+| `CREDIT` | float |  | Alacak (yeni sürümde `CREDITTOT`) |
 | `REPDEBIT` | float |  | Borç (RD) |
 | `REPCREDIT` | float |  | Alacak (RD) |
 | `ACCOUNTED` | smallint |  | Muhasebeleşen hesap referansı |
@@ -189,7 +189,7 @@ Cari hesap fişlerinin başlık bilgileri
 | `LINEEXCTYP` | smallint |  | Döviz Türü (Satır) |
 | `TEXTINC` | smallint |  | Detay açıklama var (1: Evet, 0: Hayır) |
 | `WFSTATUS` | int |  | Kullanımda Değil † |
-| `TIME` | int |  | Zaman † |
+| `TIME` | int |  | Zaman (yeni sürümde `FTIME`) † |
 | `CLCARDREF` | int |  | Müşteri Kartı referansı † |
 | `BANKACCREF` | int |  | Banka Hesabı referansı † |
 | `BNACCREF` | int |  | EMUHACC LOGICALREF † |

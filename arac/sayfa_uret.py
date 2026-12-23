@@ -93,7 +93,7 @@ def sayfa(baslik, ozet, yol, govde, kok, veri=None):
 {govde}
 <footer>
 <p>{A['uyari']}</p>
-<p><a href="{kok}">Tablo ve alan ara</a>, <a href="{kok}tablolar.html">bütün tablolar</a>, <a href="{PORTAL}karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="{DEPO}">GitHub deposu</a></p>
+<p><a href="{kok}">Tablo ve alan ara</a>, <a href="{kok}tablolar.html">bütün tablolar</a>, <a href="{PORTAL}karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="{DEPO}">GitHub deposu</a></p>
 </footer>
 </main>
 </body>
@@ -135,7 +135,7 @@ def tablo_sayfasi(t, adlar, gelen):
             g.append("</tbody></table>")
     if t["cds"]:
         g.append(f"<h2>Yayımlanmış CDS görünümü</h2>\n<p><code>{e(t['cds'])}</code></p>")
-    capa = re.sub(r"[^\w-]", "", ad.lower())
+    capa = re.sub(r"[^\w-]", "", ad.lower().replace(" ", "-"))
     g.append(f'<p><a href="{DEPO}/blob/main/moduller/{t["dosya"]}#{capa}">GitHub\'da aç</a>, '
              f'<a href="{DEPO}/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>')
     veri = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [

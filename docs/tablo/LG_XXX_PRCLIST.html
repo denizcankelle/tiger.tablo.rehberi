@@ -19,18 +19,18 @@
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
-<tr><td><code>CARDREF</code></td><td>Kart Referansı</td><td>varchar</td></tr>
+<tr><td><code>CARDREF</code></td><td>Kart Referansı</td><td>int</td></tr>
 <tr><td><code>CLIENTCODE</code></td><td>Cari Hesap Kodu</td><td>varchar (17)</td></tr>
-<tr><td><code>CLSPECODE</code></td><td>Cari Hesap Özel Kodu</td><td>int</td></tr>
-<tr><td><code>PAYPLANREF</code></td><td>Ödeme Planı Referansı</td><td>float</td></tr>
-<tr><td><code>PRICE</code></td><td>Birim fiyat</td><td>int</td></tr>
-<tr><td><code>UOMREF</code></td><td>Birim referansı</td><td>smallint</td></tr>
-<tr><td><code>INCVAT</code></td><td>KDV dahil / hariç</td><td>smallint</td></tr>
+<tr><td><code>CLSPECODE</code></td><td>Cari Hesap Özel Kodu</td><td>varchar</td></tr>
+<tr><td><code>PAYPLANREF</code></td><td>Ödeme Planı Referansı</td><td>int</td></tr>
+<tr><td><code>PRICE</code></td><td>Birim fiyat</td><td>float</td></tr>
+<tr><td><code>UOMREF</code></td><td>Birim referansı</td><td>int</td></tr>
+<tr><td><code>INCVAT</code></td><td>KDV (0: Hariç, 1: Dahil)</td><td>smallint</td></tr>
 <tr><td><code>CURRENCY</code></td><td>Döviz Türü</td><td>smallint</td></tr>
-<tr><td><code>PRIORITY</code></td><td>KDV (0: Hariç, 1: Dahil)</td><td>smallint</td></tr>
-<tr><td><code>PTYPE</code></td><td>Fiyat türü (1: Satınalam fiyatı; 2: Satış fiyatı)</td><td>smallint</td></tr>
-<tr><td><code>MTRLTYPE</code></td><td>Malzeme Türü</td><td>int</td></tr>
-<tr><td><code>LEADTIME</code></td><td>Fiyat türü (1: Alım fiyatları, 2: Satış fiyatları)</td><td>datetime</td></tr>
+<tr><td><code>PRIORITY</code></td><td>Öncelik</td><td>smallint</td></tr>
+<tr><td><code>PTYPE</code></td><td>Fiyat türü (1: Satınalma fiyatı; 2: Satış fiyatı)</td><td>smallint</td></tr>
+<tr><td><code>MTRLTYPE</code></td><td>Malzeme Türü</td><td>smallint</td></tr>
+<tr><td><code>LEADTIME</code></td><td>Temin süresi</td><td>int</td></tr>
 <tr><td><code>BEGDATE</code></td><td>Başlangıç tarihi</td><td>datetime</td></tr>
 <tr><td><code>ENDDATE</code></td><td>Bitiş Tarihi †</td><td>datetime</td></tr>
 <tr><td><code>CONDITION</code></td><td>Koşul †</td><td>varchar (81)</td></tr>
@@ -39,11 +39,11 @@
 <tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil †</td><td>int</td></tr>
 <tr><td><code>UNITCONVERT</code></td><td>Birim çevrimi yapılacak †</td><td>smallint</td></tr>
 <tr><td><code>EXTACCESSFLAGS</code></td><td>1. E-iş ortamında erişilebilir 2. Satış noktalarında erişilebilir †</td><td>int</td></tr>
-<tr><td><code>CYPHCODE</code></td><td>1. E-iş ortamında geçerli 2. Satış noktalarında geçerli †</td><td>varchar (11)</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Yetki Kodu †</td><td>varchar (11)</td></tr>
 <tr><td><code>ORGLOGOID</code></td><td>Veri Merkezi †</td><td>varchar (25)</td></tr>
 <tr><td><code>TRADINGGRP</code></td><td>Ticari İşlem Grubu †</td><td>varchar (17)</td></tr>
 <tr><td><code>BEGTIME</code></td><td>Başlangıç Zamanı †</td><td>int</td></tr>
-<tr><td><code>ENDTIME</code></td><td>Bitiş Tarihi †</td><td>int</td></tr>
+<tr><td><code>ENDTIME</code></td><td>Bitiş Zamanı †</td><td>int</td></tr>
 <tr><td><code>DEFINITION_</code></td><td>Açıklama †</td><td>varchar (51)</td></tr>
 <tr><td><code>CODE</code></td><td>Kod †</td><td>varchar (25)</td></tr>
 <tr><td><code>GRPCODE</code></td><td>Grup Kodu †</td><td>varchar (17)</td></tr>
@@ -63,7 +63,7 @@
 <p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/moduller/06-satis-ve-fiyat.md#lg_xxx_prclist">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
 <footer>
 <p>* yalnızca adına bakılarak yorumlandı. † yalnızca eski sürüm listesinde geçiyor. ‡ yeni sürüm alanı, sürümünüzde kontrol edin. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
-<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub deposu</a></p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">programlar arası tablo karşılıkları</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub deposu</a></p>
 </footer>
 </main>
 </body>
