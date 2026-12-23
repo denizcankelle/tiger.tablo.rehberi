@@ -4,6 +4,8 @@ Logo Tiger veritabanındaki tablolar için modüllere ayrılmış Türkçe başv
 
 > **Not:** Açıklamaların bir bölümü yapay zekâ yardımıyla hazırlanmıştır. Bu proje Logo Yazılım'ın resmî dokümanı değildir ve hata içerebilir. Tablolar sürüme göre değişebilir; kullanmadan önce kendi veritabanınızda kontrol edin.
 
+**[Tablo, alan veya hazır sorgu arayın](https://denizcankelle.github.io/tiger.tablo.rehberi/)** (telefonda da çalışır)
+
 ## Modüller
 
 | Modül | Tablo sayısı |
@@ -45,7 +47,10 @@ Logo Tiger veritabanındaki tablolar için modüllere ayrılmış Türkçe başv
 ## Diğer dosyalar
 
 - [Hızlı başlangıç: sık kullanılan tablolar ve kodlar](tiger/tablolar.md)
+- [Hazır raporlar](tiger/raporlar/README.md): yaşlandırma, vadesi geçenler, ambar stoku, kârlılık, KDV ve diğerleri
 - [Örnek sorgular](tiger/ornek-sorgular.sql)
+
+Netsis kullanıyorsanız: [Netsis Tablo Rehberi](https://github.com/denizcankelle/netsis-tablo-rehberi)
 
 ## Okuma notları
 
@@ -83,6 +88,10 @@ Bu rehber aşağıdaki açık kaynak projelerden derlendi. Metinler birleştiril
 
 ## Katkı
 
-Eksik veya hatalı bir açıklama görürseniz Issue ya da Pull Request açabilirsiniz. Gerçek müşteri verisi, şifre veya bağlantı bilgisi paylaşmayın.
+Eksik veya hatalı bir açıklama görürseniz [düzeltme formunu](https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml) doldurun ya da Pull Request açın. Gerçek müşteri verisi, şifre veya bağlantı bilgisi paylaşmayın. Modül sayfalarını veya raporları değiştirdikten sonra `python arac/veri_uret.py` komutuyla arama verisini yenileyin.
+
+## Lisans
+
+[Apache 2.0](LICENSE). Kaynak projelerin bildirimleri [NOTICE](NOTICE) dosyasındadır.
 
 Logo ve Tiger ilgili sahiplerinin markalarıdır.

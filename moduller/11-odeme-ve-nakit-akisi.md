@@ -28,7 +28,7 @@
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `CARDREF` | int |  | &lt;nobr>Cari Hesap Kartı referansı |
+| `CARDREF` | int |  | Cari Hesap Kartı referansı |
 | `DATE_` | datetime |  | Tarih |
 | `MODULENR` | smallint |  | Kart modül numarası (4: fatura 5: cari hesap 6: çek/senet 7: banka 10: kasa hareketi 61-62: çek/senet - cari hesap hareketi) |
 | `SIGN` | smallint |  | Borç/Alacak İşareti |
