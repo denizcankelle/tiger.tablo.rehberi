@@ -2,6 +2,11 @@
 
 [← Home](README.md) · [Türkçe](../DEGISIKLIKLER.md)
 
+## 1.5.0 (2026-12-23)
+
+- New module: Payroll and Human Resources (Logo Bordro Plus). 110 tables, including employees, timesheets, assignments and leave; 15 of them with fields
+- Offer tables added to the CRM module: `LG_OFFER`, `LG_OFFALTER`, `LG_OFFTRNS`
+
 ## 1.4.0 (2026-12-23)
 
 - English version added: table and field descriptions, guides, 8 reports and the search page

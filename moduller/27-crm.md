@@ -1,6 +1,6 @@
 # CRM Modülü
 
-[← Ana sayfa](../README.md) · 19 tablo
+[← Ana sayfa](../README.md) · 22 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
@@ -23,6 +23,9 @@
 | [`LG_XXX_SECTORSUB`](#lg_xxx_sectorsub) | Alt sektörler * | 4 |
 | [`LG_XXX_MBSCRMRELF`](#lg_xxx_mbscrmrelf) | CRM eşleştirme kayıtları (firma bazında) | 20 |
 | [`LG_XXX_XX_MBSCRMRELP`](#lg_xxx_xx_mbscrmrelp) | CRM eşleştirme kayıtları (dönem bazında) | 20 |
+| [`LG_OFFER`](#lg_offer) | Teklifler † | 16 |
+| [`LG_OFFALTER`](#lg_offalter) | Teklif alternatifleri (tutar ve koşullarıyla) † | 66 |
+| [`LG_OFFTRNS`](#lg_offtrns) | Teklif satırları † | 103 |
 
 ## LG_CSTVND
 
@@ -623,3 +626,260 @@ CRM eşleştirme kayıtları (dönem bazında)
 | `CRMMODIFIEDSEC` | smallint |  | Değiştirilme Saniyesi (CRM) |
 
 **İndeksler:** `LOGOREF` + `RECTYPE`; `CRMGUID` + `RECTYPE`; `RECTYPE`
+
+## LG_OFFER
+
+Teklifler †
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `TYP` | smallint |  | Teklif türü (1: Satış, 2: Satınalma) |
+| `TRCODE` | smallint |  | Teklif türü (1: Satış, 2: Satınalma) |
+| `VALIDITY` | int |  | Geçerlilik |
+| `REVISNR` | varchar | 11 | Revizyon numarası |
+| `REVISREF` | int |  | Revizyon referansı |
+| `CUSTVNDREF` | int |  | Müşteri veya tedarikçi referansı |
+| `CUSTREFNO` | varchar | 11 | Müşterinin referans numarası |
+| `ACTIVITYREF` | int |  | Satış aktivitesi referansı |
+| `SALESMANREF` | int |  | Satış Temsilcisi Referansı |
+| `SHPTYPCOD` | varchar | 13 | Teslimat Şekli |
+| `SHPAGNCOD` | varchar | 13 | Taşıyıcı Kodu |
+| `TRADINGGRP` | varchar | 17 | Ticari İşlem Grubu |
+| `APPROVAL` | smallint |  | Teklif durumu |
+| `VALIDALTNR` | smallint |  | Geçerli alternatifin numarası |
+| `OPPORREF` | int |  | Satış fırsatı referansı |
+
+Sistem alanları: `SITEID`, `ORGLOGICREF`, `RECSTATUS`
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `CUSTVNDREF` | [`LG_CSTVND`](#lg_cstvnd) |  |
+| `ACTIVITYREF` | [`LG_SLSACTIV`](#lg_slsactiv) |  |
+| `SALESMANREF` | [`LG_XXX_SLSMAN`](06-satis-ve-fiyat.md#lg_xxx_slsman) |  |
+| `OPPORREF` | [`LG_SLSOPPOR`](#lg_slsoppor) |  |
+
+## LG_OFFALTER
+
+Teklif alternatifleri (tutar ve koşullarıyla) †
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `TRCODE` | smallint |  | Kullanımda Değil |
+| `FICHENO` | varchar | 9 | Teklif numarası |
+| `DATE_` | datetime |  | Tarih |
+| `TIME_` | int |  | Zaman |
+| `DOCODE` | varchar | 9 | Belge Numarası |
+| `SPECODE` | varchar | 11 | Özel Kod |
+| `CYPHCODE` | varchar | 11 | Yetki Kodu |
+| `CLIENTREF` | int |  | Kullanımda Değil |
+| `RECVREF` | int |  | Kullanımda Değil |
+| `ACCOUNTREF` | int |  | Kullanımda Değil |
+| `CENTERREF` | int |  | Kullanımda Değil |
+| `SOURCEINDEX` | smallint |  | Ambar Numarası |
+| `SOURCECOSTGRP` | smallint |  | Kaynak Ambar Maliyet Grubu |
+| `UPDCURR` | smallint |  | İrsaliyeye ya da faturaya aktarıldığında fiyatlandırma dövizi güncellenecek |
+| `ADDDISCOUNTS` | float |  | Ek İndirimler |
+| `TOTALDISCOUNTS` | float |  | Toplam İndirimler |
+| `TOTALDISCOUNTED` | float |  | İndirimler Satır Toplamı |
+| `ADDEXPENSES` | float |  | Ek Masraflar |
+| `TOTALEXPENSES` | float |  | Toplam Masraflar |
+| `TOTALPROMOTIONS` | float |  | Toplam Promosyonlar |
+| `TOTALVAT` | float |  | Toplam KDV |
+| `GROSSTOTAL` | float |  | Toplam |
+| `NETTOTAL` | float |  | Net Toplam |
+| `REPORTRATE` | float |  | RD Kuru |
+| `REPORTNET` | float |  | RD Tutarı |
+| `GENEXP1` | varchar | 51 | Genel açıklama 1 |
+| `GENEXP2` | varchar | 51 | Genel açıklama 2 |
+| `GENEXP3` | varchar | 51 | Genel açıklama 3 |
+| `GENEXP4` | varchar | 51 | Genel açıklama 4 |
+| `EXTENREF` | int |  | Kullanımda Değil |
+| `PAYDEFREF` | int |  | Ödeme Planı Referansı |
+| `PRINTCNT` | smallint |  | Basılmış Toplam Hesap |
+| `BRANCH` | smallint |  | İşyeri |
+| `DEPARTMENT` | smallint |  | Bölüm |
+| `STATUS` | smallint |  | Teklifin durumu |
+| `SALESMANREF` | int |  | Satış Temsilcisi Referansı |
+| `SHPTYPCOD` | varchar | 13 | Teslimat Şekli |
+| `SHPAGNCOD` | varchar | 13 | Taşıyıcı Kodu |
+| `GENEXCTYP` | smallint |  | Döviz Türü (Genel) |
+| `LINEEXCTYP` | smallint |  | Döviz Türü (Satır) |
+| `TRADINGGRP` | varchar | 17 | Ticari İşlem Grubu |
+| `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir |
+| `FACTORYNR` | smallint |  | Fabrika Numarası |
+| `WFSTATUS` | int |  | Kullanımda Değil |
+| `SHIPINFOREF` | int |  | Teslimat Bilgisi referansı |
+| `CUSTORDNO` | varchar | 25 | Müşteri Sipariş Fişi Numarası |
+| `SENDCNT` | smallint |  | Gönderilenlerin Sayısı |
+| `DLVCLIENT` | smallint |  | Teslimat Adresi Müşteri Tipi |
+| `DOCTRACKINGNR` | varchar | 21 | Belge İzleme Numarası |
+| `CANCELLED` | smallint |  | İptal Edilmiş |
+| `ORGLOGOID` | varchar | 25 | Kaynak veri merkezi kaydı |
+| `OFFERREF` | int |  | Bağlı olduğu teklif |
+| `OFFALTREF` | int |  | Bağlı teklif alternatifi referansı * |
+| `TYP` | smallint |  | Teklif türü (1: Satış, 2: Satınalma) * |
+| `ALTNR` | smallint |  | Alternatif numarası |
+| `ADVANCEPAYM` | float |  | Avans |
+| `TRCURR` | smallint |  | İD Türü |
+| `TRRATE` | float |  | İşlem dövizi kuru |
+| `TRNET` | float |  | İşlem dövizi tutarı |
+| `PAYMENTTYPE` | smallint |  | Ödeme türü |
+| `ONLYONEPAYLINE` | smallint |  | Tek satırlı ödeme planı |
+| `OPSTAT` | smallint |  | Hareket durumu |
+| `WITHPAYTRANS` | smallint |  | Ödemeli / Ödemesiz? |
+| `PROJECTREF` | int |  | Proje Referansı |
+| `WFLOWCRDREF` | int |  | İş Akış Kartı Referansı |
+
+Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `OFFERREF` | [`LG_OFFER`](#lg_offer) |  |
+| `PAYDEFREF` | [`LG_XXX_PAYPLANS`](11-odeme-ve-nakit-akisi.md#lg_xxx_payplans) |  |
+| `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) |  |
+
+## LG_OFFTRNS
+
+Teklif satırları †
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası |
+| `STOCKREF` | int |  | Satırdaki kart; türünü LINETYPE belirler |
+| `ORDFICHEREF` | int |  | Teklif alternatifi referansı * |
+| `CLIENTREF` | int |  | Teklif alternatifi referansı |
+| `LINETYPE` | smallint |  | Satır türü (0: Malzeme, 1: Promosyon, 2: İndirim, 3: Masraf, 4: Hizmet, 5: Depozito, 6: Karma koli, 7: Karma koli detayı, 8: Sabit kıymet) |
+| `PREVLINEREF` | int |  | Üst Malzeme Sınıfı Satır Referansı |
+| `PREVLINENO` | smallint |  | Üst Malzeme Sınıfı Satır Numarası |
+| `DETLINE` | smallint |  | Detay Satırı |
+| `LINENO_` | smallint |  | Satır numarası |
+| `TRCODE` | smallint |  | Teklif türü (1: Satış, 2: Satınalma) |
+| `DATE_` | datetime |  | Tarih |
+| `TIME_` | int |  | Zaman |
+| `GLOBTRANS` | smallint |  | İndirim, masraf ve promosyonun kapsamı (0: Satır, 1: Genel) |
+| `CALCTYPE` | smallint |  | Tutar Hesabı |
+| `CENTERREF` | int |  | Kullanımda Değil |
+| `ACCOUNTREF` | int |  | Kullanımda Değil |
+| `VATACCREF` | int |  | Kullanımda Değil |
+| `VATCENTERREF` | int |  | Kullanımda Değil |
+| `PRACCREF` | int |  | Kullanımda Değil |
+| `PRCENTERREF` | int |  | Kullanımda Değil |
+| `PRVATACCREF` | int |  | Kullanımda Değil |
+| `PRVATCENREF` | int |  | Kullanımda Değil |
+| `PROMREF` | int |  | Promosyon kartı referansı |
+| `SPECODE` | varchar | 17 | Özel Kod |
+| `DELVRYCODE` | varchar | 5 | Teslimat Kodu |
+| `AMOUNT` | float |  | Tutar |
+| `PRICE` | float |  | Fiyat |
+| `TOTAL` | float |  | Toplam |
+| `SHIPPEDAMOUNT` | float |  | Sevkedilen Miktar |
+| `DISCPER` | float |  | İndirim yüzdesi |
+| `DISTCOST` | float |  | Satıra Dağıtılan Maliyet |
+| `DISTDISC` | float |  | Satıra Dağıtılan İndirim |
+| `DISTEXP` | float |  | Satıra Dağıtılan Masraf |
+| `DISTPROM` | float |  | Satıra Dağıtılan Promosyon |
+| `VAT` | float |  | KDV |
+| `VATAMNT` | float |  | Net KDV Tutarı |
+| `VATMATRAH` | float |  | KDV matrahı |
+| `LINEEXP` | varchar | 31 | Satır Açıklaması |
+| `UOMREF` | int |  | Birim referansı |
+| `USREF` | int |  | Birim Seti Referansı |
+| `UINFO1` | float |  | Çevrim Katsayısı |
+| `UINFO2` | float |  | Çevrim Katsayısı |
+| `UINFO3` | float |  | Boyut Katsayısı3 |
+| `UINFO4` | float |  | Boyut Katsayısı4 |
+| `UINFO5` | float |  | Boyut Katsayısı5 |
+| `UINFO6` | float |  | Boyut Katsayısı6 |
+| `UINFO7` | float |  | Boyut Katsayısı7 |
+| `UINFO8` | float |  | Boyut Katsayısı8 |
+| `VATINC` | smallint |  | KDV dahil / hariç |
+| `CLOSED` | smallint |  | Teklif kapandı |
+| `DORESERVE` | smallint |  | Malzeme Rezerve Edilecek |
+| `INUSE` | smallint |  | Kullanımda |
+| `DUEDATE` | datetime |  | Teslimat tarihi |
+| `PRCURR` | smallint |  | Fiyatlandırma dövizinin türü |
+| `PRPRICE` | float |  | Fiyat (Fiyatlandırma dövizi) |
+| `REPORTRATE` | float |  | Raporlama dövizi kuru * |
+| `BILLEDITEM` | int |  | Kullanımda Değil |
+| `PAYDEFREF` | int |  | Ödeme Planı Referansı |
+| `EXTENREF` | int |  | Kullanımda Değil |
+| `CPSTFLAG` | smallint |  | Karma Koli Satırı |
+| `SOURCEINDEX` | smallint |  | Ambar Numarası |
+| `SOURCECOSTGRP` | smallint |  | Kaynak Ambar Maliyet Grubu |
+| `BRANCH` | smallint |  | İşyeri |
+| `DEPARTMENT` | smallint |  | Bölüm |
+| `LINENET` | float |  | Net Satır Toplamı |
+| `SALESMANREF` | int |  | Satış Temsilcisi Referansı |
+| `STATUS` | smallint |  | Kullanımda Değil |
+| `DREF` | int |  | Dağıtım Şablonu referansı |
+| `TRGFLAG` | smallint |  | Kullanımda Değil |
+| `FACTORYNR` | smallint |  | Kullanımda Değil |
+| `WFSTATUS` | int |  | Kullanımda Değil |
+| `NETDISCFLAG` | smallint |  | Net İndirim Satırı ve Tutar İşareti |
+| `NETDISCPERC` | float |  | Net İndirim Oranı (%) |
+| `NETDISCAMNT` | float |  | Net İndirim Tutarı |
+| `CONDITIONREF` | int |  | Kullanımda Değil |
+| `DISTRESERVED` | float |  | Kullanımda Değil |
+| `ONVEHICLE` | float |  | Kullanımda Değil |
+| `CAMPAIGNREFS1` | int |  | Kampanya Kartı Referansı 1 |
+| `CAMPAIGNREFS2` | int |  | Kampanya Kartı Referansı 2 |
+| `CAMPAIGNREFS3` | int |  | Kampanya Kartı Referansı 3 |
+| `CAMPAIGNREFS4` | int |  | Kampanya Kartı Referansı 4 |
+| `CAMPAIGNREFS5` | int |  | Kampanya Kartı Referansı 5 |
+| `POINTCAMPREF` | int |  | Kampanya puanı referansı |
+| `CAMPPOINT` | float |  | Kampanya Puanı |
+| `PROMCLASITEMREF` | int |  | Promosyon sınıfı referansı (kampanyadan) |
+| `REASONFORNOTSHP` | smallint |  | Sevk edilememe nedeni |
+| `CMPGLINEREF` | int |  | Kampanya Satırı Referansı |
+| `PRRATE` | float |  | Fiyatlandırma dövizi kuru |
+| `GROSSUINFO1` | float |  | Brüt Çevrim Katsayısı 1 |
+| `GROSSUINFO2` | float |  | Brüt Çevrim Katsayısı 2 |
+| `CANCELLED` | smallint |  | İptal Edilmiş |
+| `DEMPEGGEDAMNT` | float |  | Talep karşılamada kullanılan miktar |
+| `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir |
+| `OFFERREF` | int |  | Bağlı olduğu teklif |
+| `ORDERPARAM` | smallint |  | Kullanımda Değil |
+| `ITEMASGREF` | int |  | Kullanımda Değil |
+| `EXIMAMOUNT` | float |  | Kullanımda Değil |
+| `OFFTRANSREF` | int |  | Kullanımda Değil |
+| `ORDEREDAMOUNT` | float |  | Siparişe dönüşen miktar |
+| `ORGLOGOID` | varchar | 25 | Kaynak veri merkezi kaydı |
+| `TRCURR` | smallint |  | İD Türü |
+| `TRRATE` | float |  | İşlem dövizi kuru |
+| `WITHPAYTRANS` | smallint |  | Ödemeli / Ödemesiz? |
+
+Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
+
+**İlişkiler**
+
+| Alan | Tablo | Koşul |
+|---|---|---|
+| `OFFERREF` | [`LG_OFFER`](#lg_offer) |  |
+| `CLIENTREF` | [`LG_OFFALTER`](#lg_offalter) |  |
+| `STOCKREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | LINETYPE = 0, 5, 6, 7 |
+| `STOCKREF` | [`LG_XXX_PRCARDS`](06-satis-ve-fiyat.md#lg_xxx_prcards) | LINETYPE = 1 |
+| `STOCKREF` | [`LG_XXX_DECARDS`](06-satis-ve-fiyat.md#lg_xxx_decards) | LINETYPE = 2, 3 |
+| `STOCKREF` | [`LG_XXX_SRVCARD`](07-hizmet.md#lg_xxx_srvcard) | LINETYPE = 4 |
+| `STOCKREF` | [`LG_XXX_FAREGIST`](15-sabit-kiymet.md#lg_xxx_faregist) | LINETYPE = 8 |
+| `SALESMANREF` | [`LG_XXX_SLSMAN`](06-satis-ve-fiyat.md#lg_xxx_slsman) |  |
+| `UOMREF` | [`LG_XXX_UNITSETL`](02-birim-ve-varyant.md#lg_xxx_unitsetl) |  |
+| `USREF` | [`LG_XXX_UNITSETF`](02-birim-ve-varyant.md#lg_xxx_unitsetf) |  |
+| `PAYDEFREF` | [`LG_XXX_PAYPLANS`](11-odeme-ve-nakit-akisi.md#lg_xxx_payplans) |  |

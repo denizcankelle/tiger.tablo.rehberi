@@ -2,7 +2,7 @@
 
 # Logo Tiger Tabloları
 
-Logo Tiger veritabanındaki tablolar için modüllere ayrılmış Türkçe başvuru kaynağı. 557 tablo ve 13.758 alan; tipleri, açıklamaları, ilişkileri ve indeksleriyle burada.
+Logo Tiger veritabanındaki tablolar için modüllere ayrılmış Türkçe başvuru kaynağı. 575 tablo ve 14.127 alan; tipleri, açıklamaları, ilişkileri ve indeksleriyle burada. Ayrıca 95 bordro tablosunun adı ve ne işe yaradığı da listelenir.
 
 > **Not:** Açıklamaların bir bölümü yapay zekâ yardımıyla hazırlanmıştır. Bu proje Logo Yazılım'ın resmî dokümanı değildir ve hata içerebilir. Tablolar sürüme göre değişebilir; kullanmadan önce kendi veritabanınızda kontrol edin.
 
@@ -38,13 +38,14 @@ Logo Tiger veritabanındaki tablolar için modüllere ayrılmış Türkçe başv
 | [e-Belge](moduller/24-e-belge.md) | 23 |
 | [Vergi ve Beyanname](moduller/25-vergi-ve-beyanname.md) | 10 |
 | [Tedarikçi ve Değerlendirme](moduller/26-tedarikci-degerlendirme.md) | 11 |
-| [CRM](moduller/27-crm.md) | 19 |
+| [CRM](moduller/27-crm.md) | 22 |
 | [İş Akışı ve Onay](moduller/28-is-akisi-ve-onay.md) | 13 |
 | [Proje](moduller/29-proje.md) | 1 |
 | [Genel Tanımlar](moduller/30-genel-tanimlar.md) | 22 |
 | [Doküman, Geçmiş ve Tasarım](moduller/31-dokuman-ve-gecmis.md) | 30 |
 | [Raporlama](moduller/32-raporlama.md) | 11 |
 | [Sistem ve Yönetim](moduller/33-sistem.md) | 68 |
+| [Bordro ve İnsan Kaynakları (Bordro Plus)](moduller/34-bordro.md) | 110 |
 
 ## Diğer dosyalar
 
@@ -94,6 +95,7 @@ Bu rehber aşağıdaki açık kaynak projelerden derlendi. Metinler birleştiril
 
 - [canberkdoger/logo-tiger-araclar](https://github.com/canberkdoger/logo-tiger-araclar), MIT ([lisans metni](lisanslar/MIT-logo-tiger-araclar.txt))
 - [ugurozpinar/Logo](https://github.com/ugurozpinar/Logo), Apache 2.0 ([lisans metni](lisanslar/Apache-2.0.txt))
+- [serkansonmez/LogoSQL](https://github.com/serkansonmez/LogoSQL), GPL 3.0: bordro tablolarında alan adlarının ve kodların denetimi; metin ya da kod alınmadı
 
 ## Katkı
 

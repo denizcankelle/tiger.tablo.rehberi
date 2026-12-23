@@ -2,6 +2,11 @@
 
 Sürüm numarası: ilk sayı yapı değişince, ikinci sayı içerik eklenince, üçüncü sayı küçük düzeltmelerde artar.
 
+## 1.5.0 (2026-12-23)
+
+- Yeni modül: Bordro ve İnsan Kaynakları (Logo Bordro Plus). 110 tablo; personel, puantaj, atama ve izin dahil. 15 tablonun alanları da yazıldı
+- CRM modülüne teklif tabloları eklendi: `LG_OFFER`, `LG_OFFALTER`, `LG_OFFTRNS`
+
 ## 1.4.0 (2026-12-23)
 
 - İngilizce sürüm eklendi: tablo ve alan açıklamaları, belgeler, 8 rapor ve arama sayfası
