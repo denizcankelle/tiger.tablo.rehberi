@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_STDBOMCOST table: Standard BOM costs | Logo Tiger</title>
+<meta name="description" content="Logo Tiger table LG_XXX_STDBOMCOST: Standard BOM costs. Descriptions and types of its 35 fields: LOGICALREF, FACTORYNR, PERIODREF, STOCKREF, BOMREF, BOMREVREF.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_STDBOMCOST.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_STDBOMCOST.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_STDBOMCOST.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Table Guide", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_STDBOMCOST", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_STDBOMCOST.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m18">Costing and Overheads</a></nav>
+<h1><code>LG_XXX_STDBOMCOST</code> table</h1>
+<p>Standard BOM costs. Part of the Costing and Overheads module in the Logo Tiger database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_STDBOMCOST</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>FACTORYNR</code></td><td>Factory number</td><td>smallint</td></tr>
+<tr><td><code>PERIODREF</code></td><td>Period reference</td><td>int</td></tr>
+<tr><td><code>STOCKREF</code></td><td>Material card reference</td><td>int</td></tr>
+<tr><td><code>BOMREF</code></td><td>Product BOM reference</td><td>int</td></tr>
+<tr><td><code>BOMREVREF</code></td><td>Product BOM revision reference</td><td>int</td></tr>
+<tr><td><code>REPORTRATE</code></td><td>RC exchange rate</td><td>float</td></tr>
+<tr><td><code>CRTYPE</code></td><td>Not in use</td><td>smallint</td></tr>
+<tr><td><code>TRCURRDATE</code></td><td>Not in use</td><td>float</td></tr>
+<tr><td><code>STDMTRCOSTLOCAL</code></td><td>Standard material cost (local currency)</td><td>float</td></tr>
+<tr><td><code>STDMTRCOSTTRCURR</code></td><td>Standard material cost (TC)</td><td>float</td></tr>
+<tr><td><code>STDMTRCOSTREPCURR</code></td><td>Standard material cost (RC)</td><td>float</td></tr>
+<tr><td><code>STDLBRCOSTLOCAL</code></td><td>Standard employee cost (local currency)</td><td>float</td></tr>
+<tr><td><code>STDLBRCOSTTRCURR</code></td><td>Standard employee cost (TC)</td><td>float</td></tr>
+<tr><td><code>STDLBRCOSTREPCURR</code></td><td>Standard employee cost (RC)</td><td>float</td></tr>
+<tr><td><code>STDWSCOSTLOCAL</code></td><td>Standard workstation cost (local currency)</td><td>float</td></tr>
+<tr><td><code>STDWSCOSTTRCURR</code></td><td>Standard workstation cost (TC)</td><td>float</td></tr>
+<tr><td><code>STDWSCOSTREPCURR</code></td><td>Standard workstation cost (RC)</td><td>float</td></tr>
+<tr><td><code>STDOVHDCOSTLOCAL</code></td><td>Standard overhead cost (local currency)</td><td>float</td></tr>
+<tr><td><code>STDOVHDCOSTTRCURR</code></td><td>Standard overhead cost (TC)</td><td>float</td></tr>
+<tr><td><code>STDOVHDCOSTREPCURR</code></td><td>Standard overhead cost (RC)</td><td>float</td></tr>
+<tr><td><code>OVHDCOSTFORMULA</code></td><td>Overhead cost formula</td><td>varchar (121)</td></tr>
+<tr><td><code>OVHDCOSTREPFORMULA</code></td><td>Overhead cost formula (RC)</td><td>varchar (121)</td></tr>
+<tr><td><code>STDUNITCOSTLOCAL</code></td><td>Standard unit cost (local currency)</td><td>float</td></tr>
+<tr><td><code>STDUNITCOSTTRCURR</code></td><td>Standard unit cost (TC)</td><td>float</td></tr>
+<tr><td><code>STDUNITCOSTREPCURR</code></td><td>Standard unit cost (RC)</td><td>float</td></tr>
+<tr><td><code>VARIANTREF</code></td><td>Variant reference</td><td>int</td></tr>
+<tr><td><code>STDOVHDCOSTLOCAL2 … STDOVHDCOSTLOCAL10</code></td><td>Standard overhead (local currency) * (9 fields)</td><td>float</td></tr>
+<tr><td><code>STDOVHDCOSTTRCURR2 … STDOVHDCOSTTRCURR10</code></td><td>Standard overhead (transaction currency) * (9 fields)</td><td>float</td></tr>
+<tr><td><code>STDOVHDCOSTREPCURR2 … STDOVHDCOSTREPCURR10</code></td><td>Standard overhead (RC) * (9 fields)</td><td>float</td></tr>
+<tr><td><code>OVHDCOSTFORMULA2 … OVHDCOSTFORMULA10</code></td><td>Overhead cost formula * (9 fields)</td><td>varchar</td></tr>
+<tr><td><code>OVHDCOSTREPFORMULA2 … OVHDCOSTREPFORMULA10</code></td><td>Overhead cost formula (RC) * (9 fields)</td><td>varchar</td></tr>
+<tr><td><code>BOMTYPE</code></td><td>BOM type *</td><td>smallint</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Quantity/amount</td><td>float</td></tr>
+<tr><td><code>UOMREF</code></td><td>Unit reference</td><td>int</td></tr>
+</tbody></table>
+<p>System fields: <code>SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>PERIODREF</code></td><td><a href="LG_XXX_STDCOSTPERIOD.html"><code>LG_XXX_STDCOSTPERIOD</code></a></td><td></td></tr>
+<tr><td><code>STOCKREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>BOMREF</code></td><td><a href="LG_XXX_BOMASTER.html"><code>LG_XXX_BOMASTER</code></a></td><td></td></tr>
+<tr><td><code>BOMREVREF</code></td><td><a href="LG_XXX_BOMREVSN.html"><code>LG_XXX_BOMREVSN</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<p>PERIODREF; FACTORYNR; BOMREF; BOMREVREF; PERIODREF + STOCKREF + VARIANTREF; STOCKREF + VARIANTREF + PERIODREF + FACTORYNR + BOMREF + BOMREVREF + BOMTYPE</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/en/modules/19-maliyet.md#lg_xxx_stdbomcost">Open on GitHub</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* interpreted from the name only. † appears only in an old version list. ‡ newer version field, check it in your version. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_STDBOMCOST.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,30 @@
+# Changes
+
+[← Home](README.md) · [Türkçe](../DEGISIKLIKLER.md)
+
+## 1.4.0 (2026-12-23)
+
+- English version added: table and field descriptions, guides, 8 reports and the search page
+- Wrong description of `PURCHASES_CURRAMNT` in `LG_XXX_XX_STINVENS` corrected
+
+## 1.3.1 (2026-12-23)
+
+- Shifted field types and wrong descriptions in `LG_XXX_PRCLIST` corrected
+- Duplicate line in `LG_XXX_XX_SRVNUMS` removed
+- Newer version names added to the fields of `LG_XXX_XX_CLFICHE`
+
+## 1.3.0 (2026-12-23)
+
+- A page for each table, a list of all tables and a site map
+
+## 1.2.0 (2026-12-23)
+
+- Newer version fields, aging report by due date, verification tool, relationship diagram and common mistakes
+
+## 1.1.0 (2026-12-23)
+
+- Search page, 8 ready-made reports, Apache 2.0 license and correction form
+
+## 1.0.0 (2026-12-23)
+
+- First version: 33 modules, 557 tables

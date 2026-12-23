@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_EXIMDISTPEG table: Transaction links of expenses distributed in imports | Logo Tiger</title>
+<meta name="description" content="Logo Tiger table LG_XXX_XX_EXIMDISTPEG: Transaction links of expenses distributed in imports. Descriptions and types of its 25 fields: LOGICALREF, EXIMINFOREF, EXIMDISTFCREF, EXIMDISTLNREF, PROCESSNR, SRVTRANSREF.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_EXIMDISTPEG.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_EXIMDISTPEG.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_EXIMDISTPEG.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Table Guide", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_EXIMDISTPEG", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_EXIMDISTPEG.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m22">Foreign Trade</a></nav>
+<h1><code>LG_XXX_XX_EXIMDISTPEG</code> table</h1>
+<p>Transaction links of expenses distributed in imports. Part of the Foreign Trade module in the Logo Tiger database.</p>
+<p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LG_001_01_EXIMDISTPEG</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>EXIMINFOREF</code></td><td>INVEXIMINFO reference</td><td>int</td></tr>
+<tr><td><code>EXIMDISTFCREF</code></td><td>EXIMDISTFC reference</td><td>int</td></tr>
+<tr><td><code>EXIMDISTLNREF</code></td><td>EXIMDISTLN reference</td><td>int</td></tr>
+<tr><td><code>PROCESSNR</code></td><td>Transaction order</td><td>smallint</td></tr>
+<tr><td><code>SRVTRANSREF</code></td><td>Material transaction reference</td><td>int</td></tr>
+<tr><td><code>STTRANSREF</code></td><td>Material transaction reference</td><td>int</td></tr>
+<tr><td><code>LINENR</code></td><td>Line number</td><td>smallint</td></tr>
+<tr><td><code>ITEMREF</code></td><td>Material card reference</td><td>int</td></tr>
+<tr><td><code>TOTALAMNT</code></td><td>Quantity</td><td>float</td></tr>
+<tr><td><code>UNITPRICE</code></td><td>Unit price</td><td>float</td></tr>
+<tr><td><code>UNITRPPRICE</code></td><td>Unit price (RC)</td><td>float</td></tr>
+<tr><td><code>ADDEXPENSE</code></td><td>Distributed expense</td><td>float</td></tr>
+<tr><td><code>ADDRPEXPENSE</code></td><td>Distributed expense (RC)</td><td>float</td></tr>
+<tr><td><code>ISDISTRIBUTED</code></td><td>0: Costs will not be distributed, 1: Costs will be distributed</td><td>smallint</td></tr>
+<tr><td><code>DISTRATE</code></td><td>Distribution rate</td><td>float</td></tr>
+<tr><td><code>DISTTOTAL</code></td><td>Distribution amount</td><td>float</td></tr>
+<tr><td><code>STACCREF</code></td><td>G/L account reference</td><td>int</td></tr>
+<tr><td><code>STCENTERREF</code></td><td>Cost center reference</td><td>int</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Not in use</td><td>int</td></tr>
+<tr><td><code>IMPPRICE</code></td><td>Import price *</td><td>float</td></tr>
+<tr><td><code>VARIANTREF</code></td><td>Variant reference</td><td>int</td></tr>
+<tr><td><code>ADDEXPENSEUFRS</code></td><td>Distributed expense (IFRS) *</td><td>float</td></tr>
+<tr><td><code>ADDRPEXPENSEUFRS</code></td><td>Distributed expense (IFRS, RC) *</td><td>float</td></tr>
+<tr><td><code>DISTTOTALUFRS</code></td><td>Total distributed (IFRS) *</td><td>float</td></tr>
+</tbody></table>
+<p>System fields: <code>SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Indexes</h2>
+<p>EXIMDISTFCREF + EXIMDISTLNREF; EXIMDISTLNREF + LINENR; EXIMINFOREF; STTRANSREF</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/en/modules/23-dis-ticaret.md#lg_xxx_xx_eximdistpeg">Open on GitHub</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* interpreted from the name only. † appears only in an old version list. ‡ newer version field, check it in your version. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_XX_EXIMDISTPEG.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_OVRHDCENTERLN table: Overhead location lines | Logo Tiger</title>
+<meta name="description" content="Logo Tiger table LG_XXX_OVRHDCENTERLN: Overhead location lines. Descriptions and types of its 15 fields: LOGICALREF, OVRHDCENTERREF, COSTPRDREF, OVERHEADREF, CAPACITY, TOTAL.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_OVRHDCENTERLN.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_OVRHDCENTERLN.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_OVRHDCENTERLN.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Table Guide", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_OVRHDCENTERLN", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_OVRHDCENTERLN.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m18">Costing and Overheads</a></nav>
+<h1><code>LG_XXX_OVRHDCENTERLN</code> table</h1>
+<p>Overhead location lines. Part of the Costing and Overheads module in the Logo Tiger database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_OVRHDCENTERLN</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>OVRHDCENTERREF</code></td><td>Overhead - material reference</td><td>int</td></tr>
+<tr><td><code>COSTPRDREF</code></td><td>Cost period reference</td><td>int</td></tr>
+<tr><td><code>OVERHEADREF</code></td><td>Overhead (issue) card reference</td><td>int</td></tr>
+<tr><td><code>CAPACITY</code></td><td>Capacity</td><td>float</td></tr>
+<tr><td><code>TOTAL</code></td><td>Total</td><td>float</td></tr>
+<tr><td><code>REPORTRATE</code></td><td>RC exchange rate</td><td>float</td></tr>
+<tr><td><code>ACTIVITYAMOUNT</code></td><td>Activity capacity</td><td>float</td></tr>
+<tr><td><code>OVHDSTDUNITCOST</code></td><td>Overhead standard unit cost</td><td>float</td></tr>
+<tr><td><code>PRDLINENR</code></td><td>Period line number</td><td>smallint</td></tr>
+<tr><td><code>LINENR</code></td><td>Line number</td><td>smallint</td></tr>
+<tr><td><code>LINETYPE</code></td><td>Line type (0: Direct, 1: Indirect)</td><td>smallint</td></tr>
+<tr><td><code>INDIRECTREF</code></td><td>Parent line reference</td><td>int</td></tr>
+<tr><td><code>DISTRATEREF</code></td><td>Service distribution reference</td><td>int</td></tr>
+<tr><td><code>RDTOTAL</code></td><td>Reporting currency - total</td><td>float</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>OVRHDCENTERREF</code></td><td><a href="LG_XXX_OVRHDCENTER.html"><code>LG_XXX_OVRHDCENTER</code></a></td><td></td></tr>
+<tr><td><code>COSTPRDREF</code></td><td><a href="LG_XXX_STDCOSTPERIOD.html"><code>LG_XXX_STDCOSTPERIOD</code></a></td><td></td></tr>
+<tr><td><code>OVERHEADREF</code></td><td><a href="LG_XXX_OVERHEADS.html"><code>LG_XXX_OVERHEADS</code></a></td><td></td></tr>
+<tr><td><code>INDIRECTREF</code></td><td><a href="LG_XXX_OVRHDCENTERLN.html"><code>LG_XXX_OVRHDCENTERLN</code></a></td><td></td></tr>
+<tr><td><code>DISTRATEREF</code></td><td><a href="LG_XXX_OVHCDISTRATE.html"><code>LG_XXX_OVHCDISTRATE</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="LG_XXX_OVHDTRANS.html"><code>LG_XXX_OVHDTRANS</code></a>, <a href="LG_XXX_ACTOVRHDDIST.html"><code>LG_XXX_ACTOVRHDDIST</code></a></p>
+<h2>Indexes</h2>
+<p>OVRHDCENTERREF + COSTPRDREF + OVERHEADREF; INDIRECTREF + DISTRATEREF</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/en/modules/19-maliyet.md#lg_xxx_ovrhdcenterln">Open on GitHub</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* interpreted from the name only. † appears only in an old version list. ‡ newer version field, check it in your version. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_OVRHDCENTERLN.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_ITMFACTP table: Factory-level production and planning parameters of the material | Logo Tiger</title>
+<meta name="description" content="Logo Tiger table LG_XXX_ITMFACTP: Factory-level production and planning parameters of the material. Descriptions and types of its 37 fields: LOGICALREF, FACTORYNR, ITEMREF, SPECIALIZED, PROCURECLASS, LOWLEVELCODE.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_ITMFACTP.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_ITMFACTP.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_ITMFACTP.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Table Guide", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_ITMFACTP", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_ITMFACTP.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m15">Production Definitions</a></nav>
+<h1><code>LG_XXX_ITMFACTP</code> table</h1>
+<p>Factory-level production and planning parameters of the material. Part of the Production Definitions module in the Logo Tiger database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_ITMFACTP</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>FACTORYNR</code></td><td>Factory number</td><td>smallint</td></tr>
+<tr><td><code>ITEMREF</code></td><td>Material card reference</td><td>int</td></tr>
+<tr><td><code>SPECIALIZED</code></td><td>(0: No, 1: Yes)</td><td>smallint</td></tr>
+<tr><td><code>PROCURECLASS</code></td><td>Supply method (0: Purchase, 1: Production)</td><td>smallint</td></tr>
+<tr><td><code>LOWLEVELCODE</code></td><td>Low-level code</td><td>int</td></tr>
+<tr><td><code>DIVLOTSIZE</code></td><td>Divisible lot size</td><td>smallint</td></tr>
+<tr><td><code>MRPCNTRL</code></td><td>Currently not used</td><td>smallint</td></tr>
+<tr><td><code>PLANPOLICY</code></td><td>Planning method</td><td>smallint</td></tr>
+<tr><td><code>LOTSIZINGMTD</code></td><td>Lot sizing method</td><td>smallint</td></tr>
+<tr><td><code>FIXEDLOTSIZE</code></td><td>Fixed lot size</td><td>float</td></tr>
+<tr><td><code>YIELD</code></td><td>Yield</td><td>float</td></tr>
+<tr><td><code>MINORDERQTY</code></td><td>Minimum order quantity</td><td>float</td></tr>
+<tr><td><code>MAXORDERQTY</code></td><td>Maximum order quantity</td><td>float</td></tr>
+<tr><td><code>MULTORDERQTY</code></td><td>Order multiple</td><td>float</td></tr>
+<tr><td><code>MINORDERDAY</code></td><td>Minimum order (days)</td><td>float</td></tr>
+<tr><td><code>MAXORDERDAY</code></td><td>Maximum order (in days)</td><td>float</td></tr>
+<tr><td><code>REORDERPOINT</code></td><td>Reorder point</td><td>float</td></tr>
+<tr><td><code>AUTOMTRISSUE</code></td><td>Automatic material issue</td><td>smallint</td></tr>
+<tr><td><code>PLANNERREF</code></td><td>Planner reference</td><td>varchar (25)</td></tr>
+<tr><td><code>BUYERREF</code></td><td>Customer reference</td><td>varchar (25)</td></tr>
+<tr><td><code>SELADMINREF</code></td><td>Sales management reference</td><td>varchar (25)</td></tr>
+<tr><td><code>CSTANALYSTREF</code></td><td>Cost analysis reference</td><td>varchar (25)</td></tr>
+<tr><td><code>DEFSERILOTNO</code></td><td>Lot/serial number initial value</td><td>varchar (25)</td></tr>
+<tr><td><code>AUTOLOTOUTMTD</code></td><td>Lot/serial selection method for consumption and scrap (0: FIFO, 1: LIFO)</td><td>smallint</td></tr>
+<tr><td><code>LOTPARTY</code></td><td>Receipt from production lot size</td><td>smallint</td></tr>
+<tr><td><code>OUTLOTSIZE</code></td><td>Issue lot size</td><td>float</td></tr>
+<tr><td><code>COUNTFORMPS</code></td><td>Included in MPS †</td><td>smallint</td></tr>
+<tr><td><code>LOTSIZINGMTD2</code></td><td>Lot sizing method 2 †</td><td>smallint</td></tr>
+<tr><td><code>FIXEDLOTSIZE2</code></td><td>Fixed lot size 2 †</td><td>float</td></tr>
+<tr><td><code>YIELD2</code></td><td>Yield 2 †</td><td>float</td></tr>
+<tr><td><code>MINORDERQTY2</code></td><td>Minimum order quantity 2 †</td><td>float</td></tr>
+<tr><td><code>MAXORDERQTY2</code></td><td>Maximum order quantity 2 †</td><td>float</td></tr>
+<tr><td><code>MULTORDERQTY2</code></td><td>Order multiple 2 †</td><td>float</td></tr>
+<tr><td><code>CHECKALLINVENS</code></td><td>Check all warehouses †</td><td>smallint</td></tr>
+<tr><td><code>PRODUCTIONFACT</code></td><td>Production factory †</td><td>smallint</td></tr>
+<tr><td><code>PROCUREINVEN</code></td><td>Supply warehouse †</td><td>smallint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ITEMREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<p>ITEMREF + FACTORYNR</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/en/modules/16-uretim-tanimlari.md#lg_xxx_itmfactp">Open on GitHub</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* interpreted from the name only. † appears only in an old version list. ‡ newer version field, check it in your version. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_ITMFACTP.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

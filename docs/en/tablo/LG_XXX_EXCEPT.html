@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_EXCEPT table: Work calendar exceptions | Logo Tiger</title>
+<meta name="description" content="Logo Tiger table LG_XXX_EXCEPT: Work calendar exceptions. Descriptions and types of its 11 fields: LOGICALREF, BEGDATE, ENDDATE, BEGTIME, ENDTIME, WORKINGDAY.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_EXCEPT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_EXCEPT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_EXCEPT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Table Guide", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_EXCEPT", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_EXCEPT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m15">Production Definitions</a></nav>
+<h1><code>LG_XXX_EXCEPT</code> table</h1>
+<p>Work calendar exceptions. Part of the Production Definitions module in the Logo Tiger database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_EXCEPT</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>BEGDATE</code></td><td>Start date</td><td>datetime</td></tr>
+<tr><td><code>ENDDATE</code></td><td>End date</td><td>datetime</td></tr>
+<tr><td><code>BEGTIME</code></td><td>Start time</td><td>int</td></tr>
+<tr><td><code>ENDTIME</code></td><td>End date</td><td>int</td></tr>
+<tr><td><code>WORKINGDAY</code></td><td>Working day</td><td>smallint</td></tr>
+<tr><td><code>LINEEXP</code></td><td>Line description</td><td>varchar (51)</td></tr>
+<tr><td><code>SOURCETYPE</code></td><td>Source type (0: Employee; 1: Employee group; 2: Workstation; 3: Workstation group)</td><td>smallint</td></tr>
+<tr><td><code>SOURCEREF</code></td><td>Source reference</td><td>int</td></tr>
+<tr><td><code>LINENR</code></td><td>Line number</td><td>smallint</td></tr>
+<tr><td><code>COSTFACTOR</code></td><td>Cost coefficient</td><td>float</td></tr>
+</tbody></table>
+<p>System fields: <code>SITEID, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, RECSTATUS</code></p>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>SOURCEREF</code></td><td><a href="LG_XXX_EMPLOYEE.html"><code>LG_XXX_EMPLOYEE</code></a></td><td>SOURCETYPE = 0</td></tr>
+<tr><td><code>SOURCEREF</code></td><td><a href="LG_XXX_EMPGROUP.html"><code>LG_XXX_EMPGROUP</code></a></td><td>SOURCETYPE = 1</td></tr>
+<tr><td><code>SOURCEREF</code></td><td><a href="LG_XXX_WORKSTAT.html"><code>LG_XXX_WORKSTAT</code></a></td><td>SOURCETYPE = 2</td></tr>
+<tr><td><code>SOURCEREF</code></td><td><a href="LG_XXX_WSGRPF.html"><code>LG_XXX_WSGRPF</code></a></td><td>SOURCETYPE = 3</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<p>BEGDATE + ENDDATE; SITEID + ORGLOGICREF</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/en/modules/16-uretim-tanimlari.md#lg_xxx_except">Open on GitHub</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* interpreted from the name only. † appears only in an old version list. ‡ newer version field, check it in your version. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_EXCEPT.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -2,6 +2,12 @@
 
 Sürüm numarası: ilk sayı yapı değişince, ikinci sayı içerik eklenince, üçüncü sayı küçük düzeltmelerde artar.
 
+## 1.4.0 (2026-12-23)
+
+- İngilizce sürüm eklendi: tablo ve alan açıklamaları, belgeler, 8 rapor ve arama sayfası
+- `LG_XXX_XX_STINVENS` tablosunda `PURCHASES_CURRAMNT` alanının yanlış açıklaması düzeltildi
+- Stok hareketi, fiş, sipariş ve paket tablolarında 12 alanın yanlış açıklaması düzeltildi
+
 ## 1.3.1 (2026-12-23)
 
 - `LG_XXX_PRCLIST` tablosunda kaymış alan tipleri ve yanlış açıklamalar düzeltildi

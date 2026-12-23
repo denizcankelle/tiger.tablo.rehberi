@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_WSGRPF table: Workstation groups | Logo Tiger</title>
+<meta name="description" content="Logo Tiger table LG_XXX_WSGRPF: Workstation groups. Descriptions and types of its 21 fields: LOGICALREF, CODE, NAME, SPECODE, CYPHCODE, PLANTNR.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_WSGRPF.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_WSGRPF.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_WSGRPF.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Table Guide", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_WSGRPF", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_WSGRPF.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m15">Production Definitions</a></nav>
+<h1><code>LG_XXX_WSGRPF</code> table</h1>
+<p>Workstation groups. Part of the Production Definitions module in the Logo Tiger database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_WSGRPF</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>CODE</code></td><td>Workstation group code</td><td>varchar (25)</td></tr>
+<tr><td><code>NAME</code></td><td>Workstation group description</td><td>varchar (51)</td></tr>
+<tr><td><code>SPECODE</code></td><td>Special code</td><td>varchar (11)</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Authorization code</td><td>varchar (11)</td></tr>
+<tr><td><code>PLANTNR</code></td><td>Factory no.</td><td>smallint</td></tr>
+<tr><td><code>APPROVED</code></td><td>Approval status. The source says 0: approved, 1: not approved; this may be reversed, please verify</td><td>smallint</td></tr>
+<tr><td><code>OPERATIONTIME</code></td><td>Daily working hours</td><td>int</td></tr>
+<tr><td><code>HOURLYSTDCOST</code></td><td>Hourly cost</td><td>float</td></tr>
+<tr><td><code>HOURLYSTDRPCOST</code></td><td>Hourly cost (RC)</td><td>float</td></tr>
+<tr><td><code>ACCOUNTREF</code></td><td>G/L account reference</td><td>int</td></tr>
+<tr><td><code>CENTERREF</code></td><td>Cost center reference</td><td>int</td></tr>
+<tr><td><code>ACTIVE</code></td><td>Usage status (0: In use, 1: Not in use)</td><td>smallint</td></tr>
+<tr><td><code>TEXTINC</code></td><td>Has a detailed description (0: No, 1: Yes)</td><td>smallint</td></tr>
+<tr><td><code>FACTORYNR</code></td><td>Factory number †</td><td>smallint</td></tr>
+<tr><td><code>IMAGEINC</code></td><td>Contains an image †</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Not in use †</td><td>int</td></tr>
+<tr><td><code>HOURDIFFACCREF</code></td><td>EMUHACC LOGICALREF †</td><td>int</td></tr>
+<tr><td><code>HOURDIFFCENTER</code></td><td>Time variance cost center †</td><td>int</td></tr>
+<tr><td><code>PAYDIFFACCREF</code></td><td>EMUHACC LOGICALREF †</td><td>int</td></tr>
+<tr><td><code>PAYDIFFCENTER</code></td><td>Wage variance (cost center) †</td><td>int</td></tr>
+</tbody></table>
+<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ACCOUNTREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>CENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="LG_XXX_WORKSTAT.html"><code>LG_XXX_WORKSTAT</code></a>, <a href="LG_XXX_WSGRPASS.html"><code>LG_XXX_WSGRPASS</code></a>, <a href="LG_XXX_SHFTASGN.html"><code>LG_XXX_SHFTASGN</code></a>, <a href="LG_XXX_EXCEPT.html"><code>LG_XXX_EXCEPT</code></a></p>
+<h2>Indexes</h2>
+<p>CODE; NAME + LOGICALREF; ACTIVE + CODE; ACTIVE + NAME + LOGICALREF</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/en/modules/16-uretim-tanimlari.md#lg_xxx_wsgrpf">Open on GitHub</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* interpreted from the name only. † appears only in an old version list. ‡ newer version field, check it in your version. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_WSGRPF.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

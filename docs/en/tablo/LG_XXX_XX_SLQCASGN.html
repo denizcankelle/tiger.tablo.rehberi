@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_SLQCASGN table: Serial/lot quality control results | Logo Tiger</title>
+<meta name="description" content="Logo Tiger table LG_XXX_XX_SLQCASGN: Serial/lot quality control results. Descriptions and types of its 18 fields: LOGICALREF, ASGNTYPE, ITEMREF, FICHEREF, STTRANSREF, SLTRANSREF.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_SLQCASGN.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_SLQCASGN.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_SLQCASGN.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Table Guide", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_SLQCASGN", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_SLQCASGN.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m19">Quality Control</a></nav>
+<h1><code>LG_XXX_XX_SLQCASGN</code> table</h1>
+<p>Serial/lot quality control results. Part of the Quality Control module in the Logo Tiger database.</p>
+<p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LG_001_01_SLQCASGN</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>ASGNTYPE</code></td><td>Assignment type (0: Material; 2: Operation)</td><td>smallint</td></tr>
+<tr><td><code>ITEMREF</code></td><td>Material card reference</td><td>int</td></tr>
+<tr><td><code>FICHEREF</code></td><td>Slip reference</td><td>int</td></tr>
+<tr><td><code>STTRANSREF</code></td><td>Material transaction reference</td><td>int</td></tr>
+<tr><td><code>SLTRANSREF</code></td><td>Lot/serial/storage location transaction reference</td><td>int</td></tr>
+<tr><td><code>QCSETREF</code></td><td>Quality control set reference</td><td>int</td></tr>
+<tr><td><code>QCCODEREF</code></td><td>Quality control code</td><td>int</td></tr>
+<tr><td><code>QCVALREF</code></td><td>Quality control value code</td><td>int</td></tr>
+<tr><td><code>QCASGNLOGICREF</code></td><td>Quality control assignment reference</td><td>int</td></tr>
+<tr><td><code>QCREVNO</code></td><td>Quality control assignment revision number</td><td>int</td></tr>
+<tr><td><code>QTYPE</code></td><td>Type (0: Quantitative, 1: Qualitative)</td><td>smallint</td></tr>
+<tr><td><code>LINENR</code></td><td>Line number</td><td>smallint</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Quantity</td><td>float</td></tr>
+<tr><td><code>QVALUE</code></td><td>Quality control value</td><td>float</td></tr>
+<tr><td><code>CONFIRMED</code></td><td>Quality control value is conforming (0: No, 1: Yes)</td><td>smallint</td></tr>
+<tr><td><code>QDATE</code></td><td>Quality control value entry date</td><td>datetime</td></tr>
+<tr><td><code>CANCELLED</code></td><td>Canceled (0: No, 1: Yes)</td><td>smallint</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ITEMREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td>ASGNTYPE=1</td></tr>
+<tr><td><code>ITEMREF</code></td><td><a href="LG_XXX_OPERTION.html"><code>LG_XXX_OPERTION</code></a></td><td>ASGNTYPE=2</td></tr>
+<tr><td><code>FICHEREF</code></td><td><a href="LG_XXX_XX_STFICHE.html"><code>LG_XXX_XX_STFICHE</code></a></td><td>ASGNTYPE=1</td></tr>
+<tr><td><code>FICHEREF</code></td><td><a href="LG_XXX_PRODORD.html"><code>LG_XXX_PRODORD</code></a></td><td>ASGNTYPE=2</td></tr>
+<tr><td><code>STTRANSREF</code></td><td><a href="LG_XXX_XX_STLINE.html"><code>LG_XXX_XX_STLINE</code></a></td><td>ASGNTYPE=1</td></tr>
+<tr><td><code>STTRANSREF</code></td><td><a href="LG_XXX_DISPLINE.html"><code>LG_XXX_DISPLINE</code></a></td><td>ASGNTYPE=2</td></tr>
+<tr><td><code>SLTRANSREF</code></td><td><a href="LG_XXX_XX_SLTRANS.html"><code>LG_XXX_XX_SLTRANS</code></a></td><td></td></tr>
+<tr><td><code>QCSETREF</code></td><td><a href="LG_XXX_QCSET.html"><code>LG_XXX_QCSET</code></a></td><td></td></tr>
+<tr><td><code>QCVALREF</code></td><td><a href="LG_XXX_QCLVAL.html"><code>LG_XXX_QCLVAL</code></a></td><td></td></tr>
+<tr><td><code>QCASGNLOGICREF</code></td><td><a href="LG_XXX_QASGN.html"><code>LG_XXX_QASGN</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<p>ASGNTYPE + STTRANSREF + LINENR; ASGNTYPE + SLTRANSREF + LINENR</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/en/modules/20-kalite-kontrol.md#lg_xxx_xx_slqcasgn">Open on GitHub</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* interpreted from the name only. † appears only in an old version list. ‡ newer version field, check it in your version. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_XX_SLQCASGN.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

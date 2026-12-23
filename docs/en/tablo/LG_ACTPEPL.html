@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_ACTPEPL table: People attending the activity | Logo Tiger</title>
+<meta name="description" content="Logo Tiger table LG_ACTPEPL: People attending the activity. Descriptions and types of its 6 fields: LOGICALREF, NAME, MIDINIT, FAMNAME, ACTREF, EMAILADDR.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_ACTPEPL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_ACTPEPL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_ACTPEPL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Table Guide", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_ACTPEPL", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_ACTPEPL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m26">CRM</a></nav>
+<h1><code>LG_ACTPEPL</code> table</h1>
+<p>People attending the activity. Part of the CRM module in the Logo Tiger database.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>NAME</code></td><td>Name</td><td>varchar (21)</td></tr>
+<tr><td><code>MIDINIT</code></td><td>Middle name *</td><td>varchar (11)</td></tr>
+<tr><td><code>FAMNAME</code></td><td>Last name</td><td>varchar (21)</td></tr>
+<tr><td><code>ACTREF</code></td><td>Activity reference</td><td>int</td></tr>
+<tr><td><code>EMAILADDR</code></td><td>E-mail address</td><td>varchar (51)</td></tr>
+</tbody></table>
+<p>System fields: <code>SITEID, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, RECSTATUS</code></p>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ACTREF</code></td><td><a href="LG_SLSACTIV.html"><code>LG_SLSACTIV</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<p>ACTREF + NAME + FAMNAME; ACTREF + FAMNAME + NAME</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/en/modules/27-crm.md#lg_actpepl">Open on GitHub</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* interpreted from the name only. † appears only in an old version list. ‡ newer version field, check it in your version. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_ACTPEPL.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

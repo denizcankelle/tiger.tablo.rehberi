@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_QCSLINE table: Quality control criteria | Logo Tiger</title>
+<meta name="description" content="Logo Tiger table LG_XXX_QCSLINE: Quality control criteria. Descriptions and types of its 25 fields: LOGICALREF, CODE, NAME, SETREF, QTYPE, QUNIT.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_QCSLINE.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_QCSLINE.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_QCSLINE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Table Guide", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_QCSLINE", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_QCSLINE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m19">Quality Control</a></nav>
+<h1><code>LG_XXX_QCSLINE</code> table</h1>
+<p>Quality control criteria. Part of the Quality Control module in the Logo Tiger database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_QCSLINE</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>CODE</code></td><td>Quality control line code</td><td>varchar (25)</td></tr>
+<tr><td><code>NAME</code></td><td>Quality control line description</td><td>varchar (51)</td></tr>
+<tr><td><code>SETREF</code></td><td>Quality control set reference</td><td>int</td></tr>
+<tr><td><code>QTYPE</code></td><td>Type (0: Quantitative, 1: Qualitative)</td><td>smallint</td></tr>
+<tr><td><code>QUNIT</code></td><td>Quality control unit</td><td>varchar (11)</td></tr>
+<tr><td><code>TOOLCODE</code></td><td>Quality control tool</td><td>varchar (25)</td></tr>
+<tr><td><code>CONTROLLER</code></td><td>Inspector</td><td>smallint</td></tr>
+<tr><td><code>INSPPOINT</code></td><td>Inspection point</td><td>smallint</td></tr>
+<tr><td><code>INSPFICHES1</code></td><td>Material management slips</td><td>smallint</td></tr>
+<tr><td><code>INSPFICHES2</code></td><td>Purchase delivery notes</td><td>smallint</td></tr>
+<tr><td><code>INSPFICHES3</code></td><td>Sales and distribution delivery notes</td><td>smallint</td></tr>
+<tr><td><code>IMPORTANCE</code></td><td>Priority level</td><td>varchar (11)</td></tr>
+<tr><td><code>FREQUENCY</code></td><td>Quality control interval</td><td>float</td></tr>
+<tr><td><code>COUNTER</code></td><td>Number of inspections</td><td>float</td></tr>
+<tr><td><code>SAMPLESIZE</code></td><td>Sample quantity</td><td>float</td></tr>
+<tr><td><code>NOMVAL</code></td><td>Nominal value</td><td>float</td></tr>
+<tr><td><code>MINVAL</code></td><td>Minimum value</td><td>float</td></tr>
+<tr><td><code>MAXVAL</code></td><td>Maximum value</td><td>float</td></tr>
+<tr><td><code>MINTOL</code></td><td>(-) Tolerance</td><td>float</td></tr>
+<tr><td><code>MAXTOL</code></td><td>(+) Tolerance</td><td>float</td></tr>
+<tr><td><code>EXPLINE</code></td><td>Description line</td><td>varchar (81)</td></tr>
+<tr><td><code>CONFORMRATE</code></td><td>Acceptance rate (%)</td><td>smallint</td></tr>
+<tr><td><code>LINENO_</code></td><td>Line number</td><td>smallint</td></tr>
+<tr><td><code>TOOLREF</code></td><td>Tool reference</td><td>int</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>SETREF</code></td><td><a href="LG_XXX_QCSET.html"><code>LG_XXX_QCSET</code></a></td><td></td></tr>
+<tr><td><code>TOOLREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="LG_XXX_QCLVAL.html"><code>LG_XXX_QCLVAL</code></a>, <a href="LG_XXX_QASGN.html"><code>LG_XXX_QASGN</code></a></p>
+<h2>Indexes</h2>
+<p>CODE + LOGICALREF; NAME + LOGICALREF; SETREF + LINENO_ + LOGICALREF; SETREF + CODE</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/en/modules/20-kalite-kontrol.md#lg_xxx_qcsline">Open on GitHub</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* interpreted from the name only. † appears only in an old version list. ‡ newer version field, check it in your version. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_QCSLINE.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

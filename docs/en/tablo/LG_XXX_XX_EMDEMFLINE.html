@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_EMDEMFLINE table: G/L demand slip lines | Logo Tiger</title>
+<meta name="description" content="Logo Tiger table LG_XXX_XX_EMDEMFLINE: G/L demand slip lines. Descriptions and types of its 79 fields: LOGICALREF, DATE_, SIGN, ACCOUNTREF, ACCFICHEREF, CENTERREF.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_EMDEMFLINE.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_EMDEMFLINE.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_EMDEMFLINE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Table Guide", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_EMDEMFLINE", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_EMDEMFLINE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m12">General Ledger</a></nav>
+<h1><code>LG_XXX_XX_EMDEMFLINE</code> table</h1>
+<p>G/L demand slip lines *. Part of the General Ledger module in the Logo Tiger database.</p>
+<p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LG_001_01_EMDEMFLINE</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>DATE_</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>SIGN</code></td><td>Debit/credit sign</td><td>smallint</td></tr>
+<tr><td><code>ACCOUNTREF</code></td><td>G/L account reference</td><td>int</td></tr>
+<tr><td><code>ACCFICHEREF</code></td><td>G/L slip reference</td><td>int</td></tr>
+<tr><td><code>CENTERREF</code></td><td>Cost center reference</td><td>int</td></tr>
+<tr><td><code>TRCODE</code></td><td>Transaction type</td><td>smallint</td></tr>
+<tr><td><code>BRANCH</code></td><td>Division</td><td>smallint</td></tr>
+<tr><td><code>KEBIRCODE</code></td><td>Ledger account code</td><td>varchar</td></tr>
+<tr><td><code>ACCOUNTCODE</code></td><td>G/L account code</td><td>varchar</td></tr>
+<tr><td><code>SPECODE</code></td><td>Special code</td><td>varchar</td></tr>
+<tr><td><code>DEBIT</code></td><td>Debit</td><td>float</td></tr>
+<tr><td><code>CREDIT</code></td><td>Credit</td><td>float</td></tr>
+<tr><td><code>LINENO_</code></td><td>Line number</td><td>smallint</td></tr>
+<tr><td><code>LINEEXP</code></td><td>Line description</td><td>varchar</td></tr>
+<tr><td><code>CANCELLED</code></td><td>Canceled</td><td>smallint</td></tr>
+<tr><td><code>TRCURR</code></td><td>TC type</td><td>smallint</td></tr>
+<tr><td><code>CURRDIFFCALC</code></td><td>Exchange difference account</td><td>smallint</td></tr>
+<tr><td><code>REPORTRATE</code></td><td>RC exchange rate</td><td>float</td></tr>
+<tr><td><code>REPORTNET</code></td><td>RC amount</td><td>float</td></tr>
+<tr><td><code>TRRATE</code></td><td>Transaction currency exchange rate</td><td>float</td></tr>
+<tr><td><code>TRNET</code></td><td>Transaction currency amount</td><td>float</td></tr>
+<tr><td><code>AMNT</code></td><td>Quantity</td><td>float</td></tr>
+<tr><td><code>EXTENREF</code></td><td>File extension reference</td><td>int</td></tr>
+<tr><td><code>EMUDEBIT</code></td><td>Debit (EURO)</td><td>float</td></tr>
+<tr><td><code>EMUCREDIT</code></td><td>Credit (EURO)</td><td>float</td></tr>
+<tr><td><code>LINEEXCTYP</code></td><td>Currency type (line)</td><td>smallint</td></tr>
+<tr><td><code>CROSSCODE</code></td><td>Offset account code</td><td>varchar</td></tr>
+<tr><td><code>INFIDX</code></td><td>Inflation index</td><td>float</td></tr>
+<tr><td><code>NOTINFLATED</code></td><td>Not included in inflation adjustment</td><td>smallint</td></tr>
+<tr><td><code>NOTCALCULATED</code></td><td>Not included in the calculation</td><td>smallint</td></tr>
+<tr><td><code>FROMWHERE</code></td><td>Source</td><td>smallint</td></tr>
+<tr><td><code>OWNERACCREF</code></td><td>G/L account reference</td><td>int</td></tr>
+<tr><td><code>DEPARTMENT</code></td><td>Department</td><td>smallint</td></tr>
+<tr><td><code>BDGTLINETYPE</code></td><td>Budget line type *</td><td>smallint</td></tr>
+<tr><td><code>STATUS</code></td><td>Status</td><td>smallint</td></tr>
+<tr><td><code>BDGTFCTYPE</code></td><td>Budget slip type *</td><td>smallint</td></tr>
+<tr><td><code>BDGTFCREF</code></td><td>Budget slip reference *</td><td>int</td></tr>
+<tr><td><code>BDGTFCLNREF</code></td><td>Budget slip line reference *</td><td>int</td></tr>
+<tr><td><code>BDGTFCPRDREF</code></td><td>Budget slip period reference *</td><td>int</td></tr>
+<tr><td><code>FROMDEMTYPE</code></td><td>Originating demand type *</td><td>smallint</td></tr>
+<tr><td><code>EMDEMFCREF</code></td><td>G/L demand slip reference *</td><td>int</td></tr>
+<tr><td><code>EMDEMLNREF</code></td><td>G/L demand line reference *</td><td>int</td></tr>
+<tr><td><code>PARENTLNREF</code></td><td>Parent material transaction reference</td><td>int</td></tr>
+<tr><td><code>PAIDTOTAL</code></td><td>Total paid *</td><td>float</td></tr>
+<tr><td><code>CLOSED</code></td><td>Closed quotation</td><td>smallint</td></tr>
+<tr><td><code>OUTFCTYPE</code></td><td>Issue slip type *</td><td>smallint</td></tr>
+<tr><td><code>OUTFCREF</code></td><td>Issue slip reference *</td><td>int</td></tr>
+<tr><td><code>CREATEBDGTLN</code></td><td>Create budget line *</td><td>smallint</td></tr>
+<tr><td><code>MONTH_</code></td><td>Month</td><td>smallint</td></tr>
+<tr><td><code>YEAR_</code></td><td>Year</td><td>smallint</td></tr>
+<tr><td><code>GRPFIRMTRANS</code></td><td>Group company transaction *</td><td>smallint</td></tr>
+<tr><td><code>INVOICENO</code></td><td>Invoice number *</td><td>varchar</td></tr>
+<tr><td><code>CLDEF</code></td><td>Customer/vendor account title *</td><td>varchar</td></tr>
+<tr><td><code>TAXNR</code></td><td>Tax number</td><td>varchar</td></tr>
+<tr><td><code>FORTAXDECL</code></td><td>For the tax return *</td><td>smallint</td></tr>
+<tr><td><code>DOCDATE</code></td><td>Document date *</td><td>datetime</td></tr>
+<tr><td><code>UFRSLNREF</code></td><td>IFRS line reference *</td><td>int</td></tr>
+<tr><td><code>UFRSNETAMNT</code></td><td>IFRS net amount *</td><td>float</td></tr>
+<tr><td><code>GLOBLINENO</code></td><td>Consecutive line number *</td><td>int</td></tr>
+<tr><td><code>LINETYPE</code></td><td>Line type</td><td>smallint</td></tr>
+<tr><td><code>CODEREF</code></td><td>Code reference *</td><td>int</td></tr>
+<tr><td><code>SPECODE2</code></td><td>Special code 2</td><td>varchar</td></tr>
+<tr><td><code>SOURCEFREF</code></td><td>Slip reference in the specified module</td><td>int</td></tr>
+<tr><td><code>GUID</code></td><td>Unique record identifier (GUID)</td><td>varchar</td></tr>
+<tr><td><code>CLCODE</code></td><td>Customer/vendor account code *</td><td>varchar</td></tr>
+<tr><td><code>SOURCEFLNREF</code></td><td>Source slip line reference *</td><td>int</td></tr>
+<tr><td><code>DISTTEMPREF</code></td><td>Distribution template reference</td><td>int</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Project reference</td><td>int</td></tr>
+<tr><td><code>TCKNO</code></td><td>Turkish national ID number *</td><td>varchar</td></tr>
+<tr><td><code>CASHLINE</code></td><td>Cash desk line *</td><td>smallint</td></tr>
+<tr><td><code>MNTHLINE</code></td><td>Monthly distribution line *</td><td>smallint</td></tr>
+<tr><td><code>MNTHSOURCEREF</code></td><td>Monthly distribution source line reference *</td><td>int</td></tr>
+<tr><td><code>MNTHCOUNT</code></td><td>Number of months distributed *</td><td>smallint</td></tr>
+<tr><td><code>ELECTDOC</code></td><td>Electronic document *</td><td>smallint</td></tr>
+<tr><td><code>INFLATIONDIFF</code></td><td>Inflation difference *</td><td>smallint</td></tr>
+<tr><td><code>FAYEARLNREF</code></td><td>Fixed asset year line reference *</td><td>int</td></tr>
+<tr><td><code>PREVPERDATE</code></td><td>Previous period date *</td><td>datetime</td></tr>
+<tr><td><code>INFDIFFACCTYP</code></td><td>Inflation difference account type *</td><td>smallint</td></tr>
+</tbody></table>
+<p>System fields: <code>SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Indexes</h2>
+<p>KEBIRCODE + DATE_ + SIGN + ACCOUNTCODE; CENTERREF + DATE_ + SIGN; ACCFICHEREF + LINENO_; ACCOUNTREF + DATE_ + SIGN</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/en/modules/13-muhasebe.md#lg_xxx_xx_emdemfline">Open on GitHub</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* interpreted from the name only. † appears only in an old version list. ‡ newer version field, check it in your version. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_XX_EMDEMFLINE.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

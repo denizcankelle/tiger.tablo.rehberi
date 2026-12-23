@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_ANBUDGET table: Budget cards | Logo Tiger</title>
+<meta name="description" content="Logo Tiger table LG_XXX_ANBUDGET: Budget cards. Descriptions and types of its 22 fields: LOGICALREF, CODE, DEFINITION_, SPECODE, CYPHCODE, DOCODE.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_ANBUDGET.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_ANBUDGET.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_ANBUDGET.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Table Guide", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_ANBUDGET", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_ANBUDGET.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m13">Budget</a></nav>
+<h1><code>LG_XXX_ANBUDGET</code> table</h1>
+<p>Budget cards *. Part of the Budget module in the Logo Tiger database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_ANBUDGET</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>CODE</code></td><td>Code</td><td>varchar</td></tr>
+<tr><td><code>DEFINITION_</code></td><td>Description</td><td>varchar</td></tr>
+<tr><td><code>SPECODE</code></td><td>Special code</td><td>varchar</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Authorization code</td><td>varchar</td></tr>
+<tr><td><code>DOCODE</code></td><td>Document number</td><td>varchar</td></tr>
+<tr><td><code>BRANCH</code></td><td>Division</td><td>smallint</td></tr>
+<tr><td><code>DEPARTMENT</code></td><td>Department</td><td>smallint</td></tr>
+<tr><td><code>STATUS</code></td><td>Status</td><td>smallint</td></tr>
+<tr><td><code>BDGTTYPE</code></td><td>Budget type *</td><td>smallint</td></tr>
+<tr><td><code>BDGTPRDREF</code></td><td>Budget period reference *</td><td>int</td></tr>
+<tr><td><code>BDGTREVFCREF</code></td><td>Budget revision slip reference *</td><td>int</td></tr>
+<tr><td><code>BDGTREVNO</code></td><td>Budget revision number *</td><td>smallint</td></tr>
+<tr><td><code>PARBDGTREF</code></td><td>Parent budget reference *</td><td>int</td></tr>
+<tr><td><code>LOWLEVELCODES1 … LOWLEVELCODES10</code></td><td>Low-level code * (10 fields)</td><td>int</td></tr>
+<tr><td><code>TOTALDEBIT</code></td><td>Total debit *</td><td>float</td></tr>
+<tr><td><code>TOTALCREDIT</code></td><td>Total credit *</td><td>float</td></tr>
+<tr><td><code>ORGLOGOID</code></td><td>Source data center record</td><td>varchar</td></tr>
+<tr><td><code>TEXTINC</code></td><td>Has a detailed description</td><td>smallint</td></tr>
+<tr><td><code>GUID</code></td><td>Unique record identifier (GUID)</td><td>varchar</td></tr>
+<tr><td><code>PRINTCNT</code></td><td>Print count</td><td>smallint</td></tr>
+<tr><td><code>PRINTDATE</code></td><td>Print date *</td><td>datetime</td></tr>
+</tbody></table>
+<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Indexes</h2>
+<p>CODE; DEFINITION_; LOWLEVELCODES1 + LOWLEVELCODES2 + LOWLEVELCODES3 + LOWLEVELCODES4 + LOWLEVELCODES5 + LOWLEVELCODES6 + LOWLEVELCODES7 + LOWLEVELCODES8 + LOGICALREF</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/en/modules/14-butce.md#lg_xxx_anbudget">Open on GitHub</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* interpreted from the name only. † appears only in an old version list. ‡ newer version field, check it in your version. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_ANBUDGET.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

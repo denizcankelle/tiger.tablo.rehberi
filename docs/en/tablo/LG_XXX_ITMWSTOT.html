@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_ITMWSTOT table: Workstation totals of materials | Logo Tiger</title>
+<meta name="description" content="Logo Tiger table LG_XXX_ITMWSTOT: Workstation totals of materials. Descriptions and types of its 19 fields: LOGICALREF, ITEMREF, WSREF, DATE_, PLNPRODIN, PLNPRODOUT.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_ITMWSTOT.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_ITMWSTOT.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_ITMWSTOT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Table Guide", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_ITMWSTOT", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_ITMWSTOT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m16">Production Operations</a></nav>
+<h1><code>LG_XXX_ITMWSTOT</code> table</h1>
+<p>Workstation totals of materials. Part of the Production Operations module in the Logo Tiger database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_ITMWSTOT</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>ITEMREF</code></td><td>Material card reference - link to the ITEMS table</td><td>int</td></tr>
+<tr><td><code>WSREF</code></td><td>Workstation card reference - link to the WORKSTAT table (-1: all workstations)</td><td>int</td></tr>
+<tr><td><code>DATE_</code></td><td>Date (&#x27;19.05.1919&#x27;: cumulative total)</td><td>datetime</td></tr>
+<tr><td><code>PLNPRODIN</code></td><td>Planned receipts from production</td><td>float</td></tr>
+<tr><td><code>PLNPRODOUT</code></td><td>Planned consumption and scrap</td><td>float</td></tr>
+<tr><td><code>PLNOTHERIN</code></td><td>Planned other receipts</td><td>float</td></tr>
+<tr><td><code>PLNOTHEROUT</code></td><td>Planned other issues</td><td>float</td></tr>
+<tr><td><code>PLNWHOUSEIN</code></td><td>Planned warehouse receipts</td><td>float</td></tr>
+<tr><td><code>PLNWHOUSEOUT</code></td><td>Planned warehouse issues</td><td>float</td></tr>
+<tr><td><code>ACTPRODIN</code></td><td>Actual receipts from production</td><td>float</td></tr>
+<tr><td><code>ACTPRODOUT</code></td><td>Actual consumption and scrap</td><td>float</td></tr>
+<tr><td><code>ACTOTHERIN</code></td><td>Actual other receipts</td><td>float</td></tr>
+<tr><td><code>ACTOTHEROUT</code></td><td>Actual other issues</td><td>float</td></tr>
+<tr><td><code>ACTWHOUSEIN</code></td><td>Actual warehouse receipts</td><td>float</td></tr>
+<tr><td><code>ACTWHOUSEOUT</code></td><td>Actual warehouse issues</td><td>float</td></tr>
+<tr><td><code>ONHAND</code></td><td>On hand</td><td>float</td></tr>
+<tr><td><code>LASTTRDATE</code></td><td>Last transaction date</td><td>datetime</td></tr>
+<tr><td><code>RESERVED</code></td><td>Actual stock</td><td>float</td></tr>
+</tbody></table>
+<h2>Indexes</h2>
+<p>ITEMREF + WSREF + LOGICALREF</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/en/modules/17-uretim-islemleri.md#lg_xxx_itmwstot">Open on GitHub</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* interpreted from the name only. † appears only in an old version list. ‡ newer version field, check it in your version. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_ITMWSTOT.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

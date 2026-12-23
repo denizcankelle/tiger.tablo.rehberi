@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_MRPPROPOSAL table: MRP proposals | Logo Tiger</title>
+<meta name="description" content="Logo Tiger table LG_XXX_MRPPROPOSAL: MRP proposals. Descriptions and types of its 15 fields: LOGICALREF, PROPOSALTYPE, PROPOSALDATE, ITEMREF, UNITREF, AMOUNT.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_MRPPROPOSAL.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_MRPPROPOSAL.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_MRPPROPOSAL.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Table Guide", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_MRPPROPOSAL", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_MRPPROPOSAL.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m17">MRP and Planning</a></nav>
+<h1><code>LG_XXX_MRPPROPOSAL</code> table</h1>
+<p>MRP proposals. Part of the MRP and Planning module in the Logo Tiger database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_MRPPROPOSAL</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>PROPOSALTYPE</code></td><td>Proposal type (0: Purchase order; 1: Production order; 2: Subcontracting order)</td><td>smallint</td></tr>
+<tr><td><code>PROPOSALDATE</code></td><td>Proposal date</td><td>datetime</td></tr>
+<tr><td><code>ITEMREF</code></td><td>Material card reference</td><td>int</td></tr>
+<tr><td><code>UNITREF</code></td><td>Unit reference</td><td>int</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Amount</td><td>float</td></tr>
+<tr><td><code>CLREF</code></td><td>Customer reference</td><td>int</td></tr>
+<tr><td><code>BOMREF</code></td><td>Product BOM reference</td><td>int</td></tr>
+<tr><td><code>REVREF</code></td><td>Product BOM revision reference</td><td>int</td></tr>
+<tr><td><code>PEGGEDAMOUNT</code></td><td>Actual quantity</td><td>float</td></tr>
+<tr><td><code>PARENTPROPREF</code></td><td>Main proposal reference</td><td>int</td></tr>
+<tr><td><code>SOURCETYPE</code></td><td>Source type (1: MPS; 2: MRP)</td><td>smallint</td></tr>
+<tr><td><code>SOURCEREF</code></td><td>Source reference</td><td>int</td></tr>
+<tr><td><code>MOVEDTODEMAND</code></td><td>To the demand section</td><td>smallint</td></tr>
+<tr><td><code>VARIANTREF</code></td><td>Variant reference</td><td>int</td></tr>
+</tbody></table>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>CLREF</code></td><td><a href="LG_XXX_CLCARD.html"><code>LG_XXX_CLCARD</code></a></td><td></td></tr>
+<tr><td><code>ITEMREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>UNITREF</code></td><td><a href="LG_XXX_UNITSETL.html"><code>LG_XXX_UNITSETL</code></a></td><td></td></tr>
+<tr><td><code>BOMREF</code></td><td><a href="LG_XXX_BOMASTER.html"><code>LG_XXX_BOMASTER</code></a></td><td></td></tr>
+<tr><td><code>REVREF</code></td><td><a href="LG_XXX_BOMREVSN.html"><code>LG_XXX_BOMREVSN</code></a></td><td></td></tr>
+<tr><td><code>PARENTPROPREF</code></td><td><a href="LG_XXX_MRPPROPOSAL.html"><code>LG_XXX_MRPPROPOSAL</code></a></td><td></td></tr>
+<tr><td><code>SOURCEREF</code></td><td><a href="LG_XXX_MRPHEAD.html"><code>LG_XXX_MRPHEAD</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="LG_XXX_PEGGING.html"><code>LG_XXX_PEGGING</code></a>, <a href="LG_XXX_MRPPEGGING.html"><code>LG_XXX_MRPPEGGING</code></a></p>
+<h2>Indexes</h2>
+<p>ITEMREF + VARIANTREF + PROPOSALDATE</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/en/modules/18-mrp.md#lg_xxx_mrpproposal">Open on GitHub</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* interpreted from the name only. † appears only in an old version list. ‡ newer version field, check it in your version. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_MRPPROPOSAL.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

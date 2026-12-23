@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_PRODORD table: Production orders | Logo Tiger</title>
+<meta name="description" content="Logo Tiger table LG_XXX_PRODORD: Production orders. Descriptions and types of its 91 fields: LOGICALREF, FICHETYPE, FICHENO, DATE_, GENEXP1, GENEXP2.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_PRODORD.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_PRODORD.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_PRODORD.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Table Guide", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_PRODORD", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_PRODORD.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m16">Production Operations</a></nav>
+<h1><code>LG_XXX_PRODORD</code> table</h1>
+<p>Production orders. Part of the Production Operations module in the Logo Tiger database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_PRODORD</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>FICHETYPE</code></td><td>Slip type</td><td>smallint</td></tr>
+<tr><td><code>FICHENO</code></td><td>Slip number</td><td>varchar (17)</td></tr>
+<tr><td><code>DATE_</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>GENEXP1</code></td><td>General description 1</td><td>varchar (51)</td></tr>
+<tr><td><code>GENEXP2</code></td><td>General description 2</td><td>varchar (51)</td></tr>
+<tr><td><code>GENEXP3</code></td><td>General description 3</td><td>varchar (51)</td></tr>
+<tr><td><code>GENEXP4</code></td><td>General description 4</td><td>varchar (51)</td></tr>
+<tr><td><code>RELEASED</code></td><td>Released (0: No, 1: Yes)</td><td>smallint</td></tr>
+<tr><td><code>CANCELLED</code></td><td>Canceled</td><td>smallint</td></tr>
+<tr><td><code>PRIORITY</code></td><td>Priority</td><td>smallint</td></tr>
+<tr><td><code>METHOD</code></td><td>Method (0: Backward 1: Forward)</td><td>smallint</td></tr>
+<tr><td><code>SCHEDULED</code></td><td>Scheduled</td><td>smallint</td></tr>
+<tr><td><code>PARTIALDEL</code></td><td>Partial material issue from the warehouse</td><td>smallint</td></tr>
+<tr><td><code>DIFFWHOUSEUSE</code></td><td>Phase tracking will be performed</td><td>smallint</td></tr>
+<tr><td><code>AUTOMTRISSUE</code></td><td>Automatic material issue</td><td>smallint</td></tr>
+<tr><td><code>REWORK</code></td><td>Rework possible</td><td>smallint</td></tr>
+<tr><td><code>ROUTINGREF</code></td><td>Production routing reference</td><td>int</td></tr>
+<tr><td><code>MASTERREF</code></td><td>Product BOM reference</td><td>int</td></tr>
+<tr><td><code>REVREF</code></td><td>Product BOM revision reference</td><td>int</td></tr>
+<tr><td><code>FACTORYNR</code></td><td>Factory number</td><td>smallint</td></tr>
+<tr><td><code>SPECODE</code></td><td>Special code</td><td>varchar (11)</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Authorization code</td><td>varchar (11)</td></tr>
+<tr><td><code>CLIENTREF</code></td><td>Customer/vendor account reference</td><td>int</td></tr>
+<tr><td><code>ACCOUNTREF</code></td><td>G/L account reference</td><td>int</td></tr>
+<tr><td><code>CENTERREF</code></td><td>Cost center reference</td><td>int</td></tr>
+<tr><td><code>ITEMREF</code></td><td>Material card reference</td><td>int</td></tr>
+<tr><td><code>UOMREF</code></td><td>Unit reference</td><td>int</td></tr>
+<tr><td><code>USETREF</code></td><td>Unit set reference</td><td>int</td></tr>
+<tr><td><code>UINFO1</code></td><td>Conversion factor</td><td>float</td></tr>
+<tr><td><code>UINFO2</code></td><td>Conversion factor</td><td>float</td></tr>
+<tr><td><code>UINFO3 … UINFO8</code></td><td>Dimension coefficient (6 fields)</td><td>float</td></tr>
+<tr><td><code>PLNAMOUNT</code></td><td>Planned quantity</td><td>float</td></tr>
+<tr><td><code>ACTAMOUNT</code></td><td>Actual quantity</td><td>float</td></tr>
+<tr><td><code>BEGDATE</code></td><td>Start date</td><td>datetime</td></tr>
+<tr><td><code>ENDDATE</code></td><td>End date</td><td>datetime</td></tr>
+<tr><td><code>DUEDATE</code></td><td>Due date</td><td>datetime</td></tr>
+<tr><td><code>STOPDATE</code></td><td>Stop date</td><td>datetime</td></tr>
+<tr><td><code>STARTDATE</code></td><td>Restart date</td><td>datetime</td></tr>
+<tr><td><code>PLNBEGDATE</code></td><td>Planned start date</td><td>datetime</td></tr>
+<tr><td><code>PLNENDDATE</code></td><td>Planned end date</td><td>datetime</td></tr>
+<tr><td><code>PLNDURATION</code></td><td>Planned duration</td><td>float</td></tr>
+<tr><td><code>ACTBEGDATE</code></td><td>Actual start time</td><td>datetime</td></tr>
+<tr><td><code>ACTENDDATE</code></td><td>Actual end date</td><td>datetime</td></tr>
+<tr><td><code>ACTDURATION</code></td><td>Actual duration</td><td>float</td></tr>
+<tr><td><code>STATUS</code></td><td>Status</td><td>smallint</td></tr>
+<tr><td><code>STDMATERIALCOST</code></td><td>Standard material cost</td><td>float</td></tr>
+<tr><td><code>STDEQUIPTCOST</code></td><td>Standard tool cost</td><td>float</td></tr>
+<tr><td><code>STDWSCOST</code></td><td>Standard workstation cost</td><td>float</td></tr>
+<tr><td><code>STDLABORCOST</code></td><td>Standard labor cost</td><td>float</td></tr>
+<tr><td><code>STDOVERHCOST</code></td><td>Standard overhead share</td><td>float</td></tr>
+<tr><td><code>STDTOTALCOST</code></td><td>Standard total cost</td><td>float</td></tr>
+<tr><td><code>ACTMATERIALCOST</code></td><td>Actual material cost</td><td>float</td></tr>
+<tr><td><code>ACTEQUIPTCOST</code></td><td>Actual tool cost</td><td>float</td></tr>
+<tr><td><code>ACTWSCOST</code></td><td>Actual workstation cost</td><td>float</td></tr>
+<tr><td><code>ACTLABORCOST</code></td><td>Actual employee cost</td><td>float</td></tr>
+<tr><td><code>ACTOVERHCOST</code></td><td>Actual overhead share</td><td>float</td></tr>
+<tr><td><code>ACTTOATLCOST</code></td><td>Actual total cost</td><td>float</td></tr>
+<tr><td><code>APPROVED</code></td><td>Approval status</td><td>smallint</td></tr>
+<tr><td><code>ACTIVE</code></td><td>0: In use, 1: Not in use</td><td>smallint</td></tr>
+<tr><td><code>STDMATERIALRPCOST</code></td><td>RC standard material cost †</td><td>float</td></tr>
+<tr><td><code>STDEQUIPTRPCOST</code></td><td>RC standard tool cost †</td><td>float</td></tr>
+<tr><td><code>STDWSRPCOST</code></td><td>RC standard workstation cost †</td><td>float</td></tr>
+<tr><td><code>STDLABORRPCOST</code></td><td>RC standard labor cost †</td><td>float</td></tr>
+<tr><td><code>STDOVERHRPCOST</code></td><td>RC standard overhead share †</td><td>float</td></tr>
+<tr><td><code>STDTOTALRPCOST</code></td><td>RC standard total cost †</td><td>float</td></tr>
+<tr><td><code>ACTTOTALCOST</code></td><td>Actual total cost †</td><td>float</td></tr>
+<tr><td><code>ACTMATERIALRPCOST</code></td><td>Reporting currency actual material cost †</td><td>float</td></tr>
+<tr><td><code>ACTEQUIPTRPCOST</code></td><td>Reporting currency actual tool cost †</td><td>float</td></tr>
+<tr><td><code>ACTWSRPCOST</code></td><td>Reporting currency actual warehouse cost †</td><td>float</td></tr>
+<tr><td><code>ACTLABORRPCOST</code></td><td>Reporting currency actual labor cost †</td><td>float</td></tr>
+<tr><td><code>ACTOVERHRPCOST</code></td><td>Reporting currency actual overhead share †</td><td>float</td></tr>
+<tr><td><code>ACTTOTALRPCOST</code></td><td>Reporting currency actual total cost †</td><td>float</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Not in use †</td><td>int</td></tr>
+<tr><td><code>NEEDRELEASE</code></td><td>Release status required †</td><td>smallint</td></tr>
+<tr><td><code>NEEDPROCURE</code></td><td>Supply status required †</td><td>smallint</td></tr>
+<tr><td><code>PROCURED</code></td><td>Supplied †</td><td>smallint</td></tr>
+<tr><td><code>BEGTIME</code></td><td>Start time †</td><td>int</td></tr>
+<tr><td><code>ENDTIME</code></td><td>End date †</td><td>int</td></tr>
+<tr><td><code>PLNBEGTIME</code></td><td>Planned start time †</td><td>int</td></tr>
+<tr><td><code>PLNENDTIME</code></td><td>Planned end time †</td><td>int</td></tr>
+<tr><td><code>ACTBEGTIME</code></td><td>Actual starting time †</td><td>int</td></tr>
+<tr><td><code>ACTENDTIME</code></td><td>Actual end time †</td><td>int</td></tr>
+<tr><td><code>PRINTCNT</code></td><td>Number of printed copies †</td><td>smallint</td></tr>
+<tr><td><code>STDACCOUNTED</code></td><td>Planned slips (posted to G/L) †</td><td>smallint</td></tr>
+<tr><td><code>ACTACCOUNTED</code></td><td>Calculated actual slips †</td><td>smallint</td></tr>
+<tr><td><code>GROSSUINFO1</code></td><td>Gross conversion factor 1 †</td><td>float</td></tr>
+<tr><td><code>GROSSUINFO2</code></td><td>Gross conversion factor 2 †</td><td>float</td></tr>
+<tr><td><code>TEXTINC</code></td><td>Contains a detailed description †</td><td>smallint</td></tr>
+<tr><td><code>CHKRESCAP</code></td><td>Resource usage is considered / not considered †</td><td>smallint</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Project reference †</td><td>int</td></tr>
+</tbody></table>
+<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ROUTINGREF</code></td><td><a href="LG_XXX_ROUTING.html"><code>LG_XXX_ROUTING</code></a></td><td></td></tr>
+<tr><td><code>MASTERREF</code></td><td><a href="LG_XXX_BOMASTER.html"><code>LG_XXX_BOMASTER</code></a></td><td></td></tr>
+<tr><td><code>REVREF</code></td><td><a href="LG_XXX_BOMREVSN.html"><code>LG_XXX_BOMREVSN</code></a></td><td></td></tr>
+<tr><td><code>CLIENTREF</code></td><td><a href="LG_XXX_CLCARD.html"><code>LG_XXX_CLCARD</code></a></td><td></td></tr>
+<tr><td><code>ACCOUNTREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>CENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>ITEMREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>UOMREF</code></td><td><a href="LG_XXX_UNITSETL.html"><code>LG_XXX_UNITSETL</code></a></td><td></td></tr>
+<tr><td><code>USETREF</code></td><td><a href="LG_XXX_UNITSETF.html"><code>LG_XXX_UNITSETF</code></a></td><td></td></tr>
+<tr><td><code>PROJECTREF</code></td><td><a href="LG_XXX_PROJECT.html"><code>LG_XXX_PROJECT</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="LG_XXX_XX_STFICHE.html"><code>LG_XXX_XX_STFICHE</code></a>, <a href="LG_XXX_XX_STLINE.html"><code>LG_XXX_XX_STLINE</code></a>, <a href="LG_XXX_DISPLINE.html"><code>LG_XXX_DISPLINE</code></a>, <a href="LG_XXX_PREVDISPLINE.html"><code>LG_XXX_PREVDISPLINE</code></a>, <a href="LG_XXX_POLINE.html"><code>LG_XXX_POLINE</code></a>, <a href="LG_XXX_PARAMASGN.html"><code>LG_XXX_PARAMASGN</code></a>, <a href="LG_XXX_PEGGING.html"><code>LG_XXX_PEGGING</code></a>, <a href="LG_XXX_XX_PROCUREMENT.html"><code>LG_XXX_XX_PROCUREMENT</code></a>, <a href="LG_XXX_OCCUPATION.html"><code>LG_XXX_OCCUPATION</code></a>, <a href="LG_XXX_STOPTRANS.html"><code>LG_XXX_STOPTRANS</code></a>, <a href="LG_XXX_MRPPEGGING.html"><code>LG_XXX_MRPPEGGING</code></a>, <a href="LG_XXX_OVHDTRANS.html"><code>LG_XXX_OVHDTRANS</code></a>, <a href="LG_XXX_ACTIVITYAMNT.html"><code>LG_XXX_ACTIVITYAMNT</code></a>, <a href="LG_XXX_XX_SLQCASGN.html"><code>LG_XXX_XX_SLQCASGN</code></a></p>
+<h2>Indexes</h2>
+<p>FICHETYPE + FICHENO; FICHETYPE + DATE_ + FICHENO; RELEASED + LOGICALREF</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/en/modules/17-uretim-islemleri.md#lg_xxx_prodord">Open on GitHub</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* interpreted from the name only. † appears only in an old version list. ‡ newer version field, check it in your version. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_PRODORD.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

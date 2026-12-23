@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_EXIMWHTRANS table: Import/export warehouse transactions | Logo Tiger</title>
+<meta name="description" content="Logo Tiger table LG_XXX_XX_EXIMWHTRANS: Import/export warehouse transactions. Descriptions and types of its 61 fields: LOGICALREF, EXIMWHFCREF, TRCODE, ITEMREF, DATE_, FTIME.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_EXIMWHTRANS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_EXIMWHTRANS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_EXIMWHTRANS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Table Guide", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_EXIMWHTRANS", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_EXIMWHTRANS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m22">Foreign Trade</a></nav>
+<h1><code>LG_XXX_XX_EXIMWHTRANS</code> table</h1>
+<p>Import/export warehouse transactions. Part of the Foreign Trade module in the Logo Tiger database.</p>
+<p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LG_001_01_EXIMWHTRANS</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>EXIMWHFCREF</code></td><td>Import/export warehouse slip reference</td><td>int</td></tr>
+<tr><td><code>TRCODE</code></td><td>Not in use</td><td>smallint</td></tr>
+<tr><td><code>ITEMREF</code></td><td>Material card reference</td><td>int</td></tr>
+<tr><td><code>DATE_</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>FTIME</code></td><td>Time</td><td>int</td></tr>
+<tr><td><code>FACTORY</code></td><td>Factory</td><td>smallint</td></tr>
+<tr><td><code>SOURCEINDEX</code></td><td>Warehouse</td><td>smallint</td></tr>
+<tr><td><code>DESTINDEX</code></td><td>Destination warehouse number</td><td>smallint</td></tr>
+<tr><td><code>UOMREF</code></td><td>Unit reference</td><td>int</td></tr>
+<tr><td><code>USREF</code></td><td>Unit set reference</td><td>int</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Transaction quantity</td><td>float</td></tr>
+<tr><td><code>PRICE</code></td><td>Unit price</td><td>float</td></tr>
+<tr><td><code>TOTAL</code></td><td>TC type</td><td>float</td></tr>
+<tr><td><code>TRCURR</code></td><td>TC exchange rate</td><td>smallint</td></tr>
+<tr><td><code>TRRATE</code></td><td>TC exchange rate</td><td>float</td></tr>
+<tr><td><code>REPORTRATE</code></td><td>RC rate</td><td>float</td></tr>
+<tr><td><code>SPECODE</code></td><td>Transaction special code</td><td>varchar (11)</td></tr>
+<tr><td><code>LINEEXP</code></td><td>Line description</td><td>varchar (51)</td></tr>
+<tr><td><code>LINENO_</code></td><td>Line number</td><td>smallint</td></tr>
+<tr><td><code>AVAMOUNT</code></td><td>Available quantity</td><td>float</td></tr>
+<tr><td><code>UINFO1</code></td><td>Conversion factor 1</td><td>float</td></tr>
+<tr><td><code>UINFO2</code></td><td>Conversion factor 2</td><td>float</td></tr>
+<tr><td><code>UINFO3</code></td><td>Dimension coefficient 3</td><td>float</td></tr>
+<tr><td><code>UINFO4</code></td><td>Dimension coefficient 4</td><td>float</td></tr>
+<tr><td><code>UINFO5</code></td><td>Dimension coefficient 5</td><td>float</td></tr>
+<tr><td><code>UINFO6</code></td><td>Dimension coefficient 6</td><td>float</td></tr>
+<tr><td><code>UINFO7</code></td><td>Dimension coefficient 7</td><td>float</td></tr>
+<tr><td><code>UINFO8</code></td><td>Dimension coefficient 8</td><td>float</td></tr>
+<tr><td><code>GROSSUINFO1</code></td><td>Gross conversion factor 1</td><td>float</td></tr>
+<tr><td><code>GROSSUINFO2</code></td><td>Gross conversion factor 2</td><td>float</td></tr>
+<tr><td><code>LINETYPE</code></td><td>Line type (0: Material; 1: Promotion; 2: Discount; 3: Expense; 4: Service; 5: Deposit; 6: Mixed package; 7: Mixed package line; 8: Fixed asset; 9: Additional material; 10: Material class; 11: Subcontracting)</td><td>smallint</td></tr>
+<tr><td><code>PREVLINEREF</code></td><td>Import/export warehouse transaction reference</td><td>int</td></tr>
+<tr><td><code>PREVLINENO</code></td><td>Parent material class line number</td><td>smallint</td></tr>
+<tr><td><code>DETLINE</code></td><td>Material class line detail (1: Yes, 0: No)</td><td>smallint</td></tr>
+<tr><td><code>PRCURR</code></td><td>Pricing currency type</td><td>smallint</td></tr>
+<tr><td><code>PRRATE</code></td><td>Pricing currency exchange rate</td><td>float</td></tr>
+<tr><td><code>PRPRICE</code></td><td>Price (pricing currency)</td><td>float</td></tr>
+<tr><td><code>SRCACCREF</code></td><td>Import/export warehouse transaction reference</td><td>int</td></tr>
+<tr><td><code>SRCCENTERREF</code></td><td>Cost center reference</td><td>int</td></tr>
+<tr><td><code>DSTACCREF</code></td><td>G/L account reference</td><td>int</td></tr>
+<tr><td><code>DSTCENTERREF</code></td><td>Cost center reference</td><td>int</td></tr>
+<tr><td><code>IMPPRICE</code></td><td>Import price *</td><td>float</td></tr>
+<tr><td><code>UNITEXPENSE</code></td><td>Unit expense *</td><td>float</td></tr>
+<tr><td><code>IMPCURR</code></td><td>Import currency *</td><td>smallint</td></tr>
+<tr><td><code>IMPRATE</code></td><td>Import exchange rate *</td><td>float</td></tr>
+<tr><td><code>TEXTINC</code></td><td>Has a detailed description</td><td>smallint</td></tr>
+<tr><td><code>VARIANTREF</code></td><td>Variant reference</td><td>int</td></tr>
+<tr><td><code>FAREGREF</code></td><td>Fixed asset record reference</td><td>int</td></tr>
+<tr><td><code>ADJPRICEUFRS</code></td><td>IFRS difference</td><td>float</td></tr>
+<tr><td><code>ADJREPPRICEUFRS</code></td><td>IFRS difference (RC)</td><td>float</td></tr>
+<tr><td><code>SPECODE2</code></td><td>Special code 2</td><td>varchar</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Project reference</td><td>int</td></tr>
+<tr><td><code>EXIMFILEREF</code></td><td>Foreign trade operation slip reference</td><td>int</td></tr>
+<tr><td><code>EXIMPROCNR</code></td><td>Foreign trade transaction number</td><td>smallint</td></tr>
+<tr><td><code>ORIGINCNTRREF</code></td><td>Country of origin reference *</td><td>int</td></tr>
+<tr><td><code>STATUS</code></td><td>Status</td><td>smallint</td></tr>
+<tr><td><code>SRCEXPACCREF</code></td><td>Source expense account reference *</td><td>int</td></tr>
+<tr><td><code>SRCEXPCENREF</code></td><td>Source cost center reference *</td><td>int</td></tr>
+<tr><td><code>DSTEXPACCREF</code></td><td>Destination expense account reference *</td><td>int</td></tr>
+<tr><td><code>DSTEXPCENREF</code></td><td>Destination cost center reference *</td><td>int</td></tr>
+</tbody></table>
+<p>System fields: <code>SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Indexes</h2>
+<p>LOGICALREF + LINENO_</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/en/modules/23-dis-ticaret.md#lg_xxx_xx_eximwhtrans">Open on GitHub</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* interpreted from the name only. † appears only in an old version list. ‡ newer version field, check it in your version. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_XX_EXIMWHTRANS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

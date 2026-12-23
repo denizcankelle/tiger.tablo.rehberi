@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_PACKAGEFCLN table: Packing slip lines | Logo Tiger</title>
+<meta name="description" content="Logo Tiger table LG_XXX_XX_PACKAGEFCLN: Packing slip lines. Descriptions and types of its 23 fields: LOGICALREF, PACKFICHEREF, DATE_, TIME_, PARENTPACKLNREF, INGREDIENTTYPE.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_PACKAGEFCLN.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_PACKAGEFCLN.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_PACKAGEFCLN.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Table Guide", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_PACKAGEFCLN", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_PACKAGEFCLN.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m0">Material Management</a></nav>
+<h1><code>LG_XXX_XX_PACKAGEFCLN</code> table</h1>
+<p>Packing slip lines *. Part of the Material Management module in the Logo Tiger database.</p>
+<p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LG_001_01_PACKAGEFCLN</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>PACKFICHEREF</code></td><td>Packing slip logical reference</td><td>int</td></tr>
+<tr><td><code>DATE_</code></td><td>Date</td><td>datetime</td></tr>
+<tr><td><code>TIME_</code></td><td>Packing slip line (time)</td><td>int</td></tr>
+<tr><td><code>PARENTPACKLNREF</code></td><td>Packing slip line logical reference</td><td>int</td></tr>
+<tr><td><code>INGREDIENTTYPE</code></td><td>Packing slip content type (1: Package, 2: Material)</td><td>smallint</td></tr>
+<tr><td><code>INGREDIENTREF</code></td><td>Material reference</td><td>int</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Amount</td><td>float</td></tr>
+<tr><td><code>LINEBARCODE</code></td><td>Package barcode</td><td>varchar (17)</td></tr>
+<tr><td><code>PACKAGENUMBER</code></td><td>Package number</td><td>varchar (51)</td></tr>
+<tr><td><code>LINENO_</code></td><td>Line number</td><td>smallint</td></tr>
+<tr><td><code>LINEINDEX</code></td><td>Package level</td><td>smallint</td></tr>
+<tr><td><code>PACKUINFO1</code></td><td>Net weight (package)</td><td>float</td></tr>
+<tr><td><code>PACKUINFO2</code></td><td>Gross weight (package)</td><td>float</td></tr>
+<tr><td><code>PACKUINFO3</code></td><td>Net volume (package)</td><td>float</td></tr>
+<tr><td><code>PACKUINFO4</code></td><td>Gross volume (package)</td><td>float</td></tr>
+<tr><td><code>PACKUINFO5</code></td><td>Package unit information 5 *</td><td>float</td></tr>
+<tr><td><code>PACKUINFO6</code></td><td>Package unit information 6 *</td><td>float</td></tr>
+<tr><td><code>PACKUINFO7</code></td><td>Package unit information 7 *</td><td>float</td></tr>
+<tr><td><code>PACKUINFO8</code></td><td>Package unit information 8 *</td><td>float</td></tr>
+<tr><td><code>UOMREF</code></td><td>Unit set logical reference</td><td>int</td></tr>
+<tr><td><code>FILLEDRATE</code></td><td>Package fill rate</td><td>float</td></tr>
+<tr><td><code>VARIANTREF</code></td><td>Variant reference</td><td>int</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="LG_XXX_XX_PACKAGEASGN.html"><code>LG_XXX_XX_PACKAGEASGN</code></a></p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/en/modules/01-malzeme.md#lg_xxx_xx_packagefcln">Open on GitHub</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* interpreted from the name only. † appears only in an old version list. ‡ newer version field, check it in your version. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_XX_PACKAGEFCLN.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_LEASINGPAYMENTSLNS table: Leasing payment plan lines | Logo Tiger</title>
+<meta name="description" content="Logo Tiger table LG_XXX_LEASINGPAYMENTSLNS: Leasing payment plan lines. Descriptions and types of its 26 fields: LOGICALREF, FICHEREF, LINENR, PAYMENTDATE, PAYMENTTOTAL, INTTOTAL.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_LEASINGPAYMENTSLNS.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_LEASINGPAYMENTSLNS.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_LEASINGPAYMENTSLNS.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Table Guide", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_LEASINGPAYMENTSLNS", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_LEASINGPAYMENTSLNS.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m14">Fixed Assets and Leasing</a></nav>
+<h1><code>LG_XXX_LEASINGPAYMENTSLNS</code> table</h1>
+<p>Leasing payment plan lines *. Part of the Fixed Assets and Leasing module in the Logo Tiger database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_LEASINGPAYMENTSLNS</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>FICHEREF</code></td><td>Slip reference</td><td>int</td></tr>
+<tr><td><code>LINENR</code></td><td>Line number</td><td>smallint</td></tr>
+<tr><td><code>PAYMENTDATE</code></td><td>Payment date *</td><td>datetime</td></tr>
+<tr><td><code>PAYMENTTOTAL</code></td><td>Payment amount *</td><td>float</td></tr>
+<tr><td><code>INTTOTAL</code></td><td>Interest amount</td><td>float</td></tr>
+<tr><td><code>MAINTOTAL</code></td><td>Principal amount *</td><td>float</td></tr>
+<tr><td><code>MAINREMAINED</code></td><td>Remaining principal *</td><td>float</td></tr>
+<tr><td><code>TRCURR</code></td><td>TC type</td><td>smallint</td></tr>
+<tr><td><code>TRRATE</code></td><td>Transaction currency exchange rate</td><td>float</td></tr>
+<tr><td><code>BOSTATUS</code></td><td>Payment line status *</td><td>smallint</td></tr>
+<tr><td><code>VATINPAYMENTTOTAL</code></td><td>Payment amount including VAT *</td><td>float</td></tr>
+<tr><td><code>PAYMENTTYPE</code></td><td>Payment type</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Workflow status</td><td>int</td></tr>
+<tr><td><code>BNACCREF</code></td><td>Bank account reference</td><td>int</td></tr>
+<tr><td><code>LEASINGREF</code></td><td>Leasing record reference *</td><td>int</td></tr>
+<tr><td><code>TRANSTYPE</code></td><td>Transaction type</td><td>smallint</td></tr>
+<tr><td><code>PARENTREF</code></td><td>Parent record reference</td><td>int</td></tr>
+<tr><td><code>BNFCHREF</code></td><td>Bank slip reference</td><td>int</td></tr>
+<tr><td><code>INTRATE</code></td><td>Interest rate</td><td>float</td></tr>
+<tr><td><code>NPVTODAYVAL</code></td><td>Net present value *</td><td>float</td></tr>
+<tr><td><code>TENANCY</code></td><td>Rent amount *</td><td>float</td></tr>
+<tr><td><code>RENTOBL</code></td><td>Lease liability *</td><td>float</td></tr>
+<tr><td><code>DEPRECIATION</code></td><td>Depreciation *</td><td>float</td></tr>
+<tr><td><code>PROFITLOSS</code></td><td>Profit/loss *</td><td>float</td></tr>
+<tr><td><code>ACTACCREF</code></td><td>Actual G/L account reference *</td><td>int</td></tr>
+</tbody></table>
+<p>System fields: <code>SITEID, RECSTATUS, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC</code></p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/en/modules/15-sabit-kiymet.md#lg_xxx_leasingpaymentslns">Open on GitHub</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* interpreted from the name only. † appears only in an old version list. ‡ newer version field, check it in your version. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_LEASINGPAYMENTSLNS.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

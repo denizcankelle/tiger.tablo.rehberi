@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_MRPHEAD table: MRP and MPS headers | Logo Tiger</title>
+<meta name="description" content="Logo Tiger table LG_XXX_MRPHEAD: MRP and MPS headers. Descriptions and types of its 42 fields: LOGICALREF, CODE, DEFINITION_, RUNTYPE, RUNDATE, USERNO.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_MRPHEAD.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_MRPHEAD.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_MRPHEAD.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Table Guide", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_MRPHEAD", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_MRPHEAD.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m17">MRP and Planning</a></nav>
+<h1><code>LG_XXX_MRPHEAD</code> table</h1>
+<p>MRP and MPS headers. Part of the MRP and Planning module in the Logo Tiger database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_MRPHEAD</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>CODE</code></td><td>Code</td><td>varchar (25)</td></tr>
+<tr><td><code>DEFINITION_</code></td><td>Description</td><td>varchar (51)</td></tr>
+<tr><td><code>RUNTYPE</code></td><td>Planning type (1: MPS; 2: MRP)</td><td>smallint</td></tr>
+<tr><td><code>RUNDATE</code></td><td>Planning date</td><td>datetime</td></tr>
+<tr><td><code>USERNO</code></td><td>User number</td><td>smallint</td></tr>
+<tr><td><code>FACTNO</code></td><td>Factory number</td><td>smallint</td></tr>
+<tr><td><code>BEGDATE</code></td><td>Start date</td><td>datetime</td></tr>
+<tr><td><code>ENDDATE</code></td><td>End date</td><td>datetime</td></tr>
+<tr><td><code>ACTIVE</code></td><td>Usage status</td><td>smallint</td></tr>
+<tr><td><code>DAYCNT</code></td><td>Number of days</td><td>smallint</td></tr>
+<tr><td><code>WEEKCNT</code></td><td>Number of weeks</td><td>smallint</td></tr>
+<tr><td><code>MONTHCNT</code></td><td>Number of months</td><td>smallint</td></tr>
+<tr><td><code>FROZCNT</code></td><td>Days to be fixed</td><td>smallint</td></tr>
+<tr><td><code>CHANGEFROZ</code></td><td>Change status of firm days</td><td>smallint</td></tr>
+<tr><td><code>WKDYPAR</code></td><td>Week-to-day distribution parameters</td><td>smallint</td></tr>
+<tr><td><code>MODYPAR</code></td><td>Month-to-day distribution parameters</td><td>smallint</td></tr>
+<tr><td><code>TMPINPAR</code></td><td>Consignment receipts will be added</td><td>smallint</td></tr>
+<tr><td><code>SALORDPAR</code></td><td>Sales orders to be deducted</td><td>smallint</td></tr>
+<tr><td><code>PURORDPAR</code></td><td>Purchase orders will be added</td><td>smallint</td></tr>
+<tr><td><code>PLNINPAR</code></td><td>Planned receipts will be added</td><td>smallint</td></tr>
+<tr><td><code>PLNOUTPAR</code></td><td>Planned issues to be deducted</td><td>smallint</td></tr>
+<tr><td><code>SALREZPAR</code></td><td>Only reserved sales orders will be deducted</td><td>smallint</td></tr>
+<tr><td><code>WHLIST1</code></td><td>Warehouse list 1</td><td>varchar (251)</td></tr>
+<tr><td><code>WHLIST2</code></td><td>Warehouse list 2</td><td>varchar (251)</td></tr>
+<tr><td><code>WHLIST3</code></td><td>Warehouse list 3</td><td>varchar (251)</td></tr>
+<tr><td><code>WHLIST4</code></td><td>Warehouse list 4</td><td>varchar (251)</td></tr>
+<tr><td><code>MPSFORSORD</code></td><td>MPS for orders</td><td>smallint</td></tr>
+<tr><td><code>DEMFICHEPAR</code></td><td>Demand slips will be deleted</td><td>smallint</td></tr>
+<tr><td><code>DEPMPS</code></td><td>Dependent/independent MRP (0: Independent; 1: Dependent)</td><td>smallint</td></tr>
+<tr><td><code>CHKRESOCC</code></td><td>Resource usage (0: Do not check; 1: Check)</td><td>smallint</td></tr>
+<tr><td><code>WHLIST5</code></td><td>Listed warehouse 5 *</td><td>varchar (251)</td></tr>
+<tr><td><code>WHLIST6</code></td><td>Listed warehouse 6 *</td><td>varchar (251)</td></tr>
+<tr><td><code>WHLIST7</code></td><td>Listed warehouse 7 *</td><td>varchar (251)</td></tr>
+<tr><td><code>WHLIST8</code></td><td>Listed warehouse 8 *</td><td>varchar (251)</td></tr>
+<tr><td><code>WHLIST9 … WHLIST40</code></td><td>Listed warehouse * (32 fields)</td><td>varchar</td></tr>
+<tr><td><code>MEETPLNINPAR</code></td><td>Parameter for fulfillment from planned receipts *</td><td>smallint</td></tr>
+<tr><td><code>BEGTIME</code></td><td>Start hour</td><td>int</td></tr>
+<tr><td><code>MPSFORDEM</code></td><td>MPS for demands *</td><td>smallint</td></tr>
+<tr><td><code>SAFETYSTOCKLEVEL</code></td><td>Safety stock level *</td><td>smallint</td></tr>
+<tr><td><code>FORECASTFORDEM</code></td><td>Forecast for demands *</td><td>smallint</td></tr>
+<tr><td><code>PURORDPROPOSPAR</code></td><td>Purchase order proposal parameter *</td><td>smallint</td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="LG_XXX_XX_DEMANDFICHE.html"><code>LG_XXX_XX_DEMANDFICHE</code></a>, <a href="LG_XXX_XX_DEMANDPEGGING.html"><code>LG_XXX_XX_DEMANDPEGGING</code></a>, <a href="LG_XXX_MRPLINE.html"><code>LG_XXX_MRPLINE</code></a>, <a href="LG_XXX_MRPPROPOSAL.html"><code>LG_XXX_MRPPROPOSAL</code></a></p>
+<h2>Indexes</h2>
+<p>RUNTYPE + CODE; RUNTYPE + DEFINITION_; RUNTYPE + FACTNO + RUNDATE</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/en/modules/18-mrp.md#lg_xxx_mrphead">Open on GitHub</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* interpreted from the name only. † appears only in an old version list. ‡ newer version field, check it in your version. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_MRPHEAD.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>

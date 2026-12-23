@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_BOMLINE table: Product BOM lines | Logo Tiger</title>
+<meta name="description" content="Logo Tiger table LG_XXX_BOMLINE: Product BOM lines. Descriptions and types of its 41 fields: LOGICALREF, BOMREVREF, LINETYPE, LINENO_, OUTITEMREF, ITEMREF.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_BOMLINE.html">
+<link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_BOMLINE.html">
+<link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_BOMLINE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Table Guide", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/"}, {"@type": "ListItem", "position": 2, "name": "All tables", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_BOMLINE", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_BOMLINE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m15">Production Definitions</a></nav>
+<h1><code>LG_XXX_BOMLINE</code> table</h1>
+<p>Product BOM lines. Part of the Production Definitions module in the Logo Tiger database.</p>
+<p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_BOMLINE</code>.</p>
+<h2>Fields</h2>
+<table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
+<tr><td><code>BOMREVREF</code></td><td>Product BOM revision reference</td><td>int</td></tr>
+<tr><td><code>LINETYPE</code></td><td>Line type</td><td>smallint</td></tr>
+<tr><td><code>LINENO_</code></td><td>Line number</td><td>smallint</td></tr>
+<tr><td><code>OUTITEMREF</code></td><td>Condition material (class) reference</td><td>int</td></tr>
+<tr><td><code>ITEMREF</code></td><td>Material card reference</td><td>int</td></tr>
+<tr><td><code>UOMREF</code></td><td>Unit reference</td><td>int</td></tr>
+<tr><td><code>USREF</code></td><td>Unit set reference</td><td>int</td></tr>
+<tr><td><code>UINFO1</code></td><td>Conversion factor</td><td>float</td></tr>
+<tr><td><code>UINFO2</code></td><td>Conversion factor</td><td>float</td></tr>
+<tr><td><code>UINFO3 … UINFO8</code></td><td>Dimension coefficient (6 fields)</td><td>float</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Quantity</td><td>float</td></tr>
+<tr><td><code>SCRAPFACT</code></td><td>Scrap factor</td><td>float</td></tr>
+<tr><td><code>SCRAPCALC</code></td><td>Scrap calculation method</td><td>smallint</td></tr>
+<tr><td><code>SCALABLE</code></td><td>Scalable</td><td>smallint</td></tr>
+<tr><td><code>ALTITEMUSE</code></td><td>Use of alternative materials</td><td>smallint</td></tr>
+<tr><td><code>TEMPINUSE</code></td><td>Consignment usage</td><td>smallint</td></tr>
+<tr><td><code>NEXTLEVELBOMREF</code></td><td>Product BOM reference</td><td>int</td></tr>
+<tr><td><code>SPECODE</code></td><td>Special code</td><td>varchar (11)</td></tr>
+<tr><td><code>BOMLINEEXP</code></td><td>Product BOM line description</td><td>varchar (51)</td></tr>
+<tr><td><code>INVENNO</code></td><td>Warehouse number</td><td>smallint</td></tr>
+<tr><td><code>ENGINEERING</code></td><td>Engineering</td><td>smallint</td></tr>
+<tr><td><code>PRODUCTION</code></td><td>Production</td><td>smallint</td></tr>
+<tr><td><code>COST</code></td><td>Cost</td><td>smallint</td></tr>
+<tr><td><code>COSTRATE</code></td><td>Cost rate</td><td>float</td></tr>
+<tr><td><code>FORMULA</code></td><td>Formula †</td><td>varchar (121)</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Not in use †</td><td>int</td></tr>
+<tr><td><code>BOMMASTERREF</code></td><td>Product BOM reference †</td><td>int</td></tr>
+<tr><td><code>LINECLSTYPE</code></td><td>Line type (0: Material, 10: Material class) †</td><td>smallint</td></tr>
+<tr><td><code>DETLINE</code></td><td>Detail line †</td><td>smallint</td></tr>
+<tr><td><code>PREVLINEREF</code></td><td>Parent material line reference †</td><td>int</td></tr>
+<tr><td><code>ROUTLINEREF</code></td><td>Production routing line reference †</td><td>int</td></tr>
+<tr><td><code>OPERATIONREF</code></td><td>Operation reference †</td><td>int</td></tr>
+<tr><td><code>FORMULAITEMREF</code></td><td>Formula material reference †</td><td>int</td></tr>
+<tr><td><code>NEXTLEVREVREF</code></td><td>BOM revision reference of the next level †</td><td>int</td></tr>
+<tr><td><code>EFFECTOPTIME</code></td><td>Affects operation time †</td><td>smallint</td></tr>
+<tr><td><code>DREF</code></td><td>Distribution template reference †</td><td>int</td></tr>
+<tr><td><code>BYDEFAULTEXISTS</code></td><td>Exists by default * †</td><td>smallint</td></tr>
+<tr><td><code>GROSSUINFO1</code></td><td>Gross conversion factor 1 †</td><td>float</td></tr>
+<tr><td><code>GROSSUINFO2</code></td><td>Gross conversion factor 2 †</td><td>float</td></tr>
+<tr><td><code>USESTDCOST</code></td><td>Standard cost usage †</td><td>smallint</td></tr>
+</tbody></table>
+<p>System fields: <code>SITEID, ORGLOGICREF, RECSTATUS</code></p>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>BOMREVREF</code></td><td><a href="LG_XXX_BOMREVSN.html"><code>LG_XXX_BOMREVSN</code></a></td><td></td></tr>
+<tr><td><code>OUTITEMREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>ITEMREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>UOMREF</code></td><td><a href="LG_XXX_UNITSETL.html"><code>LG_XXX_UNITSETL</code></a></td><td></td></tr>
+<tr><td><code>USREF</code></td><td><a href="LG_XXX_UNITSETF.html"><code>LG_XXX_UNITSETF</code></a></td><td></td></tr>
+<tr><td><code>NEXTLEVELBOMREF</code></td><td><a href="LG_XXX_BOMASTER.html"><code>LG_XXX_BOMASTER</code></a></td><td></td></tr>
+<tr><td><code>BOMMASTERREF</code></td><td><a href="LG_XXX_BOMASTER.html"><code>LG_XXX_BOMASTER</code></a></td><td></td></tr>
+<tr><td><code>PREVLINEREF</code></td><td><a href="LG_XXX_BOMLINE.html"><code>LG_XXX_BOMLINE</code></a></td><td></td></tr>
+<tr><td><code>ROUTLINEREF</code></td><td><a href="LG_XXX_RTNGLINE.html"><code>LG_XXX_RTNGLINE</code></a></td><td></td></tr>
+<tr><td><code>OPERATIONREF</code></td><td><a href="LG_XXX_OPERTION.html"><code>LG_XXX_OPERTION</code></a></td><td></td></tr>
+<tr><td><code>FORMULAITEMREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>NEXTLEVREVREF</code></td><td><a href="LG_XXX_BOMREVSN.html"><code>LG_XXX_BOMREVSN</code></a></td><td></td></tr>
+<tr><td><code>DREF</code></td><td><a href="LG_XXX_DISTTEMP.html"><code>LG_XXX_DISTTEMP</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Tables that refer to this table</h2>
+<p><a href="LG_XXX_ENGCLINE.html"><code>LG_XXX_ENGCLINE</code></a>, <a href="LG_XXX_LNOPASGN.html"><code>LG_XXX_LNOPASGN</code></a></p>
+<h2>Indexes</h2>
+<p>BOMREVREF + LINENO_</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/en/modules/16-uretim-tanimlari.md#lg_xxx_bomline">Open on GitHub</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
+<footer>
+<p>* interpreted from the name only. † appears only in an old version list. ‡ newer version field, check it in your version. RC is reporting currency, TC is transaction currency. Not official Logo documentation; verify in your own database.</p>
+<p><a href="../">Search tables and fields</a>, <a href="../tablolar.html">all tables</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">table equivalents across programs</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub repository</a>, <a href="../../tablo/LG_XXX_BOMLINE.html" hreflang="tr" lang="tr">Türkçe</a></p>
+</footer>
+</main>
+</body>
+</html>
