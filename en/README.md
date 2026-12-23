@@ -53,6 +53,7 @@ A reference to the tables of the Logo Tiger database, grouped by module. Logo Ti
 - [Versions and changes](CHANGELOG.md)
 - [Quick start: most used tables and codes](guide/tables.md)
 - [Ready-made reports](reports/README.md): aging, overdue receivables, stock by warehouse, profitability, VAT, inventory turnover, purchasing performance, VAT check and more
+- How to: [Logo Tiger: open orders query](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/logo-tiger-acik-siparisler.html), [Logo Tiger: customer and vendor balance query](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/logo-tiger-cari-bakiye.html), [Logo Tiger: account statement query with running balance](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/logo-tiger-cari-ekstre.html), [Logo Tiger: sales invoice query](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/logo-tiger-satis-faturalari.html), [Logo Tiger: which table holds the stock balance?](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/logo-tiger-stok-bakiyesi.html), [Logo Tiger TRCODE list: invoice and material slip types](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/logo-tiger-trcode-kodlari.html)
 - [Example queries](guide/example-queries.sql)
 - [Table relationships](guide/relations.md)
 - [Common mistakes](guide/common-mistakes.md)

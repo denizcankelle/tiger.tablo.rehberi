@@ -53,6 +53,7 @@ Logo Tiger veritabanındaki tablolar için modüllere ayrılmış Türkçe başv
 - [Sürüm ve değişiklikler](DEGISIKLIKLER.md)
 - [Hızlı başlangıç: sık kullanılan tablolar ve kodlar](tiger/tablolar.md)
 - [Hazır raporlar](tiger/raporlar/README.md): yaşlandırma, vadesi geçenler, ambar stoku, kârlılık, KDV, stok devir hızı, satınalma performansı, KDV kontrolü ve diğerleri
+- Nasıl yapılır? [Logo Tiger açık siparişler sorgusu](https://denizcankelle.github.io/erp.tablo.rehberi/nasil/logo-tiger-acik-siparisler.html), [Logo Tiger cari bakiye sorgusu](https://denizcankelle.github.io/erp.tablo.rehberi/nasil/logo-tiger-cari-bakiye.html), [Logo Tiger cari ekstre sorgusu (yürüyen bakiyeli)](https://denizcankelle.github.io/erp.tablo.rehberi/nasil/logo-tiger-cari-ekstre.html), [Logo Tiger satış faturaları sorgusu](https://denizcankelle.github.io/erp.tablo.rehberi/nasil/logo-tiger-satis-faturalari.html), [Logo Tiger stok bakiyesi hangi tabloda?](https://denizcankelle.github.io/erp.tablo.rehberi/nasil/logo-tiger-stok-bakiyesi.html), [Logo Tiger TRCODE kodları: fatura ve malzeme fişi türleri](https://denizcankelle.github.io/erp.tablo.rehberi/nasil/logo-tiger-trcode-kodlari.html)
 - [Örnek sorgular](tiger/ornek-sorgular.sql)
 - [Tablo ilişki şeması](tiger/iliski-semasi.md)
 - [Sık yapılan hatalar](tiger/sik-yapilan-hatalar.md)
