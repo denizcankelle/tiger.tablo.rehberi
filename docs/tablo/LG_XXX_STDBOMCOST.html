@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_STDBOMCOST tablosu: Standart reçete maliyetleri | Logo Tiger</title>
+<meta name="description" content="Logo Tiger LG_XXX_STDBOMCOST tablosu: Standart reçete maliyetleri. 35 alanın Türkçe açıklaması ve tipi: LOGICALREF, FACTORYNR, PERIODREF, STOCKREF, BOMREF, BOMREVREF.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_STDBOMCOST.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Tablo Rehberi", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_STDBOMCOST", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_STDBOMCOST.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Tablo Rehberi</a> / <a href="../tablolar.html#m18">Maliyet ve Genel Gider</a></nav>
+<h1><code>LG_XXX_STDBOMCOST</code> tablosu</h1>
+<p>Standart reçete maliyetleri. Logo Tiger veritabanında, Maliyet ve Genel Gider modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma numarasıdır. Örneğin 001 numaralı firmada <code>LG_001_STDBOMCOST</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
+<tr><td><code>FACTORYNR</code></td><td>Fabrika Numarası</td><td>smallint</td></tr>
+<tr><td><code>PERIODREF</code></td><td>Periyot referansı</td><td>int</td></tr>
+<tr><td><code>STOCKREF</code></td><td>Malzeme Kartı Referansı</td><td>int</td></tr>
+<tr><td><code>BOMREF</code></td><td>Ürün Reçetesi Referansı</td><td>int</td></tr>
+<tr><td><code>BOMREVREF</code></td><td>Ürün Reçetesi Revizyonu Referansı</td><td>int</td></tr>
+<tr><td><code>REPORTRATE</code></td><td>RD Kuru</td><td>float</td></tr>
+<tr><td><code>CRTYPE</code></td><td>Kullanımda Değil</td><td>smallint</td></tr>
+<tr><td><code>TRCURRDATE</code></td><td>Kullanımda Değil</td><td>float</td></tr>
+<tr><td><code>STDMTRCOSTLOCAL</code></td><td>Standart malzeme maliyeti (yerel para birimi)</td><td>float</td></tr>
+<tr><td><code>STDMTRCOSTTRCURR</code></td><td>Standart malzeme maliyeti (İD)</td><td>float</td></tr>
+<tr><td><code>STDMTRCOSTREPCURR</code></td><td>Standart malzeme maliyeti (RD)</td><td>float</td></tr>
+<tr><td><code>STDLBRCOSTLOCAL</code></td><td>Standart çalışan maliyeti (yerel para birimi)</td><td>float</td></tr>
+<tr><td><code>STDLBRCOSTTRCURR</code></td><td>Standart çalışan maliyeti (İD)</td><td>float</td></tr>
+<tr><td><code>STDLBRCOSTREPCURR</code></td><td>Standart çalışan maliyeti (RD)</td><td>float</td></tr>
+<tr><td><code>STDWSCOSTLOCAL</code></td><td>Standart iş istasyonu maliyeti (yerel para birimi)</td><td>float</td></tr>
+<tr><td><code>STDWSCOSTTRCURR</code></td><td>Standart iş istasyonu maliyeti (İD)</td><td>float</td></tr>
+<tr><td><code>STDWSCOSTREPCURR</code></td><td>Standart iş istasyonu maliyeti (RD)</td><td>float</td></tr>
+<tr><td><code>STDOVHDCOSTLOCAL</code></td><td>Standart genel gider maliyeti (yerel para birimi)</td><td>float</td></tr>
+<tr><td><code>STDOVHDCOSTTRCURR</code></td><td>Standart genel gider maliyeti (İD)</td><td>float</td></tr>
+<tr><td><code>STDOVHDCOSTREPCURR</code></td><td>Standart genel gider maliyeti (RD)</td><td>float</td></tr>
+<tr><td><code>OVHDCOSTFORMULA</code></td><td>Genel gider maliyet formülü</td><td>varchar (121)</td></tr>
+<tr><td><code>OVHDCOSTREPFORMULA</code></td><td>Genel gider maliyet formülü (RD)</td><td>varchar (121)</td></tr>
+<tr><td><code>STDUNITCOSTLOCAL</code></td><td>Standart birim maliyeti (yerel para birimi)</td><td>float</td></tr>
+<tr><td><code>STDUNITCOSTTRCURR</code></td><td>Standart birim maliyeti (İD)</td><td>float</td></tr>
+<tr><td><code>STDUNITCOSTREPCURR</code></td><td>Standart birim maliyeti (RD)</td><td>float</td></tr>
+<tr><td><code>VARIANTREF</code></td><td>Varyant referansı</td><td>int</td></tr>
+<tr><td><code>STDOVHDCOSTLOCAL2 … STDOVHDCOSTLOCAL10</code></td><td>Standart genel gider (yerel para) * (9 alan)</td><td>float</td></tr>
+<tr><td><code>STDOVHDCOSTTRCURR2 … STDOVHDCOSTTRCURR10</code></td><td>Standart genel gider (işlem dövizi) * (9 alan)</td><td>float</td></tr>
+<tr><td><code>STDOVHDCOSTREPCURR2 … STDOVHDCOSTREPCURR10</code></td><td>Standart genel gider (RD) * (9 alan)</td><td>float</td></tr>
+<tr><td><code>OVHDCOSTFORMULA2 … OVHDCOSTFORMULA10</code></td><td>Genel gider maliyet formülü * (9 alan)</td><td>varchar</td></tr>
+<tr><td><code>OVHDCOSTREPFORMULA2 … OVHDCOSTREPFORMULA10</code></td><td>Genel gider maliyet formülü (RD) * (9 alan)</td><td>varchar</td></tr>
+<tr><td><code>BOMTYPE</code></td><td>Reçete türü *</td><td>smallint</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Miktar/tutar</td><td>float</td></tr>
+<tr><td><code>UOMREF</code></td><td>Birim referansı</td><td>int</td></tr>
+</tbody></table>
+<p>Sistem alanları: <code>SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>PERIODREF</code></td><td><a href="LG_XXX_STDCOSTPERIOD.html"><code>LG_XXX_STDCOSTPERIOD</code></a></td><td></td></tr>
+<tr><td><code>STOCKREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>BOMREF</code></td><td><a href="LG_XXX_BOMASTER.html"><code>LG_XXX_BOMASTER</code></a></td><td></td></tr>
+<tr><td><code>BOMREVREF</code></td><td><a href="LG_XXX_BOMREVSN.html"><code>LG_XXX_BOMREVSN</code></a></td><td></td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<p>PERIODREF; FACTORYNR; BOMREF; BOMREVREF; PERIODREF + STOCKREF + VARIANTREF; STOCKREF + VARIANTREF + PERIODREF + FACTORYNR + BOMREF + BOMREVREF + BOMTYPE</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/moduller/19-maliyet.md#lg_xxx_stdbomcost">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* yalnızca adına bakılarak yorumlandı. † yalnızca eski sürüm listesinde geçiyor. ‡ yeni sürüm alanı, sürümünüzde kontrol edin. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

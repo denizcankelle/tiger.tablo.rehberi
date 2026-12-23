@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_PEGGING tablosu: Üretim emri ve sipariş bağlantıları | Logo Tiger</title>
+<meta name="description" content="Logo Tiger LG_XXX_PEGGING tablosu: Üretim emri ve sipariş bağlantıları. 19 alanın Türkçe açıklaması ve tipi: LOGICALREF, PEGTYPE, PEGREF, RELTYPE, PRODORDREF, SUBCONTREF.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_PEGGING.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Tablo Rehberi", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_PEGGING", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_PEGGING.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Tablo Rehberi</a> / <a href="../tablolar.html#m16">Üretim İşlemleri</a></nav>
+<h1><code>LG_XXX_PEGGING</code> tablosu</h1>
+<p>Üretim emri ve sipariş bağlantıları. Logo Tiger veritabanında, Üretim İşlemleri modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma numarasıdır. Örneğin 001 numaralı firmada <code>LG_001_PEGGING</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
+<tr><td><code>PEGTYPE</code></td><td>Hareket bağlantısı türü (0: Giriş bağlantısı; 1: Çıkış bağlantısı)</td><td>smallint</td></tr>
+<tr><td><code>PEGREF</code></td><td>Hareket bağlantısı referansı</td><td>int</td></tr>
+<tr><td><code>RELTYPE</code></td><td>pegType 0 ise (0: Üretim emri, 1: Verilen Sipariş), pegType 1 ise (0: Üretim emri, 1: Alınan Sipariş)</td><td>smallint</td></tr>
+<tr><td><code>PRODORDREF</code></td><td>Üretim Emri Referansı</td><td>int</td></tr>
+<tr><td><code>SUBCONTREF</code></td><td>Fason sipariş referansı</td><td>int</td></tr>
+<tr><td><code>PORDFICHEREF</code></td><td>Sipariş fişi referansı</td><td>int</td></tr>
+<tr><td><code>PORDLINEREF</code></td><td>Sipariş satırı referansı</td><td>int</td></tr>
+<tr><td><code>ITEMREF</code></td><td>Malzeme Kartı Referansı</td><td>int</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Miktar</td><td>float</td></tr>
+<tr><td><code>UOMREF</code></td><td>Birim referansı</td><td>int</td></tr>
+<tr><td><code>CANCHANGE</code></td><td>Değişebilir</td><td>smallint</td></tr>
+<tr><td><code>DISPLINEREF</code></td><td>İş emri referansı †</td><td>int</td></tr>
+<tr><td><code>PRODLINEREF</code></td><td>Üretim Emri Satır referansı †</td><td>int</td></tr>
+<tr><td><code>OTHERPEGREF</code></td><td>Diğer fiyat tespit referansı †</td><td>int</td></tr>
+<tr><td><code>PERIODNR</code></td><td>Periyot numarası †</td><td>int</td></tr>
+<tr><td><code>MRPPROPREF</code></td><td>MRP Önerisi referansı †</td><td>int</td></tr>
+<tr><td><code>PDEMFICHEREF</code></td><td>Talep Fişi referansı †</td><td>int</td></tr>
+<tr><td><code>PDEMLINEREF</code></td><td>Talep Satırı referansı †</td><td>int</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>PRODORDREF</code></td><td><a href="LG_XXX_PRODORD.html"><code>LG_XXX_PRODORD</code></a></td><td></td></tr>
+<tr><td><code>PORDFICHEREF</code></td><td><a href="LG_XXX_XX_ORFICHE.html"><code>LG_XXX_XX_ORFICHE</code></a></td><td></td></tr>
+<tr><td><code>PORDLINEREF</code></td><td><a href="LG_XXX_XX_ORFLINE.html"><code>LG_XXX_XX_ORFLINE</code></a></td><td></td></tr>
+<tr><td><code>ITEMREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>UOMREF</code></td><td><a href="LG_XXX_UNITSETL.html"><code>LG_XXX_UNITSETL</code></a></td><td></td></tr>
+<tr><td><code>DISPLINEREF</code></td><td><a href="LG_XXX_DISPLINE.html"><code>LG_XXX_DISPLINE</code></a></td><td></td></tr>
+<tr><td><code>PRODLINEREF</code></td><td><a href="LG_XXX_POLINE.html"><code>LG_XXX_POLINE</code></a></td><td></td></tr>
+<tr><td><code>OTHERPEGREF</code></td><td><a href="LG_XXX_PEGGING.html"><code>LG_XXX_PEGGING</code></a></td><td></td></tr>
+<tr><td><code>MRPPROPREF</code></td><td><a href="LG_XXX_MRPPROPOSAL.html"><code>LG_XXX_MRPPROPOSAL</code></a></td><td></td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<p>PEGTYPE + PEGREF + LOGICALREF; PEGTYPE + PEGREF + RELTYPE + LOGICALREF; PORDFICHEREF + LOGICALREF; PORDLINEREF + LOGICALREF</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/moduller/17-uretim-islemleri.md#lg_xxx_pegging">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* yalnızca adına bakılarak yorumlandı. † yalnızca eski sürüm listesinde geçiyor. ‡ yeni sürüm alanı, sürümünüzde kontrol edin. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

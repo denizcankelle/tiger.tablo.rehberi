@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_ACTOVRHDDIST tablosu: Gerçekleşen genel gider yüklemeleri | Logo Tiger</title>
+<meta name="description" content="Logo Tiger LG_XXX_ACTOVRHDDIST tablosu: Gerçekleşen genel gider yüklemeleri. 16 alanın Türkçe açıklaması ve tipi: LOGICALREF, EXPCENTERREF, ACCOUNTREF, OVHDCLNREF, LINETYPE, PARENTREF.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_ACTOVRHDDIST.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Tablo Rehberi", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_ACTOVRHDDIST", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_ACTOVRHDDIST.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Tablo Rehberi</a> / <a href="../tablolar.html#m18">Maliyet ve Genel Gider</a></nav>
+<h1><code>LG_XXX_ACTOVRHDDIST</code> tablosu</h1>
+<p>Gerçekleşen genel gider yüklemeleri. Logo Tiger veritabanında, Maliyet ve Genel Gider modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma numarasıdır. Örneğin 001 numaralı firmada <code>LG_001_ACTOVRHDDIST</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
+<tr><td><code>EXPCENTERREF</code></td><td>Masraf Merkezi referansı</td><td>int</td></tr>
+<tr><td><code>ACCOUNTREF</code></td><td>Genel Muh. Hes. referansı</td><td>int</td></tr>
+<tr><td><code>OVHDCLNREF</code></td><td>Genel gider - Malzeme satırı referansı</td><td>int</td></tr>
+<tr><td><code>LINETYPE</code></td><td>Satır Tipi (0: Direct, 1: Indirect)</td><td>smallint</td></tr>
+<tr><td><code>PARENTREF</code></td><td>Üst satır referansı</td><td>int</td></tr>
+<tr><td><code>TOTAL</code></td><td>Toplam</td><td>float</td></tr>
+<tr><td><code>RDTOTAL</code></td><td>Raporlama dövizi - Toplam</td><td>float</td></tr>
+<tr><td><code>REALCAPACITY</code></td><td>Gerçek Kapasite</td><td>float</td></tr>
+<tr><td><code>ACTUNITCOST</code></td><td>Gerçekleşen Birim Maliyeti</td><td>float</td></tr>
+<tr><td><code>POSTEDPRDREF</code></td><td>Yükleme Periyodu referansı</td><td>int</td></tr>
+<tr><td><code>LOADRATE</code></td><td>Yükleme Oranı</td><td>float</td></tr>
+<tr><td><code>ACCOUNTED</code></td><td>Muhasebeleşmiş</td><td>smallint</td></tr>
+<tr><td><code>TYP</code></td><td>Tür</td><td>smallint</td></tr>
+<tr><td><code>EXPCENTERSPECODE</code></td><td>Masraf merkezi özel kodu *</td><td>varchar</td></tr>
+<tr><td><code>EXPBRANCH</code></td><td>Masraf işyeri *</td><td>smallint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>EXPCENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>ACCOUNTREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>OVHDCLNREF</code></td><td><a href="LG_XXX_OVRHDCENTERLN.html"><code>LG_XXX_OVRHDCENTERLN</code></a></td><td></td></tr>
+<tr><td><code>POSTEDPRDREF</code></td><td><a href="LG_XXX_STDCOSTPERIOD.html"><code>LG_XXX_STDCOSTPERIOD</code></a></td><td></td></tr>
+<tr><td><code>PARENTREF</code></td><td><a href="LG_XXX_ACTOVRHDDIST.html"><code>LG_XXX_ACTOVRHDDIST</code></a></td><td></td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<p>OVHDCLNREF + ACCOUNTREF; PARENTREF</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/moduller/19-maliyet.md#lg_xxx_actovrhddist">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* yalnızca adına bakılarak yorumlandı. † yalnızca eski sürüm listesinde geçiyor. ‡ yeni sürüm alanı, sürümünüzde kontrol edin. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

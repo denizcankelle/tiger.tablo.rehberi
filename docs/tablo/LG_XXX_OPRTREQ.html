@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_OPRTREQ tablosu: Operasyonların iş istasyonu ve süre ihtiyaçları | Logo Tiger</title>
+<meta name="description" content="Logo Tiger LG_XXX_OPRTREQ tablosu: Operasyonların iş istasyonu ve süre ihtiyaçları. 20 alanın Türkçe açıklaması ve tipi: LOGICALREF, OPERATIONREF, LINENO_, GROUP_, WSREF, BEGDATE.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_OPRTREQ.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Tablo Rehberi", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_OPRTREQ", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_OPRTREQ.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Tablo Rehberi</a> / <a href="../tablolar.html#m15">Üretim Tanımları</a></nav>
+<h1><code>LG_XXX_OPRTREQ</code> tablosu</h1>
+<p>Operasyonların iş istasyonu ve süre ihtiyaçları. Logo Tiger veritabanında, Üretim Tanımları modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma numarasıdır. Örneğin 001 numaralı firmada <code>LG_001_OPRTREQ</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
+<tr><td><code>OPERATIONREF</code></td><td>İşlem kartı referansı</td><td>int</td></tr>
+<tr><td><code>LINENO_</code></td><td>Satır Numarası</td><td>int</td></tr>
+<tr><td><code>GROUP_</code></td><td>İş İstasyonu Grup Kodu</td><td>smallint</td></tr>
+<tr><td><code>WSREF</code></td><td>İş İstasyonu referansı</td><td>int</td></tr>
+<tr><td><code>BEGDATE</code></td><td>Başlangıç tarihi</td><td>datetime</td></tr>
+<tr><td><code>FIXEDSETUPTIME</code></td><td>Kurulum Zamanı</td><td>int</td></tr>
+<tr><td><code>BATCHQUANTITY</code></td><td>İşlem partisi</td><td>float</td></tr>
+<tr><td><code>RUNTIME</code></td><td>İşlem süresi</td><td>int</td></tr>
+<tr><td><code>TRANSBATCHQTY</code></td><td>Taşıma partisi</td><td>float</td></tr>
+<tr><td><code>TRANSBATCHTIME</code></td><td>Taşıma süresi</td><td>int</td></tr>
+<tr><td><code>INSPTIME</code></td><td>Kontrol Zamanı</td><td>int</td></tr>
+<tr><td><code>QUETIME</code></td><td>Kuyruk süresi</td><td>int</td></tr>
+<tr><td><code>HEADTIME</code></td><td>Operasyon öncesi bekleme süresi</td><td>int</td></tr>
+<tr><td><code>TAILTIME</code></td><td>Operasyon sonrası bekleme süresi</td><td>int</td></tr>
+<tr><td><code>USAGEPER</code></td><td>Aktif çalışan</td><td>float</td></tr>
+<tr><td><code>EFFICIENCY</code></td><td>Verimlilik</td><td>float</td></tr>
+<tr><td><code>PRIORITY</code></td><td>Öncelik</td><td>smallint</td></tr>
+<tr><td><code>MINAMOUNT</code></td><td>Asgari Miktar</td><td>float</td></tr>
+<tr><td><code>MAXAMOUNT</code></td><td>Azami Miktar</td><td>float</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>OPERATIONREF</code></td><td><a href="LG_XXX_OPERTION.html"><code>LG_XXX_OPERTION</code></a></td><td></td></tr>
+<tr><td><code>WSREF</code></td><td><a href="LG_XXX_WORKSTAT.html"><code>LG_XXX_WORKSTAT</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="LG_XXX_OPREQACTIVITY.html"><code>LG_XXX_OPREQACTIVITY</code></a>, <a href="LG_XXX_OPATTASG.html"><code>LG_XXX_OPATTASG</code></a>, <a href="LG_XXX_LABORREQ.html"><code>LG_XXX_LABORREQ</code></a>, <a href="LG_XXX_TOOLREQ.html"><code>LG_XXX_TOOLREQ</code></a>, <a href="LG_XXX_DISPLINE.html"><code>LG_XXX_DISPLINE</code></a></p>
+<h2>İndeksler</h2>
+<p>OPERATIONREF + LINENO_; OPERATIONREF + GROUP_ + WSREF; FIXEDSETUPTIME + LOGICALREF</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/moduller/16-uretim-tanimlari.md#lg_xxx_oprtreq">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* yalnızca adına bakılarak yorumlandı. † yalnızca eski sürüm listesinde geçiyor. ‡ yeni sürüm alanı, sürümünüzde kontrol edin. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

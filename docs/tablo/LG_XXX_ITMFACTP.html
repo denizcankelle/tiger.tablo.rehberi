@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_ITMFACTP tablosu: Malzemenin fabrika bazındaki üretim ve planlama parametreleri | Logo Tiger</title>
+<meta name="description" content="Logo Tiger LG_XXX_ITMFACTP tablosu: Malzemenin fabrika bazındaki üretim ve planlama parametreleri. 37 alanın Türkçe açıklaması ve tipi: LOGICALREF, FACTORYNR, ITEMREF, SPECIALIZED, PROCURECLASS, LOWLEVELCODE.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_ITMFACTP.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Tablo Rehberi", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_ITMFACTP", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_ITMFACTP.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Tablo Rehberi</a> / <a href="../tablolar.html#m15">Üretim Tanımları</a></nav>
+<h1><code>LG_XXX_ITMFACTP</code> tablosu</h1>
+<p>Malzemenin fabrika bazındaki üretim ve planlama parametreleri. Logo Tiger veritabanında, Üretim Tanımları modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma numarasıdır. Örneğin 001 numaralı firmada <code>LG_001_ITMFACTP</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
+<tr><td><code>FACTORYNR</code></td><td>Fabrika Numarası</td><td>smallint</td></tr>
+<tr><td><code>ITEMREF</code></td><td>Malzeme Kartı Referansı</td><td>int</td></tr>
+<tr><td><code>SPECIALIZED</code></td><td>(0: Hayır, 1: Evet)</td><td>smallint</td></tr>
+<tr><td><code>PROCURECLASS</code></td><td>Temin şekli (0: Satınalma, 1: Üretim)</td><td>smallint</td></tr>
+<tr><td><code>LOWLEVELCODE</code></td><td>Düşük Seviye Kodu</td><td>int</td></tr>
+<tr><td><code>DIVLOTSIZE</code></td><td>Bölünebilir Lot Büyüklüğü</td><td>smallint</td></tr>
+<tr><td><code>MRPCNTRL</code></td><td>Şu anda kullanılmıyor</td><td>smallint</td></tr>
+<tr><td><code>PLANPOLICY</code></td><td>Planlama metodu</td><td>smallint</td></tr>
+<tr><td><code>LOTSIZINGMTD</code></td><td>Lot belirleme yöntemi</td><td>smallint</td></tr>
+<tr><td><code>FIXEDLOTSIZE</code></td><td>Sabit Lot Büyüklüğü</td><td>float</td></tr>
+<tr><td><code>YIELD</code></td><td>Verimlilik</td><td>float</td></tr>
+<tr><td><code>MINORDERQTY</code></td><td>Asgari Sipariş Miktarı</td><td>float</td></tr>
+<tr><td><code>MAXORDERQTY</code></td><td>Azami Sipariş Miktarı</td><td>float</td></tr>
+<tr><td><code>MULTORDERQTY</code></td><td>Tam Katları</td><td>float</td></tr>
+<tr><td><code>MINORDERDAY</code></td><td>Asgari Sipariş (Gün)</td><td>float</td></tr>
+<tr><td><code>MAXORDERDAY</code></td><td>Azami Sipariş (Gün bazında)</td><td>float</td></tr>
+<tr><td><code>REORDERPOINT</code></td><td>Yeniden sipariş noktası</td><td>float</td></tr>
+<tr><td><code>AUTOMTRISSUE</code></td><td>Otomatik Malzeme Çekişi</td><td>smallint</td></tr>
+<tr><td><code>PLANNERREF</code></td><td>Planlayan referansı</td><td>varchar (25)</td></tr>
+<tr><td><code>BUYERREF</code></td><td>Müşteri referansı</td><td>varchar (25)</td></tr>
+<tr><td><code>SELADMINREF</code></td><td>Satış yönetimi referansı</td><td>varchar (25)</td></tr>
+<tr><td><code>CSTANALYSTREF</code></td><td>Maliyet Analizi referansı</td><td>varchar (25)</td></tr>
+<tr><td><code>DEFSERILOTNO</code></td><td>Lot / Seri Numarası İlk Değeri</td><td>varchar (25)</td></tr>
+<tr><td><code>AUTOLOTOUTMTD</code></td><td>Sarf ve firelerde lot/seri belirleme yöntemi (0: FIFO, 1: LIFO)</td><td>smallint</td></tr>
+<tr><td><code>LOTPARTY</code></td><td>Üretimden Giriş Lot Büyüklüğü</td><td>smallint</td></tr>
+<tr><td><code>OUTLOTSIZE</code></td><td>Çıkışlar Lot Büyüklüğü</td><td>float</td></tr>
+<tr><td><code>COUNTFORMPS</code></td><td>MPS ye Giriş †</td><td>smallint</td></tr>
+<tr><td><code>LOTSIZINGMTD2</code></td><td>Lot belirleme yöntemi 2 †</td><td>smallint</td></tr>
+<tr><td><code>FIXEDLOTSIZE2</code></td><td>Sabit Lot Büyüklüğü 2 †</td><td>float</td></tr>
+<tr><td><code>YIELD2</code></td><td>Verimlilik 2 †</td><td>float</td></tr>
+<tr><td><code>MINORDERQTY2</code></td><td>Asgari Sipariş Miktarı 2 †</td><td>float</td></tr>
+<tr><td><code>MAXORDERQTY2</code></td><td>Azami Sipariş Miktarı 2 †</td><td>float</td></tr>
+<tr><td><code>MULTORDERQTY2</code></td><td>Tam Katları 2 †</td><td>float</td></tr>
+<tr><td><code>CHECKALLINVENS</code></td><td>Tüm Ambarlara Bakılacak †</td><td>smallint</td></tr>
+<tr><td><code>PRODUCTIONFACT</code></td><td>Üretim fabrikası †</td><td>smallint</td></tr>
+<tr><td><code>PROCUREINVEN</code></td><td>Temin ambarı †</td><td>smallint</td></tr>
+</tbody></table>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>ITEMREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<p>ITEMREF + FACTORYNR</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/moduller/16-uretim-tanimlari.md#lg_xxx_itmfactp">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* yalnızca adına bakılarak yorumlandı. † yalnızca eski sürüm listesinde geçiyor. ‡ yeni sürüm alanı, sürümünüzde kontrol edin. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

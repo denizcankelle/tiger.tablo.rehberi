@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_DISTORDLINE tablosu: Dağıtım emri satırları | Logo Tiger</title>
+<meta name="description" content="Logo Tiger LG_XXX_XX_DISTORDLINE tablosu: Dağıtım emri satırları. 58 alanın Türkçe açıklaması ve tipi: LOGICALREF, DISTORDERREF, ITEMREF, LINETYPE, ORDFICHEREF, ORDLINEREF.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_DISTORDLINE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Tablo Rehberi", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_DISTORDLINE", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_DISTORDLINE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Tablo Rehberi</a> / <a href="../tablolar.html#m21">Dağıtım ve Sevkiyat</a></nav>
+<h1><code>LG_XXX_XX_DISTORDLINE</code> tablosu</h1>
+<p>Dağıtım emri satırları. Logo Tiger veritabanında, Dağıtım ve Sevkiyat modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma, <code>XX</code> dönem numarasıdır. Örneğin 001 numaralı firmada ve 01 döneminde <code>LG_001_01_DISTORDLINE</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
+<tr><td><code>DISTORDERREF</code></td><td>Dağıtım Emri Referansı</td><td>int</td></tr>
+<tr><td><code>ITEMREF</code></td><td>Malzeme referansı</td><td>int</td></tr>
+<tr><td><code>LINETYPE</code></td><td>Satır Tipi (1: İndirim; 2: Promosyon; 7: Karma Koli)</td><td>smallint</td></tr>
+<tr><td><code>ORDFICHEREF</code></td><td>Sipariş fişi referansı</td><td>int</td></tr>
+<tr><td><code>ORDLINEREF</code></td><td>Sipariş fiş satırı referansı</td><td>int</td></tr>
+<tr><td><code>CLIENTREF</code></td><td>Müşteri referansı</td><td>int</td></tr>
+<tr><td><code>SALESMAN</code></td><td>Satış Temsilcisi Referansı</td><td>int</td></tr>
+<tr><td><code>DATE_</code></td><td>Tarih</td><td>datetime</td></tr>
+<tr><td><code>DUEDATE</code></td><td>Sevkiyat tarihi</td><td>datetime</td></tr>
+<tr><td><code>ORDERAMOUNT</code></td><td>Sipariş satırında kalan miktar</td><td>float</td></tr>
+<tr><td><code>SHIPAMOUNT</code></td><td>Sevkiyat miktarı</td><td>float</td></tr>
+<tr><td><code>REMAMOUNT</code></td><td>Dağıtım kalan miktar</td><td>float</td></tr>
+<tr><td><code>UOMREF</code></td><td>Birim referansı</td><td>int</td></tr>
+<tr><td><code>COUNTRYCODE</code></td><td>Ülke Kodu</td><td>varchar (13)</td></tr>
+<tr><td><code>CITYCODE</code></td><td>Şehir Kodu</td><td>varchar (13)</td></tr>
+<tr><td><code>TOWNCODE</code></td><td>İlçe kodu</td><td>varchar (13)</td></tr>
+<tr><td><code>DISTRICTCODE</code></td><td>Semt Kodu</td><td>varchar (13)</td></tr>
+<tr><td><code>BRANCH</code></td><td>İşyeri</td><td>smallint</td></tr>
+<tr><td><code>DEPARTMENT</code></td><td>Bölüm</td><td>smallint</td></tr>
+<tr><td><code>FACTORY</code></td><td>Fabrika Numarası</td><td>smallint</td></tr>
+<tr><td><code>SOURCEINDEX</code></td><td>Ambar Numarası</td><td>smallint</td></tr>
+<tr><td><code>RISKSTATUS</code></td><td>Risk durumu (0: Riskli Değil; 1: Riskli; 2: Stok Yetersiz)</td><td>smallint</td></tr>
+<tr><td><code>CAMPAIGNREFS1 … CAMPAIGNREFS5</code></td><td>Kampanya Kartı Referansı (5 alan)</td><td>int</td></tr>
+<tr><td><code>POINTCAMPREF</code></td><td>Kampanya puanı referansı</td><td>int</td></tr>
+<tr><td><code>ITEMTRACKTYPE</code></td><td>Malzeme İzleme Tipi</td><td>smallint</td></tr>
+<tr><td><code>LOCTRACKING</code></td><td>Stok Yeri Takibi</td><td>smallint</td></tr>
+<tr><td><code>LINENR</code></td><td>Satır Numarası</td><td>smallint</td></tr>
+<tr><td><code>REASONFORNOTSHP</code></td><td>Sevk edilememe nedeni</td><td>smallint</td></tr>
+<tr><td><code>CMPGLINEREF</code></td><td>Kampanya Satırı Referansı</td><td>int</td></tr>
+<tr><td><code>DORDSTATUS</code></td><td>Dağıtım Emri Durumu</td><td>smallint</td></tr>
+<tr><td><code>DORDGODATE</code></td><td>Dağıtım Emri Sevkiyat Tarihi</td><td>datetime</td></tr>
+<tr><td><code>DORDRETURNDATE</code></td><td>Dağıtım Emri İade Tarihi</td><td>datetime</td></tr>
+<tr><td><code>UINFO1</code></td><td>Çevrim Katsayısı</td><td>float</td></tr>
+<tr><td><code>UINFO2</code></td><td>Çevrim Katsayısı</td><td>float</td></tr>
+<tr><td><code>UINFO3 … UINFO8</code></td><td>Boyut Katsayısı (6 alan)</td><td>float</td></tr>
+<tr><td><code>GROSSUINFO1</code></td><td>Brüt Çevrim Katsayısı 1</td><td>float</td></tr>
+<tr><td><code>GROSSUINFO2</code></td><td>Brüt Çevrim Katsayısı 2</td><td>float</td></tr>
+<tr><td><code>ORDLNWITHPAY</code></td><td>Ödemeli sipariş satırı</td><td>smallint</td></tr>
+<tr><td><code>POINTCAMPREFS1</code></td><td>Puan kampanyası kartı referansı 1</td><td>int</td></tr>
+<tr><td><code>POINTCAMPREFS2</code></td><td>Puan kampanyası kartı referansı 2</td><td>int</td></tr>
+<tr><td><code>POINTCAMPREFS3</code></td><td>Puan kampanyası kartı referansı 3</td><td>int</td></tr>
+<tr><td><code>POINTCAMPREFS4</code></td><td>Puan kampanyası kartı referansı 4</td><td>int</td></tr>
+<tr><td><code>CMPGLINEREFS1</code></td><td>Kampanya satırı referansı 1</td><td>int</td></tr>
+<tr><td><code>CMPGLINEREFS2</code></td><td>Kampanya satırı referansı 2</td><td>int</td></tr>
+<tr><td><code>CMPGLINEREFS3</code></td><td>Kampanya satırı referansı 3</td><td>int</td></tr>
+<tr><td><code>CMPGLINEREFS4</code></td><td>Kampanya satırı referansı 4</td><td>int</td></tr>
+<tr><td><code>AFFECTCOLLATRL</code></td><td>Teminat riskini etkiler (0: etkilemez, 1: etkiler)</td><td>smallint</td></tr>
+<tr><td><code>VARIANTREF</code></td><td>Varyant referansı</td><td>int</td></tr>
+<tr><td><code>AFFECTRISK</code></td><td>Riski etkiler</td><td>smallint</td></tr>
+<tr><td><code>PLNSHIPDAY</code></td><td>Planlanan sevk günü *</td><td>smallint</td></tr>
+<tr><td><code>PLNSHIPTIME</code></td><td>Planlanan sevk saati *</td><td>int</td></tr>
+<tr><td><code>ACTSHIPDAY</code></td><td>Gerçekleşen sevk günü *</td><td>smallint</td></tr>
+<tr><td><code>ACTSHIPTIME</code></td><td>Gerçekleşen sevk saati *</td><td>int</td></tr>
+<tr><td><code>DISTANCE</code></td><td>Mesafe *</td><td>float</td></tr>
+<tr><td><code>PREPSTATUS</code></td><td>Hazırlık durumu *</td><td>smallint</td></tr>
+<tr><td><code>DISTROUTELNREF</code></td><td>Dağıtım rotası satırı referansı *</td><td>int</td></tr>
+<tr><td><code>GUID</code></td><td>Benzersiz kayıt kimliği (GUID)</td><td>varchar</td></tr>
+</tbody></table>
+<p>Sistem alanları: <code>SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>DISTORDERREF</code></td><td><a href="LG_XXX_XX_DISTORD.html"><code>LG_XXX_XX_DISTORD</code></a></td><td></td></tr>
+<tr><td><code>ITEMREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>ORDFICHEREF</code></td><td><a href="LG_XXX_XX_ORFICHE.html"><code>LG_XXX_XX_ORFICHE</code></a></td><td></td></tr>
+<tr><td><code>ORDLINEREF</code></td><td><a href="LG_XXX_XX_ORFLINE.html"><code>LG_XXX_XX_ORFLINE</code></a></td><td></td></tr>
+<tr><td><code>CLIENTREF</code></td><td><a href="LG_XXX_CLCARD.html"><code>LG_XXX_CLCARD</code></a></td><td></td></tr>
+<tr><td><code>UOMREF</code></td><td><a href="LG_XXX_UNITSETL.html"><code>LG_XXX_UNITSETL</code></a></td><td></td></tr>
+<tr><td><code>SALESMAN</code></td><td><a href="LG_XXX_SLSMAN.html"><code>LG_XXX_SLSMAN</code></a></td><td></td></tr>
+<tr><td><code>CAMPAIGNREFS1</code></td><td><a href="LG_XXX_CAMPAIGN.html"><code>LG_XXX_CAMPAIGN</code></a></td><td></td></tr>
+<tr><td><code>CAMPAIGNREFS2</code></td><td><a href="LG_XXX_CAMPAIGN.html"><code>LG_XXX_CAMPAIGN</code></a></td><td></td></tr>
+<tr><td><code>CAMPAIGNREFS3</code></td><td><a href="LG_XXX_CAMPAIGN.html"><code>LG_XXX_CAMPAIGN</code></a></td><td></td></tr>
+<tr><td><code>CAMPAIGNREFS4</code></td><td><a href="LG_XXX_CAMPAIGN.html"><code>LG_XXX_CAMPAIGN</code></a></td><td></td></tr>
+<tr><td><code>CAMPAIGNREFS5</code></td><td><a href="LG_XXX_CAMPAIGN.html"><code>LG_XXX_CAMPAIGN</code></a></td><td></td></tr>
+<tr><td><code>POINTCAMPREF</code></td><td><a href="LG_XXX_CAMPAIGN.html"><code>LG_XXX_CAMPAIGN</code></a></td><td></td></tr>
+<tr><td><code>CMPGLINEREF</code></td><td><a href="LG_XXX_CMPGNLINE.html"><code>LG_XXX_CMPGNLINE</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="LG_XXX_XX_STLINE.html"><code>LG_XXX_XX_STLINE</code></a>, <a href="LG_XXX_XX_SLTRANS.html"><code>LG_XXX_XX_SLTRANS</code></a></p>
+<h2>İndeksler</h2>
+<p>DISTORDERREF; ORDFICHEREF; ORDLINEREF + CLIENTREF; DUEDATE; DISTORDERREF + ITEMREF + VARIANTREF + LINETYPE</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/moduller/22-dagitim-ve-sevkiyat.md#lg_xxx_xx_distordline">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* yalnızca adına bakılarak yorumlandı. † yalnızca eski sürüm listesinde geçiyor. ‡ yeni sürüm alanı, sürümünüzde kontrol edin. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

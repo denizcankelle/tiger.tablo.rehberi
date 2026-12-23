@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_BOMLINE tablosu: Ürün reçetesi satırları | Logo Tiger</title>
+<meta name="description" content="Logo Tiger LG_XXX_BOMLINE tablosu: Ürün reçetesi satırları. 41 alanın Türkçe açıklaması ve tipi: LOGICALREF, BOMREVREF, LINETYPE, LINENO_, OUTITEMREF, ITEMREF.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_BOMLINE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Tablo Rehberi", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_BOMLINE", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_BOMLINE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Tablo Rehberi</a> / <a href="../tablolar.html#m15">Üretim Tanımları</a></nav>
+<h1><code>LG_XXX_BOMLINE</code> tablosu</h1>
+<p>Ürün reçetesi satırları. Logo Tiger veritabanında, Üretim Tanımları modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma numarasıdır. Örneğin 001 numaralı firmada <code>LG_001_BOMLINE</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
+<tr><td><code>BOMREVREF</code></td><td>Ürün Reçetesi Revizyonu Referansı</td><td>int</td></tr>
+<tr><td><code>LINETYPE</code></td><td>Satır Tipi</td><td>smallint</td></tr>
+<tr><td><code>LINENO_</code></td><td>Satır Numarası</td><td>smallint</td></tr>
+<tr><td><code>OUTITEMREF</code></td><td>Koşul Malzeme (Sınıf) referansı</td><td>int</td></tr>
+<tr><td><code>ITEMREF</code></td><td>Malzeme Kartı Referansı</td><td>int</td></tr>
+<tr><td><code>UOMREF</code></td><td>Birim referansı</td><td>int</td></tr>
+<tr><td><code>USREF</code></td><td>Birim Seti Referansı</td><td>int</td></tr>
+<tr><td><code>UINFO1</code></td><td>Çevrim Katsayısı</td><td>float</td></tr>
+<tr><td><code>UINFO2</code></td><td>Çevrim Katsayısı</td><td>float</td></tr>
+<tr><td><code>UINFO3 … UINFO8</code></td><td>Boyut Katsayısı (6 alan)</td><td>float</td></tr>
+<tr><td><code>AMOUNT</code></td><td>Miktar</td><td>float</td></tr>
+<tr><td><code>SCRAPFACT</code></td><td>Fire Faktörü</td><td>float</td></tr>
+<tr><td><code>SCRAPCALC</code></td><td>Fire Hesaplama Yöntemi</td><td>smallint</td></tr>
+<tr><td><code>SCALABLE</code></td><td>Ölçeklenebilir</td><td>smallint</td></tr>
+<tr><td><code>ALTITEMUSE</code></td><td>Alternatif malzeme kullanımı</td><td>smallint</td></tr>
+<tr><td><code>TEMPINUSE</code></td><td>Konsinye kullanımı</td><td>smallint</td></tr>
+<tr><td><code>NEXTLEVELBOMREF</code></td><td>Ürün Reçetesi Referansı</td><td>int</td></tr>
+<tr><td><code>SPECODE</code></td><td>Özel Kod</td><td>varchar (11)</td></tr>
+<tr><td><code>BOMLINEEXP</code></td><td>Ürün Reçetesi Satır Açıklaması</td><td>varchar (51)</td></tr>
+<tr><td><code>INVENNO</code></td><td>Ambar Numarası</td><td>smallint</td></tr>
+<tr><td><code>ENGINEERING</code></td><td>Mühendislik</td><td>smallint</td></tr>
+<tr><td><code>PRODUCTION</code></td><td>Üretim</td><td>smallint</td></tr>
+<tr><td><code>COST</code></td><td>Maliyet</td><td>smallint</td></tr>
+<tr><td><code>COSTRATE</code></td><td>Maliyet Oranı</td><td>float</td></tr>
+<tr><td><code>FORMULA</code></td><td>Formül †</td><td>varchar (121)</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil †</td><td>int</td></tr>
+<tr><td><code>BOMMASTERREF</code></td><td>Ürün Reçetesi Referansı †</td><td>int</td></tr>
+<tr><td><code>LINECLSTYPE</code></td><td>Satır Tipi (0: Malzeme, 10: Malzeme Sınıfı) †</td><td>smallint</td></tr>
+<tr><td><code>DETLINE</code></td><td>Detay Satırı †</td><td>smallint</td></tr>
+<tr><td><code>PREVLINEREF</code></td><td>Üst malzeme satır referansı †</td><td>int</td></tr>
+<tr><td><code>ROUTLINEREF</code></td><td>Üretim rota satırı referansı †</td><td>int</td></tr>
+<tr><td><code>OPERATIONREF</code></td><td>İşlem referansı †</td><td>int</td></tr>
+<tr><td><code>FORMULAITEMREF</code></td><td>Malzeme Formül referansı †</td><td>int</td></tr>
+<tr><td><code>NEXTLEVREVREF</code></td><td>Reçete Revizyon referansı Sonraki Seviye †</td><td>int</td></tr>
+<tr><td><code>EFFECTOPTIME</code></td><td>Operasyon Süresini Etkiler †</td><td>smallint</td></tr>
+<tr><td><code>DREF</code></td><td>Dağıtım Şablonu referansı †</td><td>int</td></tr>
+<tr><td><code>BYDEFAULTEXISTS</code></td><td>Öndeğer olarak bulunur * †</td><td>smallint</td></tr>
+<tr><td><code>GROSSUINFO1</code></td><td>Brüt Çevrim Katsayısı 1 †</td><td>float</td></tr>
+<tr><td><code>GROSSUINFO2</code></td><td>Brüt Çevrim Katsayısı 2 †</td><td>float</td></tr>
+<tr><td><code>USESTDCOST</code></td><td>Standart maliyet kullanımı †</td><td>smallint</td></tr>
+</tbody></table>
+<p>Sistem alanları: <code>SITEID, ORGLOGICREF, RECSTATUS</code></p>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>BOMREVREF</code></td><td><a href="LG_XXX_BOMREVSN.html"><code>LG_XXX_BOMREVSN</code></a></td><td></td></tr>
+<tr><td><code>OUTITEMREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>ITEMREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>UOMREF</code></td><td><a href="LG_XXX_UNITSETL.html"><code>LG_XXX_UNITSETL</code></a></td><td></td></tr>
+<tr><td><code>USREF</code></td><td><a href="LG_XXX_UNITSETF.html"><code>LG_XXX_UNITSETF</code></a></td><td></td></tr>
+<tr><td><code>NEXTLEVELBOMREF</code></td><td><a href="LG_XXX_BOMASTER.html"><code>LG_XXX_BOMASTER</code></a></td><td></td></tr>
+<tr><td><code>BOMMASTERREF</code></td><td><a href="LG_XXX_BOMASTER.html"><code>LG_XXX_BOMASTER</code></a></td><td></td></tr>
+<tr><td><code>PREVLINEREF</code></td><td><a href="LG_XXX_BOMLINE.html"><code>LG_XXX_BOMLINE</code></a></td><td></td></tr>
+<tr><td><code>ROUTLINEREF</code></td><td><a href="LG_XXX_RTNGLINE.html"><code>LG_XXX_RTNGLINE</code></a></td><td></td></tr>
+<tr><td><code>OPERATIONREF</code></td><td><a href="LG_XXX_OPERTION.html"><code>LG_XXX_OPERTION</code></a></td><td></td></tr>
+<tr><td><code>FORMULAITEMREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>NEXTLEVREVREF</code></td><td><a href="LG_XXX_BOMREVSN.html"><code>LG_XXX_BOMREVSN</code></a></td><td></td></tr>
+<tr><td><code>DREF</code></td><td><a href="LG_XXX_DISTTEMP.html"><code>LG_XXX_DISTTEMP</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="LG_XXX_ENGCLINE.html"><code>LG_XXX_ENGCLINE</code></a>, <a href="LG_XXX_LNOPASGN.html"><code>LG_XXX_LNOPASGN</code></a></p>
+<h2>İndeksler</h2>
+<p>BOMREVREF + LINENO_</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/moduller/16-uretim-tanimlari.md#lg_xxx_bomline">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* yalnızca adına bakılarak yorumlandı. † yalnızca eski sürüm listesinde geçiyor. ‡ yeni sürüm alanı, sürümünüzde kontrol edin. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

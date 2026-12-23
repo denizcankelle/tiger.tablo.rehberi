@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_CLFICHE tablosu: Cari hesap fişlerinin başlık bilgileri | Logo Tiger</title>
+<meta name="description" content="Logo Tiger LG_XXX_XX_CLFICHE tablosu: Cari hesap fişlerinin başlık bilgileri. 40 alanın Türkçe açıklaması ve tipi: LOGICALREF, FICHENO, DATE_, DOCODE, TRCODE, SPECCODE.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_CLFICHE.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Tablo Rehberi", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_CLFICHE", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_CLFICHE.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Tablo Rehberi</a> / <a href="../tablolar.html#m2">Cari Hesap</a></nav>
+<h1><code>LG_XXX_XX_CLFICHE</code> tablosu</h1>
+<p>Cari hesap fişlerinin başlık bilgileri. Logo Tiger veritabanında, Cari Hesap modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma, <code>XX</code> dönem numarasıdır. Örneğin 001 numaralı firmada ve 01 döneminde <code>LG_001_01_CLFICHE</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
+<tr><td><code>FICHENO</code></td><td>Fiş Numarası</td><td>varchar (9)</td></tr>
+<tr><td><code>DATE_</code></td><td>Tarih</td><td>datetime</td></tr>
+<tr><td><code>DOCODE</code></td><td>Belge Numarası</td><td>varchar (9)</td></tr>
+<tr><td><code>TRCODE</code></td><td>Hareket türü (1: Nakit tahsilat, 2: Borç ödeme, 3: Borç dekontu, 4: Alacak dekontu, 5: Virman fişi, 6: Kur farkı fişi, 12: Özel fiş, 14: Açılış fişi, 41: Verilen vade farkı faturası, 42: Alınan vade farkı faturası)</td><td>smallint</td></tr>
+<tr><td><code>SPECCODE</code></td><td>Özel Kod</td><td>varchar (11)</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Yetki Kodu</td><td>varchar (11)</td></tr>
+<tr><td><code>BRANCH</code></td><td>İşyeri</td><td>smallint</td></tr>
+<tr><td><code>DEPARTMENT</code></td><td>Bölüm</td><td>smallint</td></tr>
+<tr><td><code>GENEXP1</code></td><td>Açıklama</td><td>varchar (51)</td></tr>
+<tr><td><code>GENEXP2</code></td><td>Açıklama</td><td>varchar (51)</td></tr>
+<tr><td><code>GENEXP3</code></td><td>Açıklama</td><td>varchar (51)</td></tr>
+<tr><td><code>GENEXP4</code></td><td>Açıklama</td><td>varchar (51)</td></tr>
+<tr><td><code>DEBIT</code></td><td>Borç</td><td>float</td></tr>
+<tr><td><code>CREDIT</code></td><td>Alacak</td><td>float</td></tr>
+<tr><td><code>REPDEBIT</code></td><td>Borç (RD)</td><td>float</td></tr>
+<tr><td><code>REPCREDIT</code></td><td>Alacak (RD)</td><td>float</td></tr>
+<tr><td><code>ACCOUNTED</code></td><td>Muhasebeleşen hesap referansı</td><td>smallint</td></tr>
+<tr><td><code>INVOREF</code></td><td>Cari Hesap Hareketi referansı</td><td>int</td></tr>
+<tr><td><code>CASHACCREF</code></td><td>Kasa muhasebe hesabı referansı</td><td>int</td></tr>
+<tr><td><code>CASHCENREF</code></td><td>Kasa masraf merkezi referansı</td><td>int</td></tr>
+<tr><td><code>PRINTCNT</code></td><td>Basılmış Toplam Hesap</td><td>smallint</td></tr>
+<tr><td><code>CANCELLED</code></td><td>İptal edilmiş (0: Hayır 1: Evet)</td><td>smallint</td></tr>
+<tr><td><code>CANCELLEDACC</code></td><td>Muhasebeleştirme iptal (0: Hayır 1: Evet)</td><td>smallint</td></tr>
+<tr><td><code>ACCFICHEREF</code></td><td>Genel Muhasebe Fişi Referansı</td><td>int</td></tr>
+<tr><td><code>GENEXCTYP</code></td><td>Döviz Türü (Genel)</td><td>smallint</td></tr>
+<tr><td><code>LINEEXCTYP</code></td><td>Döviz Türü (Satır)</td><td>smallint</td></tr>
+<tr><td><code>TEXTINC</code></td><td>Detay açıklama var (1: Evet, 0: Hayır)</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil †</td><td>int</td></tr>
+<tr><td><code>TIME</code></td><td>Zaman †</td><td>int</td></tr>
+<tr><td><code>CLCARDREF</code></td><td>Müşteri Kartı referansı †</td><td>int</td></tr>
+<tr><td><code>BANKACCREF</code></td><td>Banka Hesabı referansı †</td><td>int</td></tr>
+<tr><td><code>BNACCREF</code></td><td>EMUHACC LOGICALREF †</td><td>int</td></tr>
+<tr><td><code>BNCENTERREF</code></td><td>EMCENTER LOGICALREF †</td><td>int</td></tr>
+<tr><td><code>TRADINGGRP</code></td><td>Ticari İşlem Grubu †</td><td>varchar (17)</td></tr>
+<tr><td><code>POSCOMMACCREF</code></td><td>Genel Muhasebe Hesapları Referansı †</td><td>int</td></tr>
+<tr><td><code>POSCOMMCENREF</code></td><td>Masraf Merkezi Referansı †</td><td>int</td></tr>
+<tr><td><code>POINTCOMMACCREF</code></td><td>Genel Muhasebe Hesapları Referansı †</td><td>int</td></tr>
+<tr><td><code>POINTCOMMCENREF</code></td><td>Masraf Merkezi Referansı †</td><td>int</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Proje Referansı †</td><td>int</td></tr>
+</tbody></table>
+<p>Sistem alanları: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREATEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, CAPIBLOCK_CREADEDDATE, RECSTATUS</code></p>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>INVOREF</code></td><td><a href="LG_XXX_XX_CLFLINE.html"><code>LG_XXX_XX_CLFLINE</code></a></td><td></td></tr>
+<tr><td><code>CASHACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
+<tr><td><code>CASHCENREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
+<tr><td><code>PROJECTREF</code></td><td><a href="LG_XXX_PROJECT.html"><code>LG_XXX_PROJECT</code></a></td><td></td></tr>
+</tbody></table>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="LG_XXX_XX_CLFLINE.html"><code>LG_XXX_XX_CLFLINE</code></a></p>
+<h2>İndeksler</h2>
+<p>TRCODE + FICHENO; DATE_ + TRCODE + FICHENO; ACCFICHEREF; SITEID + ORGLOGICREF + LOGICALREF</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/moduller/03-cari.md#lg_xxx_xx_clfiche">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* yalnızca adına bakılarak yorumlandı. † yalnızca eski sürüm listesinde geçiyor. ‡ yeni sürüm alanı, sürümünüzde kontrol edin. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

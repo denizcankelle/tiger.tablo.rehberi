@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_EXCEPT tablosu: Çalışma takvimi istisnaları | Logo Tiger</title>
+<meta name="description" content="Logo Tiger LG_XXX_EXCEPT tablosu: Çalışma takvimi istisnaları. 11 alanın Türkçe açıklaması ve tipi: LOGICALREF, BEGDATE, ENDDATE, BEGTIME, ENDTIME, WORKINGDAY.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_EXCEPT.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Tablo Rehberi", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_EXCEPT", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_EXCEPT.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Tablo Rehberi</a> / <a href="../tablolar.html#m15">Üretim Tanımları</a></nav>
+<h1><code>LG_XXX_EXCEPT</code> tablosu</h1>
+<p>Çalışma takvimi istisnaları. Logo Tiger veritabanında, Üretim Tanımları modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma numarasıdır. Örneğin 001 numaralı firmada <code>LG_001_EXCEPT</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
+<tr><td><code>BEGDATE</code></td><td>Başlangıç Tarihi</td><td>datetime</td></tr>
+<tr><td><code>ENDDATE</code></td><td>Bitiş Tarihi</td><td>datetime</td></tr>
+<tr><td><code>BEGTIME</code></td><td>Başlangıç Zamanı</td><td>int</td></tr>
+<tr><td><code>ENDTIME</code></td><td>Bitiş Tarihi</td><td>int</td></tr>
+<tr><td><code>WORKINGDAY</code></td><td>Çalışma Günü</td><td>smallint</td></tr>
+<tr><td><code>LINEEXP</code></td><td>Satır Açıklaması</td><td>varchar (51)</td></tr>
+<tr><td><code>SOURCETYPE</code></td><td>Kaynak Tipi (0: Çalışan; 1: Çalışan Grubu; 2: İş İstasyonu; 3: İş İstasyonu Grubu)</td><td>smallint</td></tr>
+<tr><td><code>SOURCEREF</code></td><td>Kaynak referansı</td><td>int</td></tr>
+<tr><td><code>LINENR</code></td><td>Satır Numarası</td><td>smallint</td></tr>
+<tr><td><code>COSTFACTOR</code></td><td>Maliyet Katsayısı</td><td>float</td></tr>
+</tbody></table>
+<p>Sistem alanları: <code>SITEID, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, RECSTATUS</code></p>
+<h2>Bağlandığı tablolar</h2>
+<table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
+<tr><td><code>SOURCEREF</code></td><td><a href="LG_XXX_EMPLOYEE.html"><code>LG_XXX_EMPLOYEE</code></a></td><td>SOURCETYPE = 0</td></tr>
+<tr><td><code>SOURCEREF</code></td><td><a href="LG_XXX_EMPGROUP.html"><code>LG_XXX_EMPGROUP</code></a></td><td>SOURCETYPE = 1</td></tr>
+<tr><td><code>SOURCEREF</code></td><td><a href="LG_XXX_WORKSTAT.html"><code>LG_XXX_WORKSTAT</code></a></td><td>SOURCETYPE = 2</td></tr>
+<tr><td><code>SOURCEREF</code></td><td><a href="LG_XXX_WSGRPF.html"><code>LG_XXX_WSGRPF</code></a></td><td>SOURCETYPE = 3</td></tr>
+</tbody></table>
+<h2>İndeksler</h2>
+<p>BEGDATE + ENDDATE; SITEID + ORGLOGICREF</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/moduller/16-uretim-tanimlari.md#lg_xxx_except">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* yalnızca adına bakılarak yorumlandı. † yalnızca eski sürüm listesinde geçiyor. ‡ yeni sürüm alanı, sürümünüzde kontrol edin. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>

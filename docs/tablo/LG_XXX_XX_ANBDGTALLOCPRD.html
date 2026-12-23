@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LG_XXX_XX_ANBDGTALLOCPRD tablosu: Bütçe aktarımlarının dönem tutarları | Logo Tiger</title>
+<meta name="description" content="Logo Tiger LG_XXX_XX_ANBDGTALLOCPRD tablosu: Bütçe aktarımlarının dönem tutarları. 21 alanın Türkçe açıklaması ve tipi: LOGICALREF, DATE_, FTIME, STATUS, SRCBDGTREF, DSTBDGTREF.">
+<link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_ANBDGTALLOCPRD.html">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../sayfa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Logo Tiger Tablo Rehberi", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/"}, {"@type": "ListItem", "position": 2, "name": "Bütün tablolar", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablolar.html"}, {"@type": "ListItem", "position": 3, "name": "LG_XXX_XX_ANBDGTALLOCPRD", "item": "https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_ANBDGTALLOCPRD.html"}]}</script>
+</head>
+<body>
+<main>
+<nav><a href="../">Logo Tiger Tablo Rehberi</a> / <a href="../tablolar.html#m13">Bütçe</a></nav>
+<h1><code>LG_XXX_XX_ANBDGTALLOCPRD</code> tablosu</h1>
+<p>Bütçe aktarımlarının dönem tutarları *. Logo Tiger veritabanında, Bütçe modülünde yer alır.</p>
+<p>Tablo adındaki <code>XXX</code> firma, <code>XX</code> dönem numarasıdır. Örneğin 001 numaralı firmada ve 01 döneminde <code>LG_001_01_ANBDGTALLOCPRD</code> olur.</p>
+<h2>Alanlar</h2>
+<table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
+<tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
+<tr><td><code>DATE_</code></td><td>Tarih</td><td>datetime</td></tr>
+<tr><td><code>FTIME</code></td><td>Saat</td><td>int</td></tr>
+<tr><td><code>STATUS</code></td><td>Durum</td><td>smallint</td></tr>
+<tr><td><code>SRCBDGTREF</code></td><td>Kaynak bütçe referansı *</td><td>int</td></tr>
+<tr><td><code>DSTBDGTREF</code></td><td>Hedef bütçe referansı *</td><td>int</td></tr>
+<tr><td><code>BDALLOCFCREF</code></td><td>Bütçe aktarım fişi referansı *</td><td>int</td></tr>
+<tr><td><code>BDALLOCLNREF</code></td><td>Bütçe aktarım satırı referansı *</td><td>int</td></tr>
+<tr><td><code>SRCACCREF</code></td><td>Kaynak muhasebe hesabı referansı</td><td>int</td></tr>
+<tr><td><code>SRCCRSACCREF</code></td><td>Kaynak karşı hesap referansı *</td><td>int</td></tr>
+<tr><td><code>SRCCRSRACCREF</code></td><td>Kaynak karşı yansıtma hesabı referansı *</td><td>int</td></tr>
+<tr><td><code>DSTACCREF</code></td><td>Hedef muhasebe hesabı referansı</td><td>int</td></tr>
+<tr><td><code>DSTCRSACCREF</code></td><td>Hedef karşı hesap referansı *</td><td>int</td></tr>
+<tr><td><code>DSTCRSRACCREF</code></td><td>Hedef karşı yansıtma hesabı referansı *</td><td>int</td></tr>
+<tr><td><code>LINENO_</code></td><td>Satır numarası</td><td>smallint</td></tr>
+<tr><td><code>PRDNO</code></td><td>Dönem numarası *</td><td>smallint</td></tr>
+<tr><td><code>PRDBEGDATE</code></td><td>Dönem başlangıç tarihi *</td><td>datetime</td></tr>
+<tr><td><code>PRDENDDATE</code></td><td>Dönem bitiş tarihi</td><td>datetime</td></tr>
+<tr><td><code>DEBIT</code></td><td>Borç</td><td>float</td></tr>
+<tr><td><code>CREDIT</code></td><td>Alacak</td><td>float</td></tr>
+<tr><td><code>ORGLOGOID</code></td><td>Kaynak veri merkezi kaydı</td><td>varchar</td></tr>
+</tbody></table>
+<p>Sistem alanları: <code>SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>İndeksler</h2>
+<p>BDALLOCFCREF + BDALLOCLNREF + LINENO_</p>
+<p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/moduller/14-butce.md#lg_xxx_xx_anbdgtallocprd">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>
+<footer>
+<p>* yalnızca adına bakılarak yorumlandı. † yalnızca eski sürüm listesinde geçiyor. ‡ yeni sürüm alanı, sürümünüzde kontrol edin. Resmî Logo dokümanı değildir; kendi veritabanınızda doğrulayın.</p>
+<p><a href="../">Tablo ve alan ara</a>, <a href="../tablolar.html">bütün tablolar</a>, <a href="https://denizcankelle.github.io/erp.tablo.rehberi/karsilastirma.html">Tiger, Netsis ve SAP karşılaştırması</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi">GitHub deposu</a></p>
+</footer>
+</main>
+</body>
+</html>
