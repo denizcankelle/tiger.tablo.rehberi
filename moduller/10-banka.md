@@ -184,6 +184,15 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 |---|---|---|
 | `ACCFICHEREF` | [`LG_XXX_XX_EMFICHE`](13-muhasebe.md#lg_xxx_xx_emfiche) |  |
 | `BNACCOUNTREF` | [`LG_XXX_BNCARD`](#lg_xxx_bncard) |  |
+| `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) | * |
+| `COLLATROLLREF` | [`LG_XXX_XX_COLLATRLROLL`](12-teminat.md#lg_xxx_xx_collatrlroll) | * |
+| `COLLATTRNREF` | [`LG_XXX_XX_COLLATRLTRAN`](12-teminat.md#lg_xxx_xx_collatrltran) | * |
+| `BNCRREF` | [`LG_XXX_BNCREDITCARD`](#lg_xxx_bncreditcard) | * |
+| `REFLACCFICHEREF` | [`LG_XXX_XX_EMFICHE`](13-muhasebe.md#lg_xxx_xx_emfiche) | * |
+| `COLLATCARDREF` | [`LG_XXX_XX_COLLATRLCARD`](12-teminat.md#lg_xxx_xx_collatrlcard) | * |
+| `SALESMANREF` | [`LG_XXX_SLSMAN`](06-satis-ve-fiyat.md#lg_xxx_slsman) | * |
+| `LEASINGREF` | [`LG_XXX_LEASINGREG`](15-sabit-kiymet.md#lg_xxx_leasingreg) | * |
+| `OFFERREF` | [`LG_OFFER`](27-crm.md#lg_offer) | * |
 
 **İndeksler:** `TRCODE` + `FICHENO`; `DATE_` + `TRCODE` + `FICHENO`; `ACCFICHEREF`; `SITEID` + `ORGLOGICREF` + `LOGICALREF`
 
@@ -347,6 +356,29 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 | `SOURCEFREF` | [`LG_XXX_XX_CSTRANS`](08-cek-ve-senet.md#lg_xxx_xx_cstrans) | `MODULENR=6 AND TRCODE=&quot;CSTRANS.TRCODE&quot; + 5` |
 | `SOURCEFREF` | [`LG_XXX_XX_KSLINES`](09-kasa.md#lg_xxx_xx_kslines) | `MODULENR=10 AND TRCODE=1` |
 | `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) |  |
+| `BNTRANVATACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `BNTRANVATCENREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `EXIMINFOREF` | [`LG_XXX_XX_INVEXIMINFO`](23-dis-ticaret.md#lg_xxx_xx_inveximinfo) | * |
+| `COLLATROLLREF` | [`LG_XXX_XX_COLLATRLROLL`](12-teminat.md#lg_xxx_xx_collatrlroll) | * |
+| `COLLATTRNREF` | [`LG_XXX_XX_COLLATRLTRAN`](12-teminat.md#lg_xxx_xx_collatrltran) | * |
+| `COLLATCARDREF` | [`LG_XXX_XX_COLLATRLCARD`](12-teminat.md#lg_xxx_xx_collatrlcard) | * |
+| `BNCRREF` | [`LG_XXX_BNCREDITCARD`](#lg_xxx_bncreditcard) | * |
+| `CSTRANSREF` | [`LG_XXX_XX_CSTRANS`](08-cek-ve-senet.md#lg_xxx_xx_cstrans) | * |
+| `REFLACCFICHEREF` | [`LG_XXX_XX_EMFICHE`](13-muhasebe.md#lg_xxx_xx_emfiche) | * |
+| `COSTACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `BNBSMVACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `BNBSMVCENREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `SALESMANREF` | [`LG_XXX_SLSMAN`](06-satis-ve-fiyat.md#lg_xxx_slsman) | * |
+| `BNINTACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `BNINTCENREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `BNKKDFACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `BNKKDFCENREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `OFFERREF` | [`LG_OFFER`](27-crm.md#lg_offer) | * |
+| `EMFLINEREF` | [`LG_XXX_XX_EMFLINE`](13-muhasebe.md#lg_xxx_xx_emfline) | * |
+| `BNGPTAXACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `BNGPTAXCENREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `BNGPFUNDACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `BNGPFUNDCENREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
 
 **İndeksler:** `TRCODE` + `TRANNO` + `LINENR`; `DATE_` + `TRCODE` + `TRANNO`; `BNACCREF` + `DATE_` + `MODULENR` + `TRCODE`; `MODULENR` + `SOURCEFREF`; `BANKREF` + `DATE_` + `MODULENR` + `TRCODE`; `ACCFICHEREF`; `SOURCEFREF` + `LINENR`; `BNTRACKINGNO` + `LOGICALREF`
 
@@ -456,6 +488,14 @@ Banka kredi kartları (kredi tanımları)
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `BNACCREF` | [`LG_XXX_BANKACC`](#lg_xxx_bankacc) | * |
+| `REPAYPLANREF` | [`LG_XXX_PAYPLANS`](11-odeme-ve-nakit-akisi.md#lg_xxx_payplans) | * |
+| `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) | * |
+
 **İndeksler:** `CRCARDTYPE` + `CODE`; `CRCARDTYPE` + `NAME_`; `BEGDATE`; `ENDDATE`
 
 
@@ -504,6 +544,13 @@ Banka kredisi geri ödeme hareketleri
 | `BNCRPARENTREF` | int |  | Üst kredi referansı * |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `BNFCHREF` | [`LG_XXX_XX_BNFICHE`](#lg_xxx_xx_bnfiche) | * |
+| `BNACCREF` | [`LG_XXX_BANKACC`](#lg_xxx_bankacc) | * |
 
 **İndeksler:** `CREDITREF`; `DUEDATE`
 
@@ -580,6 +627,14 @@ Akreditifler
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `BANKREF` | [`LG_XXX_BNCARD`](#lg_xxx_bncard) | * |
+| `BNACCREF` | [`LG_XXX_BANKACC`](#lg_xxx_bankacc) | * |
+| `CLIENTREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) | * |
+
 **İndeksler:** `TYP` + `LETTERNR`
 
 
@@ -626,6 +681,12 @@ Banka şubeleri
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `BANKREF` | [`LG_XXX_BNCARD`](#lg_xxx_bncard) | * |
+
 **İndeksler:** `CNTRNR` + `BANKREF` + `CODE`; `NAME`
 
 
@@ -647,3 +708,9 @@ Banka kredisi değişken faiz oranları
 | `RATE` | float |  | Oran |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `BNACCREF` | [`LG_XXX_BANKACC`](#lg_xxx_bankacc) | * |

@@ -288,6 +288,12 @@ Geri ödeme planı satırları *
 
 Sistem alanları: `SITEID`, `RECSTATUS`
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `BANKACCREF` | [`LG_XXX_BANKACC`](10-banka.md#lg_xxx_bankacc) | * |
+
 **İndeksler:** `REMPAYTERM`
 
 
@@ -350,6 +356,12 @@ Banka geri ödeme planı satırları
 | `FORMULA1` | varchar |  | Formül 1 |
 | `FORMULA2` | varchar |  | Formül 2 |
 | `FORMULA3` | varchar |  | Formül 3 |
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `REPAYPLANREF` | [`LG_XXX_PAYPLANS`](#lg_xxx_payplans) | * |
 
 **İndeksler:** `REPAYPLANREF` + `LINENO_`
 

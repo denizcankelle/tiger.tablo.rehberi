@@ -18,6 +18,7 @@
 <h1><code>LG_XXX_XX_BNFLINE</code> tablosu</h1>
 <p>Banka hareketleri. Logo Tiger veritabanında, Banka ve Kredi modülünde yer alır.</p>
 <p>Tablo adındaki <code>XXX</code> firma, <code>XX</code> dönem numarasıdır. Örneğin 001 numaralı firmada ve 01 döneminde <code>LG_001_01_BNFLINE</code> olur.</p>
+<p><a href="#sorgular">Bu tabloyu kullanan 2 hazır sorgu var</a></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
@@ -166,7 +167,32 @@
 <tr><td><code>SOURCEFREF</code></td><td><a href="LG_XXX_XX_CSTRANS.html"><code>LG_XXX_XX_CSTRANS</code></a></td><td>MODULENR=6 AND TRCODE=&quot;CSTRANS.TRCODE&quot; + 5</td></tr>
 <tr><td><code>SOURCEFREF</code></td><td><a href="LG_XXX_XX_KSLINES.html"><code>LG_XXX_XX_KSLINES</code></a></td><td>MODULENR=10 AND TRCODE=1</td></tr>
 <tr><td><code>PROJECTREF</code></td><td><a href="LG_XXX_PROJECT.html"><code>LG_XXX_PROJECT</code></a></td><td></td></tr>
+<tr><td><code>BNTRANVATACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>BNTRANVATCENREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td>*</td></tr>
+<tr><td><code>EXIMINFOREF</code></td><td><a href="LG_XXX_XX_INVEXIMINFO.html"><code>LG_XXX_XX_INVEXIMINFO</code></a></td><td>*</td></tr>
+<tr><td><code>COLLATROLLREF</code></td><td><a href="LG_XXX_XX_COLLATRLROLL.html"><code>LG_XXX_XX_COLLATRLROLL</code></a></td><td>*</td></tr>
+<tr><td><code>COLLATTRNREF</code></td><td><a href="LG_XXX_XX_COLLATRLTRAN.html"><code>LG_XXX_XX_COLLATRLTRAN</code></a></td><td>*</td></tr>
+<tr><td><code>COLLATCARDREF</code></td><td><a href="LG_XXX_XX_COLLATRLCARD.html"><code>LG_XXX_XX_COLLATRLCARD</code></a></td><td>*</td></tr>
+<tr><td><code>BNCRREF</code></td><td><a href="LG_XXX_BNCREDITCARD.html"><code>LG_XXX_BNCREDITCARD</code></a></td><td>*</td></tr>
+<tr><td><code>CSTRANSREF</code></td><td><a href="LG_XXX_XX_CSTRANS.html"><code>LG_XXX_XX_CSTRANS</code></a></td><td>*</td></tr>
+<tr><td><code>REFLACCFICHEREF</code></td><td><a href="LG_XXX_XX_EMFICHE.html"><code>LG_XXX_XX_EMFICHE</code></a></td><td>*</td></tr>
+<tr><td><code>COSTACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>BNBSMVACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>BNBSMVCENREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td>*</td></tr>
+<tr><td><code>SALESMANREF</code></td><td><a href="LG_XXX_SLSMAN.html"><code>LG_XXX_SLSMAN</code></a></td><td>*</td></tr>
+<tr><td><code>BNINTACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>BNINTCENREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td>*</td></tr>
+<tr><td><code>BNKKDFACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>BNKKDFCENREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td>*</td></tr>
+<tr><td><code>OFFERREF</code></td><td><a href="LG_OFFER.html"><code>LG_OFFER</code></a></td><td>*</td></tr>
+<tr><td><code>EMFLINEREF</code></td><td><a href="LG_XXX_XX_EMFLINE.html"><code>LG_XXX_XX_EMFLINE</code></a></td><td>*</td></tr>
+<tr><td><code>BNGPTAXACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>BNGPTAXCENREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td>*</td></tr>
+<tr><td><code>BNGPFUNDACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>BNGPFUNDCENREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td>*</td></tr>
 </tbody></table>
+<h2 id="sorgular">Bu tabloyu kullanan hazır sorgular</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Banka%20bakiyeleri">Banka bakiyeleri</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/nasil/logo-tiger-banka-bakiyeleri.html">Logo Tiger banka bakiyesi SQL sorgusu</a></li></ul>
 <h2>Bu tabloya bağlanan tablolar</h2>
 <p><a href="LG_XXX_XX_CLFLINE.html"><code>LG_XXX_XX_CLFLINE</code></a>, <a href="LG_XXX_XX_KSLINES.html"><code>LG_XXX_XX_KSLINES</code></a>, <a href="LG_XXX_XX_PAYTRANS.html"><code>LG_XXX_XX_PAYTRANS</code></a>, <a href="LG_XXX_XX_DISCPAYTRANS.html"><code>LG_XXX_XX_DISCPAYTRANS</code></a></p>
 <h2>İndeksler</h2>

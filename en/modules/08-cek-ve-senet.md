@@ -97,6 +97,10 @@ System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREATEDDATE, CAPIBLOCK_CREATEDHOU
 |---|---|---|
 | `OURBANKREF` | [`LG_XXX_BANKACC`](10-banka.md#lg_xxx_bankacc) |  |
 | `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) |  |
+| `COLLATROLLREF` | [`LG_XXX_XX_COLLATRLROLL`](12-teminat.md#lg_xxx_xx_collatrlroll) | * |
+| `COLLATCARDREF` | [`LG_XXX_XX_COLLATRLCARD`](12-teminat.md#lg_xxx_xx_collatrlcard) | * |
+| `SALESMANREF` | [`LG_XXX_SLSMAN`](06-satis-ve-fiyat.md#lg_xxx_slsman) | * |
+| `OFFERREF` | [`LG_OFFER`](27-crm.md#lg_offer) | * |
 
 ## LG_XXX_XX_CSROLL
 
@@ -177,6 +181,8 @@ System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREATEDDATE, CAPIBLOCK_CREATEDHOU
 | `CASHTRANSREF` | [`LG_XXX_XX_KSLINES`](09-kasa.md#lg_xxx_xx_kslines) |  |
 | `ACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) |  |
 | `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) |  |
+| `COLLATROLLREF` | [`LG_XXX_XX_COLLATRLROLL`](12-teminat.md#lg_xxx_xx_collatrlroll) | * |
+| `SALESMANREF` | [`LG_XXX_SLSMAN`](06-satis-ve-fiyat.md#lg_xxx_slsman) | * |
 
 ## LG_XXX_XX_CSTRANS
 
@@ -224,6 +230,7 @@ Check/note transactions
 | `CRSCOSTREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) |  |
 | `CARDREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) | TRCODE=01, 02, 03, 04, 09, 10, 11, 12 |
 | `CARDREF` | [`LG_XXX_BANKACC`](10-banka.md#lg_xxx_bankacc) | TRCODE=05, 06, 07, 08, |
+| `CLACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
 
 ## LG_XXX_XX_CSPAYMENT
 
@@ -250,3 +257,9 @@ Partial collections and payments of checks/notes *
 | `REPORTRATE` | float |  | RC exchange rate |
 | `REPORTNET` | float |  | RC amount |
 | `DEVIR` | smallint |  | Carry-forward |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BNACCREF` | [`LG_XXX_BANKACC`](10-banka.md#lg_xxx_bankacc) | * |

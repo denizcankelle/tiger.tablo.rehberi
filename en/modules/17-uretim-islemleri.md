@@ -273,6 +273,8 @@ System fields: `SITEID, RECSTATUS, ORGLOGICREF, GUID`
 | `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) |  |
 | `BOMMASTERREF` | [`LG_XXX_BOMASTER`](16-uretim-tanimlari.md#lg_xxx_bomaster) |  |
 | `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) |  |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
+| `CLIENTREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) | * |
 
 ## LG_XXX_PREVDISPLINE
 
@@ -380,6 +382,7 @@ System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 | `PREVLINEREF` | [`LG_XXX_POLINE`](#lg_xxx_poline) |  |
 | `NEXTLEVREVREF` | [`LG_XXX_BOMREVSN`](16-uretim-tanimlari.md#lg_xxx_bomrevsn) |  |
 | `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) |  |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
 
 ## LG_XXX_PARAMASGN
 
@@ -444,6 +447,7 @@ Links between production orders and orders
 | `PRODLINEREF` | [`LG_XXX_POLINE`](#lg_xxx_poline) |  |
 | `OTHERPEGREF` | [`LG_XXX_PEGGING`](#lg_xxx_pegging) |  |
 | `MRPPROPREF` | [`LG_XXX_MRPPROPOSAL`](18-mrp.md#lg_xxx_mrpproposal) |  |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
 
 ## LG_XXX_XX_PROCUREMENT
 
@@ -501,6 +505,8 @@ Material fulfillment records of production
 | `PLNSTLINEREF` | [`LG_XXX_XX_STLINE`](01-malzeme.md#lg_xxx_xx_stline) |  |
 | `FICHEREF` | [`LG_XXX_XX_ORFICHE`](05-siparis-ve-talep.md#lg_xxx_xx_orfiche) |  |
 | `LOGICALREF` | [`LG_XXX_XX_ORFLINE`](05-siparis-ve-talep.md#lg_xxx_xx_orfline) |  |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
+| `MAINVARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
 
 ## LG_XXX_OCCUPATION
 
@@ -597,6 +603,15 @@ Work order operation completion records *
 | `WASTEAMNT` | float |  | Scrap quantity * |
 | `VARIANTREF` | int |  | Variant reference |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PRODORDREF` | [`LG_XXX_PRODORD`](#lg_xxx_prodord) | * |
+| `DISPLINEREF` | [`LG_XXX_DISPLINE`](#lg_xxx_displine) | * |
+| `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
+
 ## LG_XXX_STOPTRANS
 
 Work order downtime transactions
@@ -661,6 +676,12 @@ Workstation totals of materials
 | `LASTTRDATE` | datetime |  | Last transaction date |
 | `RESERVED` | float |  | Actual stock |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | * |
+
 ## LG_XXX_XX_ITMWSTOT
 
 Workstation totals of materials (by period)
@@ -708,3 +729,10 @@ Production order G/L links
 | `OVHDREF` | int |  | Overhead (issue) card reference |
 | `STREF` | int |  | Material reference |
 | `OVHDTRANTYP` | smallint |  | Overhead transaction type |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `WSREF` | [`LG_XXX_WORKSTAT`](16-uretim-tanimlari.md#lg_xxx_workstat) | * |
+| `CENTERREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |

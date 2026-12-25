@@ -340,6 +340,12 @@ Gauge (chart) parameters *
 | `ENLARGERATE` | smallint |  | Zoom ratio * |
 | `VARIANTREF` | int |  | Variant reference |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
+
 ## LG_XXX_REPQUEUE
 
 Report queue *

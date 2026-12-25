@@ -177,6 +177,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 | `WEIGHTREF` | [`LG_XXX_ITMUNITA`](#lg_xxx_itmunita) |  |
 | `GROSSVOLREF` | [`LG_XXX_ITMUNITA`](#lg_xxx_itmunita) |  |
 | `GROSSWGHTREF` | [`LG_XXX_ITMUNITA`](#lg_xxx_itmunita) |  |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](#lg_xxx_variant) | * |
 
 **İndeksler:** `ITEMREF` + `LINENR` + `LOGICALREF`; `BARCODE` + `LOGICALREF`; `UNITLINEREF` + `ITEMREF`; `UNITLINEREF` + `LOGICALREF`
 
@@ -203,6 +204,13 @@ Malzeme birimlerinin barkodları
 | `GLOBALID` | varchar |  | Global kimlik |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](#lg_xxx_variant) | * |
 
 **İndeksler:** `ITMUNITAREF` + `TYP` + `LINENR`; `ITEMREF` + `VARIANTREF` + `UNITLINEREF` + `TYP` + `LINENR`; `BARCODE`; `GLOBALID`
 
@@ -272,6 +280,14 @@ Malzeme varyantları
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | * |
+| `UNITSETREF` | [`LG_XXX_UNITSETF`](#lg_xxx_unitsetf) | * |
+| `QCCSETREF` | [`LG_XXX_QCSET`](20-kalite-kontrol.md#lg_xxx_qcset) | * |
+
 **İndeksler:** `ITEMREF` + `CODE`; `ITEMREF` + `NAME`; `ITEMREF` + `ACTIVE` + `CODE`; `ITEMREF` + `ACTIVE` + `NAME`; `ACTIVE` + `ITEMREF` + `CODE` + `NAME`; `ITEMREF`
 
 
@@ -295,6 +311,14 @@ Varyanta atanan özellik değerleri
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](#lg_xxx_variant) | * |
+| `CHARCODEREF` | [`LG_XXX_CHARCODE`](01-malzeme.md#lg_xxx_charcode) | * |
+
 **İndeksler:** `VARIANTREF` + `CHARCODEREF` + `CHARVALREF`; `VARIANTREF` + `LINENR`; `ITEMREF` + `VARIANTREF` + `CHARCODEREF` + `CHARVALREF`; `ITEMREF` + `VARIANTREF` + `LINENR`; `CHARVALREF` + `CHARCODEREF` + `VARIANTREF`; `VARIANTREF`
 
 
@@ -315,6 +339,12 @@ Varyant ek bilgileri *
 | `LDATA` | image |  | İkili veri içeriği |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | * |
 
 **İndeksler:** `TYP` + `CARDREF`; `TYP` + `ITEMREF`
 
@@ -372,6 +402,13 @@ Varyantların ambar bazında genel toplamları
 | `PLNRSRVWHOUSEIN` | float |  | Planlanan rezerve (ambar girişi) * |
 | `PLNRSRVWHOUSEOUT` | float |  | Planlanan rezerve (ambar çıkışı) * |
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `STOCKREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](#lg_xxx_variant) | * |
+
 **İndeksler:** `VARIANTREF` + `INVENNO`; `STOCKREF` + `VARIANTREF` + `INVENNO`; `INVENNO` + `STOCKREF` + `VARIANTREF`
 
 
@@ -405,6 +442,13 @@ Varyantların aylık alış/satış toplamları
 | `VARIANTREF` | int |  | Varyant referansı |
 | `MTRLINC` | smallint |  | Malzemeyi içerir * |
 | `VIRTUALINVEN` | smallint |  | Sanal ambar * |
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `STOCKREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](#lg_xxx_variant) | * |
 
 **İndeksler:** `PURCHASES_CASHAMNT` + `INVENNO` + `MONTH_` + `PURCHASES_AMOUNT`; `STOCKREF` + `PURCHASES_CASHAMNT` + `INVENNO` + `MONTH_` + `PURCHASES_AMOUNT`
 
@@ -464,5 +508,12 @@ Varyantların günlük ambar toplamları
 | `PLNRSRVPRODOUT` | float |  | Planlanan rezerve (üretime çıkış) * |
 | `PLNRSRVWHOUSEIN` | float |  | Planlanan rezerve (ambar girişi) * |
 | `PLNRSRVWHOUSEOUT` | float |  | Planlanan rezerve (ambar çıkışı) * |
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `STOCKREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](#lg_xxx_variant) | * |
 
 **İndeksler:** `VARIANTREF` + `INVENNO` + `DATE_`; `STOCKREF` + `VARIANTREF` + `INVENNO` + `DATE_`; `INVENNO` + `STOCKREF` + `VARIANTREF` + `DATE_`

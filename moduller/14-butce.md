@@ -50,6 +50,12 @@ Bütçe kartları
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `BDGTREVFCREF` | [`LG_XXX_XX_ANBDGTREVFC`](#lg_xxx_xx_anbdgtrevfc) | * |
+
 **İndeksler:** `CODE`; `DEFINITION_`; `LOWLEVELCODES1` + `LOWLEVELCODES2` + `LOWLEVELCODES3` + `LOWLEVELCODES4` + `LOWLEVELCODES5` + `LOWLEVELCODES6` + `LOWLEVELCODES7` + `LOWLEVELCODES8` + `LOGICALREF`
 
 
@@ -95,6 +101,14 @@ Bütçe satırları
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `ACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `CRSACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `BDGTREVFCREF` | [`LG_XXX_XX_ANBDGTREVFC`](#lg_xxx_xx_anbdgtrevfc) | * |
+
 
 ## LG_XXX_ANBUDGETPRD
 
@@ -125,6 +139,14 @@ Bütçe satırlarının dönem tutarları
 | `ORGLOGOID` | varchar |  | Kaynak veri merkezi kaydı |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `ACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `CRSACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `BDGTREVFCREF` | [`LG_XXX_XX_ANBDGTREVFC`](#lg_xxx_xx_anbdgtrevfc) | * |
 
 
 ## LG_XXX_ABUDGETPRD
@@ -240,6 +262,14 @@ Bütçe aktarım satırları
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `BDALLOCFCREF` | [`LG_XXX_XX_ANBDGTALLOCFC`](#lg_xxx_xx_anbdgtallocfc) | * |
+| `SRCACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `DSTACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+
 **İndeksler:** `BDALLOCFCREF` + `LINENO_`
 
 
@@ -277,6 +307,14 @@ Bütçe aktarımlarının dönem tutarları
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `BDALLOCFCREF` | [`LG_XXX_XX_ANBDGTALLOCFC`](#lg_xxx_xx_anbdgtallocfc) | * |
+| `SRCACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `DSTACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+
 **İndeksler:** `BDALLOCFCREF` + `BDALLOCLNREF` + `LINENO_`
 
 
@@ -310,6 +348,12 @@ Bütçe revizyon fişleri
 | `PRINTDATE` | datetime |  | Yazdırma tarihi |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `BDALLOCFCREF` | [`LG_XXX_XX_ANBDGTALLOCFC`](#lg_xxx_xx_anbdgtallocfc) | * |
 
 **İndeksler:** `FICHENO`; `DATE_` + `FTIME` + `FICHENO`
 
@@ -355,6 +399,14 @@ Bütçe revizyon satırları
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `BDALLOCFCREF` | [`LG_XXX_XX_ANBDGTALLOCFC`](#lg_xxx_xx_anbdgtallocfc) | * |
+| `ACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `CRSACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+
 **İndeksler:** `BDREVFCREF` + `LINENO_`
 
 
@@ -388,5 +440,13 @@ Bütçe revizyonlarının dönem tutarları
 | `ORGLOGOID` | varchar |  | Kaynak veri merkezi kaydı |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `BDALLOCFCREF` | [`LG_XXX_XX_ANBDGTALLOCFC`](#lg_xxx_xx_anbdgtallocfc) | * |
+| `ACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `CRSACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
 
 **İndeksler:** `BDREVFCREF` + `BDREVLNREF` + `LINENO_`

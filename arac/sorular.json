@@ -1,0 +1,23 @@
+[
+["logo-tiger-acik-siparisler", "Logo Tiger açık siparişler sorgusu", "Logo Tiger: open orders query", ["LG_XXX_XX_ORFICHE", "LG_XXX_XX_ORFLINE", "LG_XXX_ITEMS", "LG_XXX_CLCARD"]],
+["logo-tiger-asgari-stok", "Logo Tiger asgari stok SQL sorgusu", "Logo Tiger: minimum stock SQL query", ["LG_XXX_INVDEF", "LG_XXX_ITEMS", "LG_XXX_XX_STINVTOT"]],
+["logo-tiger-aylik-satis", "Logo Tiger aylık satış raporu sorgusu", "Logo Tiger: monthly sales query", ["LG_XXX_XX_INVOICE"]],
+["logo-tiger-banka-bakiyeleri", "Logo Tiger banka bakiyesi SQL sorgusu", "Logo Tiger: bank balances SQL query", ["LG_XXX_XX_BNFLINE", "LG_XXX_BANKACC", "LG_XXX_BNCARD"]],
+["logo-tiger-barkod-sorgulama", "Logo Tiger'da barkod hangi tabloda? Barkoddan malzeme bulma", "Logo Tiger: which table holds barcodes?", ["LG_XXX_UNITBARCODE", "LG_XXX_ITEMS", "LG_XXX_UNITSETL"]],
+["logo-tiger-cari-bakiye", "Logo Tiger cari bakiye sorgusu", "Logo Tiger: customer and vendor balance query", ["LG_XXX_XX_CLFLINE", "LG_XXX_CLCARD"]],
+["logo-tiger-cari-ekstre", "Logo Tiger cari ekstre sorgusu (yürüyen bakiyeli)", "Logo Tiger: account statement query with running balance", ["LG_XXX_XX_CLFLINE", "LG_XXX_CLCARD"]],
+["logo-tiger-cek-senet-portfoyu", "Logo Tiger portföydeki çek ve senetler sorgusu", "Logo Tiger: checks and notes in the portfolio", ["LG_XXX_XX_CSCARD"]],
+["logo-tiger-en-cok-satan-malzemeler", "Logo Tiger en çok satan malzemeler SQL sorgusu", "Logo Tiger: best-selling items SQL query", ["LG_XXX_XX_STLINE", "LG_XXX_ITEMS"]],
+["logo-tiger-faturalanmamis-irsaliyeler", "Logo Tiger faturalanmamış irsaliyeler SQL sorgusu", "Logo Tiger: dispatch notes not invoiced SQL query", ["LG_XXX_XX_STFICHE", "LG_XXX_CLCARD"]],
+["logo-tiger-hareketsiz-stok", "Logo Tiger hareketsiz stok sorgusu", "Logo Tiger: slow-moving stock query", ["LG_XXX_XX_STINVTOT", "LG_XXX_XX_STLINE", "LG_XXX_ITEMS"]],
+["logo-tiger-kasa-bakiyesi", "Logo Tiger kasa bakiyesi SQL sorgusu", "Logo Tiger: cash balance SQL query", ["LG_XXX_XX_KSLINES", "LG_XXX_KSCARD"]],
+["logo-tiger-kdv-raporu", "Logo Tiger KDV raporu: orana göre matrah ve KDV", "Logo Tiger: VAT report by rate", ["LG_XXX_XX_INVOICE", "LG_XXX_XX_STLINE"]],
+["logo-tiger-mizan", "Logo Tiger mizan SQL sorgusu", "Logo Tiger: trial balance SQL query", ["LG_XXX_XX_EMFLINE", "LG_XXX_EMUHACC"]],
+["logo-tiger-satis-elemani-cirosu", "Logo Tiger satış elemanı cirosu SQL sorgusu", "Logo Tiger: sales by salesperson SQL query", ["LG_SLSMAN", "LG_XXX_XX_INVOICE"]],
+["logo-tiger-satis-faturalari", "Logo Tiger satış faturaları sorgusu", "Logo Tiger: sales invoice query", ["LG_XXX_XX_INVOICE", "LG_XXX_CLCARD"]],
+["logo-tiger-satis-fiyat-listesi", "Logo Tiger satış fiyatları hangi tabloda?", "Logo Tiger: which table holds sales prices?", ["LG_XXX_PRCLIST", "LG_XXX_ITEMS", "LG_XXX_UNITSETL"]],
+["logo-tiger-stok-bakiyesi", "Logo Tiger stok bakiyesi hangi tabloda?", "Logo Tiger: which table holds the stock balance?", ["LG_XXX_XX_STINVTOT", "LG_XXX_ITEMS", "L_CAPIWHOUSE"]],
+["logo-tiger-stok-maliyeti-karlilik", "Logo Tiger stok maliyeti ve ürün kârlılığı sorgusu", "Logo Tiger: item cost and profitability query", ["LG_XXX_XX_STLINE", "LG_XXX_ITEMS"]],
+["logo-tiger-trcode-kodlari", "Logo Tiger TRCODE kodları: fatura ve malzeme fişi türleri", "Logo Tiger TRCODE list: invoice and material slip types", ["LG_XXX_XX_INVOICE"]],
+["logo-tiger-vadesi-gecen-alacaklar", "Logo Tiger vadesi geçen alacaklar sorgusu", "Logo Tiger: overdue receivables query", ["LG_XXX_XX_CLFLINE", "LG_XXX_XX_PAYTRANS", "LG_XXX_CLCARD"]]
+]

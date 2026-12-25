@@ -184,6 +184,9 @@ System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREATEDDATE, CAPIBLOCK_CREATEDHOU
 | `COSTOFSALEFCREF` | [`LG_XXX_XX_EMFICHE`](13-muhasebe.md#lg_xxx_xx_emfiche) |  |
 | `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) |  |
 | `WFLOWCRDREF` | [`LG_XXX_WFTASK`](28-is-akisi-ve-onay.md#lg_xxx_wftask) |  |
+| `REFLACCFICHEREF` | [`LG_XXX_XX_EMFICHE`](13-muhasebe.md#lg_xxx_xx_emfiche) | * |
+| `OFFERREF` | [`LG_OFFER`](27-crm.md#lg_offer) | * |
+| `CLNOTREFLAACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
 
 ## LG_XXX_XX_INVOICEINTEL
 
@@ -322,6 +325,9 @@ Additional farmer receipt information
 | `EK2ACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) |  |
 | `EK1CREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) |  |
 | `EK2CREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) |  |
+| `EK3ACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `EK4ACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `EK5ACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
 
 ## LG_XXX_PRODUCERPARAMS
 
@@ -369,6 +375,13 @@ Receipt information from payment recording devices (ÖKC, fiscal cash register)
 | `FIXEDVALUE` | varchar |  | Fixed value * |
 | `LINENR` | smallint |  | Line number |
 | `STFREF` | int |  | Material slip reference |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `INVOICEREF` | [`LG_XXX_XX_INVOICE`](#lg_xxx_xx_invoice) | * |
+| `STFREF` | [`LG_XXX_XX_STFICHE`](01-malzeme.md#lg_xxx_xx_stfiche) | * |
 
 ## LG_XXX_XX_INSTALCARD
 
@@ -442,6 +455,12 @@ Installment sale guarantors
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CLIENTREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) | * |
+
 ## LG_XXX_UTILINVMTCH
 
 Invoice matching definitions *
@@ -476,3 +495,9 @@ Invoice matching lines *
 | `TAXRATE` | float |  | Tax rate |
 | `PROJECTREF` | int |  | Project reference |
 | `BRANCH` | smallint |  | Division |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) | * |

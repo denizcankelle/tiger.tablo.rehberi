@@ -61,6 +61,8 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 |---|---|---|
 | `UNITSETREF` | [`LG_XXX_UNITSETF`](02-birim-ve-varyant.md#lg_xxx_unitsetf) |  |
 | `PAYMENTREF` | [`LG_XXX_PAYPLANS`](11-odeme-ve-nakit-akisi.md#lg_xxx_payplans) |  |
+| `ADDTAXREF` | [`LG_XXX_ADDTAX`](25-vergi-ve-beyanname.md#lg_xxx_addtax) | * |
+| `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) | * |
 
 **İndeksler:** `CARDTYPE` + `CODE`; `CARDTYPE` + `DEFINITION_` + `LOGICALREF`; `CARDTYPE` + `ACTIVE` + `CODE`; `CARDTYPE` + `ACTIVE` + `DEFINITION_` + `LOGICALREF`; `UNITSETREF` + `LOGICALREF` + `SITEID` + `ORGLOGICREF`
 

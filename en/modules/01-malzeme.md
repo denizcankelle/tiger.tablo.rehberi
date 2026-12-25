@@ -275,6 +275,10 @@ System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOU
 | `QCCSETREF` | [`LG_XXX_QCSET`](20-kalite-kontrol.md#lg_xxx_qcset) |  |
 | `ADDTAXREF` | [`LG_XXX_ADDTAX`](25-vergi-ve-beyanname.md#lg_xxx_addtax) |  |
 | `WFLOWCRDREF` | [`LG_XXX_WFTASK`](28-is-akisi-ve-onay.md#lg_xxx_wftask) |  |
+| `MARKREF` | [`LG_XXX_MARK`](#lg_xxx_mark) | * |
+| `CHARSETREF` | [`LG_XXX_CHARSET`](#lg_xxx_charset) | * |
+| `CONSCODEREF` | [`L_CONSCODES`](23-dis-ticaret.md#l_conscodes) | * |
+| `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) | * |
 
 ## LG_XXX_XX_STFICHE
 
@@ -446,6 +450,10 @@ System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREATEDDATE, CAPIBLOCK_CREATEDHOU
 | `VACENTERREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) |  |
 | `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) |  |
 | `WFLOWCRDREF` | [`LG_XXX_WFTASK`](28-is-akisi-ve-onay.md#lg_xxx_wftask) |  |
+| `EXIMWHFCREF` | [`LG_XXX_XX_EXIMWHFC`](23-dis-ticaret.md#lg_xxx_xx_eximwhfc) | * |
+| `OFFERREF` | [`LG_OFFER`](27-crm.md#lg_offer) | * |
+| `MNTORDERFREF` | [`LG_XXX_MNTORDERFICHE`](21-bakim.md#lg_xxx_mntorderfiche) | * |
+| `CLNOTREFLAACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
 
 ## LG_XXX_XX_STLINE
 
@@ -802,6 +810,32 @@ System fields: `SITEID, ORGLOGICREF, RECSTATUS`
 | `PURCHCENTREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) |  |
 | `ADDTAXACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) |  |
 | `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) |  |
+| `ADDTAXCENTERREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `ADDTAXCOSACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `COSTDIFFACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `COSTDIFFCENREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `EXIMWHFCREF` | [`LG_XXX_XX_EXIMWHFC`](23-dis-ticaret.md#lg_xxx_xx_eximwhfc) | * |
+| `EXIMWHLNREF` | [`LG_XXX_XX_EXIMWHTRANS`](23-dis-ticaret.md#lg_xxx_xx_eximwhtrans) | * |
+| `EXIMFILEREF` | [`LG_XXX_XX_INVEXIMINFO`](23-dis-ticaret.md#lg_xxx_xx_inveximinfo) | * |
+| `PRCLISTREF` | [`LG_XXX_PRCLIST`](06-satis-ve-fiyat.md#lg_xxx_prclist) | * |
+| `EXADDTAXAREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `EXADDTAXCREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `OTHRADDTAXAREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `OTHRADDTAXCREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
+| `REFLVATACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `REFLVATOTHACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `REFLACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `REFLOTHACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `CAMPPAYDEFREF` | [`LG_XXX_PAYPLANS`](11-odeme-ve-nakit-akisi.md#lg_xxx_payplans) | * |
+| `OFFERREF` | [`LG_OFFER`](27-crm.md#lg_offer) | * |
+| `OFFTRANSREF` | [`LG_OFFTRNS`](27-crm.md#lg_offtrns) | * |
+| `KKEGACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `MNTORDERFREF` | [`LG_XXX_MNTORDERFICHE`](21-bakim.md#lg_xxx_mntorderfiche) | * |
+| `KKEGVATACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `ADDTAXVATACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `ADDTAXVATCENREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `ADDTAXREF` | [`LG_XXX_ADDTAX`](25-vergi-ve-beyanname.md#lg_xxx_addtax) | * |
 
 ## LG_XXX_XX_STINVTOT
 
@@ -859,6 +893,7 @@ System fields: `SITEID, ORGLOGICREF`
 | Field | Table | Condition |
 |---|---|---|
 | `STOCKREF` | [`LG_XXX_ITEMS`](#lg_xxx_items) |  |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
 
 ## LG_XXX_XX_STINVENS
 
@@ -891,6 +926,7 @@ Monthly purchase/sales totals of materials
 | Field | Table | Condition |
 |---|---|---|
 | `STOCKREF` | [`LG_XXX_ITEMS`](#lg_xxx_items) |  |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
 
 ## LG_XXX_XX_GNTOTST
 
@@ -943,6 +979,13 @@ General totals of materials by warehouse
 | `PLNRSRVWHOUSEIN` | float |  | Planned reservation (warehouse receipt) * |
 | `PLNRSRVWHOUSEOUT` | float |  | Planned reservation (warehouse issue) * |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOCKREF` | [`LG_XXX_ITEMS`](#lg_xxx_items) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
+
 ## LG_XXX_XX_SERILOTN
 
 Serial and lot number definitions
@@ -969,6 +1012,7 @@ System fields: `SITEID, RECSTATUS, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_C
 | Field | Table | Condition |
 |---|---|---|
 | `ITEMREF` | [`LG_XXX_ITEMS`](#lg_xxx_items) |  |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
 
 ## LG_XXX_XX_SLTRANS
 
@@ -1060,6 +1104,8 @@ System fields: `SITEID, RECSTATUS, ORGLOGICREF, GUID`
 | `SOURCEWSREF` | [`LG_XXX_WORKSTAT`](16-uretim-tanimlari.md#lg_xxx_workstat) |  |
 | `DISTORDREF` | [`LG_XXX_XX_DISTORD`](22-dagitim-ve-sevkiyat.md#lg_xxx_xx_distord) |  |
 | `DISTORDLNREF` | [`LG_XXX_XX_DISTORDLINE`](22-dagitim-ve-sevkiyat.md#lg_xxx_xx_distordline) |  |
+| `EXIMFILEREF` | [`LG_XXX_XX_INVEXIMINFO`](23-dis-ticaret.md#lg_xxx_xx_inveximinfo) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
 
 ## LG_XXX_INVDEF
 
@@ -1091,6 +1137,7 @@ Warehouse-level parameters of the material (minimum, maximum, safety stock)
 |---|---|---|
 | `ITEMREF` | [`LG_XXX_ITEMS`](#lg_xxx_items) |  |
 | `LOCATIONREF` | [`LG_XXX_LOCATION`](#lg_xxx_location) |  |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
 
 ## LG_XXX_LOCATION
 
@@ -1173,6 +1220,12 @@ Alternative (substitute) materials
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MAINITEMREF` | [`LG_XXX_ITEMS`](#lg_xxx_items) | * |
+
 ## LG_XXX_ITMCLSAS
 
 Links between materials and material classes
@@ -1236,6 +1289,7 @@ Mixed package lines
 | `STCREF` | [`LG_XXX_ITEMS`](#lg_xxx_items) |  |
 | `MAINCREF` | [`LG_XXX_ITEMS`](#lg_xxx_items) |  |
 | `UOMREF` | [`LG_XXX_UNITSETL`](02-birim-ve-varyant.md#lg_xxx_unitsetl) |  |
+| `CLIENTREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) | * |
 
 ## LG_XXX_CHARCODE
 
@@ -1270,6 +1324,12 @@ Values that material characteristics can take
 | `VALNO` | smallint |  | Value number |
 | `CODE` | varchar | 25 | Value code |
 | `NAME` | varchar | 51 | Value description |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CHARCODEREF` | [`LG_XXX_CHARCODE`](#lg_xxx_charcode) | * |
 
 ## LG_XXX_CHARASGN
 
@@ -1347,6 +1407,13 @@ Characteristics in a characteristic set
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CHARSETREF` | [`LG_XXX_CHARSET`](#lg_xxx_charset) | * |
+| `CHARCODEREF` | [`LG_XXX_CHARCODE`](#lg_xxx_charcode) | * |
+
 ## LG_XXX_ITEMCATEGORY
 
 Material categories
@@ -1380,6 +1447,12 @@ Materials linked to a category
 | `ITEMCATEGORYREF` | int |  | Material category reference |
 | `ITEMREF` | int |  | Material card reference |
 | `LINENO_` | smallint |  | Line number |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ITEMREF` | [`LG_XXX_ITEMS`](#lg_xxx_items) | * |
 
 ## LG_XXX_ITEMOBTAINLIMIT
 
@@ -1480,6 +1553,12 @@ Retail store data of the material (scale, aisle, VAT department)
 
 System fields: `SITEID, RECSTATUS`
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ITEMREF` | [`LG_XXX_ITEMS`](#lg_xxx_items) | * |
+
 ## LG_XXX_WHLIST
 
 Warehouse lists
@@ -1521,6 +1600,12 @@ Automatic code generation templates *
 | `LINENR` | smallint |  | Line number |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ITEMREF` | [`LG_XXX_ITEMS`](#lg_xxx_items) | * |
 
 ## LG_XXX_XX_QPRODUCT
 
@@ -1575,6 +1660,7 @@ System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOU
 | `USETREF` | [`LG_XXX_UNITSETL`](02-birim-ve-varyant.md#lg_xxx_unitsetl) |  |
 | `ORDERREF` | [`LG_XXX_XX_ORFICHE`](05-siparis-ve-talep.md#lg_xxx_xx_orfiche) |  |
 | `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) |  |
+| `CLIENTREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) | * |
 
 ## LG_XXX_XX_QPRODLINE
 
@@ -1606,6 +1692,13 @@ Quick production slip lines
 | `UINFO3 … UINFO8` | float |  | Dimension coefficient (6 fields) |
 | `GROSSUINFO1` | float |  | Gross conversion factor 1 |
 | `GROSSUINFO2` | float |  | Gross conversion factor 2 |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `UOMREF` | [`LG_XXX_UNITSETL`](02-birim-ve-varyant.md#lg_xxx_unitsetl) | * |
+| `CLIENTREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) | * |
 
 ## LG_XXX_XX_PACKAGEFICHE
 
@@ -1669,6 +1762,12 @@ Packing slip lines
 | `FILLEDRATE` | float |  | Package fill rate |
 | `VARIANTREF` | int |  | Variant reference |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
+
 ## LG_XXX_XX_PACKAGEASGN
 
 Matching of packages with slips and transactions
@@ -1705,6 +1804,7 @@ Matching of packages with slips and transactions
 | `ASGNTRANSREF` | [`LG_XXX_XX_ORFLINE`](05-siparis-ve-talep.md#lg_xxx_xx_orfline) |  |
 | `ASGNTRANSREF` | [`LG_XXX_XX_STLINE`](#lg_xxx_xx_stline) |  |
 | `ASGNSLTRANREF` | [`LG_XXX_XX_SLTRANS`](#lg_xxx_xx_sltrans) |  |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
 
 ## LG_XXX_XX_INVENVAL
 
@@ -1761,6 +1861,15 @@ Inventory valuation lines
 | `DEBITACCREF` | int |  | Debit account reference * |
 | `CREDITACCREF` | int |  | Credit account reference * |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ITEMREF` | [`LG_XXX_ITEMS`](#lg_xxx_items) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
+| `UOMREF` | [`LG_XXX_UNITSETL`](02-birim-ve-varyant.md#lg_xxx_unitsetl) | * |
+| `USREF` | [`LG_XXX_UNITSETF`](02-birim-ve-varyant.md#lg_xxx_unitsetf) | * |
+
 ## LG_XXX_XX_STLNIOPEGGING
 
 Matching of receipt and issue transactions
@@ -1780,6 +1889,13 @@ Matching of receipt and issue transactions
 | `LINENR` | smallint |  | Line number |
 | `AMOUNT` | float |  | Quantity/amount |
 | `VARIANTREF` | int |  | Variant reference |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOCKREF` | [`LG_XXX_ITEMS`](#lg_xxx_items) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
 
 ## LG_XXX_XX_STFEXCH
 
@@ -1884,6 +2000,12 @@ Package transfer system (PTS) notifications *
 | `READFLAG` | smallint |  | Read |
 
 System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC`
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOCKREF` | [`LG_XXX_ITEMS`](#lg_xxx_items) | * |
 
 ## LG_XXX_PERFTEST
 
@@ -2092,3 +2214,16 @@ Performance test records *
 | `GTIN_UNO` | varchar |  | GTIN / product number * |
 
 System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF`
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `UNITSETREF` | [`LG_XXX_UNITSETF`](02-birim-ve-varyant.md#lg_xxx_unitsetf) | * |
+| `QCCSETREF` | [`LG_XXX_QCSET`](20-kalite-kontrol.md#lg_xxx_qcset) | * |
+| `ADDTAXREF` | [`LG_XXX_ADDTAX`](25-vergi-ve-beyanname.md#lg_xxx_addtax) | * |
+| `MARKREF` | [`LG_XXX_MARK`](#lg_xxx_mark) | * |
+| `WFLOWCRDREF` | [`LG_XXX_WFTASK`](28-is-akisi-ve-onay.md#lg_xxx_wftask) | * |
+| `CHARSETREF` | [`LG_XXX_CHARSET`](#lg_xxx_charset) | * |
+| `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) | * |
+| `NOTIFYCRDREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) | * |

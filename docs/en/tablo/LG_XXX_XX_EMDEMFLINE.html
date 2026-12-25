@@ -102,6 +102,14 @@
 <tr><td><code>TRADINGGRP</code></td><td>Trading group</td><td>varchar (17)</td></tr>
 </tbody></table>
 <p>System fields: <code>SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>ACCOUNTREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>ACCFICHEREF</code></td><td><a href="LG_XXX_XX_EMFICHE.html"><code>LG_XXX_XX_EMFICHE</code></a></td><td>*</td></tr>
+<tr><td><code>CENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td>*</td></tr>
+<tr><td><code>DISTTEMPREF</code></td><td><a href="LG_XXX_DISTTEMP.html"><code>LG_XXX_DISTTEMP</code></a></td><td>*</td></tr>
+<tr><td><code>PROJECTREF</code></td><td><a href="LG_XXX_PROJECT.html"><code>LG_XXX_PROJECT</code></a></td><td>*</td></tr>
+</tbody></table>
 <h2>Indexes</h2>
 <p>KEBIRCODE + DATE_ + SIGN + ACCOUNTCODE; CENTERREF + DATE_ + SIGN; ACCFICHEREF + LINENO_; ACCOUNTREF + DATE_ + SIGN</p>
 <p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/en/modules/13-muhasebe.md#lg_xxx_xx_emdemfline">Open on GitHub</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>

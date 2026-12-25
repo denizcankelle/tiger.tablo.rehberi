@@ -154,6 +154,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 | `CAMPAIGNREFS5` | [`LG_XXX_CAMPAIGN`](06-satis-ve-fiyat.md#lg_xxx_campaign) |  |
 | `POINTCAMPREF` | [`LG_XXX_CAMPAIGN`](06-satis-ve-fiyat.md#lg_xxx_campaign) |  |
 | `CMPGLINEREF` | [`LG_XXX_CMPGNLINE`](06-satis-ve-fiyat.md#lg_xxx_cmpgnline) |  |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
 
 **İndeksler:** `DISTORDERREF`; `ORDFICHEREF`; `ORDLINEREF` + `CLIENTREF`; `DUEDATE`; `DISTORDERREF` + `ITEMREF` + `VARIANTREF` + `LINETYPE`
 
@@ -296,6 +297,13 @@ Araçların cari hesap/sevkiyat adresi günleri
 | `SHIPENDTIME` | int |  | Sevkiyat bitiş saati |
 | `CANGO` | smallint |  | Sevkiyat yapılabilir * |
 | `LINENR` | smallint |  | Satır numarası |
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `CLCARDREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) | * |
+| `SHIPINFOREF` | [`LG_XXX_SHIPINFO`](03-cari.md#lg_xxx_shipinfo) | * |
 
 
 ## LG_XXX_VEHICLEWHOUSE

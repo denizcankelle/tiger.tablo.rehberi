@@ -18,6 +18,7 @@
 <h1><code>LG_XXX_XX_STINVTOT</code> tablosu</h1>
 <p>Malzemelerin günlük ambar toplamları. Logo Tiger veritabanında, Malzeme Yönetimi modülünde yer alır.</p>
 <p>Tablo adındaki <code>XXX</code> firma, <code>XX</code> dönem numarasıdır. Örneğin 001 numaralı firmada ve 01 döneminde <code>LG_001_01_STINVTOT</code> olur.</p>
+<p><a href="#sorgular">Bu tabloyu kullanan 6 hazır sorgu var</a></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
@@ -65,7 +66,10 @@
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>STOCKREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>
+<tr><td><code>VARIANTREF</code></td><td><a href="LG_XXX_VARIANT.html"><code>LG_XXX_VARIANT</code></a></td><td>*</td></tr>
 </tbody></table>
+<h2 id="sorgular">Bu tabloyu kullanan hazır sorgular</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Ambar%20baz%C4%B1nda%20stok">Ambar bazında stok</a></li><li><a href="../?g=sorgular&amp;q=Hareketsiz%20stoklar">Hareketsiz stoklar</a></li><li><a href="../?g=sorgular&amp;q=Asgari%20stokun%20alt%C4%B1ndakiler">Asgari stokun altındakiler</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/nasil/logo-tiger-asgari-stok.html">Logo Tiger asgari stok SQL sorgusu</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/nasil/logo-tiger-hareketsiz-stok.html">Logo Tiger hareketsiz stok sorgusu</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/nasil/logo-tiger-stok-bakiyesi.html">Logo Tiger stok bakiyesi hangi tabloda?</a></li></ul>
 <h2>İndeksler</h2>
 <p>STOCKREF + INVENNO + DATE_; INVENNO + STOCKREF + DATE_; SITEID + ORGLOGICREF</p>
 <p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/moduller/01-malzeme.md#lg_xxx_xx_stinvtot">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>

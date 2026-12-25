@@ -186,6 +186,9 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREATEDDATE`, `CAPIBLOCK_CRE
 | `COSTOFSALEFCREF` | [`LG_XXX_XX_EMFICHE`](13-muhasebe.md#lg_xxx_xx_emfiche) |  |
 | `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) |  |
 | `WFLOWCRDREF` | [`LG_XXX_WFTASK`](28-is-akisi-ve-onay.md#lg_xxx_wftask) |  |
+| `REFLACCFICHEREF` | [`LG_XXX_XX_EMFICHE`](13-muhasebe.md#lg_xxx_xx_emfiche) | * |
+| `OFFERREF` | [`LG_OFFER`](27-crm.md#lg_offer) | * |
+| `CLNOTREFLAACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
 
 **İndeksler:** `GRPCODE` + `TRCODE` + `FICHENO`; `GRPCODE` + `DATE_` + `TRCODE`; `TRCODE` + `FICHENO`; `DATE_` + `TRCODE`; `ACCFICHEREF`; `CLIENTREF` + `DATE_`; `SALESMANREF` + `DATE_`; `SITEID` + `ORGLOGICREF`
 
@@ -339,6 +342,9 @@ Müstahsil makbuzu ek bilgileri
 | `EK2ACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) |  |
 | `EK1CREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) |  |
 | `EK2CREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) |  |
+| `EK3ACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `EK4ACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `EK5ACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
 
 **İndeksler:** `INVREF`
 
@@ -394,6 +400,13 @@ Müstahsil makbuzu kesinti parametreleri
 | `FIXEDVALUE` | varchar |  | Sabit değer * |
 | `LINENR` | smallint |  | Satır numarası |
 | `STFREF` | int |  | Malzeme fişi referansı |
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `INVOICEREF` | [`LG_XXX_XX_INVOICE`](#lg_xxx_xx_invoice) | * |
+| `STFREF` | [`LG_XXX_XX_STFICHE`](01-malzeme.md#lg_xxx_xx_stfiche) | * |
 
 **İndeksler:** `INVOICEREF`
 
@@ -477,6 +490,12 @@ Taksitli satış kefilleri
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `CLIENTREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) | * |
+
 **İndeksler:** `FICHEREF` + `FICHETYPE` + `GUARANTORNR`
 
 
@@ -519,3 +538,9 @@ Fatura eşleştirme satırları *
 | `TAXRATE` | float |  | Vergi oranı |
 | `PROJECTREF` | int |  | Proje Referansı |
 | `BRANCH` | smallint |  | İşyeri |
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) | * |

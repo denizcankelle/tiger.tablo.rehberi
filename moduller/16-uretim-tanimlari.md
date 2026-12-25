@@ -91,6 +91,7 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 | `MAINPRODREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) |  |
 | `ROUTINGREF` | [`LG_XXX_ROUTING`](#lg_xxx_routing) |  |
 | `PRODUCTLINEREF` | [`LG_XXX_PRODUCTLINE`](#lg_xxx_productline) |  |
+| `CLIENTREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) | * |
 
 **İndeksler:** `CODE` (tekil); `NAME` + `LOGICALREF`; `MAINPRODREF` + `LOGICALREF`
 
@@ -172,6 +173,7 @@ Sistem alanları: `SITEID`, `ORGLOGICREF`, `RECSTATUS`
 | `FORMULAITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) |  |
 | `NEXTLEVREVREF` | [`LG_XXX_BOMREVSN`](#lg_xxx_bomrevsn) |  |
 | `DREF` | [`LG_XXX_DISTTEMP`](#lg_xxx_disttemp) |  |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
 
 **İndeksler:** `BOMREVREF` + `LINENO_`
 
@@ -222,6 +224,8 @@ Sistem alanları: `SITEID`, `ORGLOGICREF`, `RECSTATUS`, `GUID`
 | `BOMMASTERREF` | [`LG_XXX_BOMASTER`](#lg_xxx_bomaster) |  |
 | `ROUTINGREF` | [`LG_XXX_ROUTING`](#lg_xxx_routing) |  |
 | `ENGCHGREF` | [`LG_XXX_ENGCLINE`](#lg_xxx_engcline) |  |
+| `CLIENTREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) | * |
+| `WSREF` | [`LG_XXX_WORKSTAT`](#lg_xxx_workstat) | * |
 
 **İndeksler:** `BOMMASTERREF` + `CODE`; `LOGICALREF` + `NAME`
 
@@ -276,6 +280,12 @@ Reçete satırı varyant formülleri
 | `MAINVALREF` | int |  | Ana özellik değeri referansı * |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `MAINITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | * |
 
 **İndeksler:** `BOMLREF` + `TYP` + `LINENR`; `BOMLREF` + `TYP` + `ASGTYP`
 
@@ -352,6 +362,7 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 | `NEWREVREF` | [`LG_XXX_BOMREVSN`](#lg_xxx_bomrevsn) |  |
 | `BOMLINEREF` | [`LG_XXX_BOMLINE`](#lg_xxx_bomline) |  |
 | `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) |  |
+| `CLIENTREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) | * |
 
 **İndeksler:** `FICHENO`; `FICHENO`; `DATE_` + `FICHENO` + `VALIDDATE`
 
@@ -448,6 +459,7 @@ Malzemenin fabrika bazındaki üretim ve planlama parametreleri
 | Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
 |---|---|---|
 | `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) |  |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
 
 **İndeksler:** `ITEMREF` + `FACTORYNR`
 
@@ -809,6 +821,12 @@ Operasyonların araç ihtiyaçları
 | `WSREF` | int |  | İş İstasyonu referansı |
 | `MOLDREF` | int |  | Kalıp referansı |
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `WSREF` | [`LG_XXX_WORKSTAT`](#lg_xxx_workstat) | * |
+
 **İndeksler:** `WSREF` + `MOLDREF`
 
 
@@ -930,6 +948,8 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 |---|---|---|
 | `ACCOUNTREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) |  |
 | `CENTERREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) |  |
+| `HOURDIFFACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `PAYDIFFACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
 
 **İndeksler:** `CODE`; `NAME` + `LOGICALREF`; `ACTIVE` + `CODE`; `ACTIVE` + `NAME` + `LOGICALREF`
 
@@ -1329,6 +1349,12 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
 Sistem alanları: `SITEID`, `ORGLOGICREF`
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `WSREF` | [`LG_XXX_WORKSTAT`](#lg_xxx_workstat) | * |
+
 **İndeksler:** `FACTORYNR` + `FACTORYDIVNR`; `SITEID` + `ORGLOGICREF`
 
 
@@ -1496,5 +1522,6 @@ Dağıtım şablonu satırları
 |---|---|---|
 | `DISTTEMPREF` | [`LG_XXX_DISTTEMP`](#lg_xxx_disttemp) |  |
 | `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) |  |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
 
 **İndeksler:** `DISTTEMPREF` + `LINENO_`; `ITEMREF` + `LOGICALREF`

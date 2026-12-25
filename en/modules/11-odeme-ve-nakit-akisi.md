@@ -263,6 +263,12 @@ Repayment plan lines *
 
 System fields: `SITEID, RECSTATUS`
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BANKACCREF` | [`LG_XXX_BANKACC`](10-banka.md#lg_xxx_bankacc) | * |
+
 ## LG_XXX_REPAYPLANS
 
 Bank repayment plans
@@ -315,6 +321,12 @@ Bank repayment plan lines
 | `FORMULA1` | varchar |  | Formula 1 |
 | `FORMULA2` | varchar |  | Formula 2 |
 | `FORMULA3` | varchar |  | Formula 3 |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `REPAYPLANREF` | [`LG_XXX_PAYPLANS`](#lg_xxx_payplans) | * |
 
 ## LG_XXX_XX_EXCDIFFTRANS
 

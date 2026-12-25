@@ -48,6 +48,12 @@ Budget cards
 
 System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF`
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BDGTREVFCREF` | [`LG_XXX_XX_ANBDGTREVFC`](#lg_xxx_xx_anbdgtrevfc) | * |
+
 ## LG_XXX_ANBUDGETLN
 
 Budget lines
@@ -88,6 +94,14 @@ Budget lines
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `CRSACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `BDGTREVFCREF` | [`LG_XXX_XX_ANBDGTREVFC`](#lg_xxx_xx_anbdgtrevfc) | * |
+
 ## LG_XXX_ANBUDGETPRD
 
 Period amounts of budget lines
@@ -115,6 +129,14 @@ Period amounts of budget lines
 | `ORGLOGOID` | varchar |  | Source data center record |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `CRSACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `BDGTREVFCREF` | [`LG_XXX_XX_ANBDGTREVFC`](#lg_xxx_xx_anbdgtrevfc) | * |
 
 ## LG_XXX_ABUDGETPRD
 
@@ -217,6 +239,14 @@ Budget transfer lines
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BDALLOCFCREF` | [`LG_XXX_XX_ANBDGTALLOCFC`](#lg_xxx_xx_anbdgtallocfc) | * |
+| `SRCACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `DSTACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+
 ## LG_XXX_XX_ANBDGTALLOCPRD
 
 Period amounts of budget transfers
@@ -249,6 +279,14 @@ Period amounts of budget transfers
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BDALLOCFCREF` | [`LG_XXX_XX_ANBDGTALLOCFC`](#lg_xxx_xx_anbdgtallocfc) | * |
+| `SRCACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `DSTACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+
 ## LG_XXX_XX_ANBDGTREVFC
 
 Budget revision slips
@@ -277,6 +315,12 @@ Budget revision slips
 | `PRINTDATE` | datetime |  | Print date |
 
 System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF`
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BDALLOCFCREF` | [`LG_XXX_XX_ANBDGTALLOCFC`](#lg_xxx_xx_anbdgtallocfc) | * |
 
 ## LG_XXX_XX_ANBDGTREVLN
 
@@ -317,6 +361,14 @@ Budget revision lines
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BDALLOCFCREF` | [`LG_XXX_XX_ANBDGTALLOCFC`](#lg_xxx_xx_anbdgtallocfc) | * |
+| `ACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `CRSACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+
 ## LG_XXX_XX_ANBDGTREVPRD
 
 Period amounts of budget revisions
@@ -345,3 +397,11 @@ Period amounts of budget revisions
 | `ORGLOGOID` | varchar |  | Source data center record |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BDALLOCFCREF` | [`LG_XXX_XX_ANBDGTALLOCFC`](#lg_xxx_xx_anbdgtallocfc) | * |
+| `ACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `CRSACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |

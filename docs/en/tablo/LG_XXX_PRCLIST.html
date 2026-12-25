@@ -18,6 +18,7 @@
 <h1><code>LG_XXX_PRCLIST</code> table</h1>
 <p>Purchase and sales prices. Part of the Sales Definitions, Prices and Campaigns module in the Logo Tiger database.</p>
 <p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_PRCLIST</code>.</p>
+<p><a href="#sorgular">Ready queries that use this table: 1</a></p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
@@ -68,7 +69,13 @@
 <tr><td><code>UOMREF</code></td><td><a href="LG_XXX_UNITSETL.html"><code>LG_XXX_UNITSETL</code></a></td><td></td></tr>
 <tr><td><code>CARDREF</code></td><td><a href="LG_XXX_SRVCARD.html"><code>LG_XXX_SRVCARD</code></a></td><td>MTRLTYPE = 1</td></tr>
 <tr><td><code>PAYPLANREF</code></td><td><a href="LG_XXX_PAYPLANS.html"><code>LG_XXX_PAYPLANS</code></a></td><td></td></tr>
+<tr><td><code>PROJECTREF</code></td><td><a href="LG_XXX_PROJECT.html"><code>LG_XXX_PROJECT</code></a></td><td>*</td></tr>
+<tr><td><code>MARKREF</code></td><td><a href="LG_XXX_MARK.html"><code>LG_XXX_MARK</code></a></td><td>*</td></tr>
 </tbody></table>
+<h2 id="sorgular">Ready queries that use this table</h2>
+<ul><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/logo-tiger-satis-fiyat-listesi.html">Logo Tiger: which table holds sales prices?</a></li></ul>
+<h2>Tables that refer to this table</h2>
+<p><a href="LG_XXX_XX_STLINE.html"><code>LG_XXX_XX_STLINE</code></a>, <a href="LG_XXX_XX_ORFLINE.html"><code>LG_XXX_XX_ORFLINE</code></a>, <a href="LG_XXX_XX_DEMANDLINE.html"><code>LG_XXX_XX_DEMANDLINE</code></a>, <a href="LG_XXX_PURCHOFFERLN.html"><code>LG_XXX_PURCHOFFERLN</code></a></p>
 <h2>Indexes</h2>
 <p>PTYPE + LOGICALREF + CLIENTCODE; PTYPE + CARDREF + LOGICALREF + MTRLTYPE; PTYPE + CARDREF + BEGDATE + ENDDATE + LOGICALREF; UOMREF + LOGICALREF; CARDREF + MTRLTYPE + PTYPE + LOGICALREF + SPECIALIZED; SITEID + ORGLOGICREF + LOGICALREF</p>
 <p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/en/modules/06-satis-ve-fiyat.md#lg_xxx_prclist">Open on GitHub</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>

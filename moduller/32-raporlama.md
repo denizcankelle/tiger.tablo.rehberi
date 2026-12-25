@@ -387,6 +387,12 @@ Gösterge (grafik) parametreleri *
 | `ENLARGERATE` | smallint |  | Büyütme oranı * |
 | `VARIANTREF` | int |  | Varyant referansı |
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
+
 **İndeksler:** `USERNR` + `GAUGTYPE`
 
 

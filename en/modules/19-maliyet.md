@@ -71,6 +71,7 @@ Cost period closing records
 | `INVENCOSTWSREF` | [`LG_XXX_WORKSTAT`](16-uretim-tanimlari.md#lg_xxx_workstat) |  |
 | `STTRANSREF` | [`LG_XXX_XX_STLINE`](01-malzeme.md#lg_xxx_xx_stline) |  |
 | `MAINUNITREF` | [`LG_XXX_UNITSETL`](02-birim-ve-varyant.md#lg_xxx_unitsetl) |  |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
 
 ## LG_XXX_XX_STLINECOST
 
@@ -94,6 +95,12 @@ Cost components of material transactions
 | `ROLLUPTOTALRPCOST` | float |  | Cumulative total cost (RC) * |
 | `ROLLUPOVERHCOSTG1 … ROLLUPOVERHCOSTG10` | float |  | Cumulative overhead cost, group * (10 fields) |
 | `ROLLUPOVERHRPCOSTG1 … ROLLUPOVERHRPCOSTG10` | float |  | Cumulative overhead cost, group (RC) * (10 fields) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STTRANSREF` | [`LG_XXX_XX_STLINE`](01-malzeme.md#lg_xxx_xx_stline) | * |
 
 ## LG_XXX_STDCOST
 
@@ -226,6 +233,8 @@ System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 | `STOCKREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) |  |
 | `BOMREF` | [`LG_XXX_BOMASTER`](16-uretim-tanimlari.md#lg_xxx_bomaster) |  |
 | `BOMREVREF` | [`LG_XXX_BOMREVSN`](16-uretim-tanimlari.md#lg_xxx_bomrevsn) |  |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
+| `UOMREF` | [`LG_XXX_UNITSETL`](02-birim-ve-varyant.md#lg_xxx_unitsetl) | * |
 
 ## LG_XXX_DISPLINECOST
 
@@ -254,6 +263,13 @@ Work order costs
 | `TOTALRPCOST` | float |  | Total cost (RC) |
 | `OVERHCOSTG1 … OVERHCOSTG10` | float |  | Overhead cost, group (10 fields) |
 | `OVERHRPCOSTG1 … OVERHRPCOSTG10` | float |  | Overhead cost, group (RC) (10 fields) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PRODORDREF` | [`LG_XXX_PRODORD`](17-uretim-islemleri.md#lg_xxx_prodord) | * |
+| `DISPLINEREF` | [`LG_XXX_DISPLINE`](17-uretim-islemleri.md#lg_xxx_displine) | * |
 
 ## LG_XXX_XX_COSTDISTFC
 
@@ -285,6 +301,13 @@ Cost distribution slips
 
 System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF`
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ACCFICHEREF` | [`LG_XXX_XX_EMFICHE`](13-muhasebe.md#lg_xxx_xx_emfiche) | * |
+| `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) | * |
+
 ## LG_XXX_XX_COSTDISTLN
 
 Cost distribution lines
@@ -311,6 +334,12 @@ Cost distribution lines
 | `FICHETYPE` | smallint |  | Slip type |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `SRVCENTERREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
 
 ## LG_XXX_XX_COSTDISTPEG
 
@@ -354,6 +383,19 @@ Transaction links of distributed costs
 | `TRANTYPE` | smallint |  | Type |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `INVOICEREF` | [`LG_XXX_XX_INVOICE`](04-fatura.md#lg_xxx_xx_invoice) | * |
+| `STFICHEREF` | [`LG_XXX_XX_STFICHE`](01-malzeme.md#lg_xxx_xx_stfiche) | * |
+| `STTRANSREF` | [`LG_XXX_XX_STLINE`](01-malzeme.md#lg_xxx_xx_stline) | * |
+| `EXIMWHFCREF` | [`LG_XXX_XX_EXIMWHFC`](23-dis-ticaret.md#lg_xxx_xx_eximwhfc) | * |
+| `EXIMWHLNREF` | [`LG_XXX_XX_EXIMWHTRANS`](23-dis-ticaret.md#lg_xxx_xx_eximwhtrans) | * |
+| `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | * |
+| `STCENTERREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
 
 ## LG_XXX_UCOSTCONTROL
 
@@ -429,6 +471,12 @@ Links between overheads and G/L accounts
 | `CARDREF` | int |  | Overhead reference |
 | `ACCOUNTREF` | int |  | Overhead - G/L account reference |
 | `TYP` | smallint |  | Type |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ACCOUNTREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
 
 ## LG_XXX_OVRHDCENTER
 
@@ -700,6 +748,8 @@ System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOU
 | `EXENDACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) |  |
 | `YHACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) |  |
 | `INACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) |  |
+| `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) | * |
+| `CENTERREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
 
 ## LG_XXX_XX_REFLECTASGN
 
@@ -717,6 +767,12 @@ Links between reflections and G/L slips
 | `BEGDATE` | datetime |  | Start date |
 | `ENDDATE` | datetime |  | End date |
 | `DEPARTMENT` | smallint |  | Department |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ACCFICHEREF` | [`LG_XXX_XX_EMFICHE`](13-muhasebe.md#lg_xxx_xx_emfiche) | * |
 
 ## LG_XXX_AVGCURRS
 
@@ -798,3 +854,9 @@ Non-real financing cost (ROFM) lines *
 | `ROFMVAL` | float |  | ROFM |
 | `ANNVAL` | float |  | Annual cost |
 | `INFIDX` | float |  | Inflation index |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `FAREGREF` | [`LG_XXX_FAREGIST`](15-sabit-kiymet.md#lg_xxx_faregist) | * |

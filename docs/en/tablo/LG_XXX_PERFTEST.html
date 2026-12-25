@@ -219,6 +219,17 @@
 <tr><td><code>GTIN_UNO</code></td><td>GTIN / product number *</td><td>varchar</td></tr>
 </tbody></table>
 <p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<h2>Related tables</h2>
+<table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
+<tr><td><code>UNITSETREF</code></td><td><a href="LG_XXX_UNITSETF.html"><code>LG_XXX_UNITSETF</code></a></td><td>*</td></tr>
+<tr><td><code>QCCSETREF</code></td><td><a href="LG_XXX_QCSET.html"><code>LG_XXX_QCSET</code></a></td><td>*</td></tr>
+<tr><td><code>ADDTAXREF</code></td><td><a href="LG_XXX_ADDTAX.html"><code>LG_XXX_ADDTAX</code></a></td><td>*</td></tr>
+<tr><td><code>MARKREF</code></td><td><a href="LG_XXX_MARK.html"><code>LG_XXX_MARK</code></a></td><td>*</td></tr>
+<tr><td><code>WFLOWCRDREF</code></td><td><a href="LG_XXX_WFTASK.html"><code>LG_XXX_WFTASK</code></a></td><td>*</td></tr>
+<tr><td><code>CHARSETREF</code></td><td><a href="LG_XXX_CHARSET.html"><code>LG_XXX_CHARSET</code></a></td><td>*</td></tr>
+<tr><td><code>PROJECTREF</code></td><td><a href="LG_XXX_PROJECT.html"><code>LG_XXX_PROJECT</code></a></td><td>*</td></tr>
+<tr><td><code>NOTIFYCRDREF</code></td><td><a href="LG_XXX_CLCARD.html"><code>LG_XXX_CLCARD</code></a></td><td>*</td></tr>
+</tbody></table>
 <h2>Indexes</h2>
 <p>CODE; NAME; PRODUCERCODE; STGRPCODE; CLASSTYPE + ACTIVE + CODE; CLASSTYPE + ACTIVE + NAME; PURCHBRWS + CLASSTYPE + ACTIVE + CODE; SALESBRWS + CLASSTYPE + ACTIVE + CODE; MTRLBRWS + CLASSTYPE + ACTIVE + CODE; UNITSETREF; PURCHBRWS + CLASSTYPE + ACTIVE + NAME; SALESBRWS + CLASSTYPE + ACTIVE + NAME; MTRLBRWS + CLASSTYPE + ACTIVE + NAME; LOGOID; ACTIVE + CODE; ACTIVE + NAME; DOMINANTREFS5; CARDTYPE + DOMINANTREFS5; ACTIVE + CARDTYPE; CLASSTYPE + DOMINANTREFS5 + LOGICALREF; LOWLEVELCODES1 + LOWLEVELCODES2 + LOWLEVELCODES3 + LOWLEVELCODES4 + LOWLEVELCODES5 + LOWLEVELCODES6 + LOWLEVELCODES7 + LOGICALREF</p>
 <p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/en/modules/01-malzeme.md#lg_xxx_perftest">Open on GitHub</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
