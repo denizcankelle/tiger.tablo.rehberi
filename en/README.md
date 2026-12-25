@@ -63,6 +63,8 @@ Other guides: [Netsis](https://github.com/denizcankelle/netsis.tablo.rehberi), [
 
 Search all programs at once and compare tables: [ERP Table Guide](https://denizcankelle.github.io/erp.tablo.rehberi/en/)
 
+AI tools such as Claude can read table and field names straight from this guide: [AI connection (MCP)](https://github.com/denizcankelle/erp.tablo.rehberi/blob/main/mcp/README.md#english)
+
 ## Reading notes
 
 - In table names `XXX` is the company number and `XX` is the period number: `LG_XXX_XX_INVOICE` → `LG_001_01_INVOICE`.
