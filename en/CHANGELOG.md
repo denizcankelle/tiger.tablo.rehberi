@@ -2,6 +2,12 @@
 
 [← Home](README.md) · [Türkçe](../DEGISIKLIKLER.md)
 
+## 1.9.0 (2026-12-25)
+
+- Missing relations were added: 530 new links (1,347 in total). They were worked out from the field name and description, so they are marked `*`
+- Table pages now list the ready queries and how-to questions that use the table
+- The home page links to the most used codes
+
 ## 1.8.1 (2026-12-25)
 
 - The type and description of 41 fields were corrected

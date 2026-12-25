@@ -127,6 +127,13 @@ e-invoice (e-Fatura) and e-delivery note ("e-İrsaliye") details
 | `BUYERCLIENTREF` | int |  | Buyer account reference |
 | `ISFOREIGNPLATE` | smallint |  | Foreign plate |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `INVOICEREF` | [`LG_XXX_XX_INVOICE`](04-fatura.md#lg_xxx_xx_invoice) | * |
+| `STFREF` | [`LG_XXX_XX_STFICHE`](01-malzeme.md#lg_xxx_xx_stfiche) | * |
+
 ## LG_XXX_XX_EARCHIVEDET
 
 e-archive invoice ("e-Arşiv") details
@@ -211,6 +218,13 @@ e-archive invoice ("e-Arşiv") details
 | `BUYERCLIENTREF` | int |  | Buyer account reference |
 | `ISFOREIGNPLATE` | smallint |  | Foreign plate |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `INVOICEREF` | [`LG_XXX_XX_INVOICE`](04-fatura.md#lg_xxx_xx_invoice) | * |
+| `STFREF` | [`LG_XXX_XX_STFICHE`](01-malzeme.md#lg_xxx_xx_stfiche) | * |
+
 ## LG_XXX_XX_EINVOICELOG
 
 e-invoice (e-Fatura) matching records *
@@ -234,6 +248,13 @@ e-invoice (e-Fatura) matching records *
 | `ERRORTYP` | smallint |  | Error type |
 
 System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC`
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | * |
+| `UOMREF` | [`LG_XXX_UNITSETL`](02-birim-ve-varyant.md#lg_xxx_unitsetl) | * |
 
 ## LG_XXX_XX_EPRODUCERRECDET
 
@@ -270,6 +291,13 @@ e-farmer receipt (e-Müstahsil makbuzu) details
 | `RESPONSECODE` | smallint |  | Response code |
 | `RESPONSESTATUS` | smallint |  | Response status |
 | `STATUSDESC` | varchar |  | Status description |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `INVOICEREF` | [`LG_XXX_XX_INVOICE`](04-fatura.md#lg_xxx_xx_invoice) | * |
+| `STFREF` | [`LG_XXX_XX_STFICHE`](01-malzeme.md#lg_xxx_xx_stfiche) | * |
 
 ## LG_XXX_XX_ETRADESMANINVDET
 
@@ -462,6 +490,12 @@ e-ledger (e-Defter) document details
 | `MODULENR` | smallint |  | Module number |
 | `SOURCEFREF` | int |  | Slip reference in the specified module |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `EMFLINEREF` | [`LG_XXX_XX_EMFLINE`](13-muhasebe.md#lg_xxx_xx_emfline) | * |
+
 ## LG_XXX_XX_GIBACCFICHE
 
 GIB (Revenue Administration) Defter Beyan slips
@@ -546,6 +580,14 @@ GIB (Revenue Administration) Defter Beyan slip lines
 | `GIBFAREGSALESREF` | int |  | GIB fixed asset sale reference * |
 | `PERIODICITY` | smallint |  | Periodicity * |
 | `PARENTPERCTYGIBID` | varchar |  | GIB ID of the parent periodicity record * |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `VATACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `FAREGREF` | [`LG_XXX_FAREGIST`](15-sabit-kiymet.md#lg_xxx_faregist) | * |
 
 ## L_GIBDOCTYPE
 

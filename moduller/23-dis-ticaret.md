@@ -81,6 +81,14 @@
 | `TRNSEXPDSTTYPE` | smallint |  | Nakliye masrafı dağıtım türü * |
 | `GCBETGB` | smallint |  | GÇB/ETGB belge türü * |
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `INVOICEREF` | [`LG_XXX_XX_INVOICE`](04-fatura.md#lg_xxx_xx_invoice) | * |
+| `EXPRCNTRREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `EXPRACNTRREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+
 **İndeksler:** `EXIMFILECODE`; `EXIMFILENAME`; `INVOICEREF`; `EXIMFILECODE` + `EXIMFCTYPE` + `FILELINENR`
 
 
@@ -127,6 +135,7 @@
 | Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
 |---|---|---|
 | `TMPALINEREF` | [`LG_XXX_XX_DIIBLINE`](#lg_xxx_xx_diibline) |  |
+| `INVOICEREF` | [`LG_XXX_XX_INVOICE`](04-fatura.md#lg_xxx_xx_invoice) | * |
 
 **İndeksler:** `INVOICEREF` + `STTRANSREF`; `STTRANSREF`
 
@@ -180,6 +189,13 @@
 | `SHPAGNCOD` | varchar |  | Taşıyıcı Kodu |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `EXIMFILEREF` | [`LG_XXX_XX_INVEXIMINFO`](#lg_xxx_xx_inveximinfo) | * |
+| `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) | * |
 
 **İndeksler:** `TRCODE` + `FICHENO`; `TRCODE` + `DATE_` + `FTIME` + `FICHENO`; `EXIMFILEREF` + `EXIMPROCNR`
 
@@ -258,6 +274,22 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `EXIMWHFCREF` | [`LG_XXX_XX_EXIMWHFC`](#lg_xxx_xx_eximwhfc) | * |
+| `UOMREF` | [`LG_XXX_UNITSETL`](02-birim-ve-varyant.md#lg_xxx_unitsetl) | * |
+| `USREF` | [`LG_XXX_UNITSETF`](02-birim-ve-varyant.md#lg_xxx_unitsetf) | * |
+| `SRCACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `SRCCENTERREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `DSTCENTERREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
+| `FAREGREF` | [`LG_XXX_FAREGIST`](15-sabit-kiymet.md#lg_xxx_faregist) | * |
+| `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) | * |
+| `SRCEXPCENREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `DSTEXPCENREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+
 **İndeksler:** `LOGICALREF` + `LINENO_`
 
 
@@ -304,6 +336,12 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `EXIMINFOREF` | [`LG_XXX_XX_INVEXIMINFO`](#lg_xxx_xx_inveximinfo) | * |
+
 **İndeksler:** `FICHENO`; `DATE_` + `FTIME` + `FICHENO`; `EXIMINFOREF` + `PROCESSNR`
 
 
@@ -336,6 +374,13 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 | `DISTTOTALUFRS` | float |  | Dağıtılan toplam (UFRS) |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `EXIMINFOREF` | [`LG_XXX_XX_INVEXIMINFO`](#lg_xxx_xx_inveximinfo) | * |
+| `SRVCENTERREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
 
 **İndeksler:** `SRVREF`; `SRVREF` + `DATE_` + `FTIME`; `EXIMDISTFCREF` + `LINENR`; `EXIMINFOREF` + `PROCESSNR`
 
@@ -378,6 +423,14 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `EXIMINFOREF` | [`LG_XXX_XX_INVEXIMINFO`](#lg_xxx_xx_inveximinfo) | * |
+| `STCENTERREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
+
 **İndeksler:** `EXIMDISTFCREF` + `EXIMDISTLNREF`; `EXIMDISTLNREF` + `LINENR`; `EXIMINFOREF`; `STTRANSREF`
 
 
@@ -400,6 +453,12 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `EXIMINFOREF` | [`LG_XXX_XX_INVEXIMINFO`](#lg_xxx_xx_inveximinfo) | * |
+
 **İndeksler:** `EXIMINFOREF` + `PROCESSNR`
 
 
@@ -417,6 +476,12 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 | `SRVCRDREF` | int |  | Hizmet Kartları referansı |
 | `INVOICEREF` | int |  | Fatura Referansı |
 | `DISTTYPE` | smallint |  | Dağıtım türü (1: malzeme değeri; 2: malzeme miktarı; 3: ağırlık; 4: hacim; 5: oran; 6: tutar) |
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `INVOICEREF` | [`LG_XXX_XX_INVOICE`](04-fatura.md#lg_xxx_xx_invoice) | * |
 
 
 ## LG_XXX_EXIMBUSTYP
@@ -468,6 +533,12 @@ Dış ticaret iş türleri
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `BANKREF` | [`LG_XXX_BNCARD`](10-banka.md#lg_xxx_bncard) | * |
+
 **İndeksler:** `CREDITTYPE` + `CODE`; `CREDITTYPE` + `NAME_`
 
 
@@ -494,6 +565,13 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `
 | `LINENO_` | smallint |  | Satır Numarası |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `UNITSETREF` | [`LG_XXX_UNITSETF`](02-birim-ve-varyant.md#lg_xxx_unitsetf) | * |
+| `UOMREF` | [`LG_XXX_UNITSETL`](02-birim-ve-varyant.md#lg_xxx_unitsetl) | * |
 
 **İndeksler:** `EXCREDITREF` + `LINENO_`
 
@@ -555,6 +633,13 @@ DİİB satırları
 | `DIIBLINECODE` | varchar |  | DİİB satır kodu |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `UOMREF` | [`LG_XXX_UNITSETL`](02-birim-ve-varyant.md#lg_xxx_unitsetl) | * |
+| `USREF` | [`LG_XXX_UNITSETF`](02-birim-ve-varyant.md#lg_xxx_unitsetf) | * |
 
 **İndeksler:** `DIIBFICHEREF` + `LINETYPE` + `LINENO_`; `LINETYPE` + `GTIPCODE`
 

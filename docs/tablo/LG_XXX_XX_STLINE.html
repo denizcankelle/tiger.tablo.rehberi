@@ -18,6 +18,7 @@
 <h1><code>LG_XXX_XX_STLINE</code> tablosu</h1>
 <p>Malzeme hareketleri; fatura, irsaliye ve malzeme fişi satırları. Logo Tiger veritabanında, Malzeme Yönetimi modülünde yer alır.</p>
 <p>Tablo adındaki <code>XXX</code> firma, <code>XX</code> dönem numarasıdır. Örneğin 001 numaralı firmada ve 01 döneminde <code>LG_001_01_STLINE</code> olur.</p>
+<p><a href="#sorgular">Bu tabloyu kullanan 11 hazır sorgu var</a></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
@@ -364,9 +365,37 @@
 <tr><td><code>PURCHCENTREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
 <tr><td><code>ADDTAXACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td></td></tr>
 <tr><td><code>PROJECTREF</code></td><td><a href="LG_XXX_PROJECT.html"><code>LG_XXX_PROJECT</code></a></td><td></td></tr>
+<tr><td><code>ADDTAXCENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td>*</td></tr>
+<tr><td><code>ADDTAXCOSACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>COSTDIFFACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>COSTDIFFCENREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td>*</td></tr>
+<tr><td><code>EXIMWHFCREF</code></td><td><a href="LG_XXX_XX_EXIMWHFC.html"><code>LG_XXX_XX_EXIMWHFC</code></a></td><td>*</td></tr>
+<tr><td><code>EXIMWHLNREF</code></td><td><a href="LG_XXX_XX_EXIMWHTRANS.html"><code>LG_XXX_XX_EXIMWHTRANS</code></a></td><td>*</td></tr>
+<tr><td><code>EXIMFILEREF</code></td><td><a href="LG_XXX_XX_INVEXIMINFO.html"><code>LG_XXX_XX_INVEXIMINFO</code></a></td><td>*</td></tr>
+<tr><td><code>PRCLISTREF</code></td><td><a href="LG_XXX_PRCLIST.html"><code>LG_XXX_PRCLIST</code></a></td><td>*</td></tr>
+<tr><td><code>EXADDTAXAREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>EXADDTAXCREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td>*</td></tr>
+<tr><td><code>OTHRADDTAXAREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>OTHRADDTAXCREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td>*</td></tr>
+<tr><td><code>VARIANTREF</code></td><td><a href="LG_XXX_VARIANT.html"><code>LG_XXX_VARIANT</code></a></td><td>*</td></tr>
+<tr><td><code>REFLVATACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>REFLVATOTHACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>REFLACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>REFLOTHACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>CAMPPAYDEFREF</code></td><td><a href="LG_XXX_PAYPLANS.html"><code>LG_XXX_PAYPLANS</code></a></td><td>*</td></tr>
+<tr><td><code>OFFERREF</code></td><td><a href="LG_OFFER.html"><code>LG_OFFER</code></a></td><td>*</td></tr>
+<tr><td><code>OFFTRANSREF</code></td><td><a href="LG_OFFTRNS.html"><code>LG_OFFTRNS</code></a></td><td>*</td></tr>
+<tr><td><code>KKEGACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>MNTORDERFREF</code></td><td><a href="LG_XXX_MNTORDERFICHE.html"><code>LG_XXX_MNTORDERFICHE</code></a></td><td>*</td></tr>
+<tr><td><code>KKEGVATACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>ADDTAXVATACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
+<tr><td><code>ADDTAXVATCENREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td>*</td></tr>
+<tr><td><code>ADDTAXREF</code></td><td><a href="LG_XXX_ADDTAX.html"><code>LG_XXX_ADDTAX</code></a></td><td>*</td></tr>
 </tbody></table>
+<h2 id="sorgular">Bu tabloyu kullanan hazır sorgular</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Malzeme%20baz%C4%B1nda%20k%C3%A2rl%C4%B1l%C4%B1k">Malzeme bazında kârlılık</a></li><li><a href="../?g=sorgular&amp;q=KDV%20listesi">KDV listesi</a></li><li><a href="../?g=sorgular&amp;q=Hareketsiz%20stoklar">Hareketsiz stoklar</a></li><li><a href="../?g=sorgular&amp;q=Stok%20devir%20h%C4%B1z%C4%B1">Stok devir hızı</a></li><li><a href="../?g=sorgular&amp;q=Sat%C4%B1nalma%20performans%C4%B1">Satınalma performansı</a></li><li><a href="../?g=sorgular&amp;q=KDV%20kontrol%C3%BC">KDV kontrolü</a></li><li><a href="../?g=sorgular&amp;q=En%20%C3%A7ok%20satan%20malzemeler">En çok satan malzemeler</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/nasil/logo-tiger-en-cok-satan-malzemeler.html">Logo Tiger en çok satan malzemeler SQL sorgusu</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/nasil/logo-tiger-hareketsiz-stok.html">Logo Tiger hareketsiz stok sorgusu</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/nasil/logo-tiger-kdv-raporu.html">Logo Tiger KDV raporu: orana göre matrah ve KDV</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/nasil/logo-tiger-stok-maliyeti-karlilik.html">Logo Tiger stok maliyeti ve ürün kârlılığı sorgusu</a></li></ul>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="LG_XXX_XX_SLTRANS.html"><code>LG_XXX_XX_SLTRANS</code></a>, <a href="LG_XXX_XX_PACKAGEASGN.html"><code>LG_XXX_XX_PACKAGEASGN</code></a>, <a href="LG_XXX_XX_PROCUREMENT.html"><code>LG_XXX_XX_PROCUREMENT</code></a>, <a href="LG_XXX_XX_PRDCOST.html"><code>LG_XXX_XX_PRDCOST</code></a>, <a href="LG_XXX_XX_SLQCASGN.html"><code>LG_XXX_XX_SLQCASGN</code></a></p>
+<p><a href="LG_XXX_XX_SLTRANS.html"><code>LG_XXX_XX_SLTRANS</code></a>, <a href="LG_XXX_XX_PACKAGEASGN.html"><code>LG_XXX_XX_PACKAGEASGN</code></a>, <a href="LG_XXX_XX_PROCUREMENT.html"><code>LG_XXX_XX_PROCUREMENT</code></a>, <a href="LG_XXX_XX_PRDCOST.html"><code>LG_XXX_XX_PRDCOST</code></a>, <a href="LG_XXX_XX_STLINECOST.html"><code>LG_XXX_XX_STLINECOST</code></a>, <a href="LG_XXX_XX_COSTDISTPEG.html"><code>LG_XXX_XX_COSTDISTPEG</code></a>, <a href="LG_XXX_XX_SLQCASGN.html"><code>LG_XXX_XX_SLQCASGN</code></a></p>
 <h2>İndeksler</h2>
 <p>DATE_ + FTIME + IOCODE + STOCKREF + SOURCEINDEX; ORDTRANSREF; STFICHEREF + STFICHELNNO; INVOICEREF + INVOICELNNO; CLIENTREF + DATE_ + FTIME; SOURCELINK; STOCKREF + CLIENTREF + DATE_ + FTIME; SALESMANREF + STOCKREF + DATE_ + FTIME; UOMREF; STFICHEREF + PREVLINEREF + PREVLINENO; SITEID + ORGLOGICREF</p>
 <p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/moduller/01-malzeme.md#lg_xxx_xx_stline">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>

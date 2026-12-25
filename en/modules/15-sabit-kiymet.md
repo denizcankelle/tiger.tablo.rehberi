@@ -140,6 +140,10 @@ System fields: `SITEID, RECSTATUS, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_C
 |---|---|---|
 | `CRDREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) |  |
 | `FICHEREF` | [`LG_XXX_XX_STFICHE`](01-malzeme.md#lg_xxx_xx_stfiche) |  |
+| `ACCFICHEREF` | [`LG_XXX_XX_EMFICHE`](13-muhasebe.md#lg_xxx_xx_emfiche) | * |
+| `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) | * |
+| `CENTERREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `WSREF` | [`LG_XXX_WORKSTAT`](16-uretim-tanimlari.md#lg_xxx_workstat) | * |
 
 ## LG_XXX_FAYEAR
 
@@ -231,6 +235,12 @@ Periods in which depreciation is suspended
 | `STOPFORTAX` | smallint |  | Suspend for tax * |
 | `LINENO_` | smallint |  | Line number |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `FAREGREF` | [`LG_XXX_FAREGIST`](#lg_xxx_faregist) | * |
+
 ## LG_XXX_FATRANS
 
 Fixed asset custody transactions
@@ -269,6 +279,15 @@ Fixed asset custody transactions
 | `PROJECTREF` | int |  | Project reference |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC`
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PERREF` | [`LH_XXX_PERSON`](34-bordro.md#lh_xxx_person) | * |
+| `EMPGRPREF` | [`LG_XXX_EMPGROUP`](16-uretim-tanimlari.md#lg_xxx_empgroup) | * |
+| `FAREF` | [`LG_XXX_FAREGIST`](#lg_xxx_faregist) | * |
+| `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) | * |
 
 ## LG_XXX_FAEXPENSE
 
@@ -310,6 +329,13 @@ Fixed asset new value records
 | `DEPTABTYP` | smallint |  | Depreciation table type * |
 | `LINEEXP` | varchar |  | Line description |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `FAREGREF` | [`LG_XXX_FAREGIST`](#lg_xxx_faregist) | * |
+| `ACCFICHEREF` | [`LG_XXX_XX_EMFICHE`](13-muhasebe.md#lg_xxx_xx_emfiche) | * |
+
 ## LG_XXX_FAPRODNUMS
 
 Monthly production quantities of the fixed asset
@@ -325,6 +351,12 @@ Monthly production quantities of the fixed asset
 | `AMOUNT` | float |  | Quantity/amount |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `FAREGREF` | [`LG_XXX_FAREGIST`](#lg_xxx_faregist) | * |
 
 ## LG_XXX_GUARANTEELINE
 
@@ -343,6 +375,12 @@ Fixed asset warranty information
 | `LINENO_` | smallint |  | Line number |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC`
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `FAREF` | [`LG_XXX_FAREGIST`](#lg_xxx_faregist) | * |
 
 ## LG_XXX_MAINTANENCELINE
 
@@ -363,6 +401,13 @@ Fixed asset maintenance records
 | `LINENO_` | smallint |  | Line number |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC`
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CLIENTREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) | * |
+| `FAREF` | [`LG_XXX_FAREGIST`](#lg_xxx_faregist) | * |
 
 ## LG_XXX_MOBILEASSET
 
@@ -420,6 +465,20 @@ Leasing (financial leasing) records
 
 System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC`
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ACCFICHEREF` | [`LG_XXX_XX_EMFICHE`](13-muhasebe.md#lg_xxx_xx_emfiche) | * |
+| `RIGHTSCNTRREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `SDEBTCOSTCNTRREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `LDEBTCOSTCNTRREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `SDEBTCNTRREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `LDEBTCNTRREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `CLIENTREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) | * |
+| `INTCNTRREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `DEPCNTRREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+
 ## LG_XXX_LEASINGREGLN
 
 Fixed assets linked to a leasing record
@@ -435,6 +494,12 @@ Fixed assets linked to a leasing record
 | `UOMREF` | int |  | Unit reference |
 | `DESCRIPTION` | varchar |  | Description |
 | `LINENO_` | smallint |  | Line number |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `UOMREF` | [`LG_XXX_UNITSETL`](02-birim-ve-varyant.md#lg_xxx_unitsetl) | * |
 
 ## LG_XXX_LEASINGPAYMENTS
 
@@ -458,6 +523,12 @@ Leasing payment plans
 | `PAYMENTENDDATE` | datetime |  | Payment end date |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC`
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `LEASINGREF` | [`LG_XXX_LEASINGREG`](#lg_xxx_leasingreg) | * |
 
 ## LG_XXX_LEASINGPAYMENTSLNS
 
@@ -495,6 +566,15 @@ Leasing payment plan lines
 | `ACTACCREF` | int |  | Actual G/L account reference * |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC`
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BNACCREF` | [`LG_XXX_BANKACC`](10-banka.md#lg_xxx_bankacc) | * |
+| `LEASINGREF` | [`LG_XXX_LEASINGREG`](#lg_xxx_leasingreg) | * |
+| `BNFCHREF` | [`LG_XXX_XX_BNFICHE`](10-banka.md#lg_xxx_xx_bnfiche) | * |
+| `ACTACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
 
 ## L_FAREGEXPC
 

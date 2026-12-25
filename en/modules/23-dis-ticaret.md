@@ -79,6 +79,14 @@ Import/export operation slips
 | `TRNSEXPDSTTYPE` | smallint |  | Freight expense distribution type * |
 | `GCBETGB` | smallint |  | GÇB/ETGB (customs export declaration / e-commerce customs declaration) document type * |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `INVOICEREF` | [`LG_XXX_XX_INVOICE`](04-fatura.md#lg_xxx_xx_invoice) | * |
+| `EXPRCNTRREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `EXPRACNTRREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+
 ## LG_XXX_XX_INVEXIMLINES
 
 Import/export invoice line information
@@ -120,6 +128,7 @@ Import/export invoice line information
 | Field | Table | Condition |
 |---|---|---|
 | `TMPALINEREF` | [`LG_XXX_XX_DIIBLINE`](#lg_xxx_xx_diibline) |  |
+| `INVOICEREF` | [`LG_XXX_XX_INVOICE`](04-fatura.md#lg_xxx_xx_invoice) | * |
 
 ## LG_XXX_XX_EXIMWHFC
 
@@ -168,6 +177,13 @@ Import/export warehouse slips
 | `SHPAGNCOD` | varchar |  | Carrier code |
 
 System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF`
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `EXIMFILEREF` | [`LG_XXX_XX_INVEXIMINFO`](#lg_xxx_xx_inveximinfo) | * |
+| `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) | * |
 
 ## LG_XXX_XX_EXIMWHTRANS
 
@@ -241,6 +257,22 @@ Import/export warehouse transactions
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `EXIMWHFCREF` | [`LG_XXX_XX_EXIMWHFC`](#lg_xxx_xx_eximwhfc) | * |
+| `UOMREF` | [`LG_XXX_UNITSETL`](02-birim-ve-varyant.md#lg_xxx_unitsetl) | * |
+| `USREF` | [`LG_XXX_UNITSETF`](02-birim-ve-varyant.md#lg_xxx_unitsetf) | * |
+| `SRCACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `SRCCENTERREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `DSTCENTERREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
+| `FAREGREF` | [`LG_XXX_FAREGIST`](15-sabit-kiymet.md#lg_xxx_faregist) | * |
+| `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) | * |
+| `SRCEXPCENREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `DSTEXPCENREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+
 ## LG_XXX_XX_EXIMDISTFC
 
 Import distribution slips
@@ -282,6 +314,12 @@ Import distribution slips
 
 System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF`
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `EXIMINFOREF` | [`LG_XXX_XX_INVEXIMINFO`](#lg_xxx_xx_inveximinfo) | * |
+
 ## LG_XXX_XX_EXIMDISTLN
 
 Import distribution lines
@@ -309,6 +347,13 @@ Import distribution lines
 | `DISTTOTALUFRS` | float |  | Total distributed (IFRS) |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `EXIMINFOREF` | [`LG_XXX_XX_INVEXIMINFO`](#lg_xxx_xx_inveximinfo) | * |
+| `SRVCENTERREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
 
 ## LG_XXX_XX_EXIMDISTPEG
 
@@ -346,6 +391,14 @@ Transaction links of expenses distributed in imports
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `EXIMINFOREF` | [`LG_XXX_XX_INVEXIMINFO`](#lg_xxx_xx_inveximinfo) | * |
+| `STCENTERREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
+
 ## LG_XXX_XX_EXIMHISTORY
 
 Import/export transaction history
@@ -363,6 +416,12 @@ Import/export transaction history
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `EXIMINFOREF` | [`LG_XXX_XX_INVEXIMINFO`](#lg_xxx_xx_inveximinfo) | * |
+
 ## LG_XXX_XX_IMPSRVREL
 
 Links between import invoices and services
@@ -375,6 +434,12 @@ Links between import invoices and services
 | `SRVCRDREF` | int |  | Service card reference |
 | `INVOICEREF` | int |  | Invoice reference |
 | `DISTTYPE` | smallint |  | Distribution type (1: Material value; 2: Material quantity; 3: Weight; 4: Volume; 5: Rate; 6: Amount) |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `INVOICEREF` | [`LG_XXX_XX_INVOICE`](04-fatura.md#lg_xxx_xx_invoice) | * |
 
 ## LG_XXX_EXIMBUSTYP
 
@@ -418,6 +483,12 @@ Export loan cards
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC`
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `BANKREF` | [`LG_XXX_BNCARD`](10-banka.md#lg_xxx_bncard) | * |
+
 ## LG_XXX_EXPCREDITLN
 
 Export loan lines
@@ -439,6 +510,13 @@ Export loan lines
 | `LINENO_` | smallint |  | Line number |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `UNITSETREF` | [`LG_XXX_UNITSETF`](02-birim-ve-varyant.md#lg_xxx_unitsetf) | * |
+| `UOMREF` | [`LG_XXX_UNITSETL`](02-birim-ve-varyant.md#lg_xxx_unitsetl) | * |
 
 ## LG_XXX_XX_DIIB
 
@@ -490,6 +568,13 @@ Inward processing permit (DIIB) lines
 | `DIIBLINECODE` | varchar |  | Inward processing permit (DIIB) line code |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `UOMREF` | [`LG_XXX_UNITSETL`](02-birim-ve-varyant.md#lg_xxx_unitsetl) | * |
+| `USREF` | [`LG_XXX_UNITSETF`](02-birim-ve-varyant.md#lg_xxx_unitsetf) | * |
 
 ## LG_XXX_XX_DIIBBOMLINE
 

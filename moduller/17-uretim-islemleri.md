@@ -280,6 +280,8 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `GUID`
 | `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) |  |
 | `BOMMASTERREF` | [`LG_XXX_BOMASTER`](16-uretim-tanimlari.md#lg_xxx_bomaster) |  |
 | `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) |  |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
+| `CLIENTREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) | * |
 
 **İndeksler:** `PRODORDREF` + `LINENO_`; `PRODORDREF` + `ROUTLINEREF` + `LOGICALREF`; `PRODORDREF` + `LINENO_` + `OPBEGDATE` + `OPBEGTIME` + `LOGICALREF`
 
@@ -397,6 +399,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 | `PREVLINEREF` | [`LG_XXX_POLINE`](#lg_xxx_poline) |  |
 | `NEXTLEVREVREF` | [`LG_XXX_BOMREVSN`](16-uretim-tanimlari.md#lg_xxx_bomrevsn) |  |
 | `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) |  |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
 
 **İndeksler:** `DISPLINEREF` + `LINENO_`; `PRODORDREF`; `NEXTLEVREVREF`
 
@@ -471,6 +474,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 | `PRODLINEREF` | [`LG_XXX_POLINE`](#lg_xxx_poline) |  |
 | `OTHERPEGREF` | [`LG_XXX_PEGGING`](#lg_xxx_pegging) |  |
 | `MRPPROPREF` | [`LG_XXX_MRPPROPOSAL`](18-mrp.md#lg_xxx_mrpproposal) |  |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
 
 **İndeksler:** `PEGTYPE` + `PEGREF` + `LOGICALREF`; `PEGTYPE` + `PEGREF` + `RELTYPE` + `LOGICALREF`; `PORDFICHEREF` + `LOGICALREF`; `PORDLINEREF` + `LOGICALREF`
 
@@ -533,6 +537,8 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 | `PLNSTLINEREF` | [`LG_XXX_XX_STLINE`](01-malzeme.md#lg_xxx_xx_stline) |  |
 | `FICHEREF` | [`LG_XXX_XX_ORFICHE`](05-siparis-ve-talep.md#lg_xxx_xx_orfiche) |  |
 | `LOGICALREF` | [`LG_XXX_XX_ORFLINE`](05-siparis-ve-talep.md#lg_xxx_xx_orfline) |  |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
+| `MAINVARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
 
 **İndeksler:** `PRODORDREF`; `POLINEREF`; `PROCURETYPE` + `FICHEREF`; `PROCURETYPE` + `FICHELINEREF`
 
@@ -644,6 +650,15 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 | `WASTEAMNT` | float |  | Fire miktarı * |
 | `VARIANTREF` | int |  | Varyant referansı |
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `PRODORDREF` | [`LG_XXX_PRODORD`](#lg_xxx_prodord) | * |
+| `DISPLINEREF` | [`LG_XXX_DISPLINE`](#lg_xxx_displine) | * |
+| `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
+
 **İndeksler:** `PRODORDREF`; `DISPLINEREF`; `PARENTITEMREF` + `LINENO_`
 
 
@@ -718,6 +733,12 @@ Malzemelerin iş istasyonu toplamları
 | `LASTTRDATE` | datetime |  | Son hareket tarihi |
 | `RESERVED` | float |  | Fiili stok |
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | * |
+
 **İndeksler:** `ITEMREF` + `WSREF` + `LOGICALREF`
 
 
@@ -775,3 +796,10 @@ Malzemelerin iş istasyonu toplamları (dönem bazında)
 | `OVHDREF` | int |  | Genel gider (çıkış) kart referansı |
 | `STREF` | int |  | Malzeme referansı |
 | `OVHDTRANTYP` | smallint |  | Genel gider hareket türü |
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `WSREF` | [`LG_XXX_WORKSTAT`](16-uretim-tanimlari.md#lg_xxx_workstat) | * |
+| `CENTERREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |

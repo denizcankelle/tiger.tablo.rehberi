@@ -64,6 +64,15 @@ Maintenance template lines
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
+| `UOMREF` | [`LG_XXX_UNITSETL`](02-birim-ve-varyant.md#lg_xxx_unitsetl) | * |
+| `USREF` | [`LG_XXX_UNITSETF`](02-birim-ve-varyant.md#lg_xxx_unitsetf) | * |
+
 ## LG_XXX_MNTTEMPLATEASGN
 
 Maintenance template assignments
@@ -87,6 +96,13 @@ Maintenance template assignments
 | `GUID` | varchar |  | Unique record identifier (GUID) |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | * |
+| `FAREGREF` | [`LG_XXX_FAREGIST`](15-sabit-kiymet.md#lg_xxx_faregist) | * |
 
 ## LG_XXX_MNTDEMANDFICHE
 
@@ -120,6 +136,14 @@ Maintenance request slips
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC`
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `WFLOWCRDREF` | [`LG_XXX_WFTASK`](28-is-akisi-ve-onay.md#lg_xxx_wftask) | * |
+| `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) | * |
+| `PERREF` | [`LH_XXX_PERSON`](34-bordro.md#lh_xxx_person) | * |
+
 ## LG_XXX_MNTDEMANDLINE
 
 Maintenance request lines
@@ -150,6 +174,16 @@ Maintenance request lines
 | `GUID` | varchar |  | Unique record identifier (GUID) |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | * |
+| `FAREGREF` | [`LG_XXX_FAREGIST`](15-sabit-kiymet.md#lg_xxx_faregist) | * |
+| `WSREF` | [`LG_XXX_WORKSTAT`](16-uretim-tanimlari.md#lg_xxx_workstat) | * |
+| `PERREF` | [`LH_XXX_PERSON`](34-bordro.md#lh_xxx_person) | * |
+| `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) | * |
 
 ## LG_XXX_MNTORDERFICHE
 
@@ -210,6 +244,14 @@ Maintenance orders
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC`
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `WFLOWCRDREF` | [`LG_XXX_WFTASK`](28-is-akisi-ve-onay.md#lg_xxx_wftask) | * |
+| `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) | * |
+| `PERREF` | [`LH_XXX_PERSON`](34-bordro.md#lh_xxx_person) | * |
+
 ## LG_XXX_MNTORDERLINE
 
 Maintenance order lines
@@ -252,6 +294,17 @@ Maintenance order lines
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
+| `UOMREF` | [`LG_XXX_UNITSETL`](02-birim-ve-varyant.md#lg_xxx_unitsetl) | * |
+| `USREF` | [`LG_XXX_UNITSETF`](02-birim-ve-varyant.md#lg_xxx_unitsetf) | * |
+| `PERREF` | [`LH_XXX_PERSON`](34-bordro.md#lh_xxx_person) | * |
+| `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) | * |
+
 ## LG_XXX_MNTLIFEHIST
 
 Maintenance/usage life history
@@ -274,3 +327,11 @@ Maintenance/usage life history
 | `GUID` | varchar |  | Unique record identifier (GUID) |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | * |
+| `FAREGREF` | [`LG_XXX_FAREGIST`](15-sabit-kiymet.md#lg_xxx_faregist) | * |
+| `WSREF` | [`LG_XXX_WORKSTAT`](16-uretim-tanimlari.md#lg_xxx_workstat) | * |

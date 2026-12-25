@@ -141,6 +141,9 @@ System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREATEDDATE, CAPIBLOCK_CREATEDHOU
 | `SHIPINFOREF` | [`LG_XXX_SHIPINFO`](03-cari.md#lg_xxx_shipinfo) |  |
 | `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) |  |
 | `WFLOWCRDREF` | [`LG_XXX_WFTASK`](28-is-akisi-ve-onay.md#lg_xxx_wftask) |  |
+| `OFFALTREF` | [`LG_OFFALTER`](27-crm.md#lg_offalter) | * |
+| `LEASINGREF` | [`LG_XXX_LEASINGREG`](15-sabit-kiymet.md#lg_xxx_leasingreg) | * |
+| `STFICHEREF` | [`LG_XXX_XX_STFICHE`](01-malzeme.md#lg_xxx_xx_stfiche) | * |
 
 ## LG_XXX_XX_ORFLINE
 
@@ -332,6 +335,16 @@ System fields: `SITEID, ORGLOGICREF, RECSTATUS, GUID`
 | `PROMCLASITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) |  |
 | `CMPGLINEREF` | [`LG_XXX_CMPGNLINE`](06-satis-ve-fiyat.md#lg_xxx_cmpgnline) |  |
 | `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) |  |
+| `PRCLISTREF` | [`LG_XXX_PRCLIST`](06-satis-ve-fiyat.md#lg_xxx_prclist) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
+| `BOMREVREF` | [`LG_XXX_BOMREVSN`](16-uretim-tanimlari.md#lg_xxx_bomrevsn) | * |
+| `ROUTINGREF` | [`LG_XXX_ROUTING`](16-uretim-tanimlari.md#lg_xxx_routing) | * |
+| `OPERATIONREF` | [`LG_XXX_OPERTION`](16-uretim-tanimlari.md#lg_xxx_opertion) | * |
+| `WSREF` | [`LG_XXX_WORKSTAT`](16-uretim-tanimlari.md#lg_xxx_workstat) | * |
+| `ADDTAXACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `ADDTAXCENTERREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `FAREGREF` | [`LG_XXX_FAREGIST`](15-sabit-kiymet.md#lg_xxx_faregist) | * |
+| `ADDTAXREF` | [`LG_XXX_ADDTAX`](25-vergi-ve-beyanname.md#lg_xxx_addtax) | * |
 
 ## LG_XXX_XX_ORDFEXCH
 
@@ -435,6 +448,17 @@ Purchase order fulfillment links
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | * |
+| `UNITREF` | [`LG_XXX_UNITSETL`](02-birim-ve-varyant.md#lg_xxx_unitsetl) | * |
+| `MAINITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | * |
+| `MAINUNITREF` | [`LG_XXX_UNITSETL`](02-birim-ve-varyant.md#lg_xxx_unitsetl) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
+| `MAINVARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
+
 ## LG_XXX_XX_ORDCMFINTRANS
 
 Order commitment financial transactions *
@@ -450,6 +474,12 @@ Order commitment financial transactions *
 | `FICHETYPE` | smallint |  | Slip type |
 | `AMOUNT` | float |  | Quantity/amount |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ORDFICHEREF` | [`LG_XXX_XX_ORFICHE`](#lg_xxx_xx_orfiche) | * |
+
 ## LG_XXX_XX_ORDCMPRICE
 
 Order commitment prices *
@@ -464,6 +494,12 @@ Order commitment prices *
 | `PRICETYPECODE` | varchar |  | Price type code * |
 | `PRICE` | float |  | Price |
 | `DEFAULTFLG` | smallint |  | Default |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `ORDFICHEREF` | [`LG_XXX_XX_ORFICHE`](#lg_xxx_xx_orfiche) | * |
 
 ## LG_XXX_XX_STSHIPPEDAMOUNT
 
@@ -520,6 +556,9 @@ System fields: `SITEID, RECSTATUS, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_C
 |---|---|---|
 | `DEMANDREF` | [`LG_XXX_MRPHEAD`](18-mrp.md#lg_xxx_mrphead) |  |
 | `WFLOWCRDREF` | [`LG_XXX_WFTASK`](28-is-akisi-ve-onay.md#lg_xxx_wftask) |  |
+| `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) | * |
+| `PERREF` | [`LH_XXX_PERSON`](34-bordro.md#lh_xxx_person) | * |
+| `NOTIFYCRDREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) | * |
 
 ## LG_XXX_XX_DEMANDLINE
 
@@ -596,6 +635,21 @@ Demand slip lines
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `USREF` | [`LG_XXX_UNITSETF`](02-birim-ve-varyant.md#lg_xxx_unitsetf) | * |
+| `BOMMASTERREF` | [`LG_XXX_BOMASTER`](16-uretim-tanimlari.md#lg_xxx_bomaster) | * |
+| `BOMREVREF` | [`LG_XXX_BOMREVSN`](16-uretim-tanimlari.md#lg_xxx_bomrevsn) | * |
+| `PAYDEFREF` | [`LG_XXX_PAYPLANS`](11-odeme-ve-nakit-akisi.md#lg_xxx_payplans) | * |
+| `ACCOUNTREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `CENTERREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) | * |
+| `CRSCENTERREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
+| `PRCLISTREF` | [`LG_XXX_PRCLIST`](06-satis-ve-fiyat.md#lg_xxx_prclist) | * |
+
 ## LG_XXX_XX_DEMANDPEGGING
 
 Demand fulfillment links
@@ -645,6 +699,11 @@ System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 | `DEMANDFICHEREF` | [`LG_XXX_XX_DEMANDFICHE`](#lg_xxx_xx_demandfiche) |  |
 | `PARENTREF` | [`LG_XXX_MRPHEAD`](18-mrp.md#lg_xxx_mrphead) |  |
 | `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) |  |
+| `BOMMASTERREF` | [`LG_XXX_BOMASTER`](16-uretim-tanimlari.md#lg_xxx_bomaster) | * |
+| `BOMREVREF` | [`LG_XXX_BOMREVSN`](16-uretim-tanimlari.md#lg_xxx_bomrevsn) | * |
+| `PAYPLANREF` | [`LG_XXX_PAYPLANS`](11-odeme-ve-nakit-akisi.md#lg_xxx_payplans) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
+| `MAINVARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
 
 ## LG_XXX_PURCHOFFER
 
@@ -792,6 +851,24 @@ Purchase quotations and contracts
 | `STFICHEREF` | int |  | Material slip reference |
 
 System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF`
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CLIENTREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) | * |
+| `ACCOUNTREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `CENTERREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `PAYDEFREF` | [`LG_XXX_PAYPLANS`](11-odeme-ve-nakit-akisi.md#lg_xxx_payplans) | * |
+| `SALESMANREF` | [`LG_XXX_SLSMAN`](06-satis-ve-fiyat.md#lg_xxx_slsman) | * |
+| `SHIPINFOREF` | [`LG_XXX_SHIPINFO`](03-cari.md#lg_xxx_shipinfo) | * |
+| `OFFERREF` | [`LG_OFFER`](27-crm.md#lg_offer) | * |
+| `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) | * |
+| `WFLOWCRDREF` | [`LG_XXX_WFTASK`](28-is-akisi-ve-onay.md#lg_xxx_wftask) | * |
+| `LEASINGREF` | [`LG_XXX_LEASINGREG`](15-sabit-kiymet.md#lg_xxx_leasingreg) | * |
+| `PUBLICBNACCREF` | [`LG_XXX_BANKACC`](10-banka.md#lg_xxx_bankacc) | * |
+| `NOTIFYCRDREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) | * |
+| `STFICHEREF` | [`LG_XXX_XX_STFICHE`](01-malzeme.md#lg_xxx_xx_stfiche) | * |
 
 ## LG_XXX_PURCHOFFERLN
 
@@ -977,6 +1054,41 @@ Purchase quotation/contract lines
 | `PURCHOFFCAPTION` | varchar |  | Purchase quotation title * |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOCKREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | * |
+| `ORDFICHEREF` | [`LG_XXX_XX_ORFICHE`](#lg_xxx_xx_orfiche) | * |
+| `CLIENTREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) | * |
+| `CENTERREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `ACCOUNTREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `VATACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `VATCENTERREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `PRCENTERREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `PRVATACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `PRVATCENREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `UOMREF` | [`LG_XXX_UNITSETL`](02-birim-ve-varyant.md#lg_xxx_unitsetl) | * |
+| `USREF` | [`LG_XXX_UNITSETF`](02-birim-ve-varyant.md#lg_xxx_unitsetf) | * |
+| `PAYDEFREF` | [`LG_XXX_PAYPLANS`](11-odeme-ve-nakit-akisi.md#lg_xxx_payplans) | * |
+| `SALESMANREF` | [`LG_XXX_SLSMAN`](06-satis-ve-fiyat.md#lg_xxx_slsman) | * |
+| `OFFERREF` | [`LG_OFFER`](27-crm.md#lg_offer) | * |
+| `OFFTRANSREF` | [`LG_OFFTRNS`](27-crm.md#lg_offtrns) | * |
+| `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) | * |
+| `PRCLISTREF` | [`LG_XXX_PRCLIST`](06-satis-ve-fiyat.md#lg_xxx_prclist) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
+| `REFLVATACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `REFLVATOTHACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `BOMREVREF` | [`LG_XXX_BOMREVSN`](16-uretim-tanimlari.md#lg_xxx_bomrevsn) | * |
+| `ROUTINGREF` | [`LG_XXX_ROUTING`](16-uretim-tanimlari.md#lg_xxx_routing) | * |
+| `OPERATIONREF` | [`LG_XXX_OPERTION`](16-uretim-tanimlari.md#lg_xxx_opertion) | * |
+| `WSREF` | [`LG_XXX_WORKSTAT`](16-uretim-tanimlari.md#lg_xxx_workstat) | * |
+| `ADDTAXACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `ADDTAXCENTERREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `CAMPPAYDEFREF` | [`LG_XXX_PAYPLANS`](11-odeme-ve-nakit-akisi.md#lg_xxx_payplans) | * |
+| `FAREGREF` | [`LG_XXX_FAREGIST`](15-sabit-kiymet.md#lg_xxx_faregist) | * |
+| `ADDTAXREF` | [`LG_XXX_ADDTAX`](25-vergi-ve-beyanname.md#lg_xxx_addtax) | * |
 
 ## LG_XXX_OFFFCEXCH
 

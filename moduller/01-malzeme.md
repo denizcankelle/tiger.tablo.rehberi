@@ -277,6 +277,10 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 | `QCCSETREF` | [`LG_XXX_QCSET`](20-kalite-kontrol.md#lg_xxx_qcset) |  |
 | `ADDTAXREF` | [`LG_XXX_ADDTAX`](25-vergi-ve-beyanname.md#lg_xxx_addtax) |  |
 | `WFLOWCRDREF` | [`LG_XXX_WFTASK`](28-is-akisi-ve-onay.md#lg_xxx_wftask) |  |
+| `MARKREF` | [`LG_XXX_MARK`](#lg_xxx_mark) | * |
+| `CHARSETREF` | [`LG_XXX_CHARSET`](#lg_xxx_charset) | * |
+| `CONSCODEREF` | [`L_CONSCODES`](23-dis-ticaret.md#l_conscodes) | * |
+| `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) | * |
 
 **İndeksler:** `CODE`; `NAME` + `LOGICALREF`; `PRODUCERCODE` + `LOGICALREF`; `STGRPCODE` + `LOGICALREF`; `CLASSTYPE` + `ACTIVE` + `CODE` + `LOGICALREF`; `CLASSTYPE` + `NAME` + `ACTIVE` + `LOGICALREF`; `CLASSTYPE` + `ACTIVE` + `LOGICALREF` + `CODE` + `PURCHBRWS`; `CLASSTYPE` + `ACTIVE` + `LOGICALREF` + `SALESBRWS` + `CODE`; `CLASSTYPE` + `ACTIVE` + `LOGICALREF` + `MTRLBRWS` + `CODE`; `UNITSETREF` + `LOGICALREF`; `CLASSTYPE` + `NAME` + `ACTIVE` + `LOGICALREF` + `PURCHBRWS`; `CLASSTYPE` + `NAME` + `ACTIVE` + `LOGICALREF` + `SALESBRWS`; `CLASSTYPE` + `NAME` + `ACTIVE` + `LOGICALREF` + `SALESBRWS` + `MTRLBRWS`; `SITEID` + `ORGLOGICREF` + `LOGICALREF`
 
@@ -453,6 +457,10 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREATEDDATE`, `CAPIBLOCK_CRE
 | `VACENTERREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) |  |
 | `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) |  |
 | `WFLOWCRDREF` | [`LG_XXX_WFTASK`](28-is-akisi-ve-onay.md#lg_xxx_wftask) |  |
+| `EXIMWHFCREF` | [`LG_XXX_XX_EXIMWHFC`](23-dis-ticaret.md#lg_xxx_xx_eximwhfc) | * |
+| `OFFERREF` | [`LG_OFFER`](27-crm.md#lg_offer) | * |
+| `MNTORDERFREF` | [`LG_XXX_MNTORDERFICHE`](21-bakim.md#lg_xxx_mntorderfiche) | * |
+| `CLNOTREFLAACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
 
 **İndeksler:** `GRPCODE` + `TRCODE` + `FICHENO`; `GRPCODE` + `DATE_` + `IOCODE` + `TRCODE`; `INVOICEREF` + `FICHECNT`; `TRCODE` + `FICHENO`; `DATE_` + `IOCODE` + `TRCODE`; `ACCFICHEREF`; `SALESMANREF` + `DATE_`; `SITEID` + `ORGLOGICREF`
 
@@ -814,6 +822,32 @@ Sistem alanları: `SITEID`, `ORGLOGICREF`, `RECSTATUS`
 | `PURCHCENTREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) |  |
 | `ADDTAXACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) |  |
 | `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) |  |
+| `ADDTAXCENTERREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `ADDTAXCOSACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `COSTDIFFACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `COSTDIFFCENREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `EXIMWHFCREF` | [`LG_XXX_XX_EXIMWHFC`](23-dis-ticaret.md#lg_xxx_xx_eximwhfc) | * |
+| `EXIMWHLNREF` | [`LG_XXX_XX_EXIMWHTRANS`](23-dis-ticaret.md#lg_xxx_xx_eximwhtrans) | * |
+| `EXIMFILEREF` | [`LG_XXX_XX_INVEXIMINFO`](23-dis-ticaret.md#lg_xxx_xx_inveximinfo) | * |
+| `PRCLISTREF` | [`LG_XXX_PRCLIST`](06-satis-ve-fiyat.md#lg_xxx_prclist) | * |
+| `EXADDTAXAREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `EXADDTAXCREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `OTHRADDTAXAREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `OTHRADDTAXCREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
+| `REFLVATACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `REFLVATOTHACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `REFLACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `REFLOTHACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `CAMPPAYDEFREF` | [`LG_XXX_PAYPLANS`](11-odeme-ve-nakit-akisi.md#lg_xxx_payplans) | * |
+| `OFFERREF` | [`LG_OFFER`](27-crm.md#lg_offer) | * |
+| `OFFTRANSREF` | [`LG_OFFTRNS`](27-crm.md#lg_offtrns) | * |
+| `KKEGACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `MNTORDERFREF` | [`LG_XXX_MNTORDERFICHE`](21-bakim.md#lg_xxx_mntorderfiche) | * |
+| `KKEGVATACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `ADDTAXVATACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `ADDTAXVATCENREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `ADDTAXREF` | [`LG_XXX_ADDTAX`](25-vergi-ve-beyanname.md#lg_xxx_addtax) | * |
 
 **İndeksler:** `DATE_` + `FTIME` + `IOCODE` + `STOCKREF` + `SOURCEINDEX`; `ORDTRANSREF`; `STFICHEREF` + `STFICHELNNO`; `INVOICEREF` + `INVOICELNNO`; `CLIENTREF` + `DATE_` + `FTIME`; `SOURCELINK`; `STOCKREF` + `CLIENTREF` + `DATE_` + `FTIME`; `SALESMANREF` + `STOCKREF` + `DATE_` + `FTIME`; `UOMREF`; `STFICHEREF` + `PREVLINEREF` + `PREVLINENO`; `SITEID` + `ORGLOGICREF`
 
@@ -876,6 +910,7 @@ Sistem alanları: `SITEID`, `ORGLOGICREF`
 | Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
 |---|---|---|
 | `STOCKREF` | [`LG_XXX_ITEMS`](#lg_xxx_items) |  |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
 
 **İndeksler:** `STOCKREF` + `INVENNO` + `DATE_`; `INVENNO` + `STOCKREF` + `DATE_`; `SITEID` + `ORGLOGICREF`
 
@@ -913,6 +948,7 @@ Malzemelerin aylık alış/satış toplamları
 | Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
 |---|---|---|
 | `STOCKREF` | [`LG_XXX_ITEMS`](#lg_xxx_items) |  |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
 
 **İndeksler:** `STOCKREF` + `INVENNO` + `MONTH_`
 
@@ -970,6 +1006,13 @@ Malzemelerin ambar bazında genel toplamları
 | `PLNRSRVWHOUSEIN` | float |  | Planlanan rezerve (ambar girişi) * |
 | `PLNRSRVWHOUSEOUT` | float |  | Planlanan rezerve (ambar çıkışı) * |
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `STOCKREF` | [`LG_XXX_ITEMS`](#lg_xxx_items) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
+
 **İndeksler:** `STOCKREF` + `INVENNO`; `INVENNO` + `STOCKREF`
 
 
@@ -1001,6 +1044,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `
 | Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
 |---|---|---|
 | `ITEMREF` | [`LG_XXX_ITEMS`](#lg_xxx_items) |  |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
 
 **İndeksler:** `ITEMREF` + `SLTYPE` + `CODE`; `ITEMREF` + `SLTYPE` + `CODE`
 
@@ -1097,6 +1141,8 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `GUID`
 | `SOURCEWSREF` | [`LG_XXX_WORKSTAT`](16-uretim-tanimlari.md#lg_xxx_workstat) |  |
 | `DISTORDREF` | [`LG_XXX_XX_DISTORD`](22-dagitim-ve-sevkiyat.md#lg_xxx_xx_distord) |  |
 | `DISTORDLNREF` | [`LG_XXX_XX_DISTORDLINE`](22-dagitim-ve-sevkiyat.md#lg_xxx_xx_distordline) |  |
+| `EXIMFILEREF` | [`LG_XXX_XX_INVEXIMINFO`](23-dis-ticaret.md#lg_xxx_xx_inveximinfo) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
 
 **İndeksler:** `STTRANSREF` + `LINENR`; `SLREF`; `ITEMREF` + `INVENNO` + `IOCODE` + `DATE_`; `INSLTRANSREF`
 
@@ -1133,6 +1179,7 @@ Malzemenin ambar bazındaki parametreleri (asgari, azami, güvenlik stoku)
 |---|---|---|
 | `ITEMREF` | [`LG_XXX_ITEMS`](#lg_xxx_items) |  |
 | `LOCATIONREF` | [`LG_XXX_LOCATION`](#lg_xxx_location) |  |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
 
 
 ## LG_XXX_LOCATION
@@ -1226,6 +1273,12 @@ Alternatif (ikame) malzemeler
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `MAINITEMREF` | [`LG_XXX_ITEMS`](#lg_xxx_items) | * |
+
 **İndeksler:** `MAINITEMREF` + `SUBITEMREF` + `PRIORITY` + `LOGICALREF`; `LOGICALREF` + `MAINITEMREF` + `SUBITEMREF` + `PRIORITY`; `MAINITEMREF` + `LINENO_` + `LOGICALREF`
 
 
@@ -1299,6 +1352,7 @@ Karma koli satırları
 | `STCREF` | [`LG_XXX_ITEMS`](#lg_xxx_items) |  |
 | `MAINCREF` | [`LG_XXX_ITEMS`](#lg_xxx_items) |  |
 | `UOMREF` | [`LG_XXX_UNITSETL`](02-birim-ve-varyant.md#lg_xxx_unitsetl) |  |
+| `CLIENTREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) | * |
 
 **İndeksler:** `MAINCREF` + `LINENO_`; `STCREF` + `LOGICALREF`
 
@@ -1343,6 +1397,12 @@ Malzeme özelliklerinin alabileceği değerler
 | `VALNO` | smallint |  | Değer numarası |
 | `CODE` | varchar | 25 | Değer kodu |
 | `NAME` | varchar | 51 | Değer açıklaması |
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `CHARCODEREF` | [`LG_XXX_CHARCODE`](#lg_xxx_charcode) | * |
 
 **İndeksler:** `CHARCODEREF` + `VALNO` + `LOGICALREF`; `CHARCODEREF` + `CODE`; `NAME` + `CHARCODEREF` + `LOGICALREF`
 
@@ -1440,6 +1500,13 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `CHARSETREF` | [`LG_XXX_CHARSET`](#lg_xxx_charset) | * |
+| `CHARCODEREF` | [`LG_XXX_CHARCODE`](#lg_xxx_charcode) | * |
+
 **İndeksler:** `CHARSETREF` + `CHARCODEREF`; `CHARCODEREF` + `CHARSETREF`
 
 
@@ -1483,6 +1550,12 @@ Kategoriye bağlı malzemeler
 | `ITEMCATEGORYREF` | int |  | Malzeme kategorisi referansı |
 | `ITEMREF` | int |  | Malzeme Kartı Referansı |
 | `LINENO_` | smallint |  | Satır numarası |
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `ITEMREF` | [`LG_XXX_ITEMS`](#lg_xxx_items) | * |
 
 **İndeksler:** `ITEMCATEGORYREF` + `LINENO_`; `ITEMREF` + `ITEMCATEGORYREF`
 
@@ -1606,6 +1679,12 @@ Malzemenin market bilgileri (terazi, reyon, KDV departmanı)
 
 Sistem alanları: `SITEID`, `RECSTATUS`
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `ITEMREF` | [`LG_XXX_ITEMS`](#lg_xxx_items) | * |
+
 **İndeksler:** `ITEMREF`
 
 
@@ -1657,6 +1736,12 @@ Otomatik kod oluşturma şablonları *
 | `LINENR` | smallint |  | Satır numarası |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `ITEMREF` | [`LG_XXX_ITEMS`](#lg_xxx_items) | * |
 
 **İndeksler:** `ITEMREF` + `LINENR`
 
@@ -1716,6 +1801,7 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 | `USETREF` | [`LG_XXX_UNITSETL`](02-birim-ve-varyant.md#lg_xxx_unitsetl) |  |
 | `ORDERREF` | [`LG_XXX_XX_ORFICHE`](05-siparis-ve-talep.md#lg_xxx_xx_orfiche) |  |
 | `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) |  |
+| `CLIENTREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) | * |
 
 **İndeksler:** `ITEMREF`; `FICHENO` + `PRODTYPE`; `DATE_` + `PRODTYPE`
 
@@ -1752,6 +1838,13 @@ Hızlı üretim fişi satırları
 | `UINFO3` … `UINFO8` | float |  | Boyut Katsayısı (6 alan) |
 | `GROSSUINFO1` | float |  | Brüt Çevrim Katsayısı 1 |
 | `GROSSUINFO2` | float |  | Brüt Çevrim Katsayısı 2 |
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `UOMREF` | [`LG_XXX_UNITSETL`](02-birim-ve-varyant.md#lg_xxx_unitsetl) | * |
+| `CLIENTREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) | * |
 
 **İndeksler:** `MAINCREF` + `LINENO_`; `STCREF`; `QPROFCREF` + `LINENO_`
 
@@ -1825,6 +1918,12 @@ Paketleme fişi satırları
 | `FILLEDRATE` | float |  | Paket Doluluk Oranı |
 | `VARIANTREF` | int |  | Varyant referansı |
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
+
 
 ## LG_XXX_XX_PACKAGEASGN
 
@@ -1864,6 +1963,7 @@ Paketlerin fiş ve hareketlerle eşleşmeleri
 | `ASGNTRANSREF` | [`LG_XXX_XX_ORFLINE`](05-siparis-ve-talep.md#lg_xxx_xx_orfline) |  |
 | `ASGNTRANSREF` | [`LG_XXX_XX_STLINE`](#lg_xxx_xx_stline) |  |
 | `ASGNSLTRANREF` | [`LG_XXX_XX_SLTRANS`](#lg_xxx_xx_sltrans) |  |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
 
 **İndeksler:** `PACKFICHEREF`; `PACKLNREF`
 
@@ -1930,6 +2030,15 @@ Envanter değerleme satırları
 | `DEBITACCREF` | int |  | Borç hesabı referansı * |
 | `CREDITACCREF` | int |  | Alacak hesabı referansı * |
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `ITEMREF` | [`LG_XXX_ITEMS`](#lg_xxx_items) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
+| `UOMREF` | [`LG_XXX_UNITSETL`](02-birim-ve-varyant.md#lg_xxx_unitsetl) | * |
+| `USREF` | [`LG_XXX_UNITSETF`](02-birim-ve-varyant.md#lg_xxx_unitsetf) | * |
+
 **İndeksler:** `BATCHREF` + `LINENR`
 
 
@@ -1954,6 +2063,13 @@ Giriş ve çıkış hareketlerinin eşleşmeleri
 | `LINENR` | smallint |  | Satır numarası |
 | `AMOUNT` | float |  | Miktar/tutar |
 | `VARIANTREF` | int |  | Varyant referansı |
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `STOCKREF` | [`LG_XXX_ITEMS`](#lg_xxx_items) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
 
 **İndeksler:** `STOCKREF` + `VARIANTREF`; `OUTSTTRREF`; `INSTTRREF`; `STOCKREF` + `VARIANTREF` + `OUTSTTRDATE`; `STOCKREF` + `VARIANTREF` + `INSTTRREF`; `OUTSTTRREF` + `LINENR`; `INSTTRREF` + `LINENR`
 
@@ -2078,6 +2194,12 @@ Paket transfer sistemi (PTS) bildirimleri *
 | `READFLAG` | smallint |  | Okundu |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `STOCKREF` | [`LG_XXX_ITEMS`](#lg_xxx_items) | * |
 
 
 ## LG_XXX_PERFTEST
@@ -2289,5 +2411,18 @@ Performans testi kayıtları *
 | `GTIN_UNO` | varchar |  | GTIN / ürün numarası * |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `UNITSETREF` | [`LG_XXX_UNITSETF`](02-birim-ve-varyant.md#lg_xxx_unitsetf) | * |
+| `QCCSETREF` | [`LG_XXX_QCSET`](20-kalite-kontrol.md#lg_xxx_qcset) | * |
+| `ADDTAXREF` | [`LG_XXX_ADDTAX`](25-vergi-ve-beyanname.md#lg_xxx_addtax) | * |
+| `MARKREF` | [`LG_XXX_MARK`](#lg_xxx_mark) | * |
+| `WFLOWCRDREF` | [`LG_XXX_WFTASK`](28-is-akisi-ve-onay.md#lg_xxx_wftask) | * |
+| `CHARSETREF` | [`LG_XXX_CHARSET`](#lg_xxx_charset) | * |
+| `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) | * |
+| `NOTIFYCRDREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) | * |
 
 **İndeksler:** `CODE`; `NAME`; `PRODUCERCODE`; `STGRPCODE`; `CLASSTYPE` + `ACTIVE` + `CODE`; `CLASSTYPE` + `ACTIVE` + `NAME`; `PURCHBRWS` + `CLASSTYPE` + `ACTIVE` + `CODE`; `SALESBRWS` + `CLASSTYPE` + `ACTIVE` + `CODE`; `MTRLBRWS` + `CLASSTYPE` + `ACTIVE` + `CODE`; `UNITSETREF`; `PURCHBRWS` + `CLASSTYPE` + `ACTIVE` + `NAME`; `SALESBRWS` + `CLASSTYPE` + `ACTIVE` + `NAME`; `MTRLBRWS` + `CLASSTYPE` + `ACTIVE` + `NAME`; `LOGOID`; `ACTIVE` + `CODE`; `ACTIVE` + `NAME`; `DOMINANTREFS5`; `CARDTYPE` + `DOMINANTREFS5`; `ACTIVE` + `CARDTYPE`; `CLASSTYPE` + `DOMINANTREFS5` + `LOGICALREF`; `LOWLEVELCODES1` + `LOWLEVELCODES2` + `LOWLEVELCODES3` + `LOWLEVELCODES4` + `LOWLEVELCODES5` + `LOWLEVELCODES6` + `LOWLEVELCODES7` + `LOGICALREF`

@@ -18,6 +18,7 @@
 <h1><code>LG_XXX_PRCLIST</code> tablosu</h1>
 <p>Alış ve satış fiyatları. Logo Tiger veritabanında, Satış Tanımları, Fiyat ve Kampanya modülünde yer alır.</p>
 <p>Tablo adındaki <code>XXX</code> firma numarasıdır. Örneğin 001 numaralı firmada <code>LG_001_PRCLIST</code> olur.</p>
+<p><a href="#sorgular">Bu tabloyu kullanan 1 hazır sorgu var</a></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
@@ -68,7 +69,13 @@
 <tr><td><code>UOMREF</code></td><td><a href="LG_XXX_UNITSETL.html"><code>LG_XXX_UNITSETL</code></a></td><td></td></tr>
 <tr><td><code>CARDREF</code></td><td><a href="LG_XXX_SRVCARD.html"><code>LG_XXX_SRVCARD</code></a></td><td>MTRLTYPE = 1</td></tr>
 <tr><td><code>PAYPLANREF</code></td><td><a href="LG_XXX_PAYPLANS.html"><code>LG_XXX_PAYPLANS</code></a></td><td></td></tr>
+<tr><td><code>PROJECTREF</code></td><td><a href="LG_XXX_PROJECT.html"><code>LG_XXX_PROJECT</code></a></td><td>*</td></tr>
+<tr><td><code>MARKREF</code></td><td><a href="LG_XXX_MARK.html"><code>LG_XXX_MARK</code></a></td><td>*</td></tr>
 </tbody></table>
+<h2 id="sorgular">Bu tabloyu kullanan hazır sorgular</h2>
+<ul><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/nasil/logo-tiger-satis-fiyat-listesi.html">Logo Tiger satış fiyatları hangi tabloda?</a></li></ul>
+<h2>Bu tabloya bağlanan tablolar</h2>
+<p><a href="LG_XXX_XX_STLINE.html"><code>LG_XXX_XX_STLINE</code></a>, <a href="LG_XXX_XX_ORFLINE.html"><code>LG_XXX_XX_ORFLINE</code></a>, <a href="LG_XXX_XX_DEMANDLINE.html"><code>LG_XXX_XX_DEMANDLINE</code></a>, <a href="LG_XXX_PURCHOFFERLN.html"><code>LG_XXX_PURCHOFFERLN</code></a></p>
 <h2>İndeksler</h2>
 <p>PTYPE + LOGICALREF + CLIENTCODE; PTYPE + CARDREF + LOGICALREF + MTRLTYPE; PTYPE + CARDREF + BEGDATE + ENDDATE + LOGICALREF; UOMREF + LOGICALREF; CARDREF + MTRLTYPE + PTYPE + LOGICALREF + SPECIALIZED; SITEID + ORGLOGICREF + LOGICALREF</p>
 <p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/moduller/06-satis-ve-fiyat.md#lg_xxx_prclist">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>

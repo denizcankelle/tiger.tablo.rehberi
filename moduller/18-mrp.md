@@ -115,6 +115,10 @@ MRP satırları
 | `UNITREF` | [`LG_XXX_UNITSETL`](02-birim-ve-varyant.md#lg_xxx_unitsetl) |  |
 | `PARENTLINEREF` | [`LG_XXX_MRPLINE`](#lg_xxx_mrpline) |  |
 | `HEADERREF` | [`LG_XXX_MRPHEAD`](#lg_xxx_mrphead) |  |
+| `BOMREVREF` | [`LG_XXX_BOMREVSN`](16-uretim-tanimlari.md#lg_xxx_bomrevsn) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
+| `OPERATIONREF` | [`LG_XXX_OPERTION`](16-uretim-tanimlari.md#lg_xxx_opertion) | * |
+| `WSREF` | [`LG_XXX_WORKSTAT`](16-uretim-tanimlari.md#lg_xxx_workstat) | * |
 
 **İndeksler:** `LINETYPE` + `HEADERREF` + `ITEMREF` + `VARIANTREF` + `DUEDATE` + `PARENTLINEREF` + `ORDLINEREF`; `BOMREVREF`
 
@@ -156,6 +160,7 @@ MRP ihtiyaç bağlantıları
 | `CHILDREF` | [`LG_XXX_MRPPROPOSAL`](#lg_xxx_mrpproposal) | `CHILDTYPE = 4` |
 | `CHILDREF` | [`LG_XXX_XX_ORFICHE`](05-siparis-ve-talep.md#lg_xxx_xx_orfiche) | `CHILDTYPE = 5` |
 | `CHILDREF` | [`LG_XXX_PRODORD`](17-uretim-islemleri.md#lg_xxx_prodord) | `CHILDTYPE = 6` |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
 
 **İndeksler:** `PARENTTYPE` + `HEADERREF` + `PARENTREF`; `CHILDTYPE` + `CHILDREF`
 
@@ -197,6 +202,7 @@ MRP önerileri
 | `REVREF` | [`LG_XXX_BOMREVSN`](16-uretim-tanimlari.md#lg_xxx_bomrevsn) |  |
 | `PARENTPROPREF` | [`LG_XXX_MRPPROPOSAL`](#lg_xxx_mrpproposal) |  |
 | `SOURCEREF` | [`LG_XXX_MRPHEAD`](#lg_xxx_mrphead) |  |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
 
 **İndeksler:** `ITEMREF` + `VARIANTREF` + `PROPOSALDATE`
 
@@ -217,6 +223,12 @@ MRP kapsamındaki malzemeler
 | `CHANGED` | smallint |  | Değişmiş / Değişmemiş |
 | `VARIANTREF` | int |  | Varyant referansı |
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
+
 **İndeksler:** `HEADERREF` + `ITEMREF` + `VARIANTREF`
 
 
@@ -234,3 +246,9 @@ MRP sonrası değişen malzemeler *
 | `ITEMREF` | int |  | Malzeme Kartları Referansı |
 | `PARITEMREF` | int |  | Malzeme Kartları Referansı |
 | `VARIANTREF` | int |  | Varyant referansı |
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |

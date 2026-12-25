@@ -83,6 +83,8 @@ System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOU
 | `UOMREF` | [`LG_XXX_UNITSETL`](02-birim-ve-varyant.md#lg_xxx_unitsetl) |  |
 | `CARDREF` | [`LG_XXX_SRVCARD`](07-hizmet.md#lg_xxx_srvcard) | MTRLTYPE = 1 |
 | `PAYPLANREF` | [`LG_XXX_PAYPLANS`](11-odeme-ve-nakit-akisi.md#lg_xxx_payplans) |  |
+| `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) | * |
+| `MARKREF` | [`LG_XXX_MARK`](01-malzeme.md#lg_xxx_mark) | * |
 
 ## LG_XXX_PRCLSTDIV
 
@@ -307,6 +309,7 @@ System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOU
 | `PROMLINES14_UOMREF` | [`LG_XXX_UNITSETL`](02-birim-ve-varyant.md#lg_xxx_unitsetl) |  |
 | `PROMLINES15_STOCKREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) |  |
 | `PROMLINES15_UOMREF` | [`LG_XXX_UNITSETL`](02-birim-ve-varyant.md#lg_xxx_unitsetl) |  |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
 
 ## LG_XXX_DECARDS
 
@@ -465,6 +468,9 @@ Campaign lines
 | `UOMREF` | [`LG_XXX_UNITSETL`](02-birim-ve-varyant.md#lg_xxx_unitsetl) |  |
 | `ACCOUNTREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) |  |
 | `CENTERREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) |  |
+| `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
+| `PAYDEFREF` | [`LG_XXX_PAYPLANS`](11-odeme-ve-nakit-akisi.md#lg_xxx_payplans) | * |
 
 ## LG_XXX_SLSMAN
 
@@ -540,6 +546,8 @@ System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 |---|---|---|
 | `LOGICALREF` | [`LG_XXX_SLSMAN`](#lg_xxx_slsman) |  |
 | `LOGICALREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) |  |
+| `SALESMANREF` | [`LG_XXX_SLSMAN`](#lg_xxx_slsman) | * |
+| `CLIENTREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) | * |
 
 ## LG_SLSCLREL
 
@@ -561,6 +569,7 @@ System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 |---|---|---|
 | `LOGICALREF` | [`LG_XXX_SLSMAN`](#lg_xxx_slsman) |  |
 | `LOGICALREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) |  |
+| `SALESMANREF` | [`LG_XXX_SLSMAN`](#lg_xxx_slsman) | * |
 
 ## LG_XXX_TARGETS
 
@@ -691,6 +700,14 @@ Sales forecast lines
 | `ERRVAL` | float |  | Forecast error value |
 | `METHODNO` | smallint |  | Method number |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `STOCKREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
+| `UOMREF` | [`LG_XXX_UNITSETL`](02-birim-ve-varyant.md#lg_xxx_unitsetl) | * |
+
 ## LG_XXX_MARKETPLACE
 
 Marketplace definitions *
@@ -728,3 +745,9 @@ Links between trading groups and payment plans
 | `LINENR` | smallint |  | Line number |
 | `TRDGRPREF` | int |  | Trading group reference * |
 | `PAYPLANREF` | int |  | Payment plan reference |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `PAYPLANREF` | [`LG_XXX_PAYPLANS`](11-odeme-ve-nakit-akisi.md#lg_xxx_payplans) | * |

@@ -18,6 +18,7 @@
 <h1><code>LG_XXX_XX_STFICHE</code> tablosu</h1>
 <p>Malzeme fişleri ve irsaliyelerin başlık bilgileri. Logo Tiger veritabanında, Malzeme Yönetimi modülünde yer alır.</p>
 <p>Tablo adındaki <code>XXX</code> firma, <code>XX</code> dönem numarasıdır. Örneğin 001 numaralı firmada ve 01 döneminde <code>LG_001_01_STFICHE</code> olur.</p>
+<p><a href="#sorgular">Bu tabloyu kullanan 2 hazır sorgu var</a></p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
@@ -179,9 +180,15 @@
 <tr><td><code>VACENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>
 <tr><td><code>PROJECTREF</code></td><td><a href="LG_XXX_PROJECT.html"><code>LG_XXX_PROJECT</code></a></td><td></td></tr>
 <tr><td><code>WFLOWCRDREF</code></td><td><a href="LG_XXX_WFTASK.html"><code>LG_XXX_WFTASK</code></a></td><td></td></tr>
+<tr><td><code>EXIMWHFCREF</code></td><td><a href="LG_XXX_XX_EXIMWHFC.html"><code>LG_XXX_XX_EXIMWHFC</code></a></td><td>*</td></tr>
+<tr><td><code>OFFERREF</code></td><td><a href="LG_OFFER.html"><code>LG_OFFER</code></a></td><td>*</td></tr>
+<tr><td><code>MNTORDERFREF</code></td><td><a href="LG_XXX_MNTORDERFICHE.html"><code>LG_XXX_MNTORDERFICHE</code></a></td><td>*</td></tr>
+<tr><td><code>CLNOTREFLAACCREF</code></td><td><a href="LG_XXX_EMUHACC.html"><code>LG_XXX_EMUHACC</code></a></td><td>*</td></tr>
 </tbody></table>
+<h2 id="sorgular">Bu tabloyu kullanan hazır sorgular</h2>
+<ul><li><a href="../?g=sorgular&amp;q=Faturalanmam%C4%B1%C5%9F%20irsaliyeler">Faturalanmamış irsaliyeler</a></li><li><a href="https://denizcankelle.github.io/erp.tablo.rehberi/nasil/logo-tiger-faturalanmamis-irsaliyeler.html">Logo Tiger faturalanmamış irsaliyeler SQL sorgusu</a></li></ul>
 <h2>Bu tabloya bağlanan tablolar</h2>
-<p><a href="LG_XXX_XX_STLINE.html"><code>LG_XXX_XX_STLINE</code></a>, <a href="LG_XXX_XX_SLTRANS.html"><code>LG_XXX_XX_SLTRANS</code></a>, <a href="LG_XXX_XX_PACKAGEASGN.html"><code>LG_XXX_XX_PACKAGEASGN</code></a>, <a href="LG_XXX_XX_REMINDHIST.html"><code>LG_XXX_XX_REMINDHIST</code></a>, <a href="LG_XXX_XX_FCACCREF.html"><code>LG_XXX_XX_FCACCREF</code></a>, <a href="LG_XXX_GLASSGN.html"><code>LG_XXX_GLASSGN</code></a>, <a href="LG_XXX_FAREGIST.html"><code>LG_XXX_FAREGIST</code></a>, <a href="LG_XXX_XX_PROCUREMENT.html"><code>LG_XXX_XX_PROCUREMENT</code></a>, <a href="LG_XXX_XX_SLQCASGN.html"><code>LG_XXX_XX_SLQCASGN</code></a></p>
+<p><a href="LG_XXX_XX_STLINE.html"><code>LG_XXX_XX_STLINE</code></a>, <a href="LG_XXX_XX_SLTRANS.html"><code>LG_XXX_XX_SLTRANS</code></a>, <a href="LG_XXX_XX_PACKAGEASGN.html"><code>LG_XXX_XX_PACKAGEASGN</code></a>, <a href="LG_XXX_XX_REMINDHIST.html"><code>LG_XXX_XX_REMINDHIST</code></a>, <a href="LG_XXX_XX_OKCINFO.html"><code>LG_XXX_XX_OKCINFO</code></a>, <a href="LG_XXX_XX_ORFICHE.html"><code>LG_XXX_XX_ORFICHE</code></a>, <a href="LG_XXX_PURCHOFFER.html"><code>LG_XXX_PURCHOFFER</code></a>, <a href="LG_XXX_XX_FCACCREF.html"><code>LG_XXX_XX_FCACCREF</code></a>, <a href="LG_XXX_GLASSGN.html"><code>LG_XXX_GLASSGN</code></a>, <a href="LG_XXX_FAREGIST.html"><code>LG_XXX_FAREGIST</code></a>, <a href="LG_XXX_XX_PROCUREMENT.html"><code>LG_XXX_XX_PROCUREMENT</code></a>, <a href="LG_XXX_XX_COSTDISTPEG.html"><code>LG_XXX_XX_COSTDISTPEG</code></a>, <a href="LG_XXX_XX_SLQCASGN.html"><code>LG_XXX_XX_SLQCASGN</code></a>, <a href="LG_XXX_XX_EINVOICEDET.html"><code>LG_XXX_XX_EINVOICEDET</code></a>, <a href="LG_XXX_XX_EARCHIVEDET.html"><code>LG_XXX_XX_EARCHIVEDET</code></a>, <a href="LG_XXX_XX_EPRODUCERRECDET.html"><code>LG_XXX_XX_EPRODUCERRECDET</code></a></p>
 <h2>İndeksler</h2>
 <p>GRPCODE + TRCODE + FICHENO; GRPCODE + DATE_ + IOCODE + TRCODE; INVOICEREF + FICHECNT; TRCODE + FICHENO; DATE_ + IOCODE + TRCODE; ACCFICHEREF; SALESMANREF + DATE_; SITEID + ORGLOGICREF</p>
 <p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/moduller/01-malzeme.md#lg_xxx_xx_stfiche">GitHub'da aç</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=aciklama-duzeltme.yml">hatalı açıklama bildir</a></p>

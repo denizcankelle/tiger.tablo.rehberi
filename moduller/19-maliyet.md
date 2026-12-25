@@ -73,6 +73,7 @@ Maliyet dönemi kapama kayıtları
 | `INVENCOSTWSREF` | [`LG_XXX_WORKSTAT`](16-uretim-tanimlari.md#lg_xxx_workstat) |  |
 | `STTRANSREF` | [`LG_XXX_XX_STLINE`](01-malzeme.md#lg_xxx_xx_stline) |  |
 | `MAINUNITREF` | [`LG_XXX_UNITSETL`](02-birim-ve-varyant.md#lg_xxx_unitsetl) |  |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
 
 
 ## LG_XXX_XX_STLINECOST
@@ -99,6 +100,12 @@ Malzeme hareketlerinin maliyet bileşenleri
 | `ROLLUPTOTALRPCOST` | float |  | Kümülatif toplam maliyet (RD) * |
 | `ROLLUPOVERHCOSTG1` … `ROLLUPOVERHCOSTG10` | float |  | Kümülatif genel gider maliyeti, grup * (10 alan) |
 | `ROLLUPOVERHRPCOSTG1` … `ROLLUPOVERHRPCOSTG10` | float |  | Kümülatif genel gider maliyeti, grup (RD) * (10 alan) |
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `STTRANSREF` | [`LG_XXX_XX_STLINE`](01-malzeme.md#lg_xxx_xx_stline) | * |
 
 **İndeksler:** `STTRANSREF`
 
@@ -251,6 +258,8 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 | `STOCKREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) |  |
 | `BOMREF` | [`LG_XXX_BOMASTER`](16-uretim-tanimlari.md#lg_xxx_bomaster) |  |
 | `BOMREVREF` | [`LG_XXX_BOMREVSN`](16-uretim-tanimlari.md#lg_xxx_bomrevsn) |  |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
+| `UOMREF` | [`LG_XXX_UNITSETL`](02-birim-ve-varyant.md#lg_xxx_unitsetl) | * |
 
 **İndeksler:** `PERIODREF`; `FACTORYNR`; `BOMREF`; `BOMREVREF`; `PERIODREF` + `STOCKREF` + `VARIANTREF`; `STOCKREF` + `VARIANTREF` + `PERIODREF` + `FACTORYNR` + `BOMREF` + `BOMREVREF` + `BOMTYPE`
 
@@ -284,6 +293,13 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 | `TOTALRPCOST` | float |  | Toplam maliyet (RD) |
 | `OVERHCOSTG1` … `OVERHCOSTG10` | float |  | Genel gider maliyeti, grup (10 alan) |
 | `OVERHRPCOSTG1` … `OVERHRPCOSTG10` | float |  | Genel gider maliyeti, grup (RD) (10 alan) |
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `PRODORDREF` | [`LG_XXX_PRODORD`](17-uretim-islemleri.md#lg_xxx_prodord) | * |
+| `DISPLINEREF` | [`LG_XXX_DISPLINE`](17-uretim-islemleri.md#lg_xxx_displine) | * |
 
 **İndeksler:** `DISPLINEREF` + `PRDREF`; `DISPLINEREF` + `PRDREF` + `COSTTYPE`; `DISPLINEREF` + `COSTTYPE`; `PRODORDREF` + `DISPLINEREF` + `PRDREF` + `COSTTYPE`
 
@@ -320,6 +336,13 @@ Maliyet dağıtım fişleri
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `ACCFICHEREF` | [`LG_XXX_XX_EMFICHE`](13-muhasebe.md#lg_xxx_xx_emfiche) | * |
+| `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) | * |
+
 **İndeksler:** `FICHENO` + `TRCODE`; `DATE_` + `FTIME` + `FICHENO` + `TRCODE`; `ACCOUNTED` + `ACCFICHEREF`
 
 
@@ -351,6 +374,12 @@ Maliyet dağıtım satırları
 | `FICHETYPE` | smallint |  | Fiş Türü |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `SRVCENTERREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
 
 **İndeksler:** `SRVREF`; `SRVREF` + `DATE_` + `FTIME`; `COSTDISTFCREF` + `LINENR`
 
@@ -399,6 +428,19 @@ Dağıtılan maliyetlerin hareket bağlantıları
 | `TRANTYPE` | smallint |  | Tür |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `INVOICEREF` | [`LG_XXX_XX_INVOICE`](04-fatura.md#lg_xxx_xx_invoice) | * |
+| `STFICHEREF` | [`LG_XXX_XX_STFICHE`](01-malzeme.md#lg_xxx_xx_stfiche) | * |
+| `STTRANSREF` | [`LG_XXX_XX_STLINE`](01-malzeme.md#lg_xxx_xx_stline) | * |
+| `EXIMWHFCREF` | [`LG_XXX_XX_EXIMWHFC`](23-dis-ticaret.md#lg_xxx_xx_eximwhfc) | * |
+| `EXIMWHLNREF` | [`LG_XXX_XX_EXIMWHTRANS`](23-dis-ticaret.md#lg_xxx_xx_eximwhtrans) | * |
+| `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | * |
+| `STCENTERREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
 
 **İndeksler:** `COSTDISTFCREF` + `COSTDISTLNREF`; `COSTDISTLNREF` + `LINENR`; `COSTDISTFCREF`; `STTRANSREF`
 
@@ -487,6 +529,12 @@ Genel gider ve muhasebe hesabı bağlantıları
 | `CARDREF` | int |  | Genel gider referansı |
 | `ACCOUNTREF` | int |  | Genel gider - Genel muhasebe hesabı referansı |
 | `TYP` | smallint |  | Tür |
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `ACCOUNTREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
 
 **İndeksler:** `CARDREF`; `ACCOUNTREF` + `TYP`
 
@@ -801,6 +849,8 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 | `EXENDACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) |  |
 | `YHACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) |  |
 | `INACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) |  |
+| `PROJECTREF` | [`LG_XXX_PROJECT`](29-proje.md#lg_xxx_project) | * |
+| `CENTERREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) | * |
 
 **İndeksler:** `FICHEREF`; `LINEREF`
 
@@ -823,6 +873,12 @@ Yansıtma ve muhasebe fişi bağlantıları
 | `BEGDATE` | datetime |  | Başlangıç Tarihi |
 | `ENDDATE` | datetime |  | Bitiş Tarihi |
 | `DEPARTMENT` | smallint |  | Bölüm |
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `ACCFICHEREF` | [`LG_XXX_XX_EMFICHE`](13-muhasebe.md#lg_xxx_xx_emfiche) | * |
 
 **İndeksler:** `ACCFICHEREF` + `FICHETYPE`
 
@@ -927,3 +983,9 @@ Reel olmayan finansman maliyeti (ROFM) satırları *
 | `ROFMVAL` | float |  | ROFM |
 | `ANNVAL` | float |  | Yıllık Maliyet |
 | `INFIDX` | float |  | Enflasyon Endeksi |
+
+**İlişkiler**
+
+| Alan | Bağlandığı tablo (`LOGICALREF`) | Koşul |
+|---|---|---|
+| `FAREGREF` | [`LG_XXX_FAREGIST`](15-sabit-kiymet.md#lg_xxx_faregist) | * |

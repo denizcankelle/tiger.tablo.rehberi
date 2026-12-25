@@ -147,6 +147,7 @@ System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 | `CAMPAIGNREFS5` | [`LG_XXX_CAMPAIGN`](06-satis-ve-fiyat.md#lg_xxx_campaign) |  |
 | `POINTCAMPREF` | [`LG_XXX_CAMPAIGN`](06-satis-ve-fiyat.md#lg_xxx_campaign) |  |
 | `CMPGLINEREF` | [`LG_XXX_CMPGNLINE`](06-satis-ve-fiyat.md#lg_xxx_cmpgnline) |  |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
 
 ## LG_XXX_DISTROUTING
 
@@ -269,6 +270,13 @@ Vehicle days by customer/vendor account or shipping address
 | `SHIPENDTIME` | int |  | Shipping end time |
 | `CANGO` | smallint |  | Shipping possible * |
 | `LINENR` | smallint |  | Line number |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CLCARDREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) | * |
+| `SHIPINFOREF` | [`LG_XXX_SHIPINFO`](03-cari.md#lg_xxx_shipinfo) | * |
 
 ## LG_XXX_VEHICLEWHOUSE
 

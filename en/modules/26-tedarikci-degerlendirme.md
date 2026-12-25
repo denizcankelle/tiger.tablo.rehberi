@@ -56,6 +56,7 @@ Vendor/customer links of the material
 |---|---|---|
 | `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) |  |
 | `CLIENTREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) |  |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
 
 ## LG_XXX_SUPPEVALCR
 
@@ -231,6 +232,14 @@ Vendor evaluation results
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CLIENTREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) | * |
+| `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
+
 ## LG_XXX_SUPPEVALTRSET
 
 Evaluation results by criterion
@@ -250,6 +259,14 @@ Evaluation results by criterion
 | `LINENO_` | smallint |  | Line number |
 | `WEIGHT` | float |  | Weight |
 | `SCORE` | float |  | Points |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CLIENTREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) | * |
+| `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
 
 ## LG_XXX_SUPPEVALTRSUB
 
@@ -273,3 +290,11 @@ Evaluation results by subcriterion
 | `LINENO_` | smallint |  | Line number |
 | `WEIGHT` | float |  | Weight |
 | `SCORE` | float |  | Points |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `CLIENTREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) | * |
+| `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |

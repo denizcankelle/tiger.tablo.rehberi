@@ -89,6 +89,7 @@ System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOU
 | `MAINPRODREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) |  |
 | `ROUTINGREF` | [`LG_XXX_ROUTING`](#lg_xxx_routing) |  |
 | `PRODUCTLINEREF` | [`LG_XXX_PRODUCTLINE`](#lg_xxx_productline) |  |
+| `CLIENTREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) | * |
 
 ## LG_XXX_BOMLINE
 
@@ -165,6 +166,7 @@ System fields: `SITEID, ORGLOGICREF, RECSTATUS`
 | `FORMULAITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) |  |
 | `NEXTLEVREVREF` | [`LG_XXX_BOMREVSN`](#lg_xxx_bomrevsn) |  |
 | `DREF` | [`LG_XXX_DISTTEMP`](#lg_xxx_disttemp) |  |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
 
 ## LG_XXX_BOMREVSN
 
@@ -210,6 +212,8 @@ System fields: `SITEID, ORGLOGICREF, RECSTATUS, GUID`
 | `BOMMASTERREF` | [`LG_XXX_BOMASTER`](#lg_xxx_bomaster) |  |
 | `ROUTINGREF` | [`LG_XXX_ROUTING`](#lg_xxx_routing) |  |
 | `ENGCHGREF` | [`LG_XXX_ENGCLINE`](#lg_xxx_engcline) |  |
+| `CLIENTREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) | * |
+| `WSREF` | [`LG_XXX_WORKSTAT`](#lg_xxx_workstat) | * |
 
 ## LG_XXX_BOMPARAM
 
@@ -254,6 +258,12 @@ BOM line variant formulas
 | `MAINVALREF` | int |  | Main characteristic value reference * |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `MAINITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) | * |
 
 ## LG_XXX_COPRDBOM
 
@@ -320,6 +330,7 @@ System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOU
 | `NEWREVREF` | [`LG_XXX_BOMREVSN`](#lg_xxx_bomrevsn) |  |
 | `BOMLINEREF` | [`LG_XXX_BOMLINE`](#lg_xxx_bomline) |  |
 | `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) |  |
+| `CLIENTREF` | [`LG_XXX_CLCARD`](03-cari.md#lg_xxx_clcard) | * |
 
 ## LG_XXX_ITMBOMAS
 
@@ -406,6 +417,7 @@ Factory-level production and planning parameters of the material
 | Field | Table | Condition |
 |---|---|---|
 | `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) |  |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
 
 ## LG_XXX_ITMWSDEF
 
@@ -709,6 +721,12 @@ Mold requirements of workstations *
 | `WSREF` | int |  | Workstation reference |
 | `MOLDREF` | int |  | Mold reference |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `WSREF` | [`LG_XXX_WORKSTAT`](#lg_xxx_workstat) | * |
+
 ## LG_XXX_WORKSTAT
 
 Workstations
@@ -815,6 +833,8 @@ System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOU
 |---|---|---|
 | `ACCOUNTREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) |  |
 | `CENTERREF` | [`LG_XXX_EMCENTER`](13-muhasebe.md#lg_xxx_emcenter) |  |
+| `HOURDIFFACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
+| `PAYDIFFACCREF` | [`LG_XXX_EMUHACC`](13-muhasebe.md#lg_xxx_emuhacc) | * |
 
 ## LG_XXX_WSGRPASS
 
@@ -1149,6 +1169,12 @@ Working days
 
 System fields: `SITEID, ORGLOGICREF`
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `WSREF` | [`LG_XXX_WORKSTAT`](#lg_xxx_workstat) | * |
+
 ## LG_XXX_EXCEPT
 
 Work calendar exceptions
@@ -1286,3 +1312,4 @@ Distribution template lines
 |---|---|---|
 | `DISTTEMPREF` | [`LG_XXX_DISTTEMP`](#lg_xxx_disttemp) |  |
 | `ITEMREF` | [`LG_XXX_ITEMS`](01-malzeme.md#lg_xxx_items) |  |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |

@@ -108,6 +108,10 @@ MRP lines
 | `UNITREF` | [`LG_XXX_UNITSETL`](02-birim-ve-varyant.md#lg_xxx_unitsetl) |  |
 | `PARENTLINEREF` | [`LG_XXX_MRPLINE`](#lg_xxx_mrpline) |  |
 | `HEADERREF` | [`LG_XXX_MRPHEAD`](#lg_xxx_mrphead) |  |
+| `BOMREVREF` | [`LG_XXX_BOMREVSN`](16-uretim-tanimlari.md#lg_xxx_bomrevsn) | * |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
+| `OPERATIONREF` | [`LG_XXX_OPERTION`](16-uretim-tanimlari.md#lg_xxx_opertion) | * |
+| `WSREF` | [`LG_XXX_WORKSTAT`](16-uretim-tanimlari.md#lg_xxx_workstat) | * |
 
 ## LG_XXX_MRPPEGGING
 
@@ -144,6 +148,7 @@ MRP requirement links
 | `CHILDREF` | [`LG_XXX_MRPPROPOSAL`](#lg_xxx_mrpproposal) | CHILDTYPE = 4 |
 | `CHILDREF` | [`LG_XXX_XX_ORFICHE`](05-siparis-ve-talep.md#lg_xxx_xx_orfiche) | CHILDTYPE = 5 |
 | `CHILDREF` | [`LG_XXX_PRODORD`](17-uretim-islemleri.md#lg_xxx_prodord) | CHILDTYPE = 6 |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
 
 ## LG_XXX_MRPPROPOSAL
 
@@ -180,6 +185,7 @@ MRP proposals
 | `REVREF` | [`LG_XXX_BOMREVSN`](16-uretim-tanimlari.md#lg_xxx_bomrevsn) |  |
 | `PARENTPROPREF` | [`LG_XXX_MRPPROPOSAL`](#lg_xxx_mrpproposal) |  |
 | `SOURCEREF` | [`LG_XXX_MRPHEAD`](#lg_xxx_mrphead) |  |
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
 
 ## LG_XXX_MRPITEM
 
@@ -195,6 +201,12 @@ Materials covered by MRP
 | `CHANGED` | smallint |  | Changed / unchanged |
 | `VARIANTREF` | int |  | Variant reference |
 
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |
+
 ## LG_XXX_MRPITEMCHG
 
 Materials changed after MRP *
@@ -207,3 +219,9 @@ Materials changed after MRP *
 | `ITEMREF` | int |  | Material card reference |
 | `PARITEMREF` | int |  | Material card reference |
 | `VARIANTREF` | int |  | Variant reference |
+
+**Related tables**
+
+| Field | Table | Condition |
+|---|---|---|
+| `VARIANTREF` | [`LG_XXX_VARIANT`](02-birim-ve-varyant.md#lg_xxx_variant) | * |

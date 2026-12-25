@@ -2,6 +2,12 @@
 
 Sürüm numarası: ilk sayı yapı değişince, ikinci sayı içerik eklenince, üçüncü sayı küçük düzeltmelerde artar.
 
+## 1.9.0 (2026-12-25)
+
+- Eksik ilişkiler tamamlandı: 530 yeni bağlantı (toplam 1.347). Alan adından ve açıklamasından çıkarıldıkları için `*` ile işaretlidir
+- Tablo sayfalarında o tabloyu kullanan hazır sorgular ve "Nasıl yapılır?" soruları listeleniyor
+- Ana sayfaya en çok kullanılan kodların bağlantısı eklendi
+
 ## 1.8.1 (2026-12-25)
 
 - 41 alanın tipi ve açıklaması düzeltildi
