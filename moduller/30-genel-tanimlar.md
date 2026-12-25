@@ -4,25 +4,25 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`LG_XXX_SPECODES`](#lg_xxx_specodes) | Özel kodlar ve yetki kodları | 10 |
-| [`LG_XXX_LNGEXCSETS`](#lg_xxx_lngexcsets) | Kayıtların diğer dillerdeki açıklamaları | 6 |
-| [`L_COUNTRY`](#l_country) | Ülkeler | 5 |
-| [`L_CITY`](#l_city) | Şehirler | 3 |
+| [`LG_XXX_SPECODES`](#lg_xxx_specodes) | Özel kodlar ve yetki kodları | 13 |
+| [`LG_XXX_LNGEXCSETS`](#lg_xxx_lngexcsets) | Kayıtların diğer dillerdeki açıklamaları | 7 |
+| [`L_COUNTRY`](#l_country) | Ülkeler | 6 |
+| [`L_CITY`](#l_city) | Şehirler | 4 |
 | [`L_TOWN`](#l_town) | İlçeler | 10 |
 | [`L_DISTRICT`](#l_district) | Semtler/mahalleler | 10 |
 | [`L_POSTCODE`](#l_postcode) | Posta kodları | 4 |
 | [`L_CTYCODES`](#l_ctycodes) | Şehir kodları * | 3 |
 | [`L_CURRENCYLIST`](#l_currencylist) | Döviz türleri | 17 |
-| [`L_CURRENCYPARS`](#l_currencypars) | Döviz parametreleri * | 27 |
-| [`L_DAILYEXCHANGES`](#l_dailyexchanges) | Günlük döviz kurları | 7 |
+| [`L_CURRENCYPARS`](#l_currencypars) | Döviz parametreleri | 27 |
+| [`L_DAILYEXCHANGES`](#l_dailyexchanges) | Günlük döviz kurları | 10 |
 | [`LG_EXCHANGE`](#lg_exchange) | Firma döviz kurları * | 11 |
-| [`L_PAYTYPES`](#l_paytypes) | Ödeme türleri * | 4 |
-| [`L_PRICEINDEX`](#l_priceindex) | Fiyat endeksi değerleri * | 4 |
-| [`L_PRICEINDEXTYP`](#l_priceindextyp) | Fiyat endeksi türleri * | 3 |
-| [`L_REDISCINTRATES`](#l_rediscintrates) | Reeskont faiz oranları * | 4 |
+| [`L_PAYTYPES`](#l_paytypes) | Ödeme türleri | 4 |
+| [`L_PRICEINDEX`](#l_priceindex) | Fiyat endeksi değerleri | 4 |
+| [`L_PRICEINDEXTYP`](#l_priceindextyp) | Fiyat endeksi türleri | 3 |
+| [`L_REDISCINTRATES`](#l_rediscintrates) | Reeskont faiz oranları | 4 |
 | [`L_SCHOOL`](#l_school) | Okullar * | 7 |
 | [`L_FACULTY`](#l_faculty) | Fakülteler * | 5 |
-| [`L_LDOCNUM`](#l_ldocnum) | Belge numaralama şablonları | 176 |
+| [`L_LDOCNUM`](#l_ldocnum) | Belge numaralama şablonları | 177 |
 | [`L_ORGDEFS`](#l_orgdefs) | Organizasyon şeması tanımları * | 7 |
 | [`L_POSDEFS`](#l_posdefs) | Organizasyon şeması pozisyonları * | 11 |
 | [`LG_CATEGLISTS`](#lg_categlists) | Kategori listeleri * | 7 |
@@ -44,6 +44,9 @@
 | `DEFINITION_` | varchar | 41 | Açıklama |
 | `COLOR` | smallint |  | Renk |
 | `WINCOLOR` | int |  | Pencere rengi |
+| `GLOBALID` | varchar | 51 | Global kimlik |
+| `DEFINITION2` | varchar | 41 | Açıklama 2 |
+| `DEFINITION3` | varchar | 41 | Açıklama 3 |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
@@ -66,6 +69,7 @@ Kayıtların diğer dillerdeki açıklamaları
 | `FIELDID` | int |  | Alan tipi (1: Malzeme Açıklaması, 2: Cari hesap unvanı, 3: Banka adı, 4: Muhasebe hesabı açıklaması) |
 | `LANGID` | smallint |  | Seçilen dil |
 | `FIELDCONT` | varchar |  | Açıklama |
+| `FIELDCONTUNI` | nvarchar | 256 | Alanın çevrilmiş içeriği (unicode) |
 
 **İndeksler:** `DOCID` + `DOCREF` + `FIELDID` + `LANGID`
 
@@ -85,6 +89,7 @@ Kayıtların diğer dillerdeki açıklamaları
 | `NAME` | varchar |  | Ülke adı |
 | `COUNTRYNR` | int |  | Ülke numarası |
 | `STATESTR` | varchar |  | Eyalet için ayrılan alan |
+| `EDICODE` | varchar | 25 | EDI kodu |
 
 **İndeksler:** `CODE` + `STATESTR`; `NAME`; `COUNTRYNR`
 
@@ -102,6 +107,7 @@ Kayıtların diğer dillerdeki açıklamaları
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `COUNTRY` | int |  | Ülke |
 | `NAME` | varchar |  | Şehir adı |
+| `CODE` | varchar | 13 | Kod |
 
 **İndeksler:** `COUNTRY` + `NAME`; `NAME` + `LOGICALREF`
 
@@ -117,8 +123,8 @@ Kayıtların diğer dillerdeki açıklamaları
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `CTYREF` | int |  | Şehir referansı * |
-| `CNTRNR` | int |  | Ülke numarası * |
+| `CTYREF` | int |  | Şehir referansı |
+| `CNTRNR` | int |  | Ülke numarası |
 | `CODE` | varchar |  | Kod |
 | `NAME` | varchar |  | Ad/açıklama |
 | `NAME2` | varchar |  | Açıklama 2 |
@@ -140,7 +146,7 @@ Semtler/mahalleler
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `TOWNNR` | int |  | İlçe numarası * |
+| `TOWNNR` | int |  | İlçe numarası |
 | `CODE` | varchar |  | Kod |
 | `NAME` | varchar |  | Ad/açıklama |
 | `NAME2` | varchar |  | Açıklama 2 |
@@ -199,20 +205,20 @@ Döviz türleri
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `FIRMNR` | smallint |  | Firma Numarası |
-| `CURTYPE` | smallint |  | Döviz türü numarası * |
-| `CURCODE` | varchar |  | Döviz kodu * |
-| `CURNAME` | varchar |  | Döviz adı * |
+| `CURTYPE` | smallint |  | Döviz türü numarası |
+| `CURCODE` | varchar |  | Döviz kodu |
+| `CURNAME` | varchar |  | Döviz adı |
 | `COEF` | smallint |  | Katsayı * |
-| `SUBDIGITS` | smallint |  | Küsurat hane sayısı * |
-| `SUBNAME` | varchar |  | Küsurat adı * |
+| `SUBDIGITS` | smallint |  | Alt birim ondalık basamak sayısı |
+| `SUBNAME` | varchar |  | Küsurat adı |
 | `DIVFLAG` | smallint |  | Bölerek çevir * |
-| `EMUCURR` | smallint |  | Euro bölgesi para birimi * |
-| `EURORATE` | float |  | Euro kuru * |
+| `EMUCURR` | smallint |  | Euro bölgesi para birimi |
+| `EURORATE` | float |  | Euro kuru |
 | `SUBLIMIT` | smallint |  | Küsurat sınırı * |
-| `CURSYMBOL` | varchar |  | Döviz simgesi * |
-| `ROUNDMTD` | smallint |  | Yuvarlama yöntemi * |
-| `TRIEXCH` | smallint |  | Çapraz (üçlü) kur * |
-| `CURINUSE` | smallint |  | Döviz kullanımda * |
+| `CURSYMBOL` | varchar |  | Döviz simgesi |
+| `ROUNDMTD` | smallint |  | Yuvarlama yöntemi |
+| `TRIEXCH` | smallint |  | Çapraz (üçlü) kur |
+| `CURINUSE` | smallint |  | Döviz kullanımda |
 | `GLOBALID` | varchar |  | Global kimlik |
 
 **İndeksler:** `FIRMNR` + `CURTYPE`; `FIRMNR` + `CURCODE`; `GLOBALID`
@@ -220,7 +226,7 @@ Döviz türleri
 
 ## L_CURRENCYPARS
 
-Döviz parametreleri *
+Döviz parametreleri
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -230,10 +236,10 @@ Döviz parametreleri *
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `FIRMNR` | smallint |  | Firma Numarası |
-| `EXCTYPHEADS1` | varchar |  | Kur türü başlığı 1 * |
-| `EXCTYPHEADS2` | varchar |  | Kur türü başlığı 2 * |
-| `EXCTYPHEADS3` | varchar |  | Kur türü başlığı 3 * |
-| `EXCTYPHEADS4` | varchar |  | Kur türü başlığı 4 * |
+| `EXCTYPHEADS1` | varchar |  | Kur türü başlığı 1 |
+| `EXCTYPHEADS2` | varchar |  | Kur türü başlığı 2 |
+| `EXCTYPHEADS3` | varchar |  | Kur türü başlığı 3 |
+| `EXCTYPHEADS4` | varchar |  | Kur türü başlığı 4 |
 | `USEEXCTYPE` | smallint |  | Kullanılacak kur türü * |
 | `PTOLERPERC` | smallint |  | Pozitif tolerans yüzdesi * |
 | `NTOLERPERC` | smallint |  | Negatif tolerans yüzdesi * |
@@ -274,6 +280,9 @@ Günlük döviz kurları
 | `RATES2` | float |  | Oran2 |
 | `RATES3` | float |  | Oran3 |
 | `RATES4` | float |  | Oran4 |
+| `GLOBALID` | varchar | 51 | Global kimlik |
+| `APPROVEDATE` | int |  | Onay tarihi |
+| `APPROVE` | smallint |  | Onay durumu |
 
 **İndeksler:** `LREF`; `CRTYPE` + `DATE_`
 
@@ -303,7 +312,7 @@ Firma döviz kurları *
 
 ## L_PAYTYPES
 
-Ödeme türleri *
+Ödeme türleri
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -321,7 +330,7 @@ Firma döviz kurları *
 
 ## L_PRICEINDEX
 
-Fiyat endeksi değerleri *
+Fiyat endeksi değerleri
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -331,15 +340,15 @@ Fiyat endeksi değerleri *
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `IDXTYPREF` | int |  | Endeks türü referansı * |
-| `IDXDATE` | datetime |  | Endeks tarihi * |
-| `PRICEIDX` | float |  | Fiyat endeksi * |
+| `IDXDATE` | datetime |  | Endeks tarihi |
+| `PRICEIDX` | float |  | Fiyat endeksi |
 
 **İndeksler:** `IDXTYPREF` + `IDXDATE`
 
 
 ## L_PRICEINDEXTYP
 
-Fiyat endeksi türleri *
+Fiyat endeksi türleri
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -348,15 +357,15 @@ Fiyat endeksi türleri *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `TYPID` | smallint |  | Tür kimliği * |
-| `TYPNAME` | varchar |  | Tür adı * |
+| `TYPID` | smallint |  | Fiyat endeksi türü numarası |
+| `TYPNAME` | varchar |  | Tür adı |
 
 **İndeksler:** `TYPID` + `TYPNAME`
 
 
 ## L_REDISCINTRATES
 
-Reeskont faiz oranları *
+Reeskont faiz oranları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -366,7 +375,7 @@ Reeskont faiz oranları *
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `CRTYPE` | smallint |  | Tür |
-| `RATEDATE` | datetime |  | Oran tarihi * |
+| `RATEDATE` | datetime |  | Oran tarihi |
 | `RATE` | float |  | Oran |
 
 **İndeksler:** `CRTYPE` + `RATEDATE`
@@ -388,7 +397,7 @@ Okullar *
 | `NAME` | varchar |  | Ad/açıklama |
 | `ADDR1` | varchar |  | Adres İlk Satır |
 | `ADDR2` | varchar |  | Adres İkinci Satır |
-| `CNTRNR` | int |  | Ülke numarası * |
+| `CNTRNR` | int |  | Ülke numarası |
 
 **İndeksler:** `TYP` + `CODE`
 
@@ -407,7 +416,7 @@ Fakülteler *
 | `TYP` | smallint |  | Tür |
 | `CODE` | varchar |  | Kod |
 | `NAME` | varchar |  | Ad/açıklama |
-| `CNTRNR` | int |  | Ülke numarası * |
+| `CNTRNR` | int |  | Ülke numarası |
 
 **İndeksler:** `TYP` + `CODE`
 
@@ -598,6 +607,7 @@ Belge numaralama şablonları
 | `SEGMENTS16_TXTLANG` | smallint |  | Dili |
 | `SEGMENTS16_RESVD1` | int |  | Rezerve alan 1 |
 | `SEGMENTS16_RESVD2` | int |  | Rezerve alan 2 |
+| `SPECODE` | varchar | 11 | Özel kod |
 
 
 ## L_ORGDEFS
@@ -615,7 +625,7 @@ Organizasyon şeması tanımları *
 | `REVDATE` | datetime |  | Geçerlilik/revizyon tarihi |
 | `ENDDATE` | datetime |  | Bitiş Tarihi |
 | `CODE` | varchar |  | Kod |
-| `EXP` | varchar |  | Açıklama * |
+| `EXP` | varchar |  | Açıklama |
 | `GROUPING` | smallint |  | Gruplama * |
 
 **İndeksler:** `CODE` + `REVDATE`; `CHARTID` + `REVDATE`
@@ -636,12 +646,12 @@ Organizasyon şeması pozisyonları *
 | `WORKID` | int |  | Pozisyon kimliği * |
 | `UPID` | int |  | Üst pozisyon kimliği * |
 | `BEGDATE` | datetime |  | Başlangıç tarihi |
-| `DEPTNR` | smallint |  | Bölüm numarası * |
+| `DEPTNR` | smallint |  | Bölüm numarası |
 | `CODE` | varchar |  | Kod |
-| `EXP` | varchar |  | Açıklama * |
+| `EXP` | varchar |  | Açıklama |
 | `UNITNR` | smallint |  | Birim Numarası |
 | `ASSISTANT` | smallint |  | Yardımcı pozisyon * |
-| `EXPCENTER` | varchar |  | Masraf merkezi * |
+| `EXPCENTER` | varchar |  | Masraf merkezi |
 
 **İndeksler:** `CHARTREF` + `WORKID`; `CHARTREF` + `UPID` + `CODE`
 

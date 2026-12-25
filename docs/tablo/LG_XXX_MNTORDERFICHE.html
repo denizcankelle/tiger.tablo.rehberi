@@ -16,7 +16,7 @@
 <main>
 <nav><a href="../">Logo Tiger Tablo Rehberi</a> / <a href="../tablolar.html#m20">Bakım</a></nav>
 <h1><code>LG_XXX_MNTORDERFICHE</code> tablosu</h1>
-<p>Bakım emirleri *. Logo Tiger veritabanında, Bakım modülünde yer alır.</p>
+<p>Bakım emirleri. Logo Tiger veritabanında, Bakım modülünde yer alır.</p>
 <p>Tablo adındaki <code>XXX</code> firma numarasıdır. Örneğin 001 numaralı firmada <code>LG_001_MNTORDERFICHE</code> olur.</p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -34,13 +34,13 @@
 <tr><td><code>SOURCEINDEX</code></td><td>Ambar Numarası</td><td>smallint</td></tr>
 <tr><td><code>GENEXP1</code></td><td>Genel açıklama 1</td><td>varchar</td></tr>
 <tr><td><code>DEMANDLREF</code></td><td>Talep satırı referansı *</td><td>int</td></tr>
-<tr><td><code>MAINTITEMREF</code></td><td>Bakım yapılan malzeme referansı *</td><td>int</td></tr>
-<tr><td><code>MAINTFAREGREF</code></td><td>Bakım yapılan sabit kıymet referansı *</td><td>int</td></tr>
-<tr><td><code>MAINTWSREF</code></td><td>Bakım yapılan iş istasyonu referansı *</td><td>int</td></tr>
-<tr><td><code>MAINTTYPE</code></td><td>Bakım türü *</td><td>smallint</td></tr>
+<tr><td><code>MAINTITEMREF</code></td><td>Bakım yapılan malzeme referansı</td><td>int</td></tr>
+<tr><td><code>MAINTFAREGREF</code></td><td>Bakım yapılan sabit kıymet referansı</td><td>int</td></tr>
+<tr><td><code>MAINTWSREF</code></td><td>Bakım yapılan iş istasyonu referansı</td><td>int</td></tr>
+<tr><td><code>MAINTTYPE</code></td><td>Bakım türü</td><td>smallint</td></tr>
 <tr><td><code>MAINTITEMTYPE</code></td><td>Bakım yapılan malzeme türü *</td><td>smallint</td></tr>
-<tr><td><code>MAINTTMPLREF</code></td><td>Bakım şablonu referansı *</td><td>int</td></tr>
-<tr><td><code>MAINTDURATION</code></td><td>Bakım süresi *</td><td>float</td></tr>
+<tr><td><code>MAINTTMPLREF</code></td><td>Bakım şablonu referansı</td><td>int</td></tr>
+<tr><td><code>MAINTDURATION</code></td><td>Bakım süresi</td><td>float</td></tr>
 <tr><td><code>MAINTDURATIONTYPE</code></td><td>Bakım süre birimi *</td><td>smallint</td></tr>
 <tr><td><code>PLNBEGDATE</code></td><td>Planlanan başlangıç tarihi</td><td>datetime</td></tr>
 <tr><td><code>PLNBEGTIME</code></td><td>Planlanan başlangıç zamanı</td><td>int</td></tr>
@@ -51,9 +51,9 @@
 <tr><td><code>ACTENDDATE</code></td><td>Gerçekleşen Bitiş Tarihi</td><td>datetime</td></tr>
 <tr><td><code>ACTENDTIME</code></td><td>Gerçekleşen Bitiş Zamanı</td><td>int</td></tr>
 <tr><td><code>ISEXPENSE</code></td><td>Gider mi *</td><td>smallint</td></tr>
-<tr><td><code>ACTMTRLCOST</code></td><td>Gerçekleşen malzeme maliyeti *</td><td>float</td></tr>
-<tr><td><code>ACTSRVCOST</code></td><td>Gerçekleşen hizmet maliyeti *</td><td>float</td></tr>
-<tr><td><code>ACTEMPCOST</code></td><td>Gerçekleşen çalışan maliyeti *</td><td>float</td></tr>
+<tr><td><code>ACTMTRLCOST</code></td><td>Gerçekleşen malzeme maliyeti</td><td>float</td></tr>
+<tr><td><code>ACTSRVCOST</code></td><td>Gerçekleşen hizmet maliyeti</td><td>float</td></tr>
+<tr><td><code>ACTEMPCOST</code></td><td>Gerçekleşen çalışan maliyeti</td><td>float</td></tr>
 <tr><td><code>WFSTATUS</code></td><td>İş akışı durumu</td><td>int</td></tr>
 <tr><td><code>PRINTCNT</code></td><td>Yazdırma sayısı</td><td>smallint</td></tr>
 <tr><td><code>TEXTINC</code></td><td>Ayrıntılı açıklama var</td><td>smallint</td></tr>
@@ -61,13 +61,13 @@
 <tr><td><code>PROJECTREF</code></td><td>Proje Referansı</td><td>int</td></tr>
 <tr><td><code>PERREF</code></td><td>Çalışan referansı *</td><td>int</td></tr>
 <tr><td><code>GUID</code></td><td>Benzersiz kayıt kimliği (GUID)</td><td>varchar</td></tr>
-<tr><td><code>PRINTDATE</code></td><td>Yazdırma tarihi *</td><td>datetime</td></tr>
+<tr><td><code>PRINTDATE</code></td><td>Yazdırma tarihi</td><td>datetime</td></tr>
 <tr><td><code>APPROVE</code></td><td>Kilit/onay bilgisi</td><td>smallint</td></tr>
 <tr><td><code>APPROVEDATE</code></td><td>Kilit/onay tarihi</td><td>datetime</td></tr>
 <tr><td><code>CANCELLED</code></td><td>İptal Edilmiş</td><td>smallint</td></tr>
-<tr><td><code>ACTMTRLRPCOST</code></td><td>Gerçekleşen malzeme maliyeti (RD) *</td><td>float</td></tr>
-<tr><td><code>ACTSRVRPCOST</code></td><td>Gerçekleşen hizmet maliyeti (RD) *</td><td>float</td></tr>
-<tr><td><code>ACTEMPRPCOST</code></td><td>Gerçekleşen çalışan maliyeti (RD) *</td><td>float</td></tr>
+<tr><td><code>ACTMTRLRPCOST</code></td><td>Gerçekleşen malzeme maliyeti (RD)</td><td>float</td></tr>
+<tr><td><code>ACTSRVRPCOST</code></td><td>Gerçekleşen hizmet maliyeti (RD)</td><td>float</td></tr>
+<tr><td><code>ACTEMPRPCOST</code></td><td>Gerçekleşen çalışan maliyeti (RD)</td><td>float</td></tr>
 </tbody></table>
 <p>Sistem alanları: <code>SITEID, RECSTATUS, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC</code></p>
 <h2>İndeksler</h2>

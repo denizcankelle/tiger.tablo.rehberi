@@ -52,14 +52,14 @@ MRP ve MPS başlıkları
 | `DEMFICHEPAR` | smallint |  | Talep Fişleri Silinecek |
 | `DEPMPS` | smallint |  | Bağımlı/Bağımsız MRP (0: Bağımsız; 1: Bağımlı) |
 | `CHKRESOCC` | smallint |  | Kaynak kullanımı (0: Bakılmasın; 1: Bakılsın) |
-| `WHLIST5` | varchar | 251 | Listedeki ambar 5 * |
-| `WHLIST6` | varchar | 251 | Listedeki ambar 6 * |
-| `WHLIST7` | varchar | 251 | Listedeki ambar 7 * |
-| `WHLIST8` | varchar | 251 | Listedeki ambar 8 * |
-| `WHLIST9` … `WHLIST40` | varchar |  | Listedeki ambar * (32 alan) |
+| `WHLIST5` | varchar | 251 | Listedeki ambar 5 |
+| `WHLIST6` | varchar | 251 | Listedeki ambar 6 |
+| `WHLIST7` | varchar | 251 | Listedeki ambar 7 |
+| `WHLIST8` | varchar | 251 | Listedeki ambar 8 |
+| `WHLIST9` … `WHLIST40` | varchar |  | Listedeki ambar (32 alan) |
 | `MEETPLNINPAR` | smallint |  | Planlanan girişle karşılama parametresi * |
 | `BEGTIME` | int |  | Başlangıç saati |
-| `MPSFORDEM` | smallint |  | Talepler için MPS * |
+| `MPSFORDEM` | smallint |  | Talepler için MPS |
 | `SAFETYSTOCKLEVEL` | smallint |  | Güvenlik stoku seviyesi * |
 | `FORECASTFORDEM` | smallint |  | Talepler için tahmin * |
 | `PURORDPROPOSPAR` | smallint |  | Satınalma siparişi öneri parametresi * |
@@ -88,7 +88,7 @@ MRP satırları
 | `UNITREF` | int |  | Ana Birim referansı |
 | `REQAMOUNT` | float |  | Toplam gereksinim miktarı |
 | `PRODAMOUNT` | float |  | Toplam üretim miktarı |
-| `FROZEN` | smallint |  | Dondurulmuş * |
+| `FROZEN` | smallint |  | Dondurulmuş |
 | `CUSTORDERS` | float |  | Müşteri Siparişleri Tutarı |
 | `USERDEMAND` | float |  | Kullanıcı talepleri miktarı |
 | `UNSIZEDAMOUNT` | float |  | Başlangıç Kullanıcı Tutarı |
@@ -104,7 +104,7 @@ MRP satırları
 | `VARIANTREF` | int |  | Varyant referansı |
 | `OPERATIONREF` | int |  | Operasyon referansı |
 | `WSREF` | int |  | İş İstasyonu referansı |
-| `BOMTYPE` | smallint |  | Reçete türü * |
+| `BOMTYPE` | smallint |  | Reçete türü |
 
 **İlişkiler**
 

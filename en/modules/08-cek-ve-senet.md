@@ -49,29 +49,47 @@ Check and promissory note cards
 | `CANCELLED` | smallint |  | Canceled (0: No, 1: Yes) |
 | `LINEEXCTYP` | smallint |  | Currency type (line) |
 | `TEXTINC` | smallint |  | Has a detailed description (1: Yes, 0: No) |
-| `WFSTATUS` | int |  | Not in use † |
-| `BNBRANCHNO` | varchar | 17 | Bank branch number † |
-| `BNACCOUNTNO` | varchar | 17 | Bank account number † |
-| `DEPTADDR1` | varchar | 51 | Debtor address 1 † |
-| `DEPTADDR2` | varchar | 51 | Debtor address 2 † |
-| `DEPTCITY` | varchar | 21 | Debtor - city name † |
-| `DEPTCITYCODE` | varchar | 13 | Debtor - city code † |
-| `DEPTCOUNTRY` | varchar | 21 | Debtor - country name † |
-| `DEPTCOUNTRYCODE` | varchar | 13 | Debtor - country code † |
-| `DEPTPOSTCODE` | varchar | 11 | Debtor - postal code † |
-| `DEPTTELNRS1` | varchar | 16 | Debtor - phone number 1 † |
-| `DEPTTELNRS2` | varchar | 16 | Debtor - phone number 2 † |
-| `DEPTFAXNR` | varchar | 16 | Debtor - fax number † |
-| `DEPTTOWN` | varchar | 51 | Debtor - district name † |
-| `DEPTTOWNCODE` | varchar | 13 | Debtor - district code † |
-| `DEPTDISTRICT` | varchar | 51 | Debtor - neighborhood name † |
-| `DEPTDISTRICTCODE` | varchar | 13 | Debtor - neighborhood code † |
-| `OPSTAT` | smallint |  | Transaction status † |
-| `PRINTCNT` | smallint |  | Number of printed copies † |
-| `NEWSERINO` | varchar | 31 | New serial no. † |
-| `PROJECTREF` | int |  | Project reference † |
+| `WFSTATUS` | int |  | Not in use |
+| `BNBRANCHNO` | varchar | 17 | Bank branch number |
+| `BNACCOUNTNO` | varchar | 17 | Bank account number |
+| `DEPTADDR1` | varchar | 51 | Debtor address 1 |
+| `DEPTADDR2` | varchar | 51 | Debtor address 2 |
+| `DEPTCITY` | varchar | 21 | Debtor - city name |
+| `DEPTCITYCODE` | varchar | 13 | Debtor - city code |
+| `DEPTCOUNTRY` | varchar | 21 | Debtor - country name |
+| `DEPTCOUNTRYCODE` | varchar | 13 | Debtor - country code |
+| `DEPTPOSTCODE` | varchar | 11 | Debtor - postal code |
+| `DEPTTELNRS1` | varchar | 16 | Debtor - phone number 1 |
+| `DEPTTELNRS2` | varchar | 16 | Debtor - phone number 2 |
+| `DEPTFAXNR` | varchar | 16 | Debtor - fax number |
+| `DEPTTOWN` | varchar | 51 | Debtor - district name |
+| `DEPTTOWNCODE` | varchar | 13 | Debtor - district code |
+| `DEPTDISTRICT` | varchar | 51 | Debtor - neighborhood name |
+| `DEPTDISTRICTCODE` | varchar | 13 | Debtor - neighborhood code |
+| `OPSTAT` | smallint |  | Transaction status |
+| `PRINTCNT` | smallint |  | Number of printed copies |
+| `NEWSERINO` | varchar | 31 | New serial no. |
+| `PROJECTREF` | int |  | Project reference |
+| `TELCODES1` | varchar | 9 | Phone area code 1 |
+| `TELCODES2` | varchar | 9 | Phone area code 2 |
+| `FAXCODE` | varchar | 9 | Fax area code |
+| `AFFECTCOLLATRL` | smallint |  | Affects collateral risk |
+| `COLLATROLLREF` | int |  | Collateral slip reference |
+| `COLLATCARDREF` | int |  | Collateral card reference |
+| `AFFECTRISK` | smallint |  | Affects risk |
+| `TAXNR` | varchar | 51 | Tax number |
+| `IBAN` | varchar | 51 | IBAN |
+| `TRADINGGRP` | varchar | 17 | Trading group |
+| `SALESMANREF` | int |  | Salesperson reference |
+| `KEFIL2` | varchar | 31 | Guarantor 2 |
+| `OFFERREF` | int |  | Quotation reference |
+| `PRINTDATE` | datetime |  | Print date |
+| `STATUS` | smallint |  | Status |
+| `CLTRCURR` | smallint |  | Account transaction currency |
+| `CLTRRATE` | float |  | Account transaction currency rate |
+| `CLTRNET` | float |  | Net amount in account transaction currency |
 
-System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREATEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, CAPIBLOCK_CREADEDDATE, RECSTATUS`
+System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREATEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, CAPIBLOCK_CREADEDDATE, RECSTATUS, ORGLOGOID, GUID`
 
 **Related tables**
 
@@ -127,12 +145,26 @@ Check/note slips
 | `GENEXCTYP` | smallint |  | Currency type (general) |
 | `LINEEXCTYP` | smallint |  | Currency type (line) |
 | `TEXTINC` | smallint |  | Has a detailed description (1: Yes, 0: No) |
-| `WFSTATUS` | int |  | Not in use † |
-| `OPSTAT` | smallint |  | Transaction status † |
-| `INFIDX` | float |  | Inflation index † |
-| `PROJECTREF` | int |  | Project reference † |
+| `WFSTATUS` | int |  | Not in use |
+| `OPSTAT` | smallint |  | Transaction status |
+| `INFIDX` | float |  | Inflation index |
+| `PROJECTREF` | int |  | Project reference |
+| `GENEXP5` | varchar | 51 | General description 5 |
+| `GENEXP6` | varchar | 51 | General description 6 |
+| `AFFECTCOLLATRL` | smallint |  | Affects collateral risk |
+| `COLLATROLLREF` | int |  | Collateral slip reference |
+| `GRPFIRMTRANS` | smallint |  | Intercompany (group company) transaction |
+| `AFFECTRISK` | smallint |  | Affects risk |
+| `FROMBANK` | smallint |  | From bank |
+| `APPROVE` | smallint |  | Approval status |
+| `APPROVEDATE` | datetime |  | Approval date |
+| `SALESMANREF` | int |  | Salesperson reference |
+| `DOCDATE` | datetime |  | Document date |
+| `PRINTDATE` | datetime |  | Print date |
+| `DOCODE` | varchar | 33 | Document number |
+| `STATUS` | smallint |  | Status |
 
-System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREATEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, CAPIBLOCK_CREADEDDATE, RECSTATUS`
+System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREATEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, CAPIBLOCK_CREADEDDATE, RECSTATUS, ORGLOGOID, GUID`
 
 **Related tables**
 
@@ -173,7 +205,12 @@ Check/note transactions
 | `FROMCASH` | smallint |  | From cash desk |
 | `CANCELLED` | smallint |  | Canceled |
 | `LINEEXCTYP` | smallint |  | Currency type (line) |
-| `OPSTAT` | smallint |  | Transaction status † |
+| `OPSTAT` | smallint |  | Transaction status |
+| `AFFECTCOLLATRL` | smallint |  | Affects collateral risk |
+| `AFFECTRISK` | smallint |  | Affects risk |
+| `FROMBANK` | smallint |  | From bank |
+| `CLACCREF` | int |  | Account's GL account reference |
+| `CLCOSTREF` | int |  | AR/AP account cost center reference |
 
 **Related tables**
 
@@ -200,13 +237,13 @@ Partial collections and payments of checks/notes *
 | `PAYTYPE` | smallint |  | Payment type * |
 | `BNACCREF` | int |  | Bank account reference |
 | `CSHACCREF` | int |  | Cash desk reference * |
-| `CASHTRNSREF` | int |  | Cash desk transaction reference * |
+| `CASHTRNSREF` | int |  | Cash desk transaction reference |
 | `BNFCREF` | int |  | Bank slip reference * |
-| `CLFCREF` | int |  | Customer/vendor account slip reference * |
+| `CLFCREF` | int |  | Customer/vendor account slip reference |
 | `CSREF` | int |  | Check / note card reference |
 | `DATE_` | datetime |  | Date |
 | `AMOUNT` | float |  | Quantity/amount |
-| `DUEDIFFAMNT` | float |  | Late charge amount * |
+| `DUEDIFFAMNT` | float |  | Late charge amount |
 | `TRCURR` | smallint |  | TC type |
 | `TRRATE` | float |  | Transaction currency exchange rate |
 | `TRNET` | float |  | Transaction currency amount |

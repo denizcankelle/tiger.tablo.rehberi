@@ -8,10 +8,10 @@
 | [`LG_XXX_XX_INVOICEINTEL`](#lg_xxx_xx_invoiceintel) | Additional invoice information |
 | [`LG_XXX_XX_INVOICEEXCH`](#lg_xxx_xx_invoiceexch) | Invoice totals in the additional currency * |
 | [`LG_XXX_XX_PRODUCER`](#lg_xxx_xx_producer) | Additional farmer receipt information |
-| [`LG_XXX_PRODUCERPARAMS`](#lg_xxx_producerparams) | Farmer receipt deduction parameters * |
-| [`LG_XXX_XX_OKCINFO`](#lg_xxx_xx_okcinfo) | Receipt information from payment recording devices (ÖKC, fiscal cash register) * |
-| [`LG_XXX_XX_INSTALCARD`](#lg_xxx_xx_instalcard) | Installment cards * |
-| [`LG_XXX_XX_GUARANTOR`](#lg_xxx_xx_guarantor) | Installment sale guarantors * |
+| [`LG_XXX_PRODUCERPARAMS`](#lg_xxx_producerparams) | Farmer receipt deduction parameters |
+| [`LG_XXX_XX_OKCINFO`](#lg_xxx_xx_okcinfo) | Receipt information from payment recording devices (ÖKC, fiscal cash register) |
+| [`LG_XXX_XX_INSTALCARD`](#lg_xxx_xx_instalcard) | Installment cards |
+| [`LG_XXX_XX_GUARANTOR`](#lg_xxx_xx_guarantor) | Installment sale guarantors |
 | [`LG_XXX_UTILINVMTCH`](#lg_xxx_utilinvmtch) | Invoice matching definitions * |
 | [`LG_XXX_UTILINVMTCHLN`](#lg_xxx_utilinvmtchln) | Invoice matching lines * |
 
@@ -86,32 +86,82 @@ Invoice headers
 | `TRADINGGRP` | varchar | 17 | Trading group |
 | `TEXTINC` | smallint |  | Has a detailed description (1: Yes, 0: No) |
 | `FACTORYNR` | smallint |  | Factory number |
-| `TIME_` | int |  | Time † |
-| `SOURCECOSTGRP` | smallint |  | Warehouse cost group † |
-| `WFSTATUS` | int |  | Not in use † |
-| `SHIPINFOREF` | int |  | Delivery information reference † |
-| `DISTORDERREF` | int |  | Distribution order reference † |
-| `SENDCNT` | smallint |  | Number sent † |
-| `DLVCLIENT` | smallint |  | Delivery address customer type † |
-| `COSTOFSALEFCREF` | int |  | Cost of goods sold, journal slip † |
-| `OPSTAT` | smallint |  | Transaction status † |
-| `DOCTRACKINGNR` | varchar | 21 | Document tracking number † |
-| `TOTALADDTAX` | float |  | Additional tax total † |
-| `PAYMENTTYPE` | smallint |  | Payment type † |
-| `INFIDX` | float |  | Inflation index † |
-| `ACCOUNTEDCNT` | smallint |  | G/L posting count † |
-| `ORGLOGOID` | varchar | 25 | Data center † |
-| `FROMEXIM` | smallint |  | Import/export relation † |
-| `FRGTYPCOD` | varchar | 13 | Transport type code † |
-| `EXIMFCTYPE` | smallint |  | Import/export slip type † |
-| `FROMORDWITHPAY` | smallint |  | From an order with payment? † |
-| `PROJECTREF` | int |  | Project reference † |
-| `WFLOWCRDREF` | int |  | Workflow card reference † |
-| `STATUS` | smallint |  | Status † |
-| `GUID` | varchar |  | Unique record identifier; used as the ETTN (unique e-document number) in e-documents * ‡ |
-| `EINVOICE` | smallint |  | e-Document type (0: Paper, 1: e-invoice (e-Fatura), 2: e-archive invoice ("e-Arşiv")) * ‡ |
-| `PROFILEID` | smallint |  | e-invoice (e-Fatura) scenario (1: Basic, 2: Commercial) * ‡ |
-| `ESTATUS` | smallint |  | e-invoice (e-Fatura) status * ‡ |
+| `TIME_` | int |  | Time |
+| `SOURCECOSTGRP` | smallint |  | Warehouse cost group |
+| `WFSTATUS` | int |  | Not in use |
+| `SHIPINFOREF` | int |  | Delivery information reference |
+| `DISTORDERREF` | int |  | Distribution order reference |
+| `SENDCNT` | smallint |  | Number sent |
+| `DLVCLIENT` | smallint |  | Delivery address customer type |
+| `COSTOFSALEFCREF` | int |  | Cost of goods sold, journal slip |
+| `OPSTAT` | smallint |  | Transaction status |
+| `DOCTRACKINGNR` | varchar | 21 | Document tracking number |
+| `TOTALADDTAX` | float |  | Additional tax total |
+| `PAYMENTTYPE` | smallint |  | Payment type |
+| `INFIDX` | float |  | Inflation index |
+| `ACCOUNTEDCNT` | smallint |  | G/L posting count |
+| `ORGLOGOID` | varchar | 25 | Data center |
+| `FROMEXIM` | smallint |  | Import/export relation |
+| `FRGTYPCOD` | varchar | 13 | Transport type code |
+| `EXIMFCTYPE` | smallint |  | Import/export slip type |
+| `FROMORDWITHPAY` | smallint |  | From an order with payment? |
+| `PROJECTREF` | int |  | Project reference |
+| `WFLOWCRDREF` | int |  | Workflow card reference |
+| `STATUS` | smallint |  | Status |
+| `GUID` | varchar |  | Unique record identifier; used as the ETTN (unique e-document number) in e-documents |
+| `EINVOICE` | smallint |  | e-Document type (0: Paper, 1: e-invoice (e-Fatura), 2: e-archive invoice ("e-Arşiv")) * |
+| `PROFILEID` | smallint |  | e-invoice (e-Fatura) scenario (1: Basic, 2: Commercial) |
+| `ESTATUS` | smallint |  | e-invoice (e-Fatura) status |
+| `GENEXP6` | varchar | 51 | General description 6 |
+| `DEDUCTIONPART1` | smallint |  | Withholding rate (numerator) |
+| `DEDUCTIONPART2` | smallint |  | Withholding rate (denominator) |
+| `FROMBANK` | smallint |  | From bank |
+| `BNTRANSREF` | int |  | Bank transaction reference |
+| `AFFECTCOLLATRL` | smallint |  | Affects collateral risk |
+| `GRPFIRMTRANS` | smallint |  | Intercompany (group company) transaction |
+| `AFFECTRISK` | smallint |  | Affects risk |
+| `PASSPORTNO` | varchar | 51 | Passport number |
+| `CREDITCARDNO` | varchar | 17 | Credit card number |
+| `REFLECTED` | smallint |  | Reflected |
+| `REFLACCFICHEREF` | int |  | Reflection accounting voucher reference |
+| `CREDITCARDNUM` | varchar | 17 | Credit card number |
+| `APPROVE` | smallint |  | Approval status |
+| `APPROVEDATE` | datetime |  | Approval date |
+| `DOCDATE` | datetime |  | Document date |
+| `ESTARTDATE` | datetime |  | Invoice period start date |
+| `EENDDATE` | datetime |  | Invoice period end date |
+| `EDESCRIPTION` | varchar | 51 | Invoice period description |
+| `EDURATION` | float |  | Invoice period duration |
+| `EDURATIONTYPE` | smallint |  | Invoice period duration unit |
+| `DEVIR` | smallint |  | Carry-forward |
+| `COSFCREFUFRS` | int |  | Cost of sales accounting voucher reference (IFRS) |
+| `GLOBALID` | varchar | 51 | Global identifier |
+| `TOTALSERVICES` | float |  | Total services |
+| `FROMLEASING` | smallint |  | Created from leasing |
+| `CANCELEXP` | varchar | 251 | Cancellation explanation |
+| `VATEXCEPTREASON` | varchar | 201 | VAT exemption reason |
+| `CAMPAIGNCODE` | varchar | 25 | Campaign code |
+| `FROMEXCHDIFF` | smallint |  | Created from exchange difference process |
+| `EINVOICETYP` | smallint |  | E-Invoice type |
+| `VATEXCEPTCODE` | varchar | 11 | VAT exemption code |
+| `OFFERREF` | int |  | Quotation reference |
+| `ATAXEXCEPTREASON` | varchar | 201 | Additional tax exemption reason |
+| `ATAXEXCEPTCODE` | varchar | 11 | Additional tax exemption code |
+| `INSTEADOFDESP` | smallint |  | Serves as a delivery note |
+| `OKCFICHE` | smallint |  | Cash register (ÖKC) receipt |
+| `CANCELDATE` | datetime |  | Cancellation date |
+| `FRGTYPDESC` | varchar | 251 | Transport type description |
+| `PRINTDATE` | datetime |  | Print date |
+| `DELIVERCODE` | varchar | 11 | Delivery code |
+| `ESENDDATE` | datetime |  | E-Document sending date |
+| `ELECTDOC` | smallint |  | Electronic document |
+| `EPRINTCNT` | smallint |  | E-Document print count |
+| `CLNOTREFLAACCREF` | int |  | GL account reference when not reflected to the account |
+| `CLNOTREFLACNTRREF` | int |  | Counter GL account reference when not reflected to the account |
+| `ESENDTIME` | int |  | E-Document sending time |
+| `COSFCREFINFL` | int |  | Cost of sales accounting voucher reference (inflation accounting) |
+| `YTBDATE` | datetime |  | Investment incentive certificate date |
+| `YTBNO` | varchar | 7 | Investment incentive certificate number |
 
 System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREATEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, CAPIBLOCK_CREADEDDATE, RECSTATUS`
 
@@ -230,14 +280,26 @@ Additional farmer receipt information
 | `KOMKDVCREF` | int |  | Commission VAT cost center reference |
 | `BAGKURCREF` | int |  | "Bağ-Kur" deduction cost center reference |
 | `KOMENTRY` | smallint |  | Commission entry |
-| `EK1PER` | float |  | Additional deduction 1 rate (%) † |
-| `EK2PER` | float |  | Additional deduction 2 rate (%) † |
-| `EK1` | float |  | Additional deduction 1 amount † |
-| `EK2` | float |  | Additional deduction 2 amount † |
-| `EK1ACCREF` | int |  | Additional deduction 1 G/L account code † |
-| `EK2ACCREF` | int |  | Additional deduction 2 G/L account code † |
-| `EK1CREF` | int |  | Additional deduction 1 cost center code † |
-| `EK2CREF` | int |  | Additional deduction 2 cost center code † |
+| `EK1PER` | float |  | Additional deduction 1 rate (%) |
+| `EK2PER` | float |  | Additional deduction 2 rate (%) |
+| `EK1` | float |  | Additional deduction 1 amount |
+| `EK2` | float |  | Additional deduction 2 amount |
+| `EK1ACCREF` | int |  | Additional deduction 1 G/L account code |
+| `EK2ACCREF` | int |  | Additional deduction 2 G/L account code |
+| `EK1CREF` | int |  | Additional deduction 1 cost center code |
+| `EK2CREF` | int |  | Additional deduction 2 cost center code |
+| `EK3` | float |  | Additional 3 amount |
+| `EK4` | float |  | Additional 4 amount |
+| `EK5` | float |  | Additional 5 amount |
+| `EK3PER` | float |  | Additional 3 rate (%) |
+| `EK4PER` | float |  | Additional 4 rate (%) |
+| `EK5PER` | float |  | Additional 5 rate (%) |
+| `EK3ACCREF` | int |  | Additional 3 GL account reference |
+| `EK4ACCREF` | int |  | Additional 4 GL account reference |
+| `EK5ACCREF` | int |  | Additional 5 GL account reference |
+| `EK3CREF` | int |  | Additional 3 cost center reference |
+| `EK4CREF` | int |  | Additional 4 cost center reference |
+| `EK5CREF` | int |  | Additional 5 cost center reference |
 
 **Related tables**
 
@@ -263,7 +325,7 @@ Additional farmer receipt information
 
 ## LG_XXX_PRODUCERPARAMS
 
-Farmer receipt deduction parameters *
+Farmer receipt deduction parameters
 
 **Fields**
 
@@ -271,11 +333,11 @@ Farmer receipt deduction parameters *
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
 | `LINENR` | smallint |  | Line number |
-| `DIVNR` | smallint |  | Division number * |
-| `WHNR` | smallint |  | Warehouse number * |
-| `STOPAJPER1` | float |  | Withholding tax rate 1 * |
-| `STOPAJPER2` | float |  | Withholding tax rate 2 * |
-| `STOPAJPER3` | float |  | Withholding tax rate 3 * |
+| `DIVNR` | smallint |  | Division number |
+| `WHNR` | smallint |  | Warehouse number |
+| `STOPAJPER1` | float |  | Withholding tax rate 1 |
+| `STOPAJPER2` | float |  | Withholding tax rate 2 |
+| `STOPAJPER3` | float |  | Withholding tax rate 3 |
 | `BORSAPER` | float |  | Commodity exchange deduction (%) |
 | `BAGKURPER` | float |  | "Bağ-Kur" (social security for the self-employed) deduction (%) |
 | `KOMISYONPER` | float |  | Commission (%) |
@@ -283,14 +345,14 @@ Farmer receipt deduction parameters *
 | `SSDFPER` | float |  | SSDF (%) |
 | `EK1PER` | float |  | Additional deduction 1 rate (%) |
 | `EK2PER` | float |  | Additional deduction 2 rate (%) |
-| `EK3PER` | float |  | Additional deduction 3 rate (%) * |
-| `EK4PER` | float |  | Additional deduction 4 rate (%) * |
-| `EK5PER` | float |  | Additional deduction 5 rate (%) * |
+| `EK3PER` | float |  | Additional deduction 3 rate (%) |
+| `EK4PER` | float |  | Additional deduction 4 rate (%) |
+| `EK5PER` | float |  | Additional deduction 5 rate (%) |
 | `BORSAMAXVALUE` | float |  | Upper limit of the commodity exchange deduction * |
 
 ## LG_XXX_XX_OKCINFO
 
-Receipt information from payment recording devices (ÖKC, fiscal cash register) *
+Receipt information from payment recording devices (ÖKC, fiscal cash register)
 
 **Fields**
 
@@ -299,18 +361,18 @@ Receipt information from payment recording devices (ÖKC, fiscal cash register) 
 | `LOGICALREF` | int |  | Record number |
 | `INVOICEREF` | int |  | Invoice reference |
 | `FICHETYPE` | smallint |  | Slip type |
-| `FICHENUMBER` | varchar |  | Slip number * |
+| `FICHENUMBER` | varchar |  | Slip number |
 | `DATE_` | datetime |  | Date |
 | `TIME_` | int |  | Time |
-| `SERIALNUMBER` | varchar |  | Serial number * |
-| `ZNUMBER` | varchar |  | Z report number * |
+| `SERIALNUMBER` | varchar |  | Serial number |
+| `ZNUMBER` | varchar |  | Z report number |
 | `FIXEDVALUE` | varchar |  | Fixed value * |
 | `LINENR` | smallint |  | Line number |
-| `STFREF` | int |  | Material slip reference * |
+| `STFREF` | int |  | Material slip reference |
 
 ## LG_XXX_XX_INSTALCARD
 
-Installment cards *
+Installment cards
 
 **Fields**
 
@@ -350,7 +412,7 @@ System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOU
 
 ## LG_XXX_XX_GUARANTOR
 
-Installment sale guarantors *
+Installment sale guarantors
 
 **Fields**
 
@@ -375,8 +437,8 @@ Installment sale guarantors *
 | `TAXNR` | varchar |  | Tax number |
 | `TAXOFFICE` | varchar |  | Tax office |
 | `TAXOFFCODE` | varchar |  | Tax office code |
-| `BANKBRANCHS` | varchar |  | Bank branch * |
-| `BANKACCOUNTS` | varchar |  | Bank account * |
+| `BANKBRANCHS` | varchar |  | Bank branch |
+| `BANKACCOUNTS` | varchar |  | Bank account |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
@@ -411,6 +473,6 @@ Invoice matching lines *
 | `UIMTCHTBLREF` | int |  | Invoice matching definition reference * |
 | `SERVICEREF` | int |  | Service card reference * |
 | `SERVICENO` | varchar |  | Service number * |
-| `TAXRATE` | float |  | Tax rate * |
+| `TAXRATE` | float |  | Tax rate |
 | `PROJECTREF` | int |  | Project reference |
 | `BRANCH` | smallint |  | Division |

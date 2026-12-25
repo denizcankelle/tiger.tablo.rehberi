@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LG_XXX_EMUHACC table: Chart of accounts | Logo Tiger</title>
-<meta name="description" content="Logo Tiger table LG_XXX_EMUHACC: Chart of accounts. Descriptions and types of its 28 fields: LOGICALREF, ACTIVE, CODE, DEFINITION_, EXTNAME, SPECODE.">
+<meta name="description" content="Logo Tiger table LG_XXX_EMUHACC: Chart of accounts. Descriptions and types of its 36 fields: LOGICALREF, ACTIVE, CODE, DEFINITION_, EXTNAME, SPECODE.">
 <link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_EMUHACC.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_EMUHACC.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_EMUHACC.html">
@@ -39,17 +39,25 @@
 <tr><td><code>CENTERCTRL</code></td><td>Cost center control</td><td>smallint</td></tr>
 <tr><td><code>EXTENREF</code></td><td>File extension reference</td><td>int</td></tr>
 <tr><td><code>ORGLOGICALREF</code></td><td>Original record reference</td><td>int</td></tr>
-<tr><td><code>WFSTATUS</code></td><td>Not in use †</td><td>int</td></tr>
-<tr><td><code>POSTINGONLY</code></td><td>Not in use †</td><td>smallint</td></tr>
-<tr><td><code>CATEGORY</code></td><td>Not in use †</td><td>int</td></tr>
-<tr><td><code>FTFLAGS</code></td><td>Not in use †</td><td>varchar (51)</td></tr>
-<tr><td><code>MONETARY</code></td><td>Monetary / non-monetary †</td><td>smallint</td></tr>
-<tr><td><code>PROJECTCTRL</code></td><td>Project control (0=Continue; 1=Warn the user; 2=Stop the transaction) †</td><td>smallint</td></tr>
-<tr><td><code>NOTINFLATED</code></td><td>Inflation calculation flag (0=Combine; 1=Do not combine) †</td><td>smallint</td></tr>
-<tr><td><code>CURRDIFFDEBTREF</code></td><td>EMUHACC LOGICALREF †</td><td>int</td></tr>
-<tr><td><code>INFDIFFACCREF</code></td><td>Inflation difference account reference †</td><td>int</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Not in use</td><td>int</td></tr>
+<tr><td><code>POSTINGONLY</code></td><td>Not in use</td><td>smallint</td></tr>
+<tr><td><code>CATEGORY</code></td><td>Not in use</td><td>int</td></tr>
+<tr><td><code>FTFLAGS</code></td><td>Not in use</td><td>varchar (51)</td></tr>
+<tr><td><code>MONETARY</code></td><td>Monetary / non-monetary</td><td>smallint</td></tr>
+<tr><td><code>PROJECTCTRL</code></td><td>Project control (0=Continue; 1=Warn the user; 2=Stop the transaction)</td><td>smallint</td></tr>
+<tr><td><code>NOTINFLATED</code></td><td>Inflation calculation flag (0=Combine; 1=Do not combine)</td><td>smallint</td></tr>
+<tr><td><code>CURRDIFFDEBTREF</code></td><td>EMUHACC LOGICALREF</td><td>int</td></tr>
+<tr><td><code>INFDIFFACCREF</code></td><td>Inflation difference account reference</td><td>int</td></tr>
+<tr><td><code>CCURRENCY</code></td><td>Currency type</td><td>smallint</td></tr>
+<tr><td><code>CURRATETYPE</code></td><td>Exchange rate type</td><td>smallint</td></tr>
+<tr><td><code>TAXNR</code></td><td>Tax number</td><td>varchar (12)</td></tr>
+<tr><td><code>SPECODE2 … SPECODE5</code></td><td>Special code (4 fields)</td><td>varchar (11)</td></tr>
+<tr><td><code>TCKNO</code></td><td>Turkish national ID number</td><td>varchar (16)</td></tr>
+<tr><td><code>ISPERSCOMP</code></td><td>Sole proprietorship</td><td>smallint</td></tr>
+<tr><td><code>TEXTINC</code></td><td>Has attached text</td><td>smallint</td></tr>
+<tr><td><code>TEXTINCENG</code></td><td>Has attached english text</td><td>smallint</td></tr>
 </tbody></table>
-<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS</code></p>
+<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, GUID</code></p>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>CENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>

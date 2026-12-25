@@ -1,0 +1,15 @@
+-- Mizan: muhasebe hesaplarının borç, alacak ve bakiyesi
+-- Yalnızca hareket gören hesaplar gelir. Kapanış fişi kesilmiş dönemde BIT tarihini kapanıştan önce seçin.
+WITH P AS (
+    SELECT CAST('2026-01-01' AS date) AS BAS, CAST('2026-12-31' AS date) AS BIT
+)
+SELECT h.CODE AS HESAP_KODU, h.DEFINITION_ AS HESAP_ADI,
+       SUM(s.DEBIT) AS BORC, SUM(s.CREDIT) AS ALACAK,
+       CASE WHEN SUM(s.DEBIT) > SUM(s.CREDIT) THEN SUM(s.DEBIT) - SUM(s.CREDIT) ELSE 0 END AS BORC_BAKIYE,
+       CASE WHEN SUM(s.CREDIT) > SUM(s.DEBIT) THEN SUM(s.CREDIT) - SUM(s.DEBIT) ELSE 0 END AS ALACAK_BAKIYE
+FROM LG_001_01_EMFLINE s
+JOIN P ON s.DATE_ BETWEEN P.BAS AND P.BIT
+JOIN LG_001_EMUHACC h ON h.LOGICALREF = s.ACCOUNTREF
+WHERE s.CANCELLED = 0
+GROUP BY h.CODE, h.DEFINITION_
+ORDER BY h.CODE;

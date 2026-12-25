@@ -9,14 +9,14 @@
 | [`LG_XXX_DISTROUTING`](#lg_xxx_distrouting) | Distribution routes |
 | [`LG_XXX_DISTROUTLINE`](#lg_xxx_distroutline) | Distribution route lines |
 | [`LG_XXX_DISTVEHICLE`](#lg_xxx_distvehicle) | Distribution vehicles |
-| [`LG_XXX_VEHICLECLSHIP`](#lg_xxx_vehicleclship) | Vehicle days by customer/vendor account or shipping address * |
-| [`LG_XXX_VEHICLEWHOUSE`](#lg_xxx_vehiclewhouse) | Warehouse shipping days of vehicles * |
-| [`L_DRIVERS`](#l_drivers) | Drivers * |
+| [`LG_XXX_VEHICLECLSHIP`](#lg_xxx_vehicleclship) | Vehicle days by customer/vendor account or shipping address |
+| [`LG_XXX_VEHICLEWHOUSE`](#lg_xxx_vehiclewhouse) | Warehouse shipping days of vehicles |
+| [`L_DRIVERS`](#l_drivers) | Drivers |
 | [`L_SHPAGENT`](#l_shpagent) | Carrier (shipping) companies |
 | [`L_SHPTYPES`](#l_shptypes) | Delivery methods |
-| [`L_PCKCODES`](#l_pckcodes) | Package/container codes * |
-| [`LG_XXX_XX_UETDSVOYAGE`](#lg_xxx_xx_uetdsvoyage) | U-ETDS (Turkish electronic transport monitoring system) trip notifications * |
-| [`LG_XXX_XX_UETDSCARGOINFO`](#lg_xxx_xx_uetdscargoinfo) | U-ETDS (Turkish electronic transport monitoring system) load information * |
+| [`L_PCKCODES`](#l_pckcodes) | Package/container codes |
+| [`LG_XXX_XX_UETDSVOYAGE`](#lg_xxx_xx_uetdsvoyage) | U-ETDS (Turkish electronic transport monitoring system) trip notifications |
+| [`LG_XXX_XX_UETDSCARGOINFO`](#lg_xxx_xx_uetdscargoinfo) | U-ETDS (Turkish electronic transport monitoring system) load information |
 
 ## LG_XXX_XX_DISTORD
 
@@ -48,7 +48,7 @@ Distribution orders
 | `FACTORY` | smallint |  | Factory |
 | `PRINTCNT` | smallint |  | Print count |
 | `GUID` | varchar |  | Unique record identifier (GUID) |
-| `PRINTDATE` | datetime |  | Print date * |
+| `PRINTDATE` | datetime |  | Print date |
 
 System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF`
 
@@ -118,13 +118,13 @@ Distribution order lines
 | `AFFECTCOLLATRL` | smallint |  | Affects collateral risk (0: Does not affect, 1: Affects) |
 | `VARIANTREF` | int |  | Variant reference |
 | `AFFECTRISK` | smallint |  | Affects risk |
-| `PLNSHIPDAY` | smallint |  | Planned shipping day * |
-| `PLNSHIPTIME` | int |  | Planned shipping hour * |
-| `ACTSHIPDAY` | smallint |  | Actual shipping day * |
-| `ACTSHIPTIME` | int |  | Actual shipping hour * |
-| `DISTANCE` | float |  | Distance * |
+| `PLNSHIPDAY` | smallint |  | Planned shipping day |
+| `PLNSHIPTIME` | int |  | Planned shipping hour |
+| `ACTSHIPDAY` | smallint |  | Actual shipping day |
+| `ACTSHIPTIME` | int |  | Actual shipping hour |
+| `DISTANCE` | float |  | Distance |
 | `PREPSTATUS` | smallint |  | Preparation status * |
-| `DISTROUTELNREF` | int |  | Distribution route line reference * |
+| `DISTROUTELNREF` | int |  | Distribution route line reference |
 | `GUID` | varchar |  | Unique record identifier (GUID) |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
@@ -254,7 +254,7 @@ System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOU
 
 ## LG_XXX_VEHICLECLSHIP
 
-Vehicle days by customer/vendor account or shipping address *
+Vehicle days by customer/vendor account or shipping address
 
 **Fields**
 
@@ -265,14 +265,14 @@ Vehicle days by customer/vendor account or shipping address *
 | `CLCARDREF` | int |  | Customer/vendor account reference |
 | `SHIPINFOREF` | int |  | Delivery information reference |
 | `DAYNR` | smallint |  | Day number * |
-| `SHIPBEGTIME` | int |  | Shipping start time * |
-| `SHIPENDTIME` | int |  | Shipping end time * |
+| `SHIPBEGTIME` | int |  | Shipping start time |
+| `SHIPENDTIME` | int |  | Shipping end time |
 | `CANGO` | smallint |  | Shipping possible * |
 | `LINENR` | smallint |  | Line number |
 
 ## LG_XXX_VEHICLEWHOUSE
 
-Warehouse shipping days of vehicles *
+Warehouse shipping days of vehicles
 
 **Fields**
 
@@ -280,26 +280,26 @@ Warehouse shipping days of vehicles *
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
 | `VEHICLEREF` | int |  | Tool reference |
-| `WHOUSENR` | smallint |  | Warehouse number * |
+| `WHOUSENR` | smallint |  | Warehouse number |
 | `DAYNR` | smallint |  | Day number * |
-| `SHIPBEGTIME` | int |  | Shipping start time * |
-| `SHIPENDTIME` | int |  | Shipping end time * |
+| `SHIPBEGTIME` | int |  | Shipping start time |
+| `SHIPENDTIME` | int |  | Shipping end time |
 | `LINENR` | smallint |  | Line number |
 
 ## L_DRIVERS
 
-Drivers *
+Drivers
 
 **Fields**
 
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
-| `TCNO` | varchar |  | Turkish national ID number * |
+| `TCNO` | varchar |  | Turkish national ID number |
 | `NAME` | varchar |  | Name/description |
-| `SURNAME` | varchar |  | Last name * |
-| `PLATENUM` | varchar |  | License plate * |
-| `CHASSISNUM` | varchar |  | Trailer/chassis number * |
+| `SURNAME` | varchar |  | Last name |
+| `PLATENUM` | varchar |  | License plate |
+| `CHASSISNUM` | varchar |  | Trailer/chassis number |
 
 ## L_SHPAGENT
 
@@ -315,6 +315,27 @@ Carrier (shipping) companies
 | `EMAIL` | varchar |  | E-mail address |
 | `WEBADDR` | varchar |  | Website address |
 | `TRACKINGFORM` | varchar |  | Tracking form |
+| `ADDR1` | varchar | 51 | Address line 1 |
+| `ADDR2` | varchar | 51 | Address line 2 |
+| `CITY` | varchar | 41 | City |
+| `CITYCODE` | varchar | 13 | City code |
+| `COUNTRY` | varchar | 41 | Country |
+| `COUNTRYCODE` | varchar | 13 | Country code |
+| `TOWN` | varchar | 51 | District |
+| `TOWNCODE` | varchar | 13 | District code |
+| `DISTRICT` | varchar | 51 | Neighborhood |
+| `DISTRICTCODE` | varchar | 13 | District code |
+| `POSTCODE` | varchar | 21 | Postal code |
+| `TELNRS1` | varchar | 16 | Phone number 1 |
+| `TELNRS2` | varchar | 16 | Phone number 2 |
+| `FAXNR` | varchar | 16 | Fax number |
+| `INCHARGE` | varchar | 21 | Contact person |
+| `CLANGUAGE` | smallint |  | Language |
+| `TAXNR` | varchar | 21 | Tax number |
+| `TCNO` | varchar | 21 | Turkish national ID number |
+| `DEFINITION_` | varchar | 201 | Description |
+| `NAME` | varchar | 31 | Name |
+| `SURNAME` | varchar | 31 | Last name |
 
 ## L_SHPTYPES
 
@@ -327,82 +348,84 @@ Delivery methods
 | `LOGICALREF` | int |  | Record number |
 | `SCODE` | varchar |  | Shipping type code |
 | `SDEF` | varchar |  | Shipping type description |
+| `SDEF2` | varchar | 51 | Shipment type description 2 |
+| `EDICODE` | varchar | 13 | EDI code |
 
 ## L_PCKCODES
 
-Package/container codes *
+Package/container codes
 
 **Fields**
 
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
-| `PCODE` | varchar |  | Code * |
-| `PDEF` | varchar |  | Description * |
-| `PDEF2` | varchar |  | Description 2 * |
-| `EDICODE` | varchar |  | EDI code * |
+| `PCODE` | varchar |  | Package type code |
+| `PDEF` | varchar |  | Description |
+| `PDEF2` | varchar |  | Description 2 |
+| `EDICODE` | varchar |  | EDI code |
 
 ## LG_XXX_XX_UETDSVOYAGE
 
-U-ETDS (Turkish electronic transport monitoring system) trip notifications *
+U-ETDS (Turkish electronic transport monitoring system) trip notifications
 
 **Fields**
 
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
-| `PLATENR1` | varchar |  | License plate 1 * |
-| `DRIVERTCNO1` | varchar |  | Driver's Turkish national ID number 1 * |
-| `PLATENR2` | varchar |  | License plate 2 * |
-| `DRIVERTCNO2` | varchar |  | Driver's Turkish national ID number 2 * |
-| `VOYAGEBEGDATE` | datetime |  | Trip start date * |
-| `VOYAGEBEGTIME` | int |  | Trip start time * |
-| `VOYAGEENDDATE` | datetime |  | Trip end date * |
-| `VOYAGEENDTIME` | int |  | Trip end time * |
-| `FIRMVOYAGENO` | varchar |  | Company trip number * |
-| `VOYAGEID` | varchar |  | Trip ID * |
-| `GENEXP` | varchar |  | General description * |
+| `PLATENR1` | varchar |  | License plate 1 |
+| `DRIVERTCNO1` | varchar |  | Driver's Turkish national ID number 1 |
+| `PLATENR2` | varchar |  | License plate 2 |
+| `DRIVERTCNO2` | varchar |  | Driver's Turkish national ID number 2 |
+| `VOYAGEBEGDATE` | datetime |  | Trip start date |
+| `VOYAGEBEGTIME` | int |  | Trip start time |
+| `VOYAGEENDDATE` | datetime |  | Trip end date |
+| `VOYAGEENDTIME` | int |  | Trip end time |
+| `FIRMVOYAGENO` | varchar |  | Company trip number |
+| `VOYAGEID` | varchar |  | Trip ID |
+| `GENEXP` | varchar |  | General description |
 
 System fields: `RECSTATUS, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC`
 
 ## LG_XXX_XX_UETDSCARGOINFO
 
-U-ETDS (Turkish electronic transport monitoring system) load information *
+U-ETDS (Turkish electronic transport monitoring system) load information
 
 **Fields**
 
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
-| `VOYAGEREF` | int |  | Trip reference * |
+| `VOYAGEREF` | int |  | Trip reference |
 | `TRANSPORTTYPE` | smallint |  | Transport type * |
-| `LOADCNTRYCODE` | varchar |  | Loading country code * |
-| `LOADCNTRYDEF` | varchar |  | Loading country * |
-| `LOADCITYCODE` | varchar |  | Loading province code * |
-| `LOADCITYDEF` | varchar |  | Loading province * |
-| `LOADDSTRCTCODE` | varchar |  | Loading district code * |
-| `LOADDSTRCTDEF` | varchar |  | Loading district * |
-| `UNLOADCNTRYCODE` | varchar |  | Unloading country code * |
-| `UNLOADCNTRYDEF` | varchar |  | Unloading country * |
-| `UNLOADCITYCODE` | varchar |  | Unloading province code * |
-| `UNLOADCITYDEF` | varchar |  | Unloading province * |
-| `UNLOADDSTRCTCODE` | varchar |  | Unloading district code * |
-| `UNLOADDSTRCTDEF` | varchar |  | Unloading district * |
-| `LOADDATE` | datetime |  | Loading date * |
-| `LOADTIME` | int |  | Loading time * |
-| `UNLOADDATE` | datetime |  | Unloading date * |
-| `UNLOADTIME` | int |  | Unloading time * |
-| `LOADTYPE` | varchar |  | Load type * |
-| `LOADTYPEDEF` | varchar |  | Load type description * |
-| `LOADAMOUNT` | float |  | Load quantity * |
-| `LOADUNIT` | varchar |  | Load unit * |
+| `LOADCNTRYCODE` | varchar |  | Loading country code |
+| `LOADCNTRYDEF` | varchar |  | Loading country |
+| `LOADCITYCODE` | varchar |  | Loading province code |
+| `LOADCITYDEF` | varchar |  | Loading province |
+| `LOADDSTRCTCODE` | varchar |  | Loading district code |
+| `LOADDSTRCTDEF` | varchar |  | Loading district |
+| `UNLOADCNTRYCODE` | varchar |  | Unloading country code |
+| `UNLOADCNTRYDEF` | varchar |  | Unloading country |
+| `UNLOADCITYCODE` | varchar |  | Unloading province code |
+| `UNLOADCITYDEF` | varchar |  | Unloading province |
+| `UNLOADDSTRCTCODE` | varchar |  | Unloading district code |
+| `UNLOADDSTRCTDEF` | varchar |  | Unloading district |
+| `LOADDATE` | datetime |  | Loading date |
+| `LOADTIME` | int |  | Loading time |
+| `UNLOADDATE` | datetime |  | Unloading date |
+| `UNLOADTIME` | int |  | Unloading time |
+| `LOADTYPE` | varchar |  | Load type |
+| `LOADTYPEDEF` | varchar |  | Load type description |
+| `LOADAMOUNT` | float |  | Load quantity |
+| `LOADUNIT` | varchar |  | Load unit |
 | `TRANSPORTMODE` | smallint |  | Transport mode * |
-| `UNCODE` | varchar |  | UN (dangerous goods) code * |
-| `UNDEF` | varchar |  | UN code description * |
-| `SENDERTITLE` | varchar |  | Sender title * |
-| `SENDERTAXNO` | varchar |  | Sender tax number * |
-| `BUYERTITLE` | varchar |  | Receiver title * |
-| `BUYERTAXNO` | varchar |  | Receiver tax number * |
+| `UNCODE` | varchar |  | UN (dangerous goods) code |
+| `UNDEF` | varchar |  | UN code description |
+| `SENDERTITLE` | varchar |  | Sender title |
+| `SENDERTAXNO` | varchar |  | Sender tax number |
+| `BUYERTITLE` | varchar |  | Receiver title |
+| `BUYERTAXNO` | varchar |  | Receiver tax number |
 | `FIRMCARGONO` | varchar |  | Company load number * |
 | `LINEEXP` | varchar |  | Line description |
 | `CARGOID` | varchar |  | Load ID * |

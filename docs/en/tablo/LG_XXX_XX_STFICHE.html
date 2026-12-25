@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LG_XXX_XX_STFICHE table: Headers of material slips and delivery notes | Logo Tiger</title>
-<meta name="description" content="Logo Tiger table LG_XXX_XX_STFICHE: Headers of material slips and delivery notes. Descriptions and types of its 102 fields: LOGICALREF, GRPCODE, TRCODE, IOCODE, FICHENO, DATE_.">
+<meta name="description" content="Logo Tiger table LG_XXX_XX_STFICHE: Headers of material slips and delivery notes. Descriptions and types of its 136 fields: LOGICALREF, GRPCODE, TRCODE, IOCODE, FICHENO, DATE_.">
 <link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_STFICHE.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_STFICHE.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_STFICHE.html">
@@ -92,38 +92,72 @@
 <tr><td><code>LINEEXCTYP</code></td><td>Currency type (line)</td><td>smallint</td></tr>
 <tr><td><code>TRADINGGRP</code></td><td>Trading group</td><td>varchar (17)</td></tr>
 <tr><td><code>TEXTINC</code></td><td>Has a detailed description (1: Yes, 0: No)</td><td>smallint</td></tr>
-<tr><td><code>WFSTATUS</code></td><td>Not in use †</td><td>int</td></tr>
-<tr><td><code>SHIPINFOREF</code></td><td>Delivery information reference †</td><td>int</td></tr>
-<tr><td><code>DISTORDERREF</code></td><td>Distribution order reference †</td><td>int</td></tr>
-<tr><td><code>SENDCNT</code></td><td>Number sent †</td><td>smallint</td></tr>
-<tr><td><code>DLVCLIENT</code></td><td>Delivery address customer type †</td><td>smallint</td></tr>
-<tr><td><code>DOCTRACKINGNR</code></td><td>Document tracking number †</td><td>varchar (21)</td></tr>
-<tr><td><code>ADDTAXCALC</code></td><td>Calculated additional tax †</td><td>smallint</td></tr>
-<tr><td><code>TOTALADDTAX</code></td><td>Additional tax total †</td><td>float</td></tr>
-<tr><td><code>UGIRTRACKINGNO</code></td><td>Tracking number linked to the receipt from production slip †</td><td>varchar (17)</td></tr>
-<tr><td><code>QPRODFCREF</code></td><td>Material slip reference †</td><td>int</td></tr>
-<tr><td><code>VAACCREF</code></td><td>G/L account reference †</td><td>int</td></tr>
-<tr><td><code>VACENTERREF</code></td><td>Cost center reference †</td><td>int</td></tr>
-<tr><td><code>ORGLOGOID</code></td><td>Data center †</td><td>varchar (25)</td></tr>
-<tr><td><code>FROMEXIM</code></td><td>Import/export relation †</td><td>smallint</td></tr>
-<tr><td><code>FRGTYPCOD</code></td><td>Freight type code (import/export) †</td><td>varchar (13)</td></tr>
-<tr><td><code>TRCURR</code></td><td>TC type †</td><td>smallint</td></tr>
-<tr><td><code>TRRATE</code></td><td>TC exchange rate †</td><td>float</td></tr>
-<tr><td><code>TRNET</code></td><td>TC net amount †</td><td>float</td></tr>
-<tr><td><code>EXIMWHFCREF</code></td><td>Import/export warehouse slip reference †</td><td>int</td></tr>
-<tr><td><code>EXIMFCTYPE</code></td><td>Import/export slip type †</td><td>smallint</td></tr>
-<tr><td><code>MAINSTFCREF</code></td><td>Main material slip reference †</td><td>int</td></tr>
-<tr><td><code>FROMORDWITHPAY</code></td><td>From an order with payment? †</td><td>smallint</td></tr>
-<tr><td><code>PROJECTREF</code></td><td>Project reference †</td><td>int</td></tr>
-<tr><td><code>WFLOWCRDREF</code></td><td>Workflow card reference †</td><td>int</td></tr>
-<tr><td><code>STATUS</code></td><td>Status †</td><td>smallint</td></tr>
-<tr><td><code>UPDTRCURR</code></td><td>Updated transaction currency †</td><td>smallint</td></tr>
-<tr><td><code>EDESPATCH</code></td><td>e-delivery note (&quot;e-İrsaliye&quot;) (0: No, 1: Yes) * ‡</td><td>smallint</td></tr>
-<tr><td><code>EDESPSTATUS</code></td><td>e-delivery note (&quot;e-İrsaliye&quot;) status * ‡</td><td>smallint</td></tr>
-<tr><td><code>PROFILEID</code></td><td>e-Document scenario * ‡</td><td>smallint</td></tr>
-<tr><td><code>DOCTIME</code></td><td>Document time ‡</td><td>int</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Not in use</td><td>int</td></tr>
+<tr><td><code>SHIPINFOREF</code></td><td>Delivery information reference</td><td>int</td></tr>
+<tr><td><code>DISTORDERREF</code></td><td>Distribution order reference</td><td>int</td></tr>
+<tr><td><code>SENDCNT</code></td><td>Number sent</td><td>smallint</td></tr>
+<tr><td><code>DLVCLIENT</code></td><td>Delivery address customer type</td><td>smallint</td></tr>
+<tr><td><code>DOCTRACKINGNR</code></td><td>Document tracking number</td><td>varchar (21)</td></tr>
+<tr><td><code>ADDTAXCALC</code></td><td>Calculated additional tax</td><td>smallint</td></tr>
+<tr><td><code>TOTALADDTAX</code></td><td>Additional tax total</td><td>float</td></tr>
+<tr><td><code>UGIRTRACKINGNO</code></td><td>Tracking number linked to the receipt from production slip</td><td>varchar (17)</td></tr>
+<tr><td><code>QPRODFCREF</code></td><td>Material slip reference</td><td>int</td></tr>
+<tr><td><code>VAACCREF</code></td><td>G/L account reference</td><td>int</td></tr>
+<tr><td><code>VACENTERREF</code></td><td>Cost center reference</td><td>int</td></tr>
+<tr><td><code>ORGLOGOID</code></td><td>Data center</td><td>varchar (25)</td></tr>
+<tr><td><code>FROMEXIM</code></td><td>Import/export relation</td><td>smallint</td></tr>
+<tr><td><code>FRGTYPCOD</code></td><td>Freight type code (import/export)</td><td>varchar (13)</td></tr>
+<tr><td><code>TRCURR</code></td><td>TC type</td><td>smallint</td></tr>
+<tr><td><code>TRRATE</code></td><td>TC exchange rate</td><td>float</td></tr>
+<tr><td><code>TRNET</code></td><td>TC net amount</td><td>float</td></tr>
+<tr><td><code>EXIMWHFCREF</code></td><td>Import/export warehouse slip reference</td><td>int</td></tr>
+<tr><td><code>EXIMFCTYPE</code></td><td>Import/export slip type</td><td>smallint</td></tr>
+<tr><td><code>MAINSTFCREF</code></td><td>Main material slip reference</td><td>int</td></tr>
+<tr><td><code>FROMORDWITHPAY</code></td><td>From an order with payment?</td><td>smallint</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Project reference</td><td>int</td></tr>
+<tr><td><code>WFLOWCRDREF</code></td><td>Workflow card reference</td><td>int</td></tr>
+<tr><td><code>STATUS</code></td><td>Status</td><td>smallint</td></tr>
+<tr><td><code>UPDTRCURR</code></td><td>Updated transaction currency</td><td>smallint</td></tr>
+<tr><td><code>EDESPATCH</code></td><td>e-delivery note (&quot;e-İrsaliye&quot;) (0: No, 1: Yes)</td><td>smallint</td></tr>
+<tr><td><code>EDESPSTATUS</code></td><td>e-delivery note (&quot;e-İrsaliye&quot;) status</td><td>smallint</td></tr>
+<tr><td><code>PROFILEID</code></td><td>e-Document scenario</td><td>smallint</td></tr>
+<tr><td><code>DOCTIME</code></td><td>Document time</td><td>int</td></tr>
+<tr><td><code>GENEXP5</code></td><td>General description 5</td><td>varchar (51)</td></tr>
+<tr><td><code>GENEXP6</code></td><td>General description 6</td><td>varchar (51)</td></tr>
+<tr><td><code>AFFECTCOLLATRL</code></td><td>Affects collateral risk</td><td>smallint</td></tr>
+<tr><td><code>DEDUCTIONPART1</code></td><td>Withholding rate (numerator)</td><td>smallint</td></tr>
+<tr><td><code>DEDUCTIONPART2</code></td><td>Withholding rate (denominator)</td><td>smallint</td></tr>
+<tr><td><code>GRPFIRMTRANS</code></td><td>Intercompany (group company) transaction</td><td>smallint</td></tr>
+<tr><td><code>AFFECTRISK</code></td><td>Affects risk</td><td>smallint</td></tr>
+<tr><td><code>APPROVE</code></td><td>Approval status</td><td>smallint</td></tr>
+<tr><td><code>APPROVEDATE</code></td><td>Approval date</td><td>datetime</td></tr>
+<tr><td><code>SHIPDATE</code></td><td>Dispatch date</td><td>datetime</td></tr>
+<tr><td><code>SHIPTIME</code></td><td>Dispatch time</td><td>int</td></tr>
+<tr><td><code>RELTRANSFCREF</code></td><td>Related slip reference</td><td>int</td></tr>
+<tr><td><code>GLOBALID</code></td><td>Global identifier</td><td>varchar (51)</td></tr>
+<tr><td><code>TOTALSERVICES</code></td><td>Total services</td><td>float</td></tr>
+<tr><td><code>CAMPAIGNCODE</code></td><td>Campaign code</td><td>varchar (25)</td></tr>
+<tr><td><code>OFFERREF</code></td><td>Quotation reference</td><td>int</td></tr>
+<tr><td><code>EINVOICETYP</code></td><td>E-Invoice type</td><td>smallint</td></tr>
+<tr><td><code>EINVOICE</code></td><td>E-Invoice</td><td>smallint</td></tr>
+<tr><td><code>PRINTDATE</code></td><td>Print date</td><td>datetime</td></tr>
+<tr><td><code>DOCDATE</code></td><td>Document date</td><td>datetime</td></tr>
+<tr><td><code>DELIVERYCODE</code></td><td>Delivery code</td><td>varchar (11)</td></tr>
+<tr><td><code>CANCELEXP</code></td><td>Cancellation explanation</td><td>varchar (251)</td></tr>
+<tr><td><code>CANCELDATE</code></td><td>Cancellation date</td><td>datetime</td></tr>
+<tr><td><code>VATEXCEPTCODE</code></td><td>VAT exemption code</td><td>varchar (11)</td></tr>
+<tr><td><code>VATEXCEPTREASON</code></td><td>VAT exemption reason</td><td>varchar (201)</td></tr>
+<tr><td><code>ATAXEXCEPTCODE</code></td><td>Additional tax exemption code</td><td>varchar (11)</td></tr>
+<tr><td><code>ATAXEXCEPTREASON</code></td><td>Additional tax exemption reason</td><td>varchar (201)</td></tr>
+<tr><td><code>MNTORDERFREF</code></td><td>Maintenance order reference</td><td>int</td></tr>
+<tr><td><code>OKCFICHE</code></td><td>Cash register (ÖKC) receipt</td><td>smallint</td></tr>
+<tr><td><code>ESENDDATE</code></td><td>E-Document sending date</td><td>datetime</td></tr>
+<tr><td><code>EPRINTCNT</code></td><td>E-Document print count</td><td>smallint</td></tr>
+<tr><td><code>CLNOTREFLAACCREF</code></td><td>GL account reference when not reflected to the account</td><td>int</td></tr>
+<tr><td><code>CLNOTREFLACNTRREF</code></td><td>Counter GL account reference when not reflected to the account</td><td>int</td></tr>
+<tr><td><code>ESENDTIME</code></td><td>E-Document sending time</td><td>int</td></tr>
 </tbody></table>
-<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREATEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, CAPIBLOCK_CREADEDDATE, RECSTATUS</code></p>
+<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREATEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, CAPIBLOCK_CREADEDDATE, RECSTATUS, GUID</code></p>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>INVOICEREF</code></td><td><a href="LG_XXX_XX_INVOICE.html"><code>LG_XXX_XX_INVOICE</code></a></td><td></td></tr>

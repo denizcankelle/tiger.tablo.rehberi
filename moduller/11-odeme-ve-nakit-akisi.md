@@ -4,11 +4,11 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`LG_XXX_XX_PAYTRANS`](#lg_xxx_xx_paytrans) | Ödeme/tahsilat hareketleri ve borç kapama bilgileri | 58 |
-| [`LG_XXX_PAYPLANS`](#lg_xxx_payplans) | Ödeme planları | 28 |
-| [`LG_XXX_PAYLINES`](#lg_xxx_paylines) | Ödeme planı satırları | 17 |
-| [`LG_XXX_DISCPAYLINES`](#lg_xxx_discpaylines) | Ödeme planı iskonto satırları * | 9 |
-| [`LG_XXX_XX_DISCPAYTRANS`](#lg_xxx_xx_discpaytrans) | İskontolu ödeme hareketleri * | 14 |
+| [`LG_XXX_XX_PAYTRANS`](#lg_xxx_xx_paytrans) | Ödeme/tahsilat hareketleri ve borç kapama bilgileri | 69 |
+| [`LG_XXX_PAYPLANS`](#lg_xxx_payplans) | Ödeme planları | 29 |
+| [`LG_XXX_PAYLINES`](#lg_xxx_paylines) | Ödeme planı satırları | 18 |
+| [`LG_XXX_DISCPAYLINES`](#lg_xxx_discpaylines) | Ödeme planı iskonto satırları | 9 |
+| [`LG_XXX_XX_DISCPAYTRANS`](#lg_xxx_xx_discpaytrans) | İskontolu ödeme hareketleri | 14 |
 | [`LG_XXX_REPAYPLAN`](#lg_xxx_repayplan) | Geri ödeme planı satırları * | 13 |
 | [`LG_XXX_REPAYPLANS`](#lg_xxx_repayplans) | Banka geri ödeme planları | 27 |
 | [`LG_XXX_REPAYPLANSLN`](#lg_xxx_repayplansln) | Banka geri ödeme planı satırları | 19 |
@@ -46,44 +46,54 @@
 | `TRCURR` | smallint |  | İD Türü |
 | `TRRATE` | float |  | İşlem dövizi kuru |
 | `REPORTRATE` | float |  | RD Kuru |
-| `MODIFIED` | smallint |  | Değiştirilmiş (Evet / Hayır) † |
-| `REMINDLEV` | smallint |  | İhtar seviyesi † |
-| `REMINDSENT` | smallint |  | İhtar gönderme (evet/hayır) † |
-| `CROSSCURR` | smallint |  | Kapanmış İşlem Döviz Türü † |
-| `CROSSTOTAL` | float |  | Kapanmış İşlem Toplamı † |
-| `DISCFLAG` | smallint |  | İndirim Satırı (Evet / Hayır) † |
-| `WFSTATUS` | int |  | Kullanımda Değil † |
-| `CLOSINGRATE` | float |  | Borç Takip Döviz Türü † |
-| `DISCDUEDATE` | datetime |  | Kullanımda Değil † |
-| `OPSTAT` | smallint |  | Hareket durumu † |
-| `INFIDX` | float |  | Enflasyon Endeksi † |
-| `PAYNO` | smallint |  | Ödeme num. † |
-| `DELAYTOTAL` | float |  | Gecikme Tutarı † |
-| `LASTSENDREMLEV` | int |  | Gönderim seviyesi † |
-| `POINTTRANS` | smallint |  | Puan hareketi * † |
-| `BANKPAYDATE` | datetime |  | Geri Ödeme Tarihi (Banka) † |
-| `POSCOMSN` | float |  | Hizmet † |
-| `POINTCOMSN` | float |  | Komisyon † |
-| `BANKACCREF` | int |  | Banka Hesabı referansı † |
-| `PAYMENTTYPE` | smallint |  | Ödeme türü (0. İşlem yapılmayacak; 1. Nakit; 2. Çek; 3. Senet; 4. Kredi kartı; 5. Mağaza kartı) † |
-| `CASHACCREF` | int |  | Kasa referansı † |
-| `TRNET` | float |  | Malzeme Fişleri Referansı † |
-| `REPAYPLANREF` | int |  | Geri Ödeme Planları Referansı † |
-| `DUEDIFFCOMSN` | float |  | Vade Farkı † |
-| `CALCTYPE` | smallint |  | Tutar Hesabı † |
-| `NETTOTAL` | float |  | Net Toplam † |
-| `REPYPLNAPPLIED` | smallint |  | Geri Ödeme Planı Uygulansın? † |
-| `PAYTRCURR` | smallint |  | Karşı Hareket Ödemesi Döviz Bilgisi † |
-| `PAYTRRATE` | float |  | Karşı Hareket Ödemesi Döviz Kuru † |
-| `PAYTRNET` | float |  | Karşı Hareket Ödeme Tutarı † |
-| `BNTRCREATED` | smallint |  | Kredi kartı açık tutarı için kk sihirbazı tarafından işlem gördü mü? † |
-| `BNFCHREF` | int |  | Banka Fişleri Referansı † |
-| `BNFLNREF` | int |  | Banka Hareket Referansı † |
-| `INSTALTYPE` | smallint |  | Taksit Türü (1: Taksit Ödemesi; 2: Tahsilat) † |
-| `INSTALREF` | int |  | Taksit referansı † |
-| `MAININSTALREF` | int |  | Taksit referansı † |
+| `MODIFIED` | smallint |  | Değiştirilmiş (Evet / Hayır) |
+| `REMINDLEV` | smallint |  | İhtar seviyesi |
+| `REMINDSENT` | smallint |  | İhtar gönderme (evet/hayır) |
+| `CROSSCURR` | smallint |  | Kapanmış İşlem Döviz Türü |
+| `CROSSTOTAL` | float |  | Kapanmış İşlem Toplamı |
+| `DISCFLAG` | smallint |  | İndirim Satırı (Evet / Hayır) |
+| `WFSTATUS` | int |  | Kullanımda Değil |
+| `CLOSINGRATE` | float |  | Borç Takip Döviz Türü |
+| `DISCDUEDATE` | datetime |  | Kullanımda Değil |
+| `OPSTAT` | smallint |  | Hareket durumu |
+| `INFIDX` | float |  | Enflasyon Endeksi |
+| `PAYNO` | smallint |  | Ödeme num. |
+| `DELAYTOTAL` | float |  | Gecikme Tutarı |
+| `LASTSENDREMLEV` | int |  | Gönderim seviyesi |
+| `POINTTRANS` | smallint |  | Puan hareketi * |
+| `BANKPAYDATE` | datetime |  | Geri Ödeme Tarihi (Banka) |
+| `POSCOMSN` | float |  | Hizmet |
+| `POINTCOMSN` | float |  | Komisyon |
+| `BANKACCREF` | int |  | Banka Hesabı referansı |
+| `PAYMENTTYPE` | smallint |  | Ödeme türü (0. İşlem yapılmayacak; 1. Nakit; 2. Çek; 3. Senet; 4. Kredi kartı; 5. Mağaza kartı) |
+| `CASHACCREF` | int |  | Kasa referansı |
+| `TRNET` | float |  | Malzeme Fişleri Referansı |
+| `REPAYPLANREF` | int |  | Geri Ödeme Planları Referansı |
+| `DUEDIFFCOMSN` | float |  | Vade Farkı |
+| `CALCTYPE` | smallint |  | Tutar Hesabı |
+| `NETTOTAL` | float |  | Net Toplam |
+| `REPYPLNAPPLIED` | smallint |  | Geri Ödeme Planı Uygulansın? |
+| `PAYTRCURR` | smallint |  | Karşı Hareket Ödemesi Döviz Bilgisi |
+| `PAYTRRATE` | float |  | Karşı Hareket Ödemesi Döviz Kuru |
+| `PAYTRNET` | float |  | Karşı Hareket Ödeme Tutarı |
+| `BNTRCREATED` | smallint |  | Kredi kartı açık tutarı için kk sihirbazı tarafından işlem gördü mü? |
+| `BNFCHREF` | int |  | Banka Fişleri Referansı |
+| `BNFLNREF` | int |  | Banka Hareket Referansı |
+| `INSTALTYPE` | smallint |  | Taksit Türü (1: Taksit Ödemesi; 2: Tahsilat) |
+| `INSTALREF` | int |  | Taksit referansı |
+| `MAININSTALREF` | int |  | Taksit referansı |
+| `SPECODE` | varchar | 11 | Özel kod |
+| `CREDITCARDNUM` | varchar | 17 | Kredi kartı numarası |
+| `DOCODE` | varchar | 33 | Belge numarası |
+| `APPROVENUM` | varchar | 17 | Onay numarası |
+| `POSTERMINALNUM` | varchar | 31 | POS terminal numarası |
+| `LINEEXP` | varchar | 201 | Satır açıklaması |
+| `DEVIR` | smallint |  | Devir |
+| `GLOBALCODE` | varchar | 11 | Global kod |
+| `CLBNACCOUNTNO` | varchar | 17 | Cari hesap banka hesap numarası |
+| `MATCHDATE` | datetime |  | Kapatma tarihi |
 
-Sistem alanları: `SITEID`, `ORGLOGICREF`, `RECSTATUS`
+Sistem alanları: `SITEID`, `ORGLOGICREF`, `RECSTATUS`, `ORGLOGOID`
 
 **İlişkiler**
 
@@ -128,11 +138,12 @@ Sistem alanları: `SITEID`, `ORGLOGICREF`, `RECSTATUS`
 | `COUNTER` | int |  | Basılmış Toplam Hesap |
 | `WRKDAYS` | smallint |  | Çalışma günleri |
 | `ACTIVE` | smallint |  | 0: Kullanımda, 1: Kullanım dışı |
-| `WFSTATUS` | int |  | Kullanımda Değil † |
-| `PPGROUPCODE` | varchar | 11 | Ödeme planı grup kodu † |
-| `PPGROUPREF` | int |  | Ödeme planı grup referansı † |
-| `BANKACCREF` | int |  | Banka Hesabı referansı † |
-| `DEFINITION2` | varchar | 51 | Açıklama 2 † |
+| `WFSTATUS` | int |  | Kullanımda Değil |
+| `PPGROUPCODE` | varchar | 11 | Ödeme planı grup kodu |
+| `PPGROUPREF` | int |  | Ödeme planı grup referansı |
+| `BANKACCREF` | int |  | Banka Hesabı referansı |
+| `DEFINITION2` | varchar | 51 | Açıklama 2 |
+| `GLOBALCODE` | varchar | 11 | Global kod |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `ORGLOGICREF`, `RECSTATUS`
 
@@ -169,10 +180,11 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 | `ABSDATE` | datetime |  | Tarih |
 | `DATETYPE` | smallint |  | Tarih Türü |
 | `DISCRATE` | float |  | İndirim Oranı |
-| `PAYMENTTYPE` | smallint |  | Ödeme türü † |
-| `BANKACCREF` | int |  | Banka Hesabı Referansı † |
-| `REPAYDEFREF` | int |  | Geri Ödeme Planları Referansı † |
-| `TRCURR` | smallint |  | İD Türü † |
+| `PAYMENTTYPE` | smallint |  | Ödeme türü |
+| `BANKACCREF` | int |  | Banka Hesabı Referansı |
+| `REPAYDEFREF` | int |  | Geri Ödeme Planları Referansı |
+| `TRCURR` | smallint |  | İD Türü |
+| `GLOBALCODE` | varchar | 11 | Global kod |
 
 **İlişkiler**
 
@@ -187,7 +199,7 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 
 ## LG_XXX_DISCPAYLINES
 
-Ödeme planı iskonto satırları *
+Ödeme planı iskonto satırları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -216,7 +228,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
 ## LG_XXX_XX_DISCPAYTRANS
 
-İskontolu ödeme hareketleri *
+İskontolu ödeme hareketleri
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -335,9 +347,9 @@ Banka geri ödeme planı satırları
 | `CALCTYPE` | smallint |  | Tutar Hesabı |
 | `REPAYDAY` | varchar | 8 | Geri Ödeme Günü |
 | `REPAYMONTH` | varchar | 6 | Geri Ödeme Ayı |
-| `FORMULA1` | varchar |  | Formül 1 * |
-| `FORMULA2` | varchar |  | Formül 2 * |
-| `FORMULA3` | varchar |  | Formül 3 * |
+| `FORMULA1` | varchar |  | Formül 1 |
+| `FORMULA2` | varchar |  | Formül 2 |
+| `FORMULA3` | varchar |  | Formül 3 |
 
 **İndeksler:** `REPAYPLANREF` + `LINENO_`
 
@@ -356,12 +368,12 @@ Kur farkı hareketleri *
 | `FICHEREF` | int |  | Fiş referansı |
 | `MODNR` | smallint |  | Modül numarası |
 | `TRCODE` | smallint |  | Hareket türü |
-| `CLOSEDMODNR` | smallint |  | Kapanan modül numarası * |
-| `CLOSEDTRCODE` | smallint |  | Kapanan hareket türü * |
-| `CLOSEDSOURCEFREF` | int |  | Kapanan kaynak fiş referansı * |
-| `CLOSINGMODNR` | smallint |  | Kapatan modül numarası * |
-| `CLOSINGTRCODE` | smallint |  | Kapatan hareket türü * |
-| `CLOSINGSOURCEFREF` | int |  | Kapatan kaynak fiş referansı * |
+| `CLOSEDMODNR` | smallint |  | Kapanan modül numarası |
+| `CLOSEDTRCODE` | smallint |  | Kapanan hareket türü |
+| `CLOSEDSOURCEFREF` | int |  | Kapanan kaynak fiş referansı |
+| `CLOSINGMODNR` | smallint |  | Kapatan modül numarası |
+| `CLOSINGTRCODE` | smallint |  | Kapatan hareket türü |
+| `CLOSINGSOURCEFREF` | int |  | Kapatan kaynak fiş referansı |
 | `DEBIT` | float |  | Borç |
 | `CREDIT` | float |  | Alacak |
 | `CCURRENCY` | smallint |  | Döviz |
@@ -397,9 +409,9 @@ Nakit akış raporu kartları
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `REPCODE` | varchar |  | Rapor kodu * |
 | `REPDESC` | varchar |  | Rapor açıklaması * |
-| `SDATE` | datetime |  | Başlangıç tarihi * |
+| `SDATE` | datetime |  | Başlangıç tarihi |
 | `FDATE` | datetime |  | Bitiş tarihi * |
-| `INCEXPTYP` | smallint |  | Gelir/gider türü * |
+| `INCEXPTYP` | smallint |  | Gelir/gider türü |
 | `BANKDTYP` | smallint |  | Banka borç hareket türü * |
 | `BANKCTYP` | smallint |  | Banka alacak hareket türü * |
 | `CSTCHCKS` | smallint |  | Müşteri çekleri dahil * |
@@ -407,7 +419,7 @@ Nakit akış raporu kartları
 | `DATE_` | datetime |  | Tarih |
 | `BRNCHSTRG1` … `BRNCHSTRG5` | varchar |  | İşyeri listesi * (5 alan) |
 | `BRNCHSTRCAP` | varchar |  | İşyeri listesi başlığı * |
-| `USRNR` | int |  | Kullanıcı numarası * |
+| `USRNR` | int |  | Kullanıcı numarası |
 | `STRMDATE` | datetime |  | Vade başlangıç tarihi * |
 | `FTRMDATE` | datetime |  | Vade bitiş tarihi * |
 
@@ -425,9 +437,9 @@ Nakit akış satırları
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `CFCARDREF` | int |  | Nakit akış kartı referansı * |
-| `INCEXPTYP` | smallint |  | Gelir/gider türü * |
-| `CLIEREF` | int |  | Cari hesap referansı * |
-| `SDATE` | datetime |  | Başlangıç tarihi * |
+| `CFCARDREF` | int |  | Nakit akış kartı referansı |
+| `INCEXPTYP` | smallint |  | Gelir/gider türü |
+| `CLIEREF` | int |  | Cari hesap referansı |
+| `SDATE` | datetime |  | Başlangıç tarihi |
 | `TRRATE` | float |  | İşlem dövizi kuru |
 | `CARDTYPE` | smallint |  | Kart Türü |

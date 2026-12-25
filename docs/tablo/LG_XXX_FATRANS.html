@@ -16,14 +16,14 @@
 <main>
 <nav><a href="../">Logo Tiger Tablo Rehberi</a> / <a href="../tablolar.html#m14">Sabit Kıymet ve Leasing</a></nav>
 <h1><code>LG_XXX_FATRANS</code> tablosu</h1>
-<p>Sabit kıymet zimmet hareketleri *. Logo Tiger veritabanında, Sabit Kıymet ve Leasing modülünde yer alır.</p>
+<p>Sabit kıymet zimmet hareketleri. Logo Tiger veritabanında, Sabit Kıymet ve Leasing modülünde yer alır.</p>
 <p>Tablo adındaki <code>XXX</code> firma numarasıdır. Örneğin 001 numaralı firmada <code>LG_001_FATRANS</code> olur.</p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
 <tr><td><code>PERREF</code></td><td>Çalışan referansı *</td><td>int</td></tr>
 <tr><td><code>EMPGRPREF</code></td><td>Çalışan Grup referansı</td><td>int</td></tr>
-<tr><td><code>FAREF</code></td><td>Sabit kıymet referansı *</td><td>int</td></tr>
+<tr><td><code>FAREF</code></td><td>Sabit kıymet referansı</td><td>int</td></tr>
 <tr><td><code>TRCODE</code></td><td>Hareket türü</td><td>smallint</td></tr>
 <tr><td><code>FICHENO</code></td><td>Fiş Numarası</td><td>varchar</td></tr>
 <tr><td><code>DOCODE</code></td><td>Belge Numarası</td><td>varchar</td></tr>
@@ -32,7 +32,7 @@
 <tr><td><code>BRANCH</code></td><td>İşyeri</td><td>smallint</td></tr>
 <tr><td><code>FACTORY</code></td><td>Fabrika</td><td>smallint</td></tr>
 <tr><td><code>DEPARTMENT</code></td><td>Bölüm</td><td>smallint</td></tr>
-<tr><td><code>WAREHOUSE</code></td><td>Ambar *</td><td>smallint</td></tr>
+<tr><td><code>WAREHOUSE</code></td><td>Ambar</td><td>smallint</td></tr>
 <tr><td><code>FADEPARTMENT</code></td><td>Sabit kıymetin bölümü *</td><td>varchar</td></tr>
 <tr><td><code>AMOUNT</code></td><td>Miktar/tutar</td><td>float</td></tr>
 <tr><td><code>DATE_</code></td><td>Tarih</td><td>datetime</td></tr>
@@ -41,7 +41,7 @@
 <tr><td><code>PLNDUEDATE</code></td><td>Planlanan vade tarihi *</td><td>datetime</td></tr>
 <tr><td><code>DUEDATE</code></td><td>Vade</td><td>datetime</td></tr>
 <tr><td><code>FASTATUS</code></td><td>Sabit kıymet durumu *</td><td>smallint</td></tr>
-<tr><td><code>EXP</code></td><td>Açıklama *</td><td>varchar</td></tr>
+<tr><td><code>EXP</code></td><td>Açıklama</td><td>varchar</td></tr>
 <tr><td><code>ISEMPGRP</code></td><td>Çalışan grubu mu *</td><td>smallint</td></tr>
 <tr><td><code>FATRANSREF</code></td><td>Sabit kıymet hareketi referansı *</td><td>int</td></tr>
 <tr><td><code>OLDAMNT</code></td><td>Eski miktar *</td><td>float</td></tr>

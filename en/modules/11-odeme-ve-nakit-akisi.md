@@ -7,8 +7,8 @@
 | [`LG_XXX_XX_PAYTRANS`](#lg_xxx_xx_paytrans) | Payment/collection transactions and debt closing information |
 | [`LG_XXX_PAYPLANS`](#lg_xxx_payplans) | Payment plans |
 | [`LG_XXX_PAYLINES`](#lg_xxx_paylines) | Payment plan lines |
-| [`LG_XXX_DISCPAYLINES`](#lg_xxx_discpaylines) | Payment plan discount lines * |
-| [`LG_XXX_XX_DISCPAYTRANS`](#lg_xxx_xx_discpaytrans) | Discounted payment transactions * |
+| [`LG_XXX_DISCPAYLINES`](#lg_xxx_discpaylines) | Payment plan discount lines |
+| [`LG_XXX_XX_DISCPAYTRANS`](#lg_xxx_xx_discpaytrans) | Discounted payment transactions |
 | [`LG_XXX_REPAYPLAN`](#lg_xxx_repayplan) | Repayment plan lines * |
 | [`LG_XXX_REPAYPLANS`](#lg_xxx_repayplans) | Bank repayment plans |
 | [`LG_XXX_REPAYPLANSLN`](#lg_xxx_repayplansln) | Bank repayment plan lines |
@@ -44,44 +44,54 @@ Payment/collection transactions and debt closing information
 | `TRCURR` | smallint |  | TC type |
 | `TRRATE` | float |  | Transaction currency exchange rate |
 | `REPORTRATE` | float |  | RC exchange rate |
-| `MODIFIED` | smallint |  | Modified (yes / no) † |
-| `REMINDLEV` | smallint |  | Reminder level † |
-| `REMINDSENT` | smallint |  | Reminder sent (yes/no) † |
-| `CROSSCURR` | smallint |  | Closed transaction currency type † |
-| `CROSSTOTAL` | float |  | Closed transaction total † |
-| `DISCFLAG` | smallint |  | Discount line (yes / no) † |
-| `WFSTATUS` | int |  | Not in use † |
-| `CLOSINGRATE` | float |  | Debt tracking currency type † |
-| `DISCDUEDATE` | datetime |  | Not in use † |
-| `OPSTAT` | smallint |  | Transaction status † |
-| `INFIDX` | float |  | Inflation index † |
-| `PAYNO` | smallint |  | Payment no. † |
-| `DELAYTOTAL` | float |  | Overdue amount † |
-| `LASTSENDREMLEV` | int |  | Sending level † |
-| `POINTTRANS` | smallint |  | Points transaction * † |
-| `BANKPAYDATE` | datetime |  | Repayment date (bank) † |
-| `POSCOMSN` | float |  | Service † |
-| `POINTCOMSN` | float |  | Commission † |
-| `BANKACCREF` | int |  | Bank account reference † |
-| `PAYMENTTYPE` | smallint |  | Payment type (0: No action; 1: Cash; 2: Check; 3: Promissory note; 4: Credit card; 5: Store card) † |
-| `CASHACCREF` | int |  | Cash desk reference † |
-| `TRNET` | float |  | Material slip reference † |
-| `REPAYPLANREF` | int |  | Repayment plan reference † |
-| `DUEDIFFCOMSN` | float |  | Late charge † |
-| `CALCTYPE` | smallint |  | Amount calculation † |
-| `NETTOTAL` | float |  | Net total † |
-| `REPYPLNAPPLIED` | smallint |  | Apply the repayment plan? † |
-| `PAYTRCURR` | smallint |  | Offset transaction payment currency † |
-| `PAYTRRATE` | float |  | Offset transaction payment exchange rate † |
-| `PAYTRNET` | float |  | Offset transaction payment amount † |
-| `BNTRCREATED` | smallint |  | Has the credit card wizard processed the open credit card amount? † |
-| `BNFCHREF` | int |  | Bank slip reference † |
-| `BNFLNREF` | int |  | Bank transaction reference † |
-| `INSTALTYPE` | smallint |  | Installment type (1: Installment payment; 2: Collection) † |
-| `INSTALREF` | int |  | Installment reference † |
-| `MAININSTALREF` | int |  | Installment reference † |
+| `MODIFIED` | smallint |  | Modified (yes / no) |
+| `REMINDLEV` | smallint |  | Reminder level |
+| `REMINDSENT` | smallint |  | Reminder sent (yes/no) |
+| `CROSSCURR` | smallint |  | Closed transaction currency type |
+| `CROSSTOTAL` | float |  | Closed transaction total |
+| `DISCFLAG` | smallint |  | Discount line (yes / no) |
+| `WFSTATUS` | int |  | Not in use |
+| `CLOSINGRATE` | float |  | Debt tracking currency type |
+| `DISCDUEDATE` | datetime |  | Not in use |
+| `OPSTAT` | smallint |  | Transaction status |
+| `INFIDX` | float |  | Inflation index |
+| `PAYNO` | smallint |  | Payment no. |
+| `DELAYTOTAL` | float |  | Overdue amount |
+| `LASTSENDREMLEV` | int |  | Sending level |
+| `POINTTRANS` | smallint |  | Points transaction * |
+| `BANKPAYDATE` | datetime |  | Repayment date (bank) |
+| `POSCOMSN` | float |  | Service |
+| `POINTCOMSN` | float |  | Commission |
+| `BANKACCREF` | int |  | Bank account reference |
+| `PAYMENTTYPE` | smallint |  | Payment type (0: No action; 1: Cash; 2: Check; 3: Promissory note; 4: Credit card; 5: Store card) |
+| `CASHACCREF` | int |  | Cash desk reference |
+| `TRNET` | float |  | Material slip reference |
+| `REPAYPLANREF` | int |  | Repayment plan reference |
+| `DUEDIFFCOMSN` | float |  | Late charge |
+| `CALCTYPE` | smallint |  | Amount calculation |
+| `NETTOTAL` | float |  | Net total |
+| `REPYPLNAPPLIED` | smallint |  | Apply the repayment plan? |
+| `PAYTRCURR` | smallint |  | Offset transaction payment currency |
+| `PAYTRRATE` | float |  | Offset transaction payment exchange rate |
+| `PAYTRNET` | float |  | Offset transaction payment amount |
+| `BNTRCREATED` | smallint |  | Has the credit card wizard processed the open credit card amount? |
+| `BNFCHREF` | int |  | Bank slip reference |
+| `BNFLNREF` | int |  | Bank transaction reference |
+| `INSTALTYPE` | smallint |  | Installment type (1: Installment payment; 2: Collection) |
+| `INSTALREF` | int |  | Installment reference |
+| `MAININSTALREF` | int |  | Installment reference |
+| `SPECODE` | varchar | 11 | Special code |
+| `CREDITCARDNUM` | varchar | 17 | Credit card number |
+| `DOCODE` | varchar | 33 | Document number |
+| `APPROVENUM` | varchar | 17 | Approval number |
+| `POSTERMINALNUM` | varchar | 31 | POS terminal number |
+| `LINEEXP` | varchar | 201 | Line description |
+| `DEVIR` | smallint |  | Carry-forward |
+| `GLOBALCODE` | varchar | 11 | Global code |
+| `CLBNACCOUNTNO` | varchar | 17 | Account's bank account number |
+| `MATCHDATE` | datetime |  | Matching (closing) date |
 
-System fields: `SITEID, ORGLOGICREF, RECSTATUS`
+System fields: `SITEID, ORGLOGICREF, RECSTATUS, ORGLOGOID`
 
 **Related tables**
 
@@ -121,11 +131,12 @@ Payment plans
 | `COUNTER` | int |  | Number of times printed |
 | `WRKDAYS` | smallint |  | Working days |
 | `ACTIVE` | smallint |  | 0: In use, 1: Not in use |
-| `WFSTATUS` | int |  | Not in use † |
-| `PPGROUPCODE` | varchar | 11 | Payment plan group code † |
-| `PPGROUPREF` | int |  | Payment plan group reference † |
-| `BANKACCREF` | int |  | Bank account reference † |
-| `DEFINITION2` | varchar | 51 | Description 2 † |
+| `WFSTATUS` | int |  | Not in use |
+| `PPGROUPCODE` | varchar | 11 | Payment plan group code |
+| `PPGROUPREF` | int |  | Payment plan group reference |
+| `BANKACCREF` | int |  | Bank account reference |
+| `DEFINITION2` | varchar | 51 | Description 2 |
+| `GLOBALCODE` | varchar | 11 | Global code |
 
 System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, RECSTATUS`
 
@@ -157,10 +168,11 @@ Payment plan lines
 | `ABSDATE` | datetime |  | Date |
 | `DATETYPE` | smallint |  | Date type |
 | `DISCRATE` | float |  | Discount rate |
-| `PAYMENTTYPE` | smallint |  | Payment type † |
-| `BANKACCREF` | int |  | Bank account reference † |
-| `REPAYDEFREF` | int |  | Repayment plan reference † |
-| `TRCURR` | smallint |  | TC type † |
+| `PAYMENTTYPE` | smallint |  | Payment type |
+| `BANKACCREF` | int |  | Bank account reference |
+| `REPAYDEFREF` | int |  | Repayment plan reference |
+| `TRCURR` | smallint |  | TC type |
+| `GLOBALCODE` | varchar | 11 | Global code |
 
 **Related tables**
 
@@ -172,7 +184,7 @@ Payment plan lines
 
 ## LG_XXX_DISCPAYLINES
 
-Payment plan discount lines *
+Payment plan discount lines
 
 **Fields**
 
@@ -196,7 +208,7 @@ System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
 ## LG_XXX_XX_DISCPAYTRANS
 
-Discounted payment transactions *
+Discounted payment transactions
 
 **Fields**
 
@@ -300,9 +312,9 @@ Bank repayment plan lines
 | `CALCTYPE` | smallint |  | Amount calculation |
 | `REPAYDAY` | varchar | 8 | Repayment day |
 | `REPAYMONTH` | varchar | 6 | Repayment month |
-| `FORMULA1` | varchar |  | Formula 1 * |
-| `FORMULA2` | varchar |  | Formula 2 * |
-| `FORMULA3` | varchar |  | Formula 3 * |
+| `FORMULA1` | varchar |  | Formula 1 |
+| `FORMULA2` | varchar |  | Formula 2 |
+| `FORMULA3` | varchar |  | Formula 3 |
 
 ## LG_XXX_XX_EXCDIFFTRANS
 
@@ -316,12 +328,12 @@ Exchange difference transactions *
 | `FICHEREF` | int |  | Slip reference |
 | `MODNR` | smallint |  | Module number |
 | `TRCODE` | smallint |  | Transaction type |
-| `CLOSEDMODNR` | smallint |  | Closed module number * |
-| `CLOSEDTRCODE` | smallint |  | Closed transaction type * |
-| `CLOSEDSOURCEFREF` | int |  | Closed source slip reference * |
-| `CLOSINGMODNR` | smallint |  | Closing module number * |
-| `CLOSINGTRCODE` | smallint |  | Closing transaction type * |
-| `CLOSINGSOURCEFREF` | int |  | Closing source slip reference * |
+| `CLOSEDMODNR` | smallint |  | Closed module number |
+| `CLOSEDTRCODE` | smallint |  | Closed transaction type |
+| `CLOSEDSOURCEFREF` | int |  | Closed source slip reference |
+| `CLOSINGMODNR` | smallint |  | Closing module number |
+| `CLOSINGTRCODE` | smallint |  | Closing transaction type |
+| `CLOSINGSOURCEFREF` | int |  | Closing source slip reference |
 | `DEBIT` | float |  | Debit |
 | `CREDIT` | float |  | Credit |
 | `CCURRENCY` | smallint |  | Foreign currency |
@@ -351,9 +363,9 @@ Cash flow report cards
 | `LOGICALREF` | int |  | Record number |
 | `REPCODE` | varchar |  | Report code * |
 | `REPDESC` | varchar |  | Report description * |
-| `SDATE` | datetime |  | Start date * |
+| `SDATE` | datetime |  | Start date |
 | `FDATE` | datetime |  | End date * |
-| `INCEXPTYP` | smallint |  | Income/expense type * |
+| `INCEXPTYP` | smallint |  | Income/expense type |
 | `BANKDTYP` | smallint |  | Bank debit transaction type * |
 | `BANKCTYP` | smallint |  | Bank credit transaction type * |
 | `CSTCHCKS` | smallint |  | Customer checks included * |
@@ -361,7 +373,7 @@ Cash flow report cards
 | `DATE_` | datetime |  | Date |
 | `BRNCHSTRG1 … BRNCHSTRG5` | varchar |  | Division list * (5 fields) |
 | `BRNCHSTRCAP` | varchar |  | Division list title * |
-| `USRNR` | int |  | User number * |
+| `USRNR` | int |  | User number |
 | `STRMDATE` | datetime |  | Due date range start * |
 | `FTRMDATE` | datetime |  | Due date range end * |
 
@@ -374,9 +386,9 @@ Cash flow lines
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
-| `CFCARDREF` | int |  | Cash flow card reference * |
-| `INCEXPTYP` | smallint |  | Income/expense type * |
-| `CLIEREF` | int |  | Customer/vendor account reference * |
-| `SDATE` | datetime |  | Start date * |
+| `CFCARDREF` | int |  | Cash flow card reference |
+| `INCEXPTYP` | smallint |  | Income/expense type |
+| `CLIEREF` | int |  | Customer/vendor account reference |
+| `SDATE` | datetime |  | Start date |
 | `TRRATE` | float |  | Transaction currency exchange rate |
 | `CARDTYPE` | smallint |  | Card type |

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LG_XXX_PRCLIST tablosu: Alış ve satış fiyatları | Logo Tiger</title>
-<meta name="description" content="Logo Tiger LG_XXX_PRCLIST tablosu: Alış ve satış fiyatları. 31 alanın Türkçe açıklaması ve tipi: LOGICALREF, CARDREF, CLIENTCODE, CLSPECODE, PAYPLANREF, PRICE.">
+<meta name="description" content="Logo Tiger LG_XXX_PRCLIST tablosu: Alış ve satış fiyatları. 40 alanın Türkçe açıklaması ve tipi: LOGICALREF, CARDREF, CLIENTCODE, CLSPECODE, PAYPLANREF, PRICE.">
 <link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_PRCLIST.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_PRCLIST.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_PRCLIST.html">
@@ -34,25 +34,34 @@
 <tr><td><code>MTRLTYPE</code></td><td>Malzeme Türü</td><td>smallint</td></tr>
 <tr><td><code>LEADTIME</code></td><td>Temin süresi</td><td>int</td></tr>
 <tr><td><code>BEGDATE</code></td><td>Başlangıç tarihi</td><td>datetime</td></tr>
-<tr><td><code>ENDDATE</code></td><td>Bitiş Tarihi †</td><td>datetime</td></tr>
-<tr><td><code>CONDITION</code></td><td>Koşul †</td><td>varchar (81)</td></tr>
-<tr><td><code>SHIPTYP</code></td><td>Teslimat Şekli †</td><td>varchar (5)</td></tr>
-<tr><td><code>SPECIALIZED</code></td><td>Kullanımda Değil †</td><td>smallint</td></tr>
-<tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil †</td><td>int</td></tr>
-<tr><td><code>UNITCONVERT</code></td><td>Birim çevrimi yapılacak †</td><td>smallint</td></tr>
-<tr><td><code>EXTACCESSFLAGS</code></td><td>1. E-iş ortamında erişilebilir 2. Satış noktalarında erişilebilir †</td><td>int</td></tr>
-<tr><td><code>CYPHCODE</code></td><td>Yetki Kodu †</td><td>varchar (11)</td></tr>
-<tr><td><code>ORGLOGOID</code></td><td>Veri Merkezi †</td><td>varchar (25)</td></tr>
-<tr><td><code>TRADINGGRP</code></td><td>Ticari İşlem Grubu †</td><td>varchar (17)</td></tr>
-<tr><td><code>BEGTIME</code></td><td>Başlangıç Zamanı †</td><td>int</td></tr>
-<tr><td><code>ENDTIME</code></td><td>Bitiş Zamanı †</td><td>int</td></tr>
-<tr><td><code>DEFINITION_</code></td><td>Açıklama †</td><td>varchar (51)</td></tr>
-<tr><td><code>CODE</code></td><td>Kod †</td><td>varchar (25)</td></tr>
-<tr><td><code>GRPCODE</code></td><td>Grup Kodu †</td><td>varchar (17)</td></tr>
-<tr><td><code>ORDERNR</code></td><td>Sıralama †</td><td>smallint</td></tr>
-<tr><td><code>GENIUSPAYTYPE</code></td><td>POS ödeme türü †</td><td>varchar (3)</td></tr>
+<tr><td><code>ENDDATE</code></td><td>Bitiş Tarihi</td><td>datetime</td></tr>
+<tr><td><code>CONDITION</code></td><td>Koşul</td><td>varchar (81)</td></tr>
+<tr><td><code>SHIPTYP</code></td><td>Teslimat Şekli</td><td>varchar (5)</td></tr>
+<tr><td><code>SPECIALIZED</code></td><td>Kullanımda Değil</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil</td><td>int</td></tr>
+<tr><td><code>UNITCONVERT</code></td><td>Birim çevrimi yapılacak</td><td>smallint</td></tr>
+<tr><td><code>EXTACCESSFLAGS</code></td><td>1. E-iş ortamında erişilebilir 2. Satış noktalarında erişilebilir</td><td>int</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Yetki Kodu</td><td>varchar (11)</td></tr>
+<tr><td><code>ORGLOGOID</code></td><td>Veri Merkezi</td><td>varchar (25)</td></tr>
+<tr><td><code>TRADINGGRP</code></td><td>Ticari İşlem Grubu</td><td>varchar (17)</td></tr>
+<tr><td><code>BEGTIME</code></td><td>Başlangıç Zamanı</td><td>int</td></tr>
+<tr><td><code>ENDTIME</code></td><td>Bitiş Zamanı</td><td>int</td></tr>
+<tr><td><code>DEFINITION_</code></td><td>Açıklama</td><td>varchar (51)</td></tr>
+<tr><td><code>CODE</code></td><td>Kod</td><td>varchar (25)</td></tr>
+<tr><td><code>GRPCODE</code></td><td>Grup Kodu</td><td>varchar (17)</td></tr>
+<tr><td><code>ORDERNR</code></td><td>Sıralama</td><td>smallint</td></tr>
+<tr><td><code>GENIUSPAYTYPE</code></td><td>POS ödeme türü</td><td>varchar (3)</td></tr>
+<tr><td><code>ACTIVE</code></td><td>Kullanım durumu</td><td>smallint</td></tr>
+<tr><td><code>BRANCH</code></td><td>İşyeri numarası</td><td>smallint</td></tr>
+<tr><td><code>CLTRADINGGRP</code></td><td>Cari hesap ticari işlem grubu</td><td>varchar (17)</td></tr>
+<tr><td><code>CLCYPHCODE</code></td><td>Cari hesap yetki kodu</td><td>varchar (11)</td></tr>
+<tr><td><code>CLSPECODE2 … CLSPECODE5</code></td><td>Cari hesap özel kodu (4 alan)</td><td>varchar (11)</td></tr>
+<tr><td><code>GLOBALID</code></td><td>Global kimlik</td><td>varchar (51)</td></tr>
+<tr><td><code>VARIANTCODE</code></td><td>Varyant kodu</td><td>varchar (51)</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Proje referansı</td><td>int</td></tr>
+<tr><td><code>MARKREF</code></td><td>Marka referansı</td><td>int</td></tr>
 </tbody></table>
-<p>Sistem alanları: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<p>Sistem alanları: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF, GUID</code></p>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>CARDREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td>MTRLTYPE = 2, 3</td></tr>

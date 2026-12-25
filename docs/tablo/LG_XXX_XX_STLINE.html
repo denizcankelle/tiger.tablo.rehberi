@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LG_XXX_XX_STLINE tablosu: Malzeme hareketleri; fatura, irsaliye ve malzeme fişi satırları | Logo Tiger</title>
-<meta name="description" content="Logo Tiger LG_XXX_XX_STLINE tablosu: Malzeme hareketleri; fatura, irsaliye ve malzeme fişi satırları. 246 alanın Türkçe açıklaması ve tipi: LOGICALREF, STOCKREF, LINETYPE, PREVLINEREF, PREVLINENO, DETLINE.">
+<meta name="description" content="Logo Tiger LG_XXX_XX_STLINE tablosu: Malzeme hareketleri; fatura, irsaliye ve malzeme fişi satırları. 285 alanın Türkçe açıklaması ve tipi: LOGICALREF, STOCKREF, LINETYPE, PREVLINEREF, PREVLINENO, DETLINE.">
 <link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_STLINE.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_STLINE.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_STLINE.html">
@@ -134,7 +134,7 @@
 <tr><td><code>CONDITIONREF</code></td><td>Satınalma / Satış koşulları referansı</td><td>int</td></tr>
 <tr><td><code>DISTORDERREF</code></td><td>Dağıtım Emri Referansı</td><td>int</td></tr>
 <tr><td><code>DISTORDLINEREF</code></td><td>Dağıtım Emri Satırı referansı</td><td>int</td></tr>
-<tr><td><code>CAMPAIGNREFS1 … CAMPAIGNREFS5</code></td><td>Kampanya Kartı Referansı † (5 alan)</td><td>int</td></tr>
+<tr><td><code>CAMPAIGNREFS1 … CAMPAIGNREFS5</code></td><td>Kampanya Kartı Referansı (5 alan)</td><td>int</td></tr>
 <tr><td><code>POINTCAMPREF</code></td><td>Kampanya puanı referansı</td><td>int</td></tr>
 <tr><td><code>CAMPPOINT</code></td><td>Kampanya Puanı</td><td>float</td></tr>
 <tr><td><code>PROMCLASITEMREF</code></td><td>Promosyon sınıfı referansı (kampanyadan)</td><td>int</td></tr>
@@ -266,6 +266,45 @@
 <tr><td><code>DEDUCTIONPART1</code></td><td>Tevkifat oranının payı</td><td>smallint</td></tr>
 <tr><td><code>DEDUCTIONPART2</code></td><td>Tevkifat oranının paydası</td><td>smallint</td></tr>
 <tr><td><code>GUID</code></td><td>Benzersiz kayıt kimliği (GUID)</td><td>varchar (37)</td></tr>
+<tr><td><code>SPECODE2</code></td><td>Özel kod 2</td><td>varchar (41)</td></tr>
+<tr><td><code>OFFERREF</code></td><td>Teklif referansı</td><td>int</td></tr>
+<tr><td><code>OFFTRANSREF</code></td><td>Teklif satırı referansı</td><td>int</td></tr>
+<tr><td><code>VATEXCEPTREASON</code></td><td>KDV istisna sebebi</td><td>varchar (201)</td></tr>
+<tr><td><code>DEDUCTCODE</code></td><td>Tevkifat kodu</td><td>varchar (11)</td></tr>
+<tr><td><code>VATEXCEPTCODE</code></td><td>KDV istisna kodu</td><td>varchar (11)</td></tr>
+<tr><td><code>PORDERFICHENO</code></td><td>Üretim emri fiş numarası</td><td>varchar (17)</td></tr>
+<tr><td><code>RELTRANSFCREF</code></td><td>İlişkili fiş referansı</td><td>int</td></tr>
+<tr><td><code>ATAXEXCEPTREASON</code></td><td>Ek vergi istisna nedeni</td><td>varchar (201)</td></tr>
+<tr><td><code>ATAXEXCEPTCODE</code></td><td>Ek vergi istisna kodu</td><td>varchar (11)</td></tr>
+<tr><td><code>SUBCONTORDERREF</code></td><td>Fason sipariş referansı</td><td>int</td></tr>
+<tr><td><code>FAPROFITACCREF</code></td><td>Sabit kıymet kâr hesabı referansı</td><td>int</td></tr>
+<tr><td><code>FAPROFITCENTREF</code></td><td>Sabit kıymet kâr masraf merkezi referansı</td><td>int</td></tr>
+<tr><td><code>FALOSSACCREF</code></td><td>Sabit kıymet zarar hesabı referansı</td><td>int</td></tr>
+<tr><td><code>FALOSSCENTREF</code></td><td>Sabit kıymet zarar masraf merkezi referansı</td><td>int</td></tr>
+<tr><td><code>CPACODE</code></td><td>CPA kodu</td><td>varchar (25)</td></tr>
+<tr><td><code>GTIPCODE</code></td><td>GTİP kodu</td><td>varchar (25)</td></tr>
+<tr><td><code>FUTMONTHCNT</code></td><td>Gelecek ay sayısı</td><td>smallint</td></tr>
+<tr><td><code>FUTMONTHBEGDATE</code></td><td>Gelecek aylar başlangıç tarihi</td><td>int</td></tr>
+<tr><td><code>FUTMONTHENDDATE</code></td><td>Gelecek aylar bitiş tarihi</td><td>datetime</td></tr>
+<tr><td><code>KKEGACCREF</code></td><td>KKEG muhasebe hesabı referansı</td><td>int</td></tr>
+<tr><td><code>KKEGCENTREF</code></td><td>KKEG masraf merkezi referansı</td><td>int</td></tr>
+<tr><td><code>MNTORDERFREF</code></td><td>Bakım iş emri referansı</td><td>int</td></tr>
+<tr><td><code>FAKKEGAMOUNT</code></td><td>Sabit kıymet kanunen kabul edilmeyen gider tutarı</td><td>float</td></tr>
+<tr><td><code>KKEGVATACCREF</code></td><td>KKEG KDV muhasebe hesabı referansı</td><td>int</td></tr>
+<tr><td><code>KKEGVATCENTREF</code></td><td>KKEG KDV masraf merkezi referansı</td><td>int</td></tr>
+<tr><td><code>FUTMONTHBEGDATE_</code></td><td>Gelecek aylar başlangıç tarihi</td><td>datetime</td></tr>
+<tr><td><code>ADDTAXVATACCREF</code></td><td>Ek vergi KDV muhasebe hesabı referansı</td><td>int</td></tr>
+<tr><td><code>ADDTAXVATCENREF</code></td><td>Ek vergi KDV masraf merkezi referansı</td><td>int</td></tr>
+<tr><td><code>ADDTAXREF</code></td><td>Ek vergi referansı</td><td>int</td></tr>
+<tr><td><code>ADDTAXEFFECTKDV</code></td><td>Ek vergi KDV matrahını etkiler</td><td>smallint</td></tr>
+<tr><td><code>ADDTAXINLINENET</code></td><td>Ek vergi satır net tutarına dahil</td><td>smallint</td></tr>
+<tr><td><code>COSCNTREFINFL</code></td><td>Satış maliyeti masraf merkezi referansı (enflasyon muhasebesi)</td><td>int</td></tr>
+<tr><td><code>PURCHACCREFINFL</code></td><td>Satınalma muhasebe hesabı referansı (enflasyon muhasebesi)</td><td>int</td></tr>
+<tr><td><code>PURCHCENTREFINFL</code></td><td>Satınalma masraf merkezi referansı (enflasyon muhasebesi)</td><td>int</td></tr>
+<tr><td><code>COSACCREFINFL</code></td><td>Satış maliyeti muhasebe hesabı referansı (enflasyon muhasebesi)</td><td>int</td></tr>
+<tr><td><code>DIIBLINECODE</code></td><td>DİİB satır kodu</td><td>varchar (12)</td></tr>
+<tr><td><code>SOURCEINVNO</code></td><td>Kaynak fatura numarası</td><td>varchar (17)</td></tr>
+<tr><td><code>SOURCEINVDATE</code></td><td>Kaynak fatura tarihi</td><td>datetime</td></tr>
 </tbody></table>
 <p>Sistem alanları: <code>SITEID, ORGLOGICREF, RECSTATUS</code></p>
 <h2>Bağlandığı tablolar</h2>

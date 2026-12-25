@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LG_XXX_BOMREVSN tablosu: Ürün reçetesi revizyonları | Logo Tiger</title>
-<meta name="description" content="Logo Tiger LG_XXX_BOMREVSN tablosu: Ürün reçetesi revizyonları. 18 alanın Türkçe açıklaması ve tipi: LOGICALREF, CODE, NAME, ACTIVE, BOMMASTERREF, ROUTINGREF.">
+<meta name="description" content="Logo Tiger LG_XXX_BOMREVSN tablosu: Ürün reçetesi revizyonları. 26 alanın Türkçe açıklaması ve tipi: LOGICALREF, CODE, NAME, ACTIVE, BOMMASTERREF, ROUTINGREF.">
 <link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_BOMREVSN.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_BOMREVSN.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_BOMREVSN.html">
@@ -28,18 +28,26 @@
 <tr><td><code>ROUTINGREF</code></td><td>Üretim rotası referansı</td><td>int</td></tr>
 <tr><td><code>ENGCHGREF</code></td><td>Mühendislik Değişikliği Hareketleri referansı</td><td>int</td></tr>
 <tr><td><code>REVDATE</code></td><td>Geçerlilik tarihi</td><td>datetime</td></tr>
-<tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil †</td><td>int</td></tr>
-<tr><td><code>QTYDEPTTIME</code></td><td>Kullanımda Değil †</td><td>int</td></tr>
-<tr><td><code>QTYUNDEPTTIME</code></td><td>Kullanımda Değil †</td><td>int</td></tr>
-<tr><td><code>STDOVHDFORMULA</code></td><td>Standart genel gider maliyet formülü †</td><td>varchar (121)</td></tr>
-<tr><td><code>STDOVHDRPFORMULA</code></td><td>Standart genel gider maliyet formülü (RD) †</td><td>varchar (121)</td></tr>
-<tr><td><code>QTYDEPDURATION</code></td><td>Zamana bağımlı miktar (saat) †</td><td>float</td></tr>
-<tr><td><code>QTYINDEPDURATION</code></td><td>Zaman bağımsız miktar (saat) †</td><td>float</td></tr>
-<tr><td><code>OVERLAPTYPE</code></td><td>Örtüşme tipi †</td><td>smallint</td></tr>
-<tr><td><code>OVERLAPAMNT</code></td><td>Örtüşme miktarı †</td><td>float</td></tr>
-<tr><td><code>OVERLAPPERC</code></td><td>Örtüşme oranı †</td><td>float</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil</td><td>int</td></tr>
+<tr><td><code>QTYDEPTTIME</code></td><td>Kullanımda Değil</td><td>int</td></tr>
+<tr><td><code>QTYUNDEPTTIME</code></td><td>Kullanımda Değil</td><td>int</td></tr>
+<tr><td><code>STDOVHDFORMULA</code></td><td>Standart genel gider maliyet formülü</td><td>varchar (121)</td></tr>
+<tr><td><code>STDOVHDRPFORMULA</code></td><td>Standart genel gider maliyet formülü (RD)</td><td>varchar (121)</td></tr>
+<tr><td><code>QTYDEPDURATION</code></td><td>Zamana bağımlı miktar (saat)</td><td>float</td></tr>
+<tr><td><code>QTYINDEPDURATION</code></td><td>Zaman bağımsız miktar (saat)</td><td>float</td></tr>
+<tr><td><code>OVERLAPTYPE</code></td><td>Örtüşme tipi</td><td>smallint</td></tr>
+<tr><td><code>OVERLAPAMNT</code></td><td>Örtüşme miktarı</td><td>float</td></tr>
+<tr><td><code>OVERLAPPERC</code></td><td>Örtüşme oranı</td><td>float</td></tr>
+<tr><td><code>STDOVHDFORMULA2 … STDOVHDFORMULA10</code></td><td>Standart genel gider maliyet formülü (9 alan)</td><td>varchar (121)</td></tr>
+<tr><td><code>STDOVHDRPFORMULA2 … STDOVHDRPFORMULA10</code></td><td>Standart genel gider maliyet formülü (raporlama dövizi) (9 alan)</td><td>varchar (121)</td></tr>
+<tr><td><code>BOMTYPE</code></td><td>Ürün reçetesi türü</td><td>smallint</td></tr>
+<tr><td><code>CLIENTREF</code></td><td>Cari hesap referansı</td><td>int</td></tr>
+<tr><td><code>WSREF</code></td><td>İş istasyonu referansı</td><td>int</td></tr>
+<tr><td><code>OPREQREF</code></td><td>Operasyon ihtiyacı referansı</td><td>int</td></tr>
+<tr><td><code>PRINTCNT</code></td><td>Yazdırılma sayısı</td><td>smallint</td></tr>
+<tr><td><code>PRINTDATE</code></td><td>Yazdırılma tarihi</td><td>datetime</td></tr>
 </tbody></table>
-<p>Sistem alanları: <code>SITEID, ORGLOGICREF, RECSTATUS</code></p>
+<p>Sistem alanları: <code>SITEID, ORGLOGICREF, RECSTATUS, GUID</code></p>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BOMMASTERREF</code></td><td><a href="LG_XXX_BOMASTER.html"><code>LG_XXX_BOMASTER</code></a></td><td></td></tr>

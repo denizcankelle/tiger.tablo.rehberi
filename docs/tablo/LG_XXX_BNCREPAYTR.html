@@ -16,39 +16,39 @@
 <main>
 <nav><a href="../">Logo Tiger Tablo Rehberi</a> / <a href="../tablolar.html#m9">Banka ve Kredi</a></nav>
 <h1><code>LG_XXX_BNCREPAYTR</code> tablosu</h1>
-<p>Banka kredisi geri ödeme hareketleri *. Logo Tiger veritabanında, Banka ve Kredi modülünde yer alır.</p>
+<p>Banka kredisi geri ödeme hareketleri. Logo Tiger veritabanında, Banka ve Kredi modülünde yer alır.</p>
 <p>Tablo adındaki <code>XXX</code> firma numarasıdır. Örneğin 001 numaralı firmada <code>LG_001_BNCREPAYTR</code> olur.</p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
 <tr><td><code>LOGICALREF</code></td><td>Kayıt numarası</td><td>int</td></tr>
-<tr><td><code>CREDITREF</code></td><td>Kredi referansı *</td><td>int</td></tr>
+<tr><td><code>CREDITREF</code></td><td>Kredi referansı</td><td>int</td></tr>
 <tr><td><code>PERNR</code></td><td>Dönem numarası *</td><td>smallint</td></tr>
 <tr><td><code>TRANSTYPE</code></td><td>Hareket türü</td><td>smallint</td></tr>
 <tr><td><code>PARENTREF</code></td><td>Üst kayıt referansı</td><td>int</td></tr>
 <tr><td><code>DUEDATE</code></td><td>Vade</td><td>datetime</td></tr>
-<tr><td><code>OPRDATE</code></td><td>İşlem tarihi *</td><td>datetime</td></tr>
+<tr><td><code>OPRDATE</code></td><td>İşlem tarihi</td><td>datetime</td></tr>
 <tr><td><code>LINENR</code></td><td>Satır numarası</td><td>smallint</td></tr>
 <tr><td><code>TOTAL</code></td><td>Toplam</td><td>float</td></tr>
 <tr><td><code>INTTOTAL</code></td><td>Faiz tutarı</td><td>float</td></tr>
-<tr><td><code>BSMVTOTAL</code></td><td>BSMV tutarı *</td><td>float</td></tr>
-<tr><td><code>KKDFTOTAL</code></td><td>KKDF tutarı *</td><td>float</td></tr>
+<tr><td><code>BSMVTOTAL</code></td><td>BSMV tutarı</td><td>float</td></tr>
+<tr><td><code>KKDFTOTAL</code></td><td>KKDF tutarı</td><td>float</td></tr>
 <tr><td><code>BNFCHREF</code></td><td>Banka Fişleri Referansı</td><td>int</td></tr>
 <tr><td><code>MODIFIED</code></td><td>Değiştirilmiş</td><td>smallint</td></tr>
 <tr><td><code>BNACCREF</code></td><td>Banka hesabı referansı</td><td>int</td></tr>
 <tr><td><code>TRRATECR</code></td><td>Kredi kuru *</td><td>float</td></tr>
 <tr><td><code>TRRATEACC</code></td><td>Muhasebe kuru *</td><td>float</td></tr>
 <tr><td><code>EARLYINTRATE</code></td><td>Erken ödeme faizi</td><td>float</td></tr>
-<tr><td><code>EARLYINTTOT</code></td><td>Erken ödeme faiz tutarı *</td><td>float</td></tr>
-<tr><td><code>LATEINTRATE</code></td><td>Geç ödeme faiz oranı *</td><td>float</td></tr>
-<tr><td><code>LATEINTTOT</code></td><td>Geç ödeme faiz tutarı *</td><td>float</td></tr>
+<tr><td><code>EARLYINTTOT</code></td><td>Erken ödeme faiz tutarı</td><td>float</td></tr>
+<tr><td><code>LATEINTRATE</code></td><td>Gecikme faizi oranı</td><td>float</td></tr>
+<tr><td><code>LATEINTTOT</code></td><td>Gecikme faizi tutarı</td><td>float</td></tr>
 <tr><td><code>ORGLOGICALREF</code></td><td>Orijinal Kayıt referansı</td><td>int</td></tr>
 <tr><td><code>WFSTATUS</code></td><td>İş akışı durumu</td><td>int</td></tr>
 <tr><td><code>LINEEXP</code></td><td>Satır Açıklaması</td><td>varchar</td></tr>
 <tr><td><code>INTRATE</code></td><td>Faiz Oranı</td><td>float</td></tr>
-<tr><td><code>BSMVRATE</code></td><td>BSMV oranı *</td><td>float</td></tr>
+<tr><td><code>BSMVRATE</code></td><td>BSMV oranı</td><td>float</td></tr>
 <tr><td><code>FROMCREDITCLOSE</code></td><td>Kredi kapamadan oluştu *</td><td>smallint</td></tr>
-<tr><td><code>TRANLINEEXP</code></td><td>Hareket satır açıklaması *</td><td>varchar</td></tr>
-<tr><td><code>TRANSPECODE</code></td><td>Hareket özel kodu *</td><td>varchar</td></tr>
+<tr><td><code>TRANLINEEXP</code></td><td>Hareket satır açıklaması</td><td>varchar</td></tr>
+<tr><td><code>TRANSPECODE</code></td><td>Hareket özel kodu</td><td>varchar</td></tr>
 <tr><td><code>SINTRATE</code></td><td>Standart faiz oranı *</td><td>float</td></tr>
 <tr><td><code>SBSMVRATE</code></td><td>Standart BSMV oranı *</td><td>float</td></tr>
 <tr><td><code>STRUCTED</code></td><td>Yapılandırıldı *</td><td>smallint</td></tr>

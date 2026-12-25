@@ -16,7 +16,7 @@
 <main>
 <nav><a href="../">Logo Tiger Tablo Rehberi</a> / <a href="../tablolar.html#m4">Sipariş, Talep ve Teklif</a></nav>
 <h1><code>LG_XXX_PURCHOFFERLN</code> tablosu</h1>
-<p>Satınalma teklif/sözleşme satırları *. Logo Tiger veritabanında, Sipariş, Talep ve Teklif modülünde yer alır.</p>
+<p>Satınalma teklif/sözleşme satırları. Logo Tiger veritabanında, Sipariş, Talep ve Teklif modülünde yer alır.</p>
 <p>Tablo adındaki <code>XXX</code> firma numarasıdır. Örneğin 001 numaralı firmada <code>LG_001_PURCHOFFERLN</code> olur.</p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -131,8 +131,8 @@
 <tr><td><code>AFFECTCOLLATRL</code></td><td>Teminat riskini etkiler (0: etkilemez, 1: etkiler)</td><td>smallint</td></tr>
 <tr><td><code>FCTYP</code></td><td>Fiş türü *</td><td>smallint</td></tr>
 <tr><td><code>PURCHOFFNR</code></td><td>Satınalma teklif numarası *</td><td>smallint</td></tr>
-<tr><td><code>DEMFICHEREF</code></td><td>Talep fişi referansı *</td><td>int</td></tr>
-<tr><td><code>DEMTRANSREF</code></td><td>Talep satırı referansı *</td><td>int</td></tr>
+<tr><td><code>DEMFICHEREF</code></td><td>Talep fişi referansı</td><td>int</td></tr>
+<tr><td><code>DEMTRANSREF</code></td><td>Talep satırı referansı</td><td>int</td></tr>
 <tr><td><code>ALTPROMFLAG</code></td><td>Alternatif promosyon uygulandı</td><td>smallint</td></tr>
 <tr><td><code>VARIANTREF</code></td><td>Varyant referansı</td><td>int</td></tr>
 <tr><td><code>REFLVATACCREF</code></td><td>Yansıtılan KDV muhasebe hesabı referansı</td><td>int</td></tr>
@@ -162,7 +162,7 @@
 <tr><td><code>ORGAMOUNT</code></td><td>İlk miktar *</td><td>float</td></tr>
 <tr><td><code>ORGPRICE</code></td><td>İlk fiyat *</td><td>float</td></tr>
 <tr><td><code>SPECODE2</code></td><td>Özel kod 2</td><td>varchar</td></tr>
-<tr><td><code>RESERVEDATE</code></td><td>Rezerve tarihi *</td><td>datetime</td></tr>
+<tr><td><code>RESERVEDATE</code></td><td>Rezerve tarihi</td><td>datetime</td></tr>
 <tr><td><code>CANDEDUCT</code></td><td>Tevkifat uygula</td><td>smallint</td></tr>
 <tr><td><code>UNDERDEDUCTLIMIT</code></td><td>Tevkifat limitinin altında</td><td>smallint</td></tr>
 <tr><td><code>GLOBALID</code></td><td>Global kimlik</td><td>varchar</td></tr>
@@ -172,26 +172,26 @@
 <tr><td><code>GUID</code></td><td>Benzersiz kayıt kimliği (GUID)</td><td>varchar</td></tr>
 <tr><td><code>DISTEXPVAT</code></td><td>Dağıtılan masraf KDV&#x27;si *</td><td>float</td></tr>
 <tr><td><code>SHIPPEDAMNTSUGG</code></td><td>Sevk edilen miktar (öneri) *</td><td>float</td></tr>
-<tr><td><code>RESERVEAMOUNT</code></td><td>Rezerve miktarı *</td><td>float</td></tr>
-<tr><td><code>DEDUCTCODE</code></td><td>Tevkifat kodu *</td><td>varchar</td></tr>
-<tr><td><code>BOMTYPE</code></td><td>Reçete türü *</td><td>smallint</td></tr>
+<tr><td><code>RESERVEAMOUNT</code></td><td>Rezerve miktarı</td><td>float</td></tr>
+<tr><td><code>DEDUCTCODE</code></td><td>Tevkifat kodu</td><td>varchar</td></tr>
+<tr><td><code>BOMTYPE</code></td><td>Reçete türü</td><td>smallint</td></tr>
 <tr><td><code>DEVIR</code></td><td>Devir</td><td>smallint</td></tr>
 <tr><td><code>FAREGREF</code></td><td>Sabit Kıymet Kaydı referansı</td><td>int</td></tr>
-<tr><td><code>VATEXCEPTCODE</code></td><td>KDV istisna kodu *</td><td>varchar</td></tr>
-<tr><td><code>VATEXCEPTREASON</code></td><td>KDV istisna nedeni *</td><td>varchar</td></tr>
-<tr><td><code>ATAXEXCEPTCODE</code></td><td>Ek vergi istisna kodu *</td><td>varchar</td></tr>
-<tr><td><code>ATAXEXCEPTREASON</code></td><td>Ek vergi istisna nedeni *</td><td>varchar</td></tr>
-<tr><td><code>CPACODE</code></td><td>CPA kodu *</td><td>varchar</td></tr>
+<tr><td><code>VATEXCEPTCODE</code></td><td>KDV istisna kodu</td><td>varchar</td></tr>
+<tr><td><code>VATEXCEPTREASON</code></td><td>KDV istisna nedeni</td><td>varchar</td></tr>
+<tr><td><code>ATAXEXCEPTCODE</code></td><td>Ek vergi istisna kodu</td><td>varchar</td></tr>
+<tr><td><code>ATAXEXCEPTREASON</code></td><td>Ek vergi istisna nedeni</td><td>varchar</td></tr>
+<tr><td><code>CPACODE</code></td><td>CPA kodu</td><td>varchar</td></tr>
 <tr><td><code>GTIPCODE</code></td><td>GTIP Kodu</td><td>varchar</td></tr>
 <tr><td><code>PUBLICCOUNTRYREF</code></td><td>Ülke referansı *</td><td>int</td></tr>
 <tr><td><code>DISTDISCVAT</code></td><td>Dağıtılan indirim KDV&#x27;si *</td><td>float</td></tr>
 <tr><td><code>ITMDISC</code></td><td>Malzeme indirimi *</td><td>smallint</td></tr>
 <tr><td><code>ADDTAXREF</code></td><td>Ek Vergi Referansı</td><td>int</td></tr>
-<tr><td><code>ADDTAXEFFECTKDV</code></td><td>Ek vergi KDV matrahını etkiler *</td><td>smallint</td></tr>
-<tr><td><code>ADDTAXINLINENET</code></td><td>Ek vergi satır netine dahil *</td><td>smallint</td></tr>
-<tr><td><code>DRAFTSTOCKNAME</code></td><td>Taslak malzeme adı *</td><td>varchar</td></tr>
-<tr><td><code>DRAFTSTOCKNAME2</code></td><td>Taslak malzeme adı 2 *</td><td>varchar</td></tr>
-<tr><td><code>DRAFTSTOCKNAME3</code></td><td>Taslak malzeme adı 3 *</td><td>varchar</td></tr>
+<tr><td><code>ADDTAXEFFECTKDV</code></td><td>Ek vergi KDV matrahını etkiler</td><td>smallint</td></tr>
+<tr><td><code>ADDTAXINLINENET</code></td><td>Ek vergi satır netine dahil</td><td>smallint</td></tr>
+<tr><td><code>DRAFTSTOCKNAME</code></td><td>Taslak malzeme adı</td><td>varchar</td></tr>
+<tr><td><code>DRAFTSTOCKNAME2</code></td><td>Taslak malzeme adı 2</td><td>varchar</td></tr>
+<tr><td><code>DRAFTSTOCKNAME3</code></td><td>Taslak malzeme adı 3</td><td>varchar</td></tr>
 <tr><td><code>PARENTSTOCKREF</code></td><td>Üst malzeme referansı *</td><td>int</td></tr>
 <tr><td><code>PURCHOFFCAPTION</code></td><td>Satınalma teklif başlığı *</td><td>varchar</td></tr>
 </tbody></table>

@@ -16,7 +16,7 @@
 <main>
 <nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m20">Maintenance</a></nav>
 <h1><code>LG_XXX_MNTORDERFICHE</code> table</h1>
-<p>Maintenance orders *. Part of the Maintenance module in the Logo Tiger database.</p>
+<p>Maintenance orders. Part of the Maintenance module in the Logo Tiger database.</p>
 <p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_MNTORDERFICHE</code>.</p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -34,13 +34,13 @@
 <tr><td><code>SOURCEINDEX</code></td><td>Warehouse number</td><td>smallint</td></tr>
 <tr><td><code>GENEXP1</code></td><td>General description 1</td><td>varchar</td></tr>
 <tr><td><code>DEMANDLREF</code></td><td>Demand line reference *</td><td>int</td></tr>
-<tr><td><code>MAINTITEMREF</code></td><td>Maintained material reference *</td><td>int</td></tr>
-<tr><td><code>MAINTFAREGREF</code></td><td>Maintained fixed asset reference *</td><td>int</td></tr>
-<tr><td><code>MAINTWSREF</code></td><td>Maintained workstation reference *</td><td>int</td></tr>
-<tr><td><code>MAINTTYPE</code></td><td>Maintenance type *</td><td>smallint</td></tr>
+<tr><td><code>MAINTITEMREF</code></td><td>Maintained material reference</td><td>int</td></tr>
+<tr><td><code>MAINTFAREGREF</code></td><td>Maintained fixed asset reference</td><td>int</td></tr>
+<tr><td><code>MAINTWSREF</code></td><td>Maintained workstation reference</td><td>int</td></tr>
+<tr><td><code>MAINTTYPE</code></td><td>Maintenance type</td><td>smallint</td></tr>
 <tr><td><code>MAINTITEMTYPE</code></td><td>Maintained material type *</td><td>smallint</td></tr>
-<tr><td><code>MAINTTMPLREF</code></td><td>Maintenance template reference *</td><td>int</td></tr>
-<tr><td><code>MAINTDURATION</code></td><td>Maintenance duration *</td><td>float</td></tr>
+<tr><td><code>MAINTTMPLREF</code></td><td>Maintenance template reference</td><td>int</td></tr>
+<tr><td><code>MAINTDURATION</code></td><td>Maintenance duration</td><td>float</td></tr>
 <tr><td><code>MAINTDURATIONTYPE</code></td><td>Maintenance duration unit *</td><td>smallint</td></tr>
 <tr><td><code>PLNBEGDATE</code></td><td>Planned start date</td><td>datetime</td></tr>
 <tr><td><code>PLNBEGTIME</code></td><td>Planned start time</td><td>int</td></tr>
@@ -51,9 +51,9 @@
 <tr><td><code>ACTENDDATE</code></td><td>Actual end date</td><td>datetime</td></tr>
 <tr><td><code>ACTENDTIME</code></td><td>Actual end time</td><td>int</td></tr>
 <tr><td><code>ISEXPENSE</code></td><td>Is an expense *</td><td>smallint</td></tr>
-<tr><td><code>ACTMTRLCOST</code></td><td>Actual material cost *</td><td>float</td></tr>
-<tr><td><code>ACTSRVCOST</code></td><td>Actual service cost *</td><td>float</td></tr>
-<tr><td><code>ACTEMPCOST</code></td><td>Actual employee cost *</td><td>float</td></tr>
+<tr><td><code>ACTMTRLCOST</code></td><td>Actual material cost</td><td>float</td></tr>
+<tr><td><code>ACTSRVCOST</code></td><td>Actual service cost</td><td>float</td></tr>
+<tr><td><code>ACTEMPCOST</code></td><td>Actual employee cost</td><td>float</td></tr>
 <tr><td><code>WFSTATUS</code></td><td>Workflow status</td><td>int</td></tr>
 <tr><td><code>PRINTCNT</code></td><td>Print count</td><td>smallint</td></tr>
 <tr><td><code>TEXTINC</code></td><td>Has a detailed description</td><td>smallint</td></tr>
@@ -61,13 +61,13 @@
 <tr><td><code>PROJECTREF</code></td><td>Project reference</td><td>int</td></tr>
 <tr><td><code>PERREF</code></td><td>Employee reference *</td><td>int</td></tr>
 <tr><td><code>GUID</code></td><td>Unique record identifier (GUID)</td><td>varchar</td></tr>
-<tr><td><code>PRINTDATE</code></td><td>Print date *</td><td>datetime</td></tr>
+<tr><td><code>PRINTDATE</code></td><td>Print date</td><td>datetime</td></tr>
 <tr><td><code>APPROVE</code></td><td>Lock/approval status</td><td>smallint</td></tr>
 <tr><td><code>APPROVEDATE</code></td><td>Lock/approval date</td><td>datetime</td></tr>
 <tr><td><code>CANCELLED</code></td><td>Canceled</td><td>smallint</td></tr>
-<tr><td><code>ACTMTRLRPCOST</code></td><td>Actual material cost (RC) *</td><td>float</td></tr>
-<tr><td><code>ACTSRVRPCOST</code></td><td>Actual service cost (RC) *</td><td>float</td></tr>
-<tr><td><code>ACTEMPRPCOST</code></td><td>Actual employee cost (RC) *</td><td>float</td></tr>
+<tr><td><code>ACTMTRLRPCOST</code></td><td>Actual material cost (RC)</td><td>float</td></tr>
+<tr><td><code>ACTSRVRPCOST</code></td><td>Actual service cost (RC)</td><td>float</td></tr>
+<tr><td><code>ACTEMPRPCOST</code></td><td>Actual employee cost (RC)</td><td>float</td></tr>
 </tbody></table>
 <p>System fields: <code>SITEID, RECSTATUS, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC</code></p>
 <h2>Indexes</h2>

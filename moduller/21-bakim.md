@@ -4,18 +4,18 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`LG_XXX_MNTTEMPLATE`](#lg_xxx_mnttemplate) | Bakım şablonları * | 24 |
-| [`LG_XXX_MNTTEMPLATELINE`](#lg_xxx_mnttemplateline) | Bakım şablonu satırları * | 26 |
-| [`LG_XXX_MNTTEMPLATEASGN`](#lg_xxx_mnttemplateasgn) | Bakım şablonu atamaları * | 16 |
-| [`LG_XXX_MNTDEMANDFICHE`](#lg_xxx_mntdemandfiche) | Bakım talep fişleri * | 34 |
-| [`LG_XXX_MNTDEMANDLINE`](#lg_xxx_mntdemandline) | Bakım talep satırları * | 23 |
-| [`LG_XXX_MNTORDERFICHE`](#lg_xxx_mntorderfiche) | Bakım emirleri * | 61 |
-| [`LG_XXX_MNTORDERLINE`](#lg_xxx_mntorderline) | Bakım emri satırları * | 39 |
-| [`LG_XXX_MNTLIFEHIST`](#lg_xxx_mntlifehist) | Bakım/kullanım ömrü geçmişi * | 15 |
+| [`LG_XXX_MNTTEMPLATE`](#lg_xxx_mnttemplate) | Bakım şablonları | 24 |
+| [`LG_XXX_MNTTEMPLATELINE`](#lg_xxx_mnttemplateline) | Bakım şablonu satırları | 26 |
+| [`LG_XXX_MNTTEMPLATEASGN`](#lg_xxx_mnttemplateasgn) | Bakım şablonu atamaları | 16 |
+| [`LG_XXX_MNTDEMANDFICHE`](#lg_xxx_mntdemandfiche) | Bakım talep fişleri | 34 |
+| [`LG_XXX_MNTDEMANDLINE`](#lg_xxx_mntdemandline) | Bakım talep satırları | 23 |
+| [`LG_XXX_MNTORDERFICHE`](#lg_xxx_mntorderfiche) | Bakım emirleri | 61 |
+| [`LG_XXX_MNTORDERLINE`](#lg_xxx_mntorderline) | Bakım emri satırları | 39 |
+| [`LG_XXX_MNTLIFEHIST`](#lg_xxx_mntlifehist) | Bakım/kullanım ömrü geçmişi | 15 |
 
 ## LG_XXX_MNTTEMPLATE
 
-Bakım şablonları *
+Bakım şablonları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -42,7 +42,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `
 
 ## LG_XXX_MNTTEMPLATELINE
 
-Bakım şablonu satırları *
+Bakım şablonu satırları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -51,7 +51,7 @@ Bakım şablonu satırları *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `TEMPLATEREF` | int |  | Şablon referansı * |
+| `TEMPLATEREF` | int |  | Şablon referansı |
 | `TMPLGROUPNR` | smallint |  | Şablon grup numarası * |
 | `TMPLCODE` | varchar |  | Şablon satır kodu * |
 | `TMPLNAME` | varchar |  | Şablon satır adı * |
@@ -76,7 +76,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
 ## LG_XXX_MNTTEMPLATEASGN
 
-Bakım şablonu atamaları *
+Bakım şablonu atamaları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -87,12 +87,12 @@ Bakım şablonu atamaları *
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `ITEMREF` | int |  | Malzeme Kartı Referansı |
 | `FAREGREF` | int |  | Sabit Kıymet Kaydı referansı |
-| `TEMPLATEREF` | int |  | Şablon referansı * |
+| `TEMPLATEREF` | int |  | Şablon referansı |
 | `BEGDATE` | datetime |  | Başlangıç tarihi |
 | `ENDDATE` | datetime |  | Bitiş Tarihi |
-| `MNTPREVENTIVE` | smallint |  | Önleyici bakım * |
-| `MNTINCIDENTAL` | smallint |  | Arızi bakım * |
-| `MNTPERIODICAL` | smallint |  | Periyodik bakım * |
+| `MNTPREVENTIVE` | smallint |  | Önleyici bakım |
+| `MNTINCIDENTAL` | smallint |  | Arızi bakım |
+| `MNTPERIODICAL` | smallint |  | Periyodik bakım |
 | `FACTORYNR` | smallint |  | Fabrika Numarası |
 | `PRIORITY` | smallint |  | Öncelik |
 | `LINENR` | smallint |  | Satır numarası |
@@ -103,7 +103,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
 ## LG_XXX_MNTDEMANDFICHE
 
-Bakım talep fişleri *
+Bakım talep fişleri
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -130,7 +130,7 @@ Bakım talep fişleri *
 | `PROJECTREF` | int |  | Proje Referansı |
 | `PERREF` | int |  | Çalışan referansı * |
 | `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
-| `PRINTDATE` | datetime |  | Yazdırma tarihi * |
+| `PRINTDATE` | datetime |  | Yazdırma tarihi |
 | `FROMWHERE` | smallint |  | Kaynağı |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
@@ -140,7 +140,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `
 
 ## LG_XXX_MNTDEMANDLINE
 
-Bakım talep satırları *
+Bakım talep satırları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -153,7 +153,7 @@ Bakım talep satırları *
 | `ITEMREF` | int |  | Malzeme Kartı Referansı |
 | `FAREGREF` | int |  | Sabit Kıymet Kaydı referansı |
 | `WSREF` | int |  | İş İstasyonu referansı |
-| `MAINTTYPE` | smallint |  | Bakım türü * |
+| `MAINTTYPE` | smallint |  | Bakım türü |
 | `LINETYPE` | smallint |  | Satır Tipi |
 | `BRANCH` | smallint |  | İşyeri |
 | `DEPARTMENT` | smallint |  | Bölüm |
@@ -176,7 +176,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
 ## LG_XXX_MNTORDERFICHE
 
-Bakım emirleri *
+Bakım emirleri
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -198,13 +198,13 @@ Bakım emirleri *
 | `SOURCEINDEX` | smallint |  | Ambar Numarası |
 | `GENEXP1` | varchar |  | Genel açıklama 1 |
 | `DEMANDLREF` | int |  | Talep satırı referansı * |
-| `MAINTITEMREF` | int |  | Bakım yapılan malzeme referansı * |
-| `MAINTFAREGREF` | int |  | Bakım yapılan sabit kıymet referansı * |
-| `MAINTWSREF` | int |  | Bakım yapılan iş istasyonu referansı * |
-| `MAINTTYPE` | smallint |  | Bakım türü * |
+| `MAINTITEMREF` | int |  | Bakım yapılan malzeme referansı |
+| `MAINTFAREGREF` | int |  | Bakım yapılan sabit kıymet referansı |
+| `MAINTWSREF` | int |  | Bakım yapılan iş istasyonu referansı |
+| `MAINTTYPE` | smallint |  | Bakım türü |
 | `MAINTITEMTYPE` | smallint |  | Bakım yapılan malzeme türü * |
-| `MAINTTMPLREF` | int |  | Bakım şablonu referansı * |
-| `MAINTDURATION` | float |  | Bakım süresi * |
+| `MAINTTMPLREF` | int |  | Bakım şablonu referansı |
+| `MAINTDURATION` | float |  | Bakım süresi |
 | `MAINTDURATIONTYPE` | smallint |  | Bakım süre birimi * |
 | `PLNBEGDATE` | datetime |  | Planlanan başlangıç tarihi |
 | `PLNBEGTIME` | int |  | Planlanan başlangıç zamanı |
@@ -215,9 +215,9 @@ Bakım emirleri *
 | `ACTENDDATE` | datetime |  | Gerçekleşen Bitiş Tarihi |
 | `ACTENDTIME` | int |  | Gerçekleşen Bitiş Zamanı |
 | `ISEXPENSE` | smallint |  | Gider mi * |
-| `ACTMTRLCOST` | float |  | Gerçekleşen malzeme maliyeti * |
-| `ACTSRVCOST` | float |  | Gerçekleşen hizmet maliyeti * |
-| `ACTEMPCOST` | float |  | Gerçekleşen çalışan maliyeti * |
+| `ACTMTRLCOST` | float |  | Gerçekleşen malzeme maliyeti |
+| `ACTSRVCOST` | float |  | Gerçekleşen hizmet maliyeti |
+| `ACTEMPCOST` | float |  | Gerçekleşen çalışan maliyeti |
 | `WFSTATUS` | int |  | İş akışı durumu |
 | `PRINTCNT` | smallint |  | Yazdırma sayısı |
 | `TEXTINC` | smallint |  | Ayrıntılı açıklama var |
@@ -225,13 +225,13 @@ Bakım emirleri *
 | `PROJECTREF` | int |  | Proje Referansı |
 | `PERREF` | int |  | Çalışan referansı * |
 | `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
-| `PRINTDATE` | datetime |  | Yazdırma tarihi * |
+| `PRINTDATE` | datetime |  | Yazdırma tarihi |
 | `APPROVE` | smallint |  | Kilit/onay bilgisi |
 | `APPROVEDATE` | datetime |  | Kilit/onay tarihi |
 | `CANCELLED` | smallint |  | İptal Edilmiş |
-| `ACTMTRLRPCOST` | float |  | Gerçekleşen malzeme maliyeti (RD) * |
-| `ACTSRVRPCOST` | float |  | Gerçekleşen hizmet maliyeti (RD) * |
-| `ACTEMPRPCOST` | float |  | Gerçekleşen çalışan maliyeti (RD) * |
+| `ACTMTRLRPCOST` | float |  | Gerçekleşen malzeme maliyeti (RD) |
+| `ACTSRVRPCOST` | float |  | Gerçekleşen hizmet maliyeti (RD) |
+| `ACTEMPRPCOST` | float |  | Gerçekleşen çalışan maliyeti (RD) |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
 
@@ -240,7 +240,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `
 
 ## LG_XXX_MNTORDERLINE
 
-Bakım emri satırları *
+Bakım emri satırları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -249,7 +249,7 @@ Bakım emri satırları *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `ORDERFICHEREF` | int |  | Emir fişi referansı * |
+| `ORDERFICHEREF` | int |  | Bakım iş emri referansı |
 | `TMPLGROUPNR` | smallint |  | Şablon grup numarası * |
 | `TMPLCODE` | varchar |  | Şablon satır kodu * |
 | `TMPLNAME` | varchar |  | Şablon satır adı * |
@@ -287,7 +287,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
 ## LG_XXX_MNTLIFEHIST
 
-Bakım/kullanım ömrü geçmişi *
+Bakım/kullanım ömrü geçmişi
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -299,13 +299,13 @@ Bakım/kullanım ömrü geçmişi *
 | `ITEMREF` | int |  | Malzeme Kartı Referansı |
 | `FAREGREF` | int |  | Sabit Kıymet Kaydı referansı |
 | `WSREF` | int |  | İş İstasyonu referansı |
-| `ORDERFICHEREF` | int |  | Emir fişi referansı * |
+| `ORDERFICHEREF` | int |  | Bakım iş emri referansı |
 | `DATE_` | datetime |  | Tarih |
 | `LIFETRACKTYPE` | smallint |  | Ömür izleme türü * |
 | `LIFETYPE` | smallint |  | Ömür türü * |
 | `LIFEVALUE` | float |  | Ömür değeri * |
-| `OLDUSAGELIFE` | float |  | Eski kullanım ömrü * |
-| `NEWUSAGELIFE` | float |  | Yeni kullanım ömrü * |
+| `OLDUSAGELIFE` | float |  | Eski kullanım ömrü |
+| `NEWUSAGELIFE` | float |  | Yeni kullanım ömrü |
 | `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`

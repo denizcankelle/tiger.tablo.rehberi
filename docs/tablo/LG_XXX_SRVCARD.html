@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LG_XXX_SRVCARD tablosu: Alınan ve verilen hizmet kartları | Logo Tiger</title>
-<meta name="description" content="Logo Tiger LG_XXX_SRVCARD tablosu: Alınan ve verilen hizmet kartları. 14 alanın Türkçe açıklaması ve tipi: LOGICALREF, ACTIVE, CARDTYPE, CODE, DEFINITION_, SPECODE.">
+<meta name="description" content="Logo Tiger LG_XXX_SRVCARD tablosu: Alınan ve verilen hizmet kartları. 33 alanın Türkçe açıklaması ve tipi: LOGICALREF, ACTIVE, CARDTYPE, CODE, DEFINITION_, SPECODE.">
 <link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_SRVCARD.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_SRVCARD.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_SRVCARD.html">
@@ -31,9 +31,28 @@
 <tr><td><code>EXTENREF</code></td><td>Dosya Uzantısı Referansı</td><td>int</td></tr>
 <tr><td><code>PAYMENTREF</code></td><td>Ödeme Planı Referansı PAYPLANS</td><td>int</td></tr>
 <tr><td><code>UNITSETREF</code></td><td>Birim Seti Kayıt Referansı UNITSETF</td><td>int</td></tr>
-<tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil †</td><td>int</td></tr>
-<tr><td><code>RETURNVAT</code></td><td>Satışlar KDV Oranı †</td><td>float</td></tr>
-<tr><td><code>IMPORTEXPNS</code></td><td>İthalat Giderleri †</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil</td><td>int</td></tr>
+<tr><td><code>RETURNVAT</code></td><td>Satışlar KDV Oranı</td><td>float</td></tr>
+<tr><td><code>IMPORTEXPNS</code></td><td>İthalat Giderleri</td><td>smallint</td></tr>
+<tr><td><code>AFFECTCOST</code></td><td>Maliyeti etkiler</td><td>smallint</td></tr>
+<tr><td><code>ADDTAXREF</code></td><td>Ek vergi referansı</td><td>int</td></tr>
+<tr><td><code>DISTTYPE</code></td><td>Dağıtım türü</td><td>smallint</td></tr>
+<tr><td><code>EXTACCESSFLAGS</code></td><td>Dış ortam erişim seçenekleri (e-iş, satış noktası)</td><td>int</td></tr>
+<tr><td><code>CANDEDUCT</code></td><td>Tevkifat uygulanabilir</td><td>smallint</td></tr>
+<tr><td><code>DEDUCTIONPART1</code></td><td>Tevkifat oranı (pay)</td><td>smallint</td></tr>
+<tr><td><code>DEDUCTIONPART2</code></td><td>Tevkifat oranı (payda)</td><td>smallint</td></tr>
+<tr><td><code>EXEMPTFROMTAXDECL</code></td><td>Vergi beyannamesinden muaf</td><td>smallint</td></tr>
+<tr><td><code>DEDUCTCODE</code></td><td>Tevkifat kodu</td><td>varchar (11)</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Proje referansı</td><td>int</td></tr>
+<tr><td><code>DEFINITION2</code></td><td>Açıklama 2</td><td>varchar (201)</td></tr>
+<tr><td><code>PARENTSRVREF</code></td><td>Ana hizmet kartı referansı</td><td>int</td></tr>
+<tr><td><code>SPECODE2 … SPECODE5</code></td><td>Özel kod (4 alan)</td><td>varchar (11)</td></tr>
+<tr><td><code>MULTIADDTAX</code></td><td>Çoklu ek vergi</td><td>smallint</td></tr>
+<tr><td><code>GTIPCODE</code></td><td>GTİP kodu</td><td>varchar (25)</td></tr>
+<tr><td><code>CPACODE</code></td><td>CPA kodu</td><td>varchar (25)</td></tr>
+<tr><td><code>OPPOSESRVREF</code></td><td>Karşı hizmet kartı referansı</td><td>int</td></tr>
+<tr><td><code>TEXTINC</code></td><td>Ek açıklama (metin) var</td><td>smallint</td></tr>
+<tr><td><code>TEXTINCENG</code></td><td>İngilizce ek açıklama (metin) var</td><td>smallint</td></tr>
 </tbody></table>
 <p>Sistem alanları: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF</code></p>
 <h2>Bağlandığı tablolar</h2>

@@ -4,19 +4,19 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`LG_XXX_XX_EINVOICEDET`](#lg_xxx_xx_einvoicedet) | e-Fatura ve e-İrsaliye detayları | 88 |
-| [`LG_XXX_XX_EARCHIVEDET`](#lg_xxx_xx_earchivedet) | e-Arşiv fatura detayları | 73 |
+| [`LG_XXX_XX_EINVOICEDET`](#lg_xxx_xx_einvoicedet) | e-Fatura ve e-İrsaliye detayları | 90 |
+| [`LG_XXX_XX_EARCHIVEDET`](#lg_xxx_xx_earchivedet) | e-Arşiv fatura detayları | 75 |
 | [`LG_XXX_XX_EINVOICELOG`](#lg_xxx_xx_einvoicelog) | e-Fatura eşleştirme kayıtları * | 23 |
-| [`LG_XXX_XX_EPRODUCERRECDET`](#lg_xxx_xx_eproducerrecdet) | e-Müstahsil makbuzu detayları * | 27 |
+| [`LG_XXX_XX_EPRODUCERRECDET`](#lg_xxx_xx_eproducerrecdet) | e-Müstahsil makbuzu detayları | 27 |
 | [`LG_XXX_XX_ETRADESMANINVDET`](#lg_xxx_xx_etradesmaninvdet) | e-Serbest meslek/esnaf belgesi detayları * | 26 |
-| [`LG_XXX_XX_RESPONSEHISTORY`](#lg_xxx_xx_responsehistory) | e-Belge yanıt geçmişi * | 9 |
+| [`LG_XXX_XX_RESPONSEHISTORY`](#lg_xxx_xx_responsehistory) | e-Belge yanıt geçmişi | 9 |
 | [`LG_XXX_XX_LDXRECDELREQ`](#lg_xxx_xx_ldxrecdelreq) | LDX kayıt silme istekleri * | 14 |
 | [`LG_XXX_XX_SPECTEMPLATES`](#lg_xxx_xx_spectemplates) | Özel e-belge tasarım şablonları * | 7 |
-| [`LG_XXX_EBOOKINFO`](#lg_xxx_ebookinfo) | e-Defter dönem bilgileri * | 67 |
-| [`LG_XXX_EBOOKPARAMS`](#lg_xxx_ebookparams) | e-Defter parametreleri * | 51 |
+| [`LG_XXX_EBOOKINFO`](#lg_xxx_ebookinfo) | e-Defter dönem bilgileri | 68 |
+| [`LG_XXX_EBOOKPARAMS`](#lg_xxx_ebookparams) | e-Defter parametreleri | 51 |
 | [`LG_XXX_XX_EBOOKDETAILDOC`](#lg_xxx_xx_ebookdetaildoc) | e-Defter belge detayları | 12 |
-| [`LG_XXX_XX_GIBACCFICHE`](#lg_xxx_xx_gibaccfiche) | GİB defter beyan fişleri * | 27 |
-| [`LG_XXX_XX_GIBACCFICHELN`](#lg_xxx_xx_gibaccficheln) | GİB defter beyan fişi satırları * | 40 |
+| [`LG_XXX_XX_GIBACCFICHE`](#lg_xxx_xx_gibaccfiche) | GİB defter beyan fişleri | 27 |
+| [`LG_XXX_XX_GIBACCFICHELN`](#lg_xxx_xx_gibaccficheln) | GİB defter beyan fişi satırları | 40 |
 | [`L_GIBDOCTYPE`](#l_gibdoctype) | GİB belge türleri | 8 |
 | [`L_GIBLINETYPE`](#l_giblinetype) | GİB satır türleri | 4 |
 | [`L_GIBRECTYPE`](#l_gibrectype) | GİB kayıt türleri | 6 |
@@ -40,27 +40,27 @@ e-Fatura ve e-İrsaliye detayları
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `INVOICEREF` | int |  | Fatura Referansı |
-| `STFREF` | int |  | Malzeme fişi referansı * |
-| `EINVOICETYP` | smallint |  | e-Fatura türü * |
+| `STFREF` | int |  | Malzeme fişi referansı |
+| `EINVOICETYP` | smallint |  | e-Fatura türü |
 | `PROFILEID` | smallint |  | e-Belge senaryosu (profil) * |
-| `ESTATUS` | smallint |  | e-Belge durumu * |
-| `ESTARTDATE` | datetime |  | Dönem başlangıç tarihi * |
-| `EENDDATE` | datetime |  | Dönem bitiş tarihi * |
-| `EDESCRIPTION` | varchar |  | Dönem açıklaması * |
-| `EDURATION` | float |  | Dönem süresi * |
-| `EDURATIONTYPE` | smallint |  | Dönem süre birimi * |
+| `ESTATUS` | smallint |  | e-Belge durumu |
+| `ESTARTDATE` | datetime |  | Dönem başlangıç tarihi |
+| `EENDDATE` | datetime |  | Dönem bitiş tarihi |
+| `EDESCRIPTION` | varchar |  | Dönem açıklaması |
+| `EDURATION` | float |  | Dönem süresi |
+| `EDURATIONTYPE` | smallint |  | Dönem süre birimi |
 | `TAXTYPE` | smallint |  | Vergi türü |
-| `TUNAME` | varchar |  | Turist adı * |
-| `TUSURNAME` | varchar |  | Turist soyadı * |
-| `TUPASSPORTNO` | varchar |  | Turist pasaport numarası * |
-| `TUPASSPORTDATE` | datetime |  | Pasaport tarihi * |
-| `TUNATIONALITY` | varchar |  | Turist uyruğu * |
-| `TUNATIONALITYNAME` | varchar |  | Turist uyruğu adı * |
-| `TUBANKNAME` | varchar |  | Turist banka adı * |
-| `TUBNACCOUNTNO` | varchar |  | Turist banka hesap numarası * |
-| `TUBNBRANCH` | varchar |  | Turist banka şubesi * |
-| `TUPAYMENTNOTE` | varchar |  | Turist ödeme notu * |
-| `TUBNCURR` | varchar |  | Turist banka hesabı dövizi * |
+| `TUNAME` | varchar |  | Turist adı |
+| `TUSURNAME` | varchar |  | Turist soyadı |
+| `TUPASSPORTNO` | varchar |  | Turist pasaport numarası |
+| `TUPASSPORTDATE` | datetime |  | Pasaport tarihi |
+| `TUNATIONALITY` | varchar |  | Turist uyruğu |
+| `TUNATIONALITYNAME` | varchar |  | Turist uyruğu adı |
+| `TUBANKNAME` | varchar |  | Turist banka adı |
+| `TUBNACCOUNTNO` | varchar |  | Turist banka hesap numarası |
+| `TUBNBRANCH` | varchar |  | Turist banka şubesi |
+| `TUPAYMENTNOTE` | varchar |  | Turist ödeme notu |
+| `TUBNCURR` | varchar |  | Turist banka hesabı dövizi |
 | `ADDR1` | varchar |  | Adres İlk Satır |
 | `ADDR2` | varchar |  | Adres İkinci Satır |
 | `CITYCODE` | varchar |  | Şehir kodu |
@@ -72,60 +72,62 @@ e-Fatura ve e-İrsaliye detayları
 | `TOWNCODE` | varchar |  | İlçe kodu |
 | `TOWN` | varchar |  | İlçe açıklaması |
 | `EXITTOWN` | varchar |  | Çıkış ilçesi * |
-| `EXITGATECODE` | varchar |  | Çıkış kapısı kodu * |
-| `EXITGATE` | varchar |  | Çıkış kapısı * |
+| `EXITGATECODE` | varchar |  | Çıkış kapısı kodu |
+| `EXITGATE` | varchar |  | Çıkış kapısı |
 | `AGENCYCODE` | varchar |  | Aracı kurum kodu * |
 | `AGENCY` | varchar |  | Aracı kurum * |
-| `EXITCOUNTRYCODE` | varchar |  | Çıkış ülke kodu * |
-| `EXITCOUNTRY` | varchar |  | Çıkış ülkesi * |
-| `TRANSPORTTYP` | smallint |  | Taşıma türü * |
-| `TRANSPORTTYPCODE` | varchar |  | Taşıma türü kodu * |
-| `TRANSPORTTYPNAME` | varchar |  | Taşıma türü adı * |
-| `EXITDATE` | datetime |  | Çıkış tarihi * |
-| `EXITTIME` | int |  | Çıkış saati * |
-| `FLIGHTNUMBER` | varchar |  | Uçuş numarası * |
+| `EXITCOUNTRYCODE` | varchar |  | Çıkış ülke kodu |
+| `EXITCOUNTRY` | varchar |  | Çıkış ülkesi |
+| `TRANSPORTTYP` | smallint |  | Taşıma türü |
+| `TRANSPORTTYPCODE` | varchar |  | Taşıma türü kodu |
+| `TRANSPORTTYPNAME` | varchar |  | Taşıma türü adı |
+| `EXITDATE` | datetime |  | Çıkış tarihi |
+| `EXITTIME` | int |  | Çıkış saati |
+| `FLIGHTNUMBER` | varchar |  | Uçuş numarası |
 | `GUIDE` | varchar |  | Rehber * |
 | `TURETPRICE` | float |  | Turist iade tutarı * |
 | `SENDEINVCUSTOM` | smallint |  | e-Faturayı gümrüğe gönder * |
-| `EINVOICETYPSGK` | smallint |  | e-Fatura türü (SGK) * |
+| `EINVOICETYPSGK` | smallint |  | e-Fatura türü (SGK) |
 | `TAXPAYERCODE` | varchar |  | Mükellef kodu * |
 | `TAXPAYERNAME` | varchar |  | Mükellef adı * |
-| `DOCUMENTNOSGK` | varchar |  | SGK dosya/belge numarası * |
-| `DRIVERNAME1` | varchar |  | Şoför adı 1 * |
-| `DRIVERNAME2` | varchar |  | Şoför adı 2 * |
-| `DRIVERNAME3` | varchar |  | Şoför adı 3 * |
-| `DRIVERSURNAME1` | varchar |  | Şoför soyadı 1 * |
-| `DRIVERSURNAME2` | varchar |  | Şoför soyadı 2 * |
-| `DRIVERSURNAME3` | varchar |  | Şoför soyadı 3 * |
-| `DRIVERTCKNO1` | varchar |  | Şoför T.C. kimlik no 1 * |
-| `DRIVERTCKNO2` | varchar |  | Şoför T.C. kimlik no 2 * |
-| `DRIVERTCKNO3` | varchar |  | Şoför T.C. kimlik no 3 * |
-| `PLATENUM1` | varchar |  | Plaka 1 * |
-| `PLATENUM2` | varchar |  | Plaka 2 * |
-| `PLATENUM3` | varchar |  | Plaka 3 * |
-| `CHASSISNUM1` | varchar |  | Dorse/şasi numarası 1 * |
-| `CHASSISNUM2` | varchar |  | Dorse/şasi numarası 2 * |
-| `CHASSISNUM3` | varchar |  | Dorse/şasi numarası 3 * |
-| `RESPONSECODE` | smallint |  | Yanıt kodu * |
-| `RESPONSESTATUS` | smallint |  | Yanıt durumu * |
-| `STATUSDESC` | varchar |  | Durum açıklaması * |
-| `RESPONSECODEDESP` | smallint |  | e-İrsaliye yanıt kodu * |
-| `RESPONSESTATUSDESP` | smallint |  | e-İrsaliye yanıt durumu * |
-| `STATUSDESCDESP` | varchar |  | e-İrsaliye durum açıklaması * |
+| `DOCUMENTNOSGK` | varchar |  | SGK dosya/belge numarası |
+| `DRIVERNAME1` | varchar |  | Şoför adı 1 |
+| `DRIVERNAME2` | varchar |  | Şoför adı 2 |
+| `DRIVERNAME3` | varchar |  | Şoför adı 3 |
+| `DRIVERSURNAME1` | varchar |  | Şoför soyadı 1 |
+| `DRIVERSURNAME2` | varchar |  | Şoför soyadı 2 |
+| `DRIVERSURNAME3` | varchar |  | Şoför soyadı 3 |
+| `DRIVERTCKNO1` | varchar |  | Şoför T.C. kimlik no 1 |
+| `DRIVERTCKNO2` | varchar |  | Şoför T.C. kimlik no 2 |
+| `DRIVERTCKNO3` | varchar |  | Şoför T.C. kimlik no 3 |
+| `PLATENUM1` | varchar |  | Plaka 1 |
+| `PLATENUM2` | varchar |  | Plaka 2 |
+| `PLATENUM3` | varchar |  | Plaka 3 |
+| `CHASSISNUM1` | varchar |  | Dorse/şasi numarası 1 |
+| `CHASSISNUM2` | varchar |  | Dorse/şasi numarası 2 |
+| `CHASSISNUM3` | varchar |  | Dorse/şasi numarası 3 |
+| `RESPONSECODE` | smallint |  | Yanıt kodu |
+| `RESPONSESTATUS` | smallint |  | Yanıt durumu |
+| `STATUSDESC` | varchar |  | Durum açıklaması |
+| `RESPONSECODEDESP` | smallint |  | e-İrsaliye yanıt kodu |
+| `RESPONSESTATUSDESP` | smallint |  | e-İrsaliye yanıt durumu |
+| `STATUSDESCDESP` | varchar |  | e-İrsaliye durum açıklaması |
 | `ORDFCREF` | int |  | Sipariş fişi referansı * |
 | `CHAINDELIVERY` | smallint |  | Zincirleme teslimat * |
 | `SELLERCLIENTREF` | int |  | Satıcı cari hesap referansı * |
 | `TAXNRTOPAY` | varchar |  | Vergi kimlik numarası * |
-| `TELCODE` | varchar |  | Telefon alan kodu * |
-| `TELNR` | varchar |  | Telefon numarası * |
-| `ENRGPLATENUM` | varchar |  | Enerji/şarj araç plakası * |
-| `ENRGCARID` | varchar |  | Enerji/şarj araç kimliği * |
-| `CHRGBEGDATE` | datetime |  | Şarj başlangıç tarihi * |
-| `CHRGBEGTIME` | int |  | Şarj başlangıç saati * |
-| `CHRGENDDATE` | datetime |  | Şarj bitiş tarihi * |
-| `CHRGENDTIME` | int |  | Şarj bitiş saati * |
+| `TELCODE` | varchar |  | Telefon alan kodu |
+| `TELNR` | varchar |  | Telefon numarası |
+| `ENRGPLATENUM` | varchar |  | Enerji/şarj araç plakası |
+| `ENRGCARID` | varchar |  | Enerji/şarj araç kimliği |
+| `CHRGBEGDATE` | datetime |  | Şarj başlangıç tarihi |
+| `CHRGBEGTIME` | int |  | Şarj başlangıç saati |
+| `CHRGENDDATE` | datetime |  | Şarj bitiş tarihi |
+| `CHRGENDTIME` | int |  | Şarj bitiş saati |
 | `ESURAPORID` | varchar |  | ESÜ rapor kimliği * |
 | `ESURAPORIDDATE` | datetime |  | ESÜ rapor tarihi * |
+| `BUYERCLIENTREF` | int |  | Alıcı cari hesap referansı |
+| `ISFOREIGNPLATE` | smallint |  | Yabancı plaka |
 
 **İndeksler:** `INVOICEREF`; `STFREF`; `ORDFCREF`
 
@@ -142,24 +144,24 @@ e-Arşiv fatura detayları
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `INVOICEREF` | int |  | Fatura Referansı |
-| `INSTALLMENTNUMBER` | varchar |  | Taksit sayısı * |
-| `EARCHIVESTATUS` | smallint |  | e-Arşiv durumu * |
-| `SENDMOD` | smallint |  | Gönderim şekli * |
-| `INTSALESADDR` | varchar |  | İnternet satış adresi * |
-| `INTPAYMENTDESC` | varchar |  | İnternet satışı ödeme açıklaması * |
-| `INTPAYMENTTYPE` | smallint |  | İnternet satışı ödeme türü * |
-| `INTPAYMENTAGENT` | varchar |  | İnternet satışı ödeme aracısı * |
-| `INTPAYMENTDATE` | datetime |  | İnternet satışı ödeme tarihi * |
-| `OCKSERIALNUMBER` | varchar |  | ÖKC seri numarası * |
-| `OCKZNUMBER` | varchar |  | ÖKC Z raporu numarası * |
-| `OCKFICHENUMBER` | varchar |  | ÖKC fiş numarası * |
-| `OCKFICHEDATE` | datetime |  | ÖKC fiş tarihi * |
-| `STFREF` | int |  | Malzeme fişi referansı * |
+| `INSTALLMENTNUMBER` | varchar |  | Taksit sayısı |
+| `EARCHIVESTATUS` | smallint |  | e-Arşiv durumu |
+| `SENDMOD` | smallint |  | Gönderim şekli |
+| `INTSALESADDR` | varchar |  | İnternet satış adresi |
+| `INTPAYMENTDESC` | varchar |  | İnternet satışı ödeme açıklaması |
+| `INTPAYMENTTYPE` | smallint |  | İnternet satışı ödeme türü |
+| `INTPAYMENTAGENT` | varchar |  | İnternet satışı ödeme aracısı |
+| `INTPAYMENTDATE` | datetime |  | İnternet satışı ödeme tarihi |
+| `OCKSERIALNUMBER` | varchar |  | ÖKC seri numarası |
+| `OCKZNUMBER` | varchar |  | ÖKC Z raporu numarası |
+| `OCKFICHENUMBER` | varchar |  | ÖKC fiş numarası |
+| `OCKFICHEDATE` | datetime |  | ÖKC fiş tarihi |
+| `STFREF` | int |  | Malzeme fişi referansı |
 | `ISCOMP` | smallint |  | Kurum mu * |
 | `TAXNR` | varchar |  | Vergi numarası |
-| `TCKNO` | varchar |  | T.C. kimlik numarası * |
+| `TCKNO` | varchar |  | T.C. kimlik numarası |
 | `NAME` | varchar |  | Ad/açıklama |
-| `SURNAME` | varchar |  | Soyadı * |
+| `SURNAME` | varchar |  | Soyadı |
 | `DEFINITION_` | varchar |  | Açıklama |
 | `ADDR1` | varchar |  | Adres İlk Satır |
 | `ADDR2` | varchar |  | Adres İkinci Satır |
@@ -174,45 +176,47 @@ e-Arşiv fatura detayları
 | `TOWN` | varchar |  | İlçe açıklaması |
 | `EMAILADDR` | varchar |  | E-Posta Adresi |
 | `ISPERCURR` | smallint |  | Şahıs firması * |
-| `INSTEADOFDESP` | smallint |  | İrsaliye yerine geçer * |
+| `INSTEADOFDESP` | smallint |  | İrsaliye yerine geçer |
 | `TAXOFFICE` | varchar |  | Vergi dairesi |
-| `TELCODES1` | varchar |  | Telefon alan kodu 1 * |
-| `TELCODES2` | varchar |  | Telefon alan kodu 2 * |
+| `TELCODES1` | varchar |  | Telefon alan kodu 1 |
+| `TELCODES2` | varchar |  | Telefon alan kodu 2 |
 | `TELNRS1` | varchar |  | Telefon Numarası 1 |
 | `TELNRS2` | varchar |  | Telefon Numarası 2 |
-| `OLDEARCHIVESTATUS` | smallint |  | Önceki e-Arşiv durumu * |
-| `DRIVERNAME1` | varchar |  | Şoför adı 1 * |
-| `DRIVERNAME2` | varchar |  | Şoför adı 2 * |
-| `DRIVERNAME3` | varchar |  | Şoför adı 3 * |
-| `DRIVERSURNAME1` | varchar |  | Şoför soyadı 1 * |
-| `DRIVERSURNAME2` | varchar |  | Şoför soyadı 2 * |
-| `DRIVERSURNAME3` | varchar |  | Şoför soyadı 3 * |
-| `DRIVERTCKNO1` | varchar |  | Şoför T.C. kimlik no 1 * |
-| `DRIVERTCKNO2` | varchar |  | Şoför T.C. kimlik no 2 * |
-| `DRIVERTCKNO3` | varchar |  | Şoför T.C. kimlik no 3 * |
-| `PLATENUM1` | varchar |  | Plaka 1 * |
-| `PLATENUM2` | varchar |  | Plaka 2 * |
-| `PLATENUM3` | varchar |  | Plaka 3 * |
-| `CHASSISNUM1` | varchar |  | Dorse/şasi numarası 1 * |
-| `CHASSISNUM2` | varchar |  | Dorse/şasi numarası 2 * |
-| `CHASSISNUM3` | varchar |  | Dorse/şasi numarası 3 * |
-| `RESPONSECODE` | smallint |  | Yanıt kodu * |
-| `RESPONSESTATUS` | smallint |  | Yanıt durumu * |
-| `STATUSDESC` | varchar |  | Durum açıklaması * |
+| `OLDEARCHIVESTATUS` | smallint |  | Önceki e-Arşiv durumu |
+| `DRIVERNAME1` | varchar |  | Şoför adı 1 |
+| `DRIVERNAME2` | varchar |  | Şoför adı 2 |
+| `DRIVERNAME3` | varchar |  | Şoför adı 3 |
+| `DRIVERSURNAME1` | varchar |  | Şoför soyadı 1 |
+| `DRIVERSURNAME2` | varchar |  | Şoför soyadı 2 |
+| `DRIVERSURNAME3` | varchar |  | Şoför soyadı 3 |
+| `DRIVERTCKNO1` | varchar |  | Şoför T.C. kimlik no 1 |
+| `DRIVERTCKNO2` | varchar |  | Şoför T.C. kimlik no 2 |
+| `DRIVERTCKNO3` | varchar |  | Şoför T.C. kimlik no 3 |
+| `PLATENUM1` | varchar |  | Plaka 1 |
+| `PLATENUM2` | varchar |  | Plaka 2 |
+| `PLATENUM3` | varchar |  | Plaka 3 |
+| `CHASSISNUM1` | varchar |  | Dorse/şasi numarası 1 |
+| `CHASSISNUM2` | varchar |  | Dorse/şasi numarası 2 |
+| `CHASSISNUM3` | varchar |  | Dorse/şasi numarası 3 |
+| `RESPONSECODE` | smallint |  | Yanıt kodu |
+| `RESPONSESTATUS` | smallint |  | Yanıt durumu |
+| `STATUSDESC` | varchar |  | Durum açıklaması |
 | `ORDFCREF` | int |  | Sipariş fişi referansı * |
 | `CHAINDELIVERY` | smallint |  | Zincirleme teslimat * |
 | `SELLERCLIENTREF` | int |  | Satıcı cari hesap referansı * |
-| `RESPONSECODEDESP` | smallint |  | e-İrsaliye yanıt kodu * |
-| `RESPONSESTATUSDESP` | smallint |  | e-İrsaliye yanıt durumu * |
-| `STATUSDESCDESP` | varchar |  | e-İrsaliye durum açıklaması * |
-| `ENRGPLATENUM` | varchar |  | Enerji/şarj araç plakası * |
-| `ENRGCARID` | varchar |  | Enerji/şarj araç kimliği * |
-| `CHRGBEGDATE` | datetime |  | Şarj başlangıç tarihi * |
-| `CHRGBEGTIME` | int |  | Şarj başlangıç saati * |
-| `CHRGENDDATE` | datetime |  | Şarj bitiş tarihi * |
-| `CHRGENDTIME` | int |  | Şarj bitiş saati * |
+| `RESPONSECODEDESP` | smallint |  | e-İrsaliye yanıt kodu |
+| `RESPONSESTATUSDESP` | smallint |  | e-İrsaliye yanıt durumu |
+| `STATUSDESCDESP` | varchar |  | e-İrsaliye durum açıklaması |
+| `ENRGPLATENUM` | varchar |  | Enerji/şarj araç plakası |
+| `ENRGCARID` | varchar |  | Enerji/şarj araç kimliği |
+| `CHRGBEGDATE` | datetime |  | Şarj başlangıç tarihi |
+| `CHRGBEGTIME` | int |  | Şarj başlangıç saati |
+| `CHRGENDDATE` | datetime |  | Şarj bitiş tarihi |
+| `CHRGENDTIME` | int |  | Şarj bitiş saati |
 | `ESURAPORID` | varchar |  | ESÜ rapor kimliği * |
 | `ESURAPORIDDATE` | datetime |  | ESÜ rapor tarihi * |
+| `BUYERCLIENTREF` | int |  | Alıcı cari hesap referansı |
+| `ISFOREIGNPLATE` | smallint |  | Yabancı plaka |
 
 **İndeksler:** `INVOICEREF`; `STFREF`; `ORDFCREF`
 
@@ -228,18 +232,18 @@ e-Fatura eşleştirme kayıtları *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `INVFCNO` | varchar |  | Fatura numarası * |
-| `INVFCDATE` | datetime |  | Fatura tarihi * |
+| `INVFCNO` | varchar |  | Fatura numarası |
+| `INVFCDATE` | datetime |  | Fatura tarihi |
 | `STFCNO` | varchar |  | İrsaliye numarası * |
 | `STFCDATE` | datetime |  | İrsaliye tarihi * |
 | `STFCNOIN` | varchar |  | Gelen irsaliye numarası * |
 | `STFCREF` | int |  | Malzeme Fişleri Referansı |
 | `ITEMCODE` | varchar |  | Malzeme kodu |
-| `UOMCODE` | varchar |  | Birim kodu * |
+| `UOMCODE` | varchar |  | Birim kodu |
 | `AMOUNT` | float |  | Miktar/tutar |
 | `ITEMREF` | int |  | Malzeme Kartı Referansı |
 | `UOMREF` | int |  | Birim referansı |
-| `ERRORTYP` | smallint |  | Hata türü * |
+| `ERRORTYP` | smallint |  | Hata türü |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
 
@@ -248,7 +252,7 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 
 ## LG_XXX_XX_EPRODUCERRECDET
 
-e-Müstahsil makbuzu detayları *
+e-Müstahsil makbuzu detayları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -258,13 +262,13 @@ e-Müstahsil makbuzu detayları *
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `INVOICEREF` | int |  | Fatura Referansı |
-| `EPRODRSTATUS` | smallint |  | e-Müstahsil makbuzu durumu * |
-| `SENDMOD` | smallint |  | Gönderim şekli * |
-| `STFREF` | int |  | Malzeme fişi referansı * |
+| `EPRODRSTATUS` | smallint |  | e-Müstahsil makbuzu durumu |
+| `SENDMOD` | smallint |  | Gönderim şekli |
+| `STFREF` | int |  | Malzeme fişi referansı |
 | `TAXNR` | varchar |  | Vergi numarası |
-| `TCKNO` | varchar |  | T.C. kimlik numarası * |
+| `TCKNO` | varchar |  | T.C. kimlik numarası |
 | `NAME` | varchar |  | Ad/açıklama |
-| `SURNAME` | varchar |  | Soyadı * |
+| `SURNAME` | varchar |  | Soyadı |
 | `DEFINITION_` | varchar |  | Açıklama |
 | `ADDR1` | varchar |  | Adres İlk Satır |
 | `ADDR2` | varchar |  | Adres İkinci Satır |
@@ -279,10 +283,10 @@ e-Müstahsil makbuzu detayları *
 | `TOWN` | varchar |  | İlçe açıklaması |
 | `EMAILADDR` | varchar |  | E-Posta Adresi |
 | `ISCOMP` | smallint |  | Kurum mu * |
-| `DELIVERYDATE` | datetime |  | Teslim tarihi * |
-| `RESPONSECODE` | smallint |  | Yanıt kodu * |
-| `RESPONSESTATUS` | smallint |  | Yanıt durumu * |
-| `STATUSDESC` | varchar |  | Durum açıklaması * |
+| `DELIVERYDATE` | datetime |  | Teslim tarihi |
+| `RESPONSECODE` | smallint |  | Yanıt kodu |
+| `RESPONSESTATUS` | smallint |  | Yanıt durumu |
+| `STATUSDESC` | varchar |  | Durum açıklaması |
 
 **İndeksler:** `INVOICEREF`; `STFREF`
 
@@ -301,11 +305,11 @@ e-Serbest meslek/esnaf belgesi detayları *
 | `FICHEREF` | int |  | Fiş referansı |
 | `ETRADSTATUS` | smallint |  | e-Belge durumu * |
 | `GRPCODE` | smallint |  | Grup Kodu |
-| `SENDMOD` | smallint |  | Gönderim şekli * |
+| `SENDMOD` | smallint |  | Gönderim şekli |
 | `TAXNR` | varchar |  | Vergi numarası |
-| `TCKNO` | varchar |  | T.C. kimlik numarası * |
+| `TCKNO` | varchar |  | T.C. kimlik numarası |
 | `NAME` | varchar |  | Ad/açıklama |
-| `SURNAME` | varchar |  | Soyadı * |
+| `SURNAME` | varchar |  | Soyadı |
 | `DEFINITION_` | varchar |  | Açıklama |
 | `ADDR1` | varchar |  | Adres İlk Satır |
 | `ADDR2` | varchar |  | Adres İkinci Satır |
@@ -320,16 +324,16 @@ e-Serbest meslek/esnaf belgesi detayları *
 | `TOWN` | varchar |  | İlçe açıklaması |
 | `EMAILADDR` | varchar |  | E-Posta Adresi |
 | `ISCOMP` | smallint |  | Kurum mu * |
-| `RESPONSECODE` | smallint |  | Yanıt kodu * |
-| `RESPONSESTATUS` | smallint |  | Yanıt durumu * |
-| `STATUSDESC` | varchar |  | Durum açıklaması * |
+| `RESPONSECODE` | smallint |  | Yanıt kodu |
+| `RESPONSESTATUS` | smallint |  | Yanıt durumu |
+| `STATUSDESC` | varchar |  | Durum açıklaması |
 
 **İndeksler:** `FICHEREF`
 
 
 ## LG_XXX_XX_RESPONSEHISTORY
 
-e-Belge yanıt geçmişi *
+e-Belge yanıt geçmişi
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -342,10 +346,10 @@ e-Belge yanıt geçmişi *
 | `DOCREF` | int |  | Belge referansı |
 | `DATE_` | datetime |  | Tarih |
 | `TIME_` | int |  | Zaman |
-| `ESTATUS` | smallint |  | e-Belge durumu * |
-| `RESPONSECODE` | smallint |  | Yanıt kodu * |
-| `RESPONSESTATUS` | smallint |  | Yanıt durumu * |
-| `RESPONSEDESC` | varchar |  | Yanıt açıklaması * |
+| `ESTATUS` | smallint |  | e-Belge durumu |
+| `RESPONSECODE` | smallint |  | Yanıt kodu |
+| `RESPONSESTATUS` | smallint |  | Yanıt durumu |
+| `RESPONSEDESC` | varchar |  | Yanıt açıklaması |
 
 **İndeksler:** `DOCTYPE` + `DOCREF`
 
@@ -363,11 +367,11 @@ LDX kayıt silme istekleri *
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `DOCTYPE` | smallint |  | Belge türü |
 | `DOCREF` | int |  | Belge referansı |
-| `DOCTRCODE` | smallint |  | Belge hareket türü * |
-| `DOCNUMBER` | varchar |  | Belge numarası * |
-| `DOCDATE` | datetime |  | Belge tarihi * |
+| `DOCTRCODE` | smallint |  | Belge hareket türü |
+| `DOCNUMBER` | varchar |  | Belge numarası |
+| `DOCDATE` | datetime |  | Belge tarihi |
 | `DOCAUXCODE` | varchar |  | Belge özel kodu * |
-| `DOCDESC` | varchar |  | Belge açıklaması * |
+| `DOCDESC` | varchar |  | Belge açıklaması |
 | `ARPLID` | varchar |  | Cari hesap kimliği * |
 | `ORGLOGOID` | varchar |  | Kaynak veri merkezi kaydı |
 | `PARAM1` | int |  | Parametre 1 * |
@@ -389,17 +393,17 @@ LDX kayıt silme istekleri *
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `HEADERREF` | int |  | Başlık referansı |
 | `DOCTYPE` | smallint |  | Belge türü |
-| `EDOCTYPE` | smallint |  | e-Belge türü * |
+| `EDOCTYPE` | smallint |  | e-Belge türü |
 | `SPECCODE` | varchar |  | Özel Kod |
-| `TEMPLATENAME` | varchar |  | Şablon adı * |
-| `LDATA` | image |  | İkili veri içeriği * |
+| `TEMPLATENAME` | varchar |  | Şablon adı |
+| `LDATA` | image |  | İkili veri içeriği |
 
 **İndeksler:** `HEADERREF` + `DOCTYPE` + `EDOCTYPE` + `SPECCODE`
 
 
 ## LG_XXX_EBOOKINFO
 
-e-Defter dönem bilgileri *
+e-Defter dönem bilgileri
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -410,14 +414,14 @@ e-Defter dönem bilgileri *
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `TYP` | smallint |  | Tür |
 | `CONTROLNO` | varchar |  | Kontrol numarası * |
-| `DATEOFCREATE` | datetime |  | Oluşturulma tarihi * |
+| `DATEOFCREATE` | datetime |  | Oluşturulma tarihi |
 | `PERMONTH` | smallint |  | Dönem ayı * |
 | `PERYEAR` | smallint |  | Dönem yılı * |
 | `FTELNRTYPE` | smallint |  | Firma telefon türü * |
 | `FTELCODE` | varchar |  | Firma telefon alan kodu * |
 | `FTELNR` | varchar |  | Firma telefon numarası * |
-| `REPORTSTARTDATE` | datetime |  | Rapor başlangıç tarihi * |
-| `REPORTENDDATE` | datetime |  | Rapor bitiş tarihi * |
+| `REPORTSTARTDATE` | datetime |  | Rapor başlangıç tarihi |
+| `REPORTENDDATE` | datetime |  | Rapor bitiş tarihi |
 | `SMMTELNRTYPE` | smallint |  | SMM telefon türü * |
 | `SMMTELCODE` | varchar |  | SMM telefon alan kodu * |
 | `SMMTELNR` | varchar |  | SMM telefon numarası * |
@@ -426,39 +430,40 @@ e-Defter dönem bilgileri *
 | `GENEXP2` | varchar |  | Genel açıklama 2 |
 | `GENEXP3` | varchar |  | Genel açıklama 3 |
 | `GENEXP4` | varchar |  | Genel açıklama 4 |
-| `GENEXP5` | varchar |  | Genel açıklama 5 * |
-| `GENEXP6` | varchar |  | Genel açıklama 6 * |
-| `FILESIZE` | int |  | Dosya boyutu * |
+| `GENEXP5` | varchar |  | Genel açıklama 5 |
+| `GENEXP6` | varchar |  | Genel açıklama 6 |
+| `FILESIZE` | int |  | Dosya boyutu |
 | `CONTROLNOBEG` | varchar |  | Başlangıç kontrol numarası * |
-| `FILECOUNT` | smallint |  | Dosya sayısı * |
+| `FILECOUNT` | smallint |  | Dosya sayısı |
 | `BRANCH` | smallint |  | İşyeri |
-| `WITHTIMESTAMP` | smallint |  | Zaman damgalı * |
-| `TIMESTAMPDATE` | datetime |  | Zaman damgası tarihi * |
-| `TIMESTAMPTIME` | int |  | Zaman damgası saati * |
+| `WITHTIMESTAMP` | smallint |  | Zaman damgalı |
+| `TIMESTAMPDATE` | datetime |  | Zaman damgası tarihi |
+| `TIMESTAMPTIME` | int |  | Zaman damgası saati |
 | `WITHGROUP` | smallint |  | Gruplu * |
 | `TAXNR` | varchar |  | Vergi numarası |
 | `GROUPNO` | smallint |  | Grup numarası * |
-| `PARTLYSENT` | smallint |  | Parçalı gönderildi * |
-| `SENDSTATUSSTR` | varchar |  | Gönderim durumu metni * |
+| `PARTLYSENT` | smallint |  | Parçalı gönderildi |
+| `SENDSTATUSSTR` | varchar |  | Gönderim durumu metni |
 | `BJOURNALNO` | int |  | Başlangıç yevmiye numarası * |
-| `EJOURNALNO` | int |  | Bitiş yevmiye numarası * |
+| `EJOURNALNO` | int |  | Bitiş yevmiye numarası |
 | `BGLOBLINENO` | int |  | Başlangıç müteselsil satır no * |
 | `EGLOBLINENO` | int |  | Bitiş müteselsil satır no * |
-| `TOTALDEBIT` | float |  | Toplam borç * |
-| `TOTALCREDIT` | float |  | Toplam alacak * |
+| `TOTALDEBIT` | float |  | Toplam borç |
+| `TOTALCREDIT` | float |  | Toplam alacak |
 | `CURRTYPE` | smallint |  | Döviz Türü |
 | `ORJREPSTARTDATE` | datetime |  | Orijinal rapor başlangıç tarihi * |
-| `SENDINGCNT` | smallint |  | Gönderim sayısı * |
+| `SENDINGCNT` | smallint |  | Gönderim sayısı |
 | `BACKUPSTATUS` | smallint |  | Yedekleme durumu * |
 | `ACCVALUES1` … `ACCVALUES10` | float |  | Hesap değeri * (10 alan) |
 | `JOURNALCOUNT` | int |  | Yevmiye sayısı * |
+| `SIGNMETHOD` | smallint |  | İmza yöntemi |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
 
 ## LG_XXX_EBOOKPARAMS
 
-e-Defter parametreleri *
+e-Defter parametreleri
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -477,7 +482,7 @@ e-Defter parametreleri *
 | `DOCNOFOREBOOK` | smallint |  | e-Defter belge numarası * |
 | `DOCDATEFOREBOOK` | smallint |  | e-Defter belge tarihi * |
 | `DOCEXP` | varchar |  | Belge açıklaması * |
-| `PAYMTHD` | varchar |  | Ödeme yöntemi * |
+| `PAYMTHD` | varchar |  | Ödeme yöntemi |
 
 
 ## LG_XXX_XX_EBOOKDETAILDOC
@@ -491,15 +496,15 @@ e-Defter belge detayları
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `EMFICHEREF` | int |  | Muhasebe fişi referansı * |
-| `DOCUMENTTYPE` | smallint |  | Belge türü * |
+| `EMFICHEREF` | int |  | Muhasebe fişi referansı |
+| `DOCUMENTTYPE` | smallint |  | Belge türü |
 | `EXPLAIN` | varchar |  | Açıklama |
-| `DOCUMENTNR` | varchar |  | Belge numarası * |
-| `DOCUMENTDATE` | datetime |  | Belge tarihi * |
+| `DOCUMENTNR` | varchar |  | Belge numarası |
+| `DOCUMENTDATE` | datetime |  | Belge tarihi |
 | `PAYTYPE` | varchar |  | Ödeme türü * |
 | `UNDOCUMENTED` | smallint |  | Belgesiz * |
 | `NOPAYMENT` | smallint |  | Ödemesiz * |
-| `EMFLINEREF` | int |  | Muhasebe satırı referansı * |
+| `EMFLINEREF` | int |  | Muhasebe satırı referansı |
 | `MODULENR` | smallint |  | Modül numarası |
 | `SOURCEFREF` | int |  | Tanımlanmış modülde fiş referansı |
 
@@ -508,7 +513,7 @@ e-Defter belge detayları
 
 ## LG_XXX_XX_GIBACCFICHE
 
-GİB defter beyan fişleri *
+GİB defter beyan fişleri
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -519,35 +524,35 @@ GİB defter beyan fişleri *
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `FICHENO` | varchar |  | Fiş Numarası |
 | `DATE_` | datetime |  | Tarih |
-| `DOCDATE` | datetime |  | Belge tarihi * |
+| `DOCDATE` | datetime |  | Belge tarihi |
 | `SPECODE` | varchar |  | Özel Kod |
 | `DOCODE` | varchar |  | Belge Numarası |
 | `TRCODE` | smallint |  | Hareket türü |
-| `VATTOTAL` | float |  | KDV toplamı * |
+| `VATTOTAL` | float |  | KDV toplamı |
 | `GROSSTOTAL` | float |  | Toplam |
 | `NETTOTAL` | float |  | Net Toplam |
-| `GENEXP` | varchar |  | Genel açıklama * |
+| `GENEXP` | varchar |  | Genel açıklama |
 | `TOTALACTIVE` | float |  | Toplam aktif |
 | `TOTALPASSIVE` | float |  | Kullanım dışı toplamı |
-| `GIBDOCTYPREF` | int |  | GİB belge türü referansı * |
-| `GIBDOCSERIALNO` | varchar |  | GİB belge seri numarası * |
-| `GIBDOCROWNO` | varchar |  | GİB belge sıra numarası * |
+| `GIBDOCTYPREF` | int |  | GİB belge türü referansı |
+| `GIBDOCSERIALNO` | varchar |  | GİB belge seri numarası |
+| `GIBDOCROWNO` | varchar |  | GİB belge sıra numarası |
 | `GIBCLCARDTYPE` | smallint |  | GİB cari hesap türü * |
-| `GIBCLCARDREF` | int |  | GİB cari hesap referansı * |
-| `GIBCLCARDNAME` | varchar |  | GİB cari hesap adı * |
-| `GIBCLCARDSURNAME` | varchar |  | GİB cari hesap soyadı * |
-| `GIBCREDITCARDTOTAL` | float |  | GİB kredi kartı tutarı * |
+| `GIBCLCARDREF` | int |  | GİB cari hesap referansı |
+| `GIBCLCARDNAME` | varchar |  | GİB cari hesap adı |
+| `GIBCLCARDSURNAME` | varchar |  | GİB cari hesap soyadı |
+| `GIBCREDITCARDTOTAL` | float |  | GİB kredi kartı tutarı |
 | `GIBCOUNTRYREF` | int |  | GİB ülke referansı * |
 | `GIBID` | varchar |  | GİB kimliği * |
 | `GIBSTATUS` | smallint |  | GİB durumu * |
-| `SOURCEFICHEREF` | int |  | Kaynak fiş referansı * |
-| `SOURCEFICHETYPE` | smallint |  | Kaynak fiş türü * |
+| `SOURCEFICHEREF` | int |  | Kaynak fiş referansı |
+| `SOURCEFICHETYPE` | smallint |  | Kaynak fiş türü |
 | `PERIODICITYDOCREF` | int |  | Dönemsellik belgesi referansı * |
 
 
 ## LG_XXX_XX_GIBACCFICHELN
 
-GİB defter beyan fişi satırları *
+GİB defter beyan fişi satırları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -566,19 +571,19 @@ GİB defter beyan fişi satırları *
 | `TOTAL` | float |  | Toplam |
 | `LINENET` | float |  | Net Satır Toplamı |
 | `VATRATE` | float |  | KDV oranı |
-| `VATTOTAL` | float |  | KDV toplamı * |
+| `VATTOTAL` | float |  | KDV toplamı |
 | `LINEEXP` | varchar |  | Satır Açıklaması |
 | `VATCALCDIFF` | float |  | Alım faturasında KDV farkı |
-| `GIBLINETYPREF` | int |  | GİB satır türü referansı * |
-| `GIBRECTYPREF` | int |  | GİB kayıt türü referansı * |
-| `GIBSUBRECTYPREF` | int |  | GİB kayıt alt türü referansı * |
+| `GIBLINETYPREF` | int |  | GİB satır türü referansı |
+| `GIBRECTYPREF` | int |  | GİB kayıt türü referansı |
+| `GIBSUBRECTYPREF` | int |  | GİB kayıt alt türü referansı |
 | `GIBINCMTAXREF` | int |  | GİB gelir vergisi stopajı referansı * |
-| `GIBINCMTAXRATE` | float |  | GİB gelir vergisi stopaj oranı * |
-| `GIBINCMTAXTOTAL` | float |  | GİB gelir vergisi stopaj tutarı * |
+| `GIBINCMTAXRATE` | float |  | GİB gelir vergisi stopaj oranı |
+| `GIBINCMTAXTOTAL` | float |  | GİB gelir vergisi stopaj tutarı |
 | `GIBEXPSALESREF` | int |  | GİB ihracat/istisnalı satış türü referansı * |
 | `GIBPARTDEDUCTREF` | int |  | GİB kısmi tevkifat türü referansı * |
-| `GIBPARTDEDUCTRATE` | float |  | GİB kısmi tevkifat oranı * |
-| `GIBPARTDEDUCTTOTAL` | float |  | GİB kısmi tevkifat tutarı * |
+| `GIBPARTDEDUCTRATE` | float |  | GİB kısmi tevkifat oranı |
+| `GIBPARTDEDUCTTOTAL` | float |  | GİB kısmi tevkifat tutarı |
 | `GIBOTHEROPRREF` | int |  | GİB diğer işlem türü referansı * |
 | `GIBPARTEXCEPTREF` | int |  | GİB kısmi istisna türü referansı * |
 | `GIBFULLEXCEPTREF` | int |  | GİB tam istisna türü referansı * |
@@ -591,7 +596,7 @@ GİB defter beyan fişi satırları *
 | `FAREGREF` | int |  | Sabit Kıymet Kaydı referansı |
 | `GIBFAREGEXPTYPREF` | int |  | GİB sabit kıymet gider türü referansı * |
 | `GIBCOSTID` | varchar |  | GİB maliyet kimliği * |
-| `GIBSALESQUANTITY` | float |  | GİB satış miktarı * |
+| `GIBSALESQUANTITY` | float |  | GİB satış miktarı |
 | `GIBFAREGSALESREF` | int |  | GİB sabit kıymet satışı referansı * |
 | `PERIODICITY` | smallint |  | Dönemsellik * |
 | `PARENTPERCTYGIBID` | varchar |  | Üst dönemsellik kaydının GİB kimliği * |
@@ -608,8 +613,8 @@ GİB belge türleri
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `GIBCODE` | varchar |  | GİB kodu * |
-| `GIBDEF` | varchar |  | GİB açıklaması * |
+| `GIBCODE` | varchar |  | GİB kodu |
+| `GIBDEF` | varchar |  | GİB açıklaması |
 | `SIMPLEMETHOD` | smallint |  | Basit usul için geçerli * |
 | `IDACCOUNT` | smallint |  | İşletme hesabı için geçerli * |
 | `SELFEMP` | smallint |  | Serbest meslek için geçerli * |
@@ -628,8 +633,8 @@ GİB satır türleri
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `GIBCODE` | varchar |  | GİB kodu * |
-| `GIBDEF` | varchar |  | GİB açıklaması * |
+| `GIBCODE` | varchar |  | GİB kodu |
+| `GIBDEF` | varchar |  | GİB açıklaması |
 | `FCTYPE` | smallint |  | Fiş türü * |
 
 
@@ -644,8 +649,8 @@ GİB kayıt türleri
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `GIBCODE` | varchar |  | GİB kodu * |
-| `GIBDEF` | varchar |  | GİB açıklaması * |
+| `GIBCODE` | varchar |  | GİB kodu |
+| `GIBDEF` | varchar |  | GİB açıklaması |
 | `FCTYPE` | smallint |  | Fiş türü * |
 | `SUBRECUSETYPE` | smallint |  | Alt kayıt türü kullanımı * |
 | `CONSTSUBRECTYPREF` | int |  | Sabit alt kayıt türü referansı * |
@@ -662,13 +667,13 @@ GİB kayıt alt türleri *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `GIBCODE` | varchar |  | GİB kodu * |
-| `GIBDEF` | varchar |  | GİB açıklaması * |
+| `GIBCODE` | varchar |  | GİB kodu |
+| `GIBDEF` | varchar |  | GİB açıklaması |
 | `FCTYPE` | smallint |  | Fiş türü * |
 | `RECGIBCODE` | varchar |  | Kayıt türünün GİB kodu * |
 | `GIBID` | varchar |  | GİB kimliği * |
 | `GIBCLIENTID` | varchar |  | GİB istemci kimliği * |
-| `GIBRECTYPREF` | int |  | GİB kayıt türü referansı * |
+| `GIBRECTYPREF` | int |  | GİB kayıt türü referansı |
 | `GIBUPDATE` | smallint |  | GİB güncelleme bilgisi * |
 
 
@@ -684,8 +689,8 @@ GİB belge ve satır türü eşleşmeleri *
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `GIBBOOKTYPE` | smallint |  | GİB defter türü * |
-| `GIBDOCTYPREF` | int |  | GİB belge türü referansı * |
-| `GIBLINETYPREF` | int |  | GİB satır türü referansı * |
+| `GIBDOCTYPREF` | int |  | GİB belge türü referansı |
+| `GIBLINETYPREF` | int |  | GİB satır türü referansı |
 
 
 ## L_GIBLINERECTYPEREL
@@ -700,7 +705,7 @@ GİB satır ve kayıt türü eşleşmeleri *
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `GIBDOCLINETYPREF` | int |  | GİB belge/satır türü referansı * |
-| `GIBRECTYPREF` | int |  | GİB kayıt türü referansı * |
+| `GIBRECTYPREF` | int |  | GİB kayıt türü referansı |
 
 
 ## L_GIBLNSBRCTYPREL
@@ -715,7 +720,7 @@ GİB satır ve kayıt alt türü eşleşmeleri *
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `GIBLINERECTYPRELREF` | int |  | GİB satır/kayıt türü eşleşmesi referansı * |
-| `GIBSUBRECTYPREF` | int |  | GİB kayıt alt türü referansı * |
+| `GIBSUBRECTYPREF` | int |  | GİB kayıt alt türü referansı |
 
 
 ## L_GIBFAREGTYPE
@@ -729,10 +734,10 @@ GİB sabit kıymet türleri *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `GIBCODE` | varchar |  | GİB kodu * |
+| `GIBCODE` | varchar |  | GİB kodu |
 | `NOTIFNO` | varchar |  | Tebliğ numarası * |
 | `ITEMNO` | varchar |  | Madde numarası * |
-| `GIBDEF` | varchar |  | GİB açıklaması * |
+| `GIBDEF` | varchar |  | GİB açıklaması |
 | `RATE` | float |  | Oran |
 | `YEAR_` | smallint |  | Yıl |
 
@@ -748,8 +753,8 @@ GİB diğer parametreleri *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `GIBCODE` | varchar |  | GİB kodu * |
-| `GIBDEF` | varchar |  | GİB açıklaması * |
+| `GIBCODE` | varchar |  | GİB kodu |
+| `GIBDEF` | varchar |  | GİB açıklaması |
 | `FCTYPE` | smallint |  | Fiş türü * |
 | `RATE` | float |  | Oran |
 
@@ -765,5 +770,5 @@ GİB entegrasyon anahtarları *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `GIBMMAPIKEY` | varchar |  | GİB API anahtarı * |
-| `GIBMMAPISECRET` | varchar |  | GİB API gizli anahtarı * |
+| `GIBMMAPIKEY` | varchar |  | GİB API anahtarı |
+| `GIBMMAPISECRET` | varchar |  | GİB API gizli anahtarı |

@@ -16,16 +16,16 @@
 <main>
 <nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m30">Documents, History and Design</a></nav>
 <h1><code>L_MANDFLDS</code> table</h1>
-<p>Mandatory field definitions *. Part of the Documents, History and Design module in the Logo Tiger database.</p>
+<p>Mandatory field definitions. Part of the Documents, History and Design module in the Logo Tiger database.</p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
 <tr><td><code>MODULENR</code></td><td>Module number</td><td>smallint</td></tr>
 <tr><td><code>LEVEL_</code></td><td>Level</td><td>smallint</td></tr>
-<tr><td><code>NR</code></td><td>Number *</td><td>smallint</td></tr>
-<tr><td><code>CAPTION</code></td><td>Heading *</td><td>varchar</td></tr>
+<tr><td><code>NR</code></td><td>Number</td><td>smallint</td></tr>
+<tr><td><code>CAPTION</code></td><td>Heading</td><td>varchar</td></tr>
 <tr><td><code>MANDATORY</code></td><td>Mandatory *</td><td>smallint</td></tr>
-<tr><td><code>DOCTYPE1 … DOCTYPE25</code></td><td>Document type * (25 fields)</td><td>smallint</td></tr>
+<tr><td><code>DOCTYPE1 … DOCTYPE25</code></td><td>Document type (25 fields)</td><td>smallint</td></tr>
 <tr><td><code>TRNTYPE1 … TRNTYPE25</code></td><td>Transaction type * (25 fields)</td><td>smallint</td></tr>
 <tr><td><code>FIRMNR</code></td><td>Company number</td><td>smallint</td></tr>
 <tr><td><code>FRMSTRG1 … FRMSTRG5</code></td><td>Company list * (5 fields)</td><td>varchar</td></tr>
@@ -34,8 +34,8 @@
 <tr><td><code>MANDMINLEN</code></td><td>Minimum length *</td><td>smallint</td></tr>
 <tr><td><code>MANDMAXLEN</code></td><td>Maximum length *</td><td>smallint</td></tr>
 <tr><td><code>MANDVALUETYPE</code></td><td>Value type *</td><td>smallint</td></tr>
-<tr><td><code>EINVOICETYPE1 … EINVOICETYPE10</code></td><td>e-invoice (e-Fatura) type * (10 fields)</td><td>smallint</td></tr>
-<tr><td><code>EDESPATCHTYPE1 … EDESPATCHTYPE10</code></td><td>e-delivery note (&quot;e-İrsaliye&quot;) type * (10 fields)</td><td>smallint</td></tr>
+<tr><td><code>EINVOICETYPE1 … EINVOICETYPE10</code></td><td>e-invoice (e-Fatura) type (10 fields)</td><td>smallint</td></tr>
+<tr><td><code>EDESPATCHTYPE1 … EDESPATCHTYPE10</code></td><td>e-delivery note (&quot;e-İrsaliye&quot;) type (10 fields)</td><td>smallint</td></tr>
 <tr><td><code>ITEMTYPE1 … ITEMTYPE25</code></td><td>Material type * (25 fields)</td><td>smallint</td></tr>
 </tbody></table>
 <h2>Indexes</h2>

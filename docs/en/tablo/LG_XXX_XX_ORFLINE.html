@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LG_XXX_XX_ORFLINE table: Order slip lines | Logo Tiger</title>
-<meta name="description" content="Logo Tiger table LG_XXX_XX_ORFLINE: Order slip lines. Descriptions and types of its 95 fields: LOGICALREF, STOCKREF, ORDFICHEREF, CLIENTREF, LINETYPE, PREVLINEREF.">
+<meta name="description" content="Logo Tiger table LG_XXX_XX_ORFLINE: Order slip lines. Descriptions and types of its 143 fields: LOGICALREF, STOCKREF, ORDFICHEREF, CLIENTREF, LINETYPE, PREVLINEREF.">
 <link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_ORFLINE.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_ORFLINE.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_ORFLINE.html">
@@ -84,39 +84,87 @@
 <tr><td><code>DREF</code></td><td>Line distribution template record reference</td><td>smallint</td></tr>
 <tr><td><code>TRGFLAG</code></td><td>Trigger flag (0: Trigger is used; 1: Trigger is not used)</td><td>smallint</td></tr>
 <tr><td><code>FACTORYNR</code></td><td>Factory number</td><td>smallint</td></tr>
-<tr><td><code>TIME_</code></td><td>Time †</td><td>int</td></tr>
-<tr><td><code>WFSTATUS</code></td><td>Not in use †</td><td>int</td></tr>
-<tr><td><code>NETDISCFLAG</code></td><td>Net discount line and amount flag †</td><td>smallint</td></tr>
-<tr><td><code>NETDISCPERC</code></td><td>Net discount rate (%) †</td><td>float</td></tr>
-<tr><td><code>NETDISCAMNT</code></td><td>Net discount amount †</td><td>float</td></tr>
-<tr><td><code>CONDITIONREF</code></td><td>Purchase/sales condition reference †</td><td>int</td></tr>
-<tr><td><code>DISTRESERVED</code></td><td>Distribution reserved quantity †</td><td>float</td></tr>
-<tr><td><code>ONVEHICLE</code></td><td>In distribution †</td><td>float</td></tr>
-<tr><td><code>CAMPAIGNREFS1 … CAMPAIGNREFS5</code></td><td>Campaign card reference † (5 fields)</td><td>int</td></tr>
-<tr><td><code>POINTCAMPREF</code></td><td>Campaign points reference †</td><td>int</td></tr>
-<tr><td><code>CAMPPOINT</code></td><td>Campaign points †</td><td>float</td></tr>
-<tr><td><code>PROMCLASITEMREF</code></td><td>Promotion class reference (from the campaign) †</td><td>int</td></tr>
-<tr><td><code>REASONFORNOTSHP</code></td><td>Reason it cannot be shipped †</td><td>smallint</td></tr>
-<tr><td><code>CMPGLINEREF</code></td><td>Campaign line reference †</td><td>int</td></tr>
-<tr><td><code>PRRATE</code></td><td>Pricing currency exchange rate †</td><td>float</td></tr>
-<tr><td><code>GROSSUINFO1</code></td><td>Gross conversion factor 1 †</td><td>float</td></tr>
-<tr><td><code>GROSSUINFO2</code></td><td>Gross conversion factor 2 †</td><td>float</td></tr>
-<tr><td><code>CANCELLED</code></td><td>Canceled †</td><td>smallint</td></tr>
-<tr><td><code>DEMPEGGEDAMNT</code></td><td>Quantity used in demand fulfillment †</td><td>float</td></tr>
-<tr><td><code>TEXTINC</code></td><td>Contains a detailed description †</td><td>smallint</td></tr>
-<tr><td><code>OFFERREF</code></td><td>Quotation reference †</td><td>int</td></tr>
-<tr><td><code>ORDERPARAM</code></td><td>Not in use †</td><td>smallint</td></tr>
-<tr><td><code>ITEMASGREF</code></td><td>Not in use †</td><td>int</td></tr>
-<tr><td><code>EXIMAMOUNT</code></td><td>Import/export quantity †</td><td>float</td></tr>
-<tr><td><code>OFFTRANSREF</code></td><td>Quotation transaction logical reference †</td><td>int</td></tr>
-<tr><td><code>ORDEREDAMOUNT</code></td><td>Ordered quantity †</td><td>float</td></tr>
-<tr><td><code>ORGLOGOID</code></td><td>Data center †</td><td>varchar (25)</td></tr>
-<tr><td><code>TRCURR</code></td><td>TC type †</td><td>smallint</td></tr>
-<tr><td><code>TRRATE</code></td><td>Transaction currency exchange rate †</td><td>float</td></tr>
-<tr><td><code>WITHPAYTRANS</code></td><td>With / without payment? †</td><td>smallint</td></tr>
-<tr><td><code>PROJECTREF</code></td><td>Project reference †</td><td>int</td></tr>
+<tr><td><code>TIME_</code></td><td>Time</td><td>int</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Not in use</td><td>int</td></tr>
+<tr><td><code>NETDISCFLAG</code></td><td>Net discount line and amount flag</td><td>smallint</td></tr>
+<tr><td><code>NETDISCPERC</code></td><td>Net discount rate (%)</td><td>float</td></tr>
+<tr><td><code>NETDISCAMNT</code></td><td>Net discount amount</td><td>float</td></tr>
+<tr><td><code>CONDITIONREF</code></td><td>Purchase/sales condition reference</td><td>int</td></tr>
+<tr><td><code>DISTRESERVED</code></td><td>Distribution reserved quantity</td><td>float</td></tr>
+<tr><td><code>ONVEHICLE</code></td><td>In distribution</td><td>float</td></tr>
+<tr><td><code>CAMPAIGNREFS1 … CAMPAIGNREFS5</code></td><td>Campaign card reference (5 fields)</td><td>int</td></tr>
+<tr><td><code>POINTCAMPREF</code></td><td>Campaign points reference</td><td>int</td></tr>
+<tr><td><code>CAMPPOINT</code></td><td>Campaign points</td><td>float</td></tr>
+<tr><td><code>PROMCLASITEMREF</code></td><td>Promotion class reference (from the campaign)</td><td>int</td></tr>
+<tr><td><code>REASONFORNOTSHP</code></td><td>Reason it cannot be shipped</td><td>smallint</td></tr>
+<tr><td><code>CMPGLINEREF</code></td><td>Campaign line reference</td><td>int</td></tr>
+<tr><td><code>PRRATE</code></td><td>Pricing currency exchange rate</td><td>float</td></tr>
+<tr><td><code>GROSSUINFO1</code></td><td>Gross conversion factor 1</td><td>float</td></tr>
+<tr><td><code>GROSSUINFO2</code></td><td>Gross conversion factor 2</td><td>float</td></tr>
+<tr><td><code>CANCELLED</code></td><td>Canceled</td><td>smallint</td></tr>
+<tr><td><code>DEMPEGGEDAMNT</code></td><td>Quantity used in demand fulfillment</td><td>float</td></tr>
+<tr><td><code>TEXTINC</code></td><td>Contains a detailed description</td><td>smallint</td></tr>
+<tr><td><code>OFFERREF</code></td><td>Quotation reference</td><td>int</td></tr>
+<tr><td><code>ORDERPARAM</code></td><td>Not in use</td><td>smallint</td></tr>
+<tr><td><code>ITEMASGREF</code></td><td>Not in use</td><td>int</td></tr>
+<tr><td><code>EXIMAMOUNT</code></td><td>Import/export quantity</td><td>float</td></tr>
+<tr><td><code>OFFTRANSREF</code></td><td>Quotation transaction logical reference</td><td>int</td></tr>
+<tr><td><code>ORDEREDAMOUNT</code></td><td>Ordered quantity</td><td>float</td></tr>
+<tr><td><code>ORGLOGOID</code></td><td>Data center</td><td>varchar (25)</td></tr>
+<tr><td><code>TRCURR</code></td><td>TC type</td><td>smallint</td></tr>
+<tr><td><code>TRRATE</code></td><td>Transaction currency exchange rate</td><td>float</td></tr>
+<tr><td><code>WITHPAYTRANS</code></td><td>With / without payment?</td><td>smallint</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Project reference</td><td>int</td></tr>
+<tr><td><code>POINTCAMPREFS1 … POINTCAMPREFS4</code></td><td>Point campaign reference (4 fields)</td><td>int</td></tr>
+<tr><td><code>CAMPPOINTS1 … CAMPPOINTS4</code></td><td>Campaign points (4 fields)</td><td>float</td></tr>
+<tr><td><code>CMPGLINEREFS1 … CMPGLINEREFS4</code></td><td>Additional campaign line reference (4 fields)</td><td>int</td></tr>
+<tr><td><code>PRCLISTREF</code></td><td>Price card reference</td><td>int</td></tr>
+<tr><td><code>AFFECTCOLLATRL</code></td><td>Affects collateral risk</td><td>smallint</td></tr>
+<tr><td><code>DEMFICHEREF</code></td><td>Demand slip reference</td><td>int</td></tr>
+<tr><td><code>DEMTRANSREF</code></td><td>Demand line reference</td><td>int</td></tr>
+<tr><td><code>VARIANTREF</code></td><td>Variant reference</td><td>int</td></tr>
+<tr><td><code>PRIORITY</code></td><td>Priority</td><td>smallint</td></tr>
+<tr><td><code>AFFECTRISK</code></td><td>Affects risk</td><td>smallint</td></tr>
+<tr><td><code>BOMREF</code></td><td>Bill of materials reference</td><td>int</td></tr>
+<tr><td><code>BOMREVREF</code></td><td>Bill of materials revision reference</td><td>int</td></tr>
+<tr><td><code>ROUTINGREF</code></td><td>Production routing reference</td><td>int</td></tr>
+<tr><td><code>OPERATIONREF</code></td><td>Operation reference</td><td>int</td></tr>
+<tr><td><code>WSREF</code></td><td>Workstation reference</td><td>int</td></tr>
+<tr><td><code>ADDTAXRATE</code></td><td>Additional tax rate</td><td>float</td></tr>
+<tr><td><code>ADDTAXCONVFACT</code></td><td>Additional tax conversion factor</td><td>float</td></tr>
+<tr><td><code>ADDTAXAMOUNT</code></td><td>Additional tax amount</td><td>float</td></tr>
+<tr><td><code>ADDTAXACCREF</code></td><td>Additional tax GL account reference</td><td>int</td></tr>
+<tr><td><code>ADDTAXCENTERREF</code></td><td>Additional tax cost center reference</td><td>int</td></tr>
+<tr><td><code>ADDTAXAMNTISUPD</code></td><td>Additional tax amount manually edited</td><td>smallint</td></tr>
+<tr><td><code>ADDTAXDISCAMOUNT</code></td><td>Additional tax discount amount</td><td>float</td></tr>
+<tr><td><code>ADDTAXVATMATRAH</code></td><td>Additional tax VAT base</td><td>float</td></tr>
+<tr><td><code>SPECODE2</code></td><td>Special code 2</td><td>varchar (41)</td></tr>
+<tr><td><code>RESERVEDATE</code></td><td>Reservation date</td><td>datetime</td></tr>
+<tr><td><code>CANDEDUCT</code></td><td>Withholding applicable</td><td>smallint</td></tr>
+<tr><td><code>UNDERDEDUCTLIMIT</code></td><td>Below the VAT withholding limit</td><td>smallint</td></tr>
+<tr><td><code>GLOBALID</code></td><td>Global identifier</td><td>varchar (51)</td></tr>
+<tr><td><code>DEDUCTIONPART1</code></td><td>Withholding rate (numerator)</td><td>smallint</td></tr>
+<tr><td><code>DEDUCTIONPART2</code></td><td>Withholding rate (denominator)</td><td>smallint</td></tr>
+<tr><td><code>PARENTLNREF</code></td><td>Parent line reference</td><td>int</td></tr>
+<tr><td><code>RESERVEAMOUNT</code></td><td>Reserved quantity</td><td>float</td></tr>
+<tr><td><code>DEDUCTCODE</code></td><td>VAT withholding code</td><td>varchar (11)</td></tr>
+<tr><td><code>BOMTYPE</code></td><td>Bill of materials type</td><td>smallint</td></tr>
+<tr><td><code>DEVIR</code></td><td>Carried-over record</td><td>smallint</td></tr>
+<tr><td><code>FAREGREF</code></td><td>Fixed asset record reference</td><td>int</td></tr>
+<tr><td><code>VATEXCEPTCODE</code></td><td>VAT exemption code</td><td>varchar (11)</td></tr>
+<tr><td><code>VATEXCEPTREASON</code></td><td>VAT exemption reason</td><td>varchar (201)</td></tr>
+<tr><td><code>ATAXEXCEPTCODE</code></td><td>Additional tax exemption code</td><td>varchar (11)</td></tr>
+<tr><td><code>ATAXEXCEPTREASON</code></td><td>Additional tax exemption reason</td><td>varchar (201)</td></tr>
+<tr><td><code>CPACODE</code></td><td>CPA code</td><td>varchar (25)</td></tr>
+<tr><td><code>GTIPCODE</code></td><td>Customs tariff (GTIP) code</td><td>varchar (25)</td></tr>
+<tr><td><code>ADDTAXREF</code></td><td>Additional tax reference</td><td>int</td></tr>
+<tr><td><code>ADDTAXEFFECTKDV</code></td><td>Additional tax affects the VAT base</td><td>smallint</td></tr>
+<tr><td><code>ADDTAXINLINENET</code></td><td>Additional tax included in line net amount</td><td>smallint</td></tr>
+<tr><td><code>DRAFTSTOCKNAME</code></td><td>Draft material name</td><td>varchar (51)</td></tr>
+<tr><td><code>DRAFTSTOCKNAME2</code></td><td>Draft material name 2</td><td>varchar (201)</td></tr>
+<tr><td><code>DRAFTSTOCKNAME3</code></td><td>Draft material name 3</td><td>varchar (201)</td></tr>
 </tbody></table>
-<p>System fields: <code>SITEID, ORGLOGICREF, RECSTATUS</code></p>
+<p>System fields: <code>SITEID, ORGLOGICREF, RECSTATUS, GUID</code></p>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>STOCKREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td>LINETYPE = 0, 5, 6, 7</td></tr>

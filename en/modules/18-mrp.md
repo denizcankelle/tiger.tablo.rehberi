@@ -50,14 +50,14 @@ MRP and MPS headers
 | `DEMFICHEPAR` | smallint |  | Demand slips will be deleted |
 | `DEPMPS` | smallint |  | Dependent/independent MRP (0: Independent; 1: Dependent) |
 | `CHKRESOCC` | smallint |  | Resource usage (0: Do not check; 1: Check) |
-| `WHLIST5` | varchar | 251 | Listed warehouse 5 * |
-| `WHLIST6` | varchar | 251 | Listed warehouse 6 * |
-| `WHLIST7` | varchar | 251 | Listed warehouse 7 * |
-| `WHLIST8` | varchar | 251 | Listed warehouse 8 * |
-| `WHLIST9 … WHLIST40` | varchar |  | Listed warehouse * (32 fields) |
+| `WHLIST5` | varchar | 251 | Listed warehouse 5 |
+| `WHLIST6` | varchar | 251 | Listed warehouse 6 |
+| `WHLIST7` | varchar | 251 | Listed warehouse 7 |
+| `WHLIST8` | varchar | 251 | Listed warehouse 8 |
+| `WHLIST9 … WHLIST40` | varchar |  | Listed warehouse (32 fields) |
 | `MEETPLNINPAR` | smallint |  | Parameter for fulfillment from planned receipts * |
 | `BEGTIME` | int |  | Start hour |
-| `MPSFORDEM` | smallint |  | MPS for demands * |
+| `MPSFORDEM` | smallint |  | MPS for demands |
 | `SAFETYSTOCKLEVEL` | smallint |  | Safety stock level * |
 | `FORECASTFORDEM` | smallint |  | Forecast for demands * |
 | `PURORDPROPOSPAR` | smallint |  | Purchase order proposal parameter * |
@@ -81,7 +81,7 @@ MRP lines
 | `UNITREF` | int |  | Main unit reference |
 | `REQAMOUNT` | float |  | Total requirement quantity |
 | `PRODAMOUNT` | float |  | Total production quantity |
-| `FROZEN` | smallint |  | Frozen * |
+| `FROZEN` | smallint |  | Frozen |
 | `CUSTORDERS` | float |  | Customer order amount |
 | `USERDEMAND` | float |  | User demand quantity |
 | `UNSIZEDAMOUNT` | float |  | Initial user amount |
@@ -97,7 +97,7 @@ MRP lines
 | `VARIANTREF` | int |  | Variant reference |
 | `OPERATIONREF` | int |  | Operation reference |
 | `WSREF` | int |  | Workstation reference |
-| `BOMTYPE` | smallint |  | BOM type * |
+| `BOMTYPE` | smallint |  | BOM type |
 
 **Related tables**
 

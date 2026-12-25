@@ -16,7 +16,7 @@
 <main>
 <nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m18">Costing and Overheads</a></nav>
 <h1><code>LG_XXX_DISPLINECOST</code> table</h1>
-<p>Work order costs *. Part of the Costing and Overheads module in the Logo Tiger database.</p>
+<p>Work order costs. Part of the Costing and Overheads module in the Logo Tiger database.</p>
 <p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_DISPLINECOST</code>.</p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -25,20 +25,20 @@
 <tr><td><code>DISPLINEREF</code></td><td>Work order reference</td><td>int</td></tr>
 <tr><td><code>PRDREF</code></td><td>Period reference *</td><td>int</td></tr>
 <tr><td><code>COSTTYPE</code></td><td>Cost type *</td><td>smallint</td></tr>
-<tr><td><code>MATERIALCOST</code></td><td>Material cost *</td><td>float</td></tr>
-<tr><td><code>EQUIPTCOST</code></td><td>Equipment cost *</td><td>float</td></tr>
-<tr><td><code>WSCOST</code></td><td>Workstation cost *</td><td>float</td></tr>
-<tr><td><code>LABORCOST</code></td><td>Labor cost *</td><td>float</td></tr>
-<tr><td><code>OVERHCOST</code></td><td>Overhead cost *</td><td>float</td></tr>
-<tr><td><code>TOTALCOST</code></td><td>Total cost *</td><td>float</td></tr>
-<tr><td><code>MATERIALRPCOST</code></td><td>Material cost (RC) *</td><td>float</td></tr>
-<tr><td><code>EQUIPTRPCOST</code></td><td>Equipment cost (RC) *</td><td>float</td></tr>
-<tr><td><code>WSRPCOST</code></td><td>Workstation cost (RC) *</td><td>float</td></tr>
-<tr><td><code>LABORRPCOST</code></td><td>Labor cost (RC) *</td><td>float</td></tr>
-<tr><td><code>OVERHRPCOST</code></td><td>Overhead cost (RC) *</td><td>float</td></tr>
-<tr><td><code>TOTALRPCOST</code></td><td>Total cost (RC) *</td><td>float</td></tr>
-<tr><td><code>OVERHCOSTG1 … OVERHCOSTG10</code></td><td>Overhead cost, group * (10 fields)</td><td>float</td></tr>
-<tr><td><code>OVERHRPCOSTG1 … OVERHRPCOSTG10</code></td><td>Overhead cost, group (RC) * (10 fields)</td><td>float</td></tr>
+<tr><td><code>MATERIALCOST</code></td><td>Material cost</td><td>float</td></tr>
+<tr><td><code>EQUIPTCOST</code></td><td>Equipment cost</td><td>float</td></tr>
+<tr><td><code>WSCOST</code></td><td>Workstation cost</td><td>float</td></tr>
+<tr><td><code>LABORCOST</code></td><td>Labor cost</td><td>float</td></tr>
+<tr><td><code>OVERHCOST</code></td><td>Overhead cost</td><td>float</td></tr>
+<tr><td><code>TOTALCOST</code></td><td>Total cost</td><td>float</td></tr>
+<tr><td><code>MATERIALRPCOST</code></td><td>Material cost (RC)</td><td>float</td></tr>
+<tr><td><code>EQUIPTRPCOST</code></td><td>Equipment cost (RC)</td><td>float</td></tr>
+<tr><td><code>WSRPCOST</code></td><td>Workstation cost (RC)</td><td>float</td></tr>
+<tr><td><code>LABORRPCOST</code></td><td>Labor cost (RC)</td><td>float</td></tr>
+<tr><td><code>OVERHRPCOST</code></td><td>Overhead cost (RC)</td><td>float</td></tr>
+<tr><td><code>TOTALRPCOST</code></td><td>Total cost (RC)</td><td>float</td></tr>
+<tr><td><code>OVERHCOSTG1 … OVERHCOSTG10</code></td><td>Overhead cost, group (10 fields)</td><td>float</td></tr>
+<tr><td><code>OVERHRPCOSTG1 … OVERHRPCOSTG10</code></td><td>Overhead cost, group (RC) (10 fields)</td><td>float</td></tr>
 </tbody></table>
 <h2>Indexes</h2>
 <p>DISPLINEREF + PRDREF; DISPLINEREF + PRDREF + COSTTYPE; DISPLINEREF + COSTTYPE; PRODORDREF + DISPLINEREF + PRDREF + COSTTYPE</p>

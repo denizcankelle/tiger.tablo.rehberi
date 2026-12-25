@@ -1,6 +1,6 @@
 # Documents, History and Design
 
-[← Home](../README.md) · [Türkçe](../../moduller/31-dokuman-ve-gecmis.md) · 30 tables
+[← Home](../README.md) · [Türkçe](../../moduller/31-dokuman-ve-gecmis.md) · 32 tables
 
 | Table | Description |
 |---|---|
@@ -8,32 +8,34 @@
 | [`LG_XXX_XX_PERDOC`](#lg_xxx_xx_perdoc) | Period documents (e.g. material image) |
 | [`LG_XXX_FIRMDOC`](#lg_xxx_firmdoc) | Company documents |
 | [`LG_FIRMDOC`](#lg_firmdoc) | Documents shared by all companies * |
-| [`LG_XXX_RELATEDDOCS`](#lg_xxx_relateddocs) | Documents linked to a letter of credit * |
+| [`LG_XXX_RELATEDDOCS`](#lg_xxx_relateddocs) | Documents linked to a letter of credit |
 | [`LG_XXX_XX_FICHEOBJECT`](#lg_xxx_xx_ficheobject) | Objects linked to a slip * |
 | [`LG_XXX_XX_DOCPRINT`](#lg_xxx_xx_docprint) | Document print records * |
 | [`LG_XXX_XX_DOCSCHEMA`](#lg_xxx_xx_docschema) | Document transfer schemas * |
 | [`LG_XXX_XX_DOCSELLIST`](#lg_xxx_xx_docsellist) | Document selection lists * |
 | [`LG_XXX_XX_LABELS`](#lg_xxx_xx_labels) | Record labels * |
 | [`LG_HISTORY`](#lg_history) | Record change history (shared) |
-| [`LG_XXX_HISTORY`](#lg_xxx_history) | Record change history (by company) * |
-| [`LG_XXX_XX_HISTORY`](#lg_xxx_xx_history) | Record change history (by period) * |
-| [`LG_XXX_CHANGELOG`](#lg_xxx_changelog) | Record change logs * |
+| [`LG_XXX_HISTORY`](#lg_xxx_history) | Record change history (by company) |
+| [`LG_XXX_XX_HISTORY`](#lg_xxx_xx_history) | Record change history (by period) |
+| [`LG_XXX_CHANGELOG`](#lg_xxx_changelog) | Record change logs |
 | [`LG_XXX_XX_DATAEXCHHISTORY`](#lg_xxx_xx_dataexchhistory) | Data exchange history |
 | [`LG_XXX_LOGREP`](#lg_xxx_logrep) | Trace (log) records |
 | [`LG_XXX_XX_PROCESSLOG`](#lg_xxx_xx_processlog) | Operation logs * |
 | [`LG_XXX_XX_EXTRAINFO`](#lg_xxx_xx_extrainfo) | Additional information records * |
 | [`LG_XXX_DEFNFLDSCARDV`](#lg_xxx_defnfldscardv) | User-defined (additional) field values of cards |
 | [`LG_XXX_XX_DEFNFLDSTRANV`](#lg_xxx_xx_defnfldstranv) | User-defined (additional) field values of slips |
-| [`L_DEFNFLDSD`](#l_defnfldsd) | Definitions of user-defined (additional) fields * |
-| [`L_MANDFLDS`](#l_mandflds) | Mandatory field definitions * |
+| [`L_DEFNFLDSD`](#l_defnfldsd) | Definitions of user-defined (additional) fields |
+| [`L_MANDFLDS`](#l_mandflds) | Mandatory field definitions |
 | [`LG_XXX_PRINTLIMITS`](#lg_xxx_printlimits) | Print limits * |
-| [`LG_XXX_MSGTEMPLATE`](#lg_xxx_msgtemplate) | Message templates * |
+| [`LG_XXX_MSGTEMPLATE`](#lg_xxx_msgtemplate) | Message templates |
 | [`LG_XXX_NMMSGTEMPLATE`](#lg_xxx_nmmsgtemplate) | Notification message templates * |
 | [`LG_XXX_DISTLIST`](#lg_xxx_distlist) | Distribution (e-mail) lists * |
 | [`LG_XXX_RECKEEPING`](#lg_xxx_reckeeping) | Record retention requirements (by company) * |
 | [`LG_XXX_XX_RECKEEPING`](#lg_xxx_xx_reckeeping) | Record retention requirements (by period) * |
 | [`LG_XXX_DIVAMAIN`](#lg_xxx_divamain) | DIVA transfer records (by company) * |
 | [`LG_XXX_XX_DIVATRANS`](#lg_xxx_xx_divatrans) | DIVA transfer records (by period) * |
+| [`L_LDOCFOLD`](#l_ldocfold) | Document folders * |
+| [`L_LDOCITEM`](#l_ldocitem) | Documents in the folders * |
 
 ## LG_XXX_XX_FOLDER
 
@@ -94,16 +96,16 @@ Documents shared by all companies *
 
 ## LG_XXX_RELATEDDOCS
 
-Documents linked to a letter of credit *
+Documents linked to a letter of credit
 
 **Fields**
 
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
-| `DOCCODE` | varchar |  | Document code * |
-| `DOCDEF` | varchar |  | Document description * |
-| `CRELETTERREF` | int |  | Letter of credit reference * |
+| `DOCCODE` | varchar |  | Document code |
+| `DOCDEF` | varchar |  | Document description |
+| `CRELETTERREF` | int |  | Letter of credit reference |
 | `ORIGINALCNT` | smallint |  | Number of originals * |
 | `COPYCNT` | smallint |  | Number of copies * |
 
@@ -118,8 +120,8 @@ Objects linked to a slip *
 | `LOGICALREF` | int |  | Record number |
 | `FICHEREF` | int |  | Slip reference |
 | `FICHETYPE` | smallint |  | Slip type |
-| `OBJECTTYPE` | smallint |  | Object type * |
-| `LDATA` | image |  | Binary data content * |
+| `OBJECTTYPE` | smallint |  | Object type |
+| `LDATA` | image |  | Binary data content |
 
 ## LG_XXX_XX_DOCPRINT
 
@@ -135,7 +137,7 @@ Document print records *
 | `STATUS` | smallint |  | Status |
 | `TERMCODE` | varchar |  | Terminal code * |
 | `DESIGNTITLE` | varchar |  | Design title * |
-| `PRINTERCODE` | varchar |  | Printer code * |
+| `PRINTERCODE` | varchar |  | Printer code |
 | `PRINTCNT` | smallint |  | Print count |
 
 System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC`
@@ -153,7 +155,7 @@ Document transfer schemas *
 | `DOCGROUP` | smallint |  | Document group * |
 | `XMLOPTYPE` | smallint |  | XML operation type * |
 | `DOCTYPE` | smallint |  | Document type |
-| `DOCTRCODE` | smallint |  | Document transaction type * |
+| `DOCTRCODE` | smallint |  | Document transaction type |
 | `DOCPLUGID` | smallint |  | Document attachment ID * |
 | `STRGHDOC` | smallint |  | Straight transfer: document * |
 | `STRGHTR` | smallint |  | Straight transfer: transaction * |
@@ -188,11 +190,11 @@ Record labels *
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
-| `LABELNAME` | varchar |  | Label name * |
-| `LABELDEF` | varchar |  | Label description * |
+| `LABELNAME` | varchar |  | Label name |
+| `LABELDEF` | varchar |  | Label description |
 | `LINENR` | smallint |  | Line number |
-| `RECORDTYPE` | smallint |  | Record type * |
-| `RECORDREF` | int |  | Record reference * |
+| `RECORDTYPE` | smallint |  | Record type |
+| `RECORDREF` | int |  | Record reference |
 | `USERTYPE` | smallint |  | User type * |
 
 System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC`
@@ -220,7 +222,7 @@ Record change history (shared)
 
 ## LG_XXX_HISTORY
 
-Record change history (by company) *
+Record change history (by company)
 
 **Fields**
 
@@ -229,19 +231,19 @@ Record change history (by company) *
 | `LOGICALREF` | int |  | Record number |
 | `TABLEID` | int |  | Table ID * |
 | `DATAREF` | int |  | Reference of the record * |
-| `MODIFIEDBY` | smallint |  | Modified by user * |
-| `MODIFIEDDATE` | datetime |  | Modification date * |
-| `MODIFIEDHOUR` | smallint |  | Modification hour * |
-| `MODIFIEDMIN` | smallint |  | Modification minute * |
-| `MODIFIEDSEC` | smallint |  | Modification second * |
+| `MODIFIEDBY` | smallint |  | Modified by user |
+| `MODIFIEDDATE` | datetime |  | Modification date |
+| `MODIFIEDHOUR` | smallint |  | Modification hour |
+| `MODIFIEDMIN` | smallint |  | Modification minute |
+| `MODIFIEDSEC` | smallint |  | Modification second |
 | `USERNAME` | varchar |  | User name |
-| `MODIFTXT` | varchar |  | Change content * |
+| `MODIFTXT` | varchar |  | Change content |
 | `DATAGUID` | varchar |  | GUID value of the record * |
 | `STATUS` | smallint |  | Status |
 
 ## LG_XXX_XX_HISTORY
 
-Record change history (by period) *
+Record change history (by period)
 
 **Fields**
 
@@ -250,35 +252,35 @@ Record change history (by period) *
 | `LOGICALREF` | int |  | Record number |
 | `TABLEID` | int |  | Table ID * |
 | `DATAREF` | int |  | Reference of the record * |
-| `MODIFIEDBY` | smallint |  | Modified by user * |
-| `MODIFIEDDATE` | datetime |  | Modification date * |
-| `MODIFIEDHOUR` | smallint |  | Modification hour * |
-| `MODIFIEDMIN` | smallint |  | Modification minute * |
-| `MODIFIEDSEC` | smallint |  | Modification second * |
+| `MODIFIEDBY` | smallint |  | Modified by user |
+| `MODIFIEDDATE` | datetime |  | Modification date |
+| `MODIFIEDHOUR` | smallint |  | Modification hour |
+| `MODIFIEDMIN` | smallint |  | Modification minute |
+| `MODIFIEDSEC` | smallint |  | Modification second |
 | `USERNAME` | varchar |  | User name |
-| `MODIFTXT` | varchar |  | Change content * |
+| `MODIFTXT` | varchar |  | Change content |
 | `DATAGUID` | varchar |  | GUID value of the record * |
 | `STATUS` | smallint |  | Status |
 
 ## LG_XXX_CHANGELOG
 
-Record change logs *
+Record change logs
 
 **Fields**
 
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
-| `RECORDREF` | int |  | Record reference * |
+| `RECORDREF` | int |  | Record reference |
 | `USERNR` | smallint |  | User number |
 | `OPERATION` | smallint |  | Operation * |
-| `FORMID` | smallint |  | Form ID * |
+| `FORMID` | smallint |  | Form ID |
 | `DESCRIPTION` | varchar |  | Description |
 | `DATE_` | datetime |  | Date |
 | `TIME_` | int |  | Time |
 | `PERIOD` | smallint |  | Period |
-| `MODULETYPE` | smallint |  | Module type * |
-| `LDATA` | image |  | Binary data content * |
+| `MODULETYPE` | smallint |  | Module type |
+| `LDATA` | image |  | Binary data content |
 
 ## LG_XXX_XX_DATAEXCHHISTORY
 
@@ -300,12 +302,12 @@ Data exchange history
 | `CREATEDTIME` | int |  | Creation time |
 | `DESCRIPTION` | varchar |  | Description |
 | `AUTOPACKREF` | int |  | Automatic package reference * |
-| `DOCMODDATE` | datetime |  | Document modification date * |
-| `DOCMODHOUR` | smallint |  | Document modification hour * |
-| `DOCMODMIN` | smallint |  | Document modification minute * |
-| `DOCMODSEC` | smallint |  | Document modification second * |
+| `DOCMODDATE` | datetime |  | Document modification date |
+| `DOCMODHOUR` | smallint |  | Document modification hour |
+| `DOCMODMIN` | smallint |  | Document modification minute |
+| `DOCMODSEC` | smallint |  | Document modification second |
 | `RECVPACKID` | varchar |  | Received package ID * |
-| `DOCDATE` | datetime |  | Document date * |
+| `DOCDATE` | datetime |  | Document date |
 
 ## LG_XXX_LOGREP
 
@@ -322,6 +324,8 @@ Trace (log) records
 | `LINEEXP` | varchar | 121 | Line description |
 | `MSGNUM1` | int |  | Message number 1 |
 | `MSGNUM2` | int |  | Message number 2 |
+| `SESSIONCODE` | varchar | 61 | Session code |
+| `LINEEXPLAIN2` | varchar | 201 | Line description 2 |
 
 ## LG_XXX_XX_PROCESSLOG
 
@@ -339,8 +343,8 @@ Operation logs *
 | `ACTION_` | smallint |  | Operation * |
 | `MAINDOC` | smallint |  | Main document * |
 | `MAINREF` | int |  | Main record reference * |
-| `MESSSAGESTR` | varchar |  | Message text * |
-| `DETAILSTR` | varchar |  | Detail text * |
+| `MESSSAGESTR` | varchar |  | Message text |
+| `DETAILSTR` | varchar |  | Detail text |
 
 ## LG_XXX_XX_EXTRAINFO
 
@@ -365,7 +369,7 @@ Additional information records *
 | `DAT_STR2` | varchar |  | Date variable 2 * |
 | `DAT_STR3` | varchar |  | Date variable 3 * |
 | `DAT_STR4` | varchar |  | Date variable 4 * |
-| `LDATA` | image |  | Binary data content * |
+| `LDATA` | image |  | Binary data content |
 
 ## LG_XXX_DEFNFLDSCARDV
 
@@ -444,7 +448,7 @@ System fields: `RECSTATUS, SITEID, ORGLOGICREF`
 
 ## L_DEFNFLDSD
 
-Definitions of user-defined (additional) fields *
+Definitions of user-defined (additional) fields
 
 **Fields**
 
@@ -453,16 +457,16 @@ Definitions of user-defined (additional) fields *
 | `LOGICALREF` | int |  | Record number |
 | `MODULENR` | smallint |  | Module number |
 | `LEVEL_` | smallint |  | Level |
-| `NR` | smallint |  | Number * |
+| `NR` | smallint |  | Number |
 | `TYP` | smallint |  | Type |
-| `CAPTION` | varchar |  | Heading * |
+| `CAPTION` | varchar |  | Heading |
 | `FIRMSTRG1 … FIRMSTRG5` | varchar |  | Company list * (5 fields) |
 | `FIRMSTRCAP` | varchar |  | Company list title * |
 | `LINEINFO` | varchar |  | Line information * |
 
 ## L_MANDFLDS
 
-Mandatory field definitions *
+Mandatory field definitions
 
 **Fields**
 
@@ -471,10 +475,10 @@ Mandatory field definitions *
 | `LOGICALREF` | int |  | Record number |
 | `MODULENR` | smallint |  | Module number |
 | `LEVEL_` | smallint |  | Level |
-| `NR` | smallint |  | Number * |
-| `CAPTION` | varchar |  | Heading * |
+| `NR` | smallint |  | Number |
+| `CAPTION` | varchar |  | Heading |
 | `MANDATORY` | smallint |  | Mandatory * |
-| `DOCTYPE1 … DOCTYPE25` | smallint |  | Document type * (25 fields) |
+| `DOCTYPE1 … DOCTYPE25` | smallint |  | Document type (25 fields) |
 | `TRNTYPE1 … TRNTYPE25` | smallint |  | Transaction type * (25 fields) |
 | `FIRMNR` | smallint |  | Company number |
 | `FRMSTRG1 … FRMSTRG5` | varchar |  | Company list * (5 fields) |
@@ -483,8 +487,8 @@ Mandatory field definitions *
 | `MANDMINLEN` | smallint |  | Minimum length * |
 | `MANDMAXLEN` | smallint |  | Maximum length * |
 | `MANDVALUETYPE` | smallint |  | Value type * |
-| `EINVOICETYPE1 … EINVOICETYPE10` | smallint |  | e-invoice (e-Fatura) type * (10 fields) |
-| `EDESPATCHTYPE1 … EDESPATCHTYPE10` | smallint |  | e-delivery note ("e-İrsaliye") type * (10 fields) |
+| `EINVOICETYPE1 … EINVOICETYPE10` | smallint |  | e-invoice (e-Fatura) type (10 fields) |
+| `EDESPATCHTYPE1 … EDESPATCHTYPE10` | smallint |  | e-delivery note ("e-İrsaliye") type (10 fields) |
 | `ITEMTYPE1 … ITEMTYPE25` | smallint |  | Material type * (25 fields) |
 
 ## LG_XXX_PRINTLIMITS
@@ -496,23 +500,23 @@ Print limits *
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
-| `FORMID` | int |  | Form ID * |
-| `PRNLIMIT` | smallint |  | Print limit * |
+| `FORMID` | int |  | Form ID |
+| `PRNLIMIT` | smallint |  | Print limit |
 | `TYP` | smallint |  | Type |
 
 ## LG_XXX_MSGTEMPLATE
 
-Message templates *
+Message templates
 
 **Fields**
 
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
-| `MSGTYPE` | smallint |  | Message type * |
+| `MSGTYPE` | smallint |  | Message type |
 | `CODE` | varchar |  | Code |
 | `NAME` | varchar |  | Name/description |
-| `MSGTEXT` | varchar |  | Message text * |
+| `MSGTEXT` | varchar |  | Message text |
 
 ## LG_XXX_NMMSGTEMPLATE
 
@@ -528,11 +532,11 @@ Notification message templates *
 | `ACTIVE` | smallint |  | Usage status (0: In use, 1: Not in use) |
 | `SPECODE` | varchar |  | Special code |
 | `CYPHCODE` | varchar |  | Authorization code |
-| `MODULE_` | smallint |  | Module * |
+| `MODULE_` | smallint |  | Module |
 | `PROCTYPE` | smallint |  | Transaction type |
-| `SUBJECT` | varchar |  | Subject * |
+| `SUBJECT` | varchar |  | Subject |
 | `GUID` | varchar |  | Unique record identifier (GUID) |
-| `LDATA` | image |  | Binary data content * |
+| `LDATA` | image |  | Binary data content |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC`
 
@@ -639,3 +643,29 @@ DIVA transfer records (by period) *
 | `ENTITYTPYE` | smallint |  | Record type * |
 | `EXPORTDATETIME` | varchar |  | Export time * |
 | `IMPORTDATETIME` | varchar |  | Import time * |
+
+## L_LDOCFOLD
+
+Document folders *
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Record ID (primary key) |
+| `FOLDERNAME` | varchar | 101 | Folder name |
+
+## L_LDOCITEM
+
+Documents in the folders *
+
+**Fields**
+
+| Field | Type | Length | Description |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Record ID (primary key) |
+| `FOLDERID` | int |  | Folder ID |
+| `DOCUMENTNAME` | varchar | 101 | Document name |
+| `DOCUMENTDESC` | varchar | 101 | Document description |
+| `DOCUMENTTYPE` | varchar | 21 | Document type |
+| `LDATA` | image |  | Binary data content |

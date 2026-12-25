@@ -16,32 +16,32 @@
 <main>
 <nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m11">Collateral</a></nav>
 <h1><code>LG_XXX_XX_COLLCOMMPAYTR</code> table</h1>
-<p>Collateral commission payments *. Part of the Collateral module in the Logo Tiger database.</p>
+<p>Collateral commission payments. Part of the Collateral module in the Logo Tiger database.</p>
 <p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LG_001_01_COLLCOMMPAYTR</code>.</p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
-<tr><td><code>COLLATCARDREF</code></td><td>Collateral card reference *</td><td>int</td></tr>
-<tr><td><code>COLLATROLLREF</code></td><td>Collateral slip reference *</td><td>int</td></tr>
-<tr><td><code>COLLATTRNREF</code></td><td>Collateral transaction reference *</td><td>int</td></tr>
+<tr><td><code>COLLATCARDREF</code></td><td>Collateral card reference</td><td>int</td></tr>
+<tr><td><code>COLLATROLLREF</code></td><td>Collateral slip reference</td><td>int</td></tr>
+<tr><td><code>COLLATTRNREF</code></td><td>Collateral transaction reference</td><td>int</td></tr>
 <tr><td><code>PERNR</code></td><td>Period number *</td><td>smallint</td></tr>
 <tr><td><code>TRANSTYPE</code></td><td>Transaction type</td><td>smallint</td></tr>
 <tr><td><code>PARENTREF</code></td><td>Parent record reference</td><td>int</td></tr>
 <tr><td><code>DUEDATE</code></td><td>Due date</td><td>datetime</td></tr>
-<tr><td><code>OPRDATE</code></td><td>Operation date *</td><td>datetime</td></tr>
+<tr><td><code>OPRDATE</code></td><td>Operation date</td><td>datetime</td></tr>
 <tr><td><code>LINENR</code></td><td>Line number</td><td>smallint</td></tr>
-<tr><td><code>COMMISSIONTOTAL</code></td><td>Commission total *</td><td>float</td></tr>
-<tr><td><code>BSMVTOTAL</code></td><td>BSMV (banking and insurance transactions tax) amount *</td><td>float</td></tr>
-<tr><td><code>STAMPTAXTOTAL</code></td><td>Stamp tax total *</td><td>float</td></tr>
+<tr><td><code>COMMISSIONTOTAL</code></td><td>Commission total</td><td>float</td></tr>
+<tr><td><code>BSMVTOTAL</code></td><td>BSMV (banking and insurance transactions tax) amount</td><td>float</td></tr>
+<tr><td><code>STAMPTAXTOTAL</code></td><td>Stamp tax total</td><td>float</td></tr>
 <tr><td><code>BNFCHREF</code></td><td>Bank slip reference</td><td>int</td></tr>
 <tr><td><code>MODIFIED</code></td><td>Modified</td><td>smallint</td></tr>
 <tr><td><code>BNACCREF</code></td><td>Bank account reference</td><td>int</td></tr>
 <tr><td><code>TRRATECR</code></td><td>Loan exchange rate *</td><td>float</td></tr>
 <tr><td><code>TRRATEACC</code></td><td>G/L exchange rate *</td><td>float</td></tr>
 <tr><td><code>EARLYINTRATE</code></td><td>Early payment interest</td><td>float</td></tr>
-<tr><td><code>EARLYINTTOT</code></td><td>Early payment interest amount *</td><td>float</td></tr>
-<tr><td><code>LATEINTRATE</code></td><td>Late payment interest rate *</td><td>float</td></tr>
-<tr><td><code>LATEINTTOT</code></td><td>Late payment interest amount *</td><td>float</td></tr>
+<tr><td><code>EARLYINTTOT</code></td><td>Early payment interest amount</td><td>float</td></tr>
+<tr><td><code>LATEINTRATE</code></td><td>Late interest rate</td><td>float</td></tr>
+<tr><td><code>LATEINTTOT</code></td><td>Late interest amount</td><td>float</td></tr>
 <tr><td><code>ORGLOGICALREF</code></td><td>Original record reference</td><td>int</td></tr>
 <tr><td><code>WFSTATUS</code></td><td>Workflow status</td><td>int</td></tr>
 <tr><td><code>DEVIR</code></td><td>Carry-forward</td><td>smallint</td></tr>

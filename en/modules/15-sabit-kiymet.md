@@ -6,18 +6,18 @@
 |---|---|
 | [`LG_XXX_FAREGIST`](#lg_xxx_faregist) | Fixed asset records |
 | [`LG_XXX_FAYEAR`](#lg_xxx_fayear) | Annual depreciation and revaluation data of fixed assets |
-| [`LG_XXX_FAYEARSTOP`](#lg_xxx_fayearstop) | Periods in which depreciation is suspended * |
-| [`LG_XXX_FATRANS`](#lg_xxx_fatrans) | Fixed asset custody transactions * |
+| [`LG_XXX_FAYEARSTOP`](#lg_xxx_fayearstop) | Periods in which depreciation is suspended |
+| [`LG_XXX_FATRANS`](#lg_xxx_fatrans) | Fixed asset custody transactions |
 | [`LG_XXX_FAEXPENSE`](#lg_xxx_faexpense) | Expenses linked to a fixed asset * |
-| [`LG_XXX_FAREGNEWVALUE`](#lg_xxx_faregnewvalue) | Fixed asset new value records * |
-| [`LG_XXX_FAPRODNUMS`](#lg_xxx_faprodnums) | Monthly production quantities of the fixed asset * |
-| [`LG_XXX_GUARANTEELINE`](#lg_xxx_guaranteeline) | Fixed asset warranty information * |
-| [`LG_XXX_MAINTANENCELINE`](#lg_xxx_maintanenceline) | Fixed asset maintenance records * |
+| [`LG_XXX_FAREGNEWVALUE`](#lg_xxx_faregnewvalue) | Fixed asset new value records |
+| [`LG_XXX_FAPRODNUMS`](#lg_xxx_faprodnums) | Monthly production quantities of the fixed asset |
+| [`LG_XXX_GUARANTEELINE`](#lg_xxx_guaranteeline) | Fixed asset warranty information |
+| [`LG_XXX_MAINTANENCELINE`](#lg_xxx_maintanenceline) | Fixed asset maintenance records |
 | [`LG_XXX_MOBILEASSET`](#lg_xxx_mobileasset) | Mobile device/line records * |
-| [`LG_XXX_LEASINGREG`](#lg_xxx_leasingreg) | Leasing (financial leasing) records * |
-| [`LG_XXX_LEASINGREGLN`](#lg_xxx_leasingregln) | Fixed assets linked to a leasing record * |
-| [`LG_XXX_LEASINGPAYMENTS`](#lg_xxx_leasingpayments) | Leasing payment plans * |
-| [`LG_XXX_LEASINGPAYMENTSLNS`](#lg_xxx_leasingpaymentslns) | Leasing payment plan lines * |
+| [`LG_XXX_LEASINGREG`](#lg_xxx_leasingreg) | Leasing (financial leasing) records |
+| [`LG_XXX_LEASINGREGLN`](#lg_xxx_leasingregln) | Fixed assets linked to a leasing record |
+| [`LG_XXX_LEASINGPAYMENTS`](#lg_xxx_leasingpayments) | Leasing payment plans |
+| [`LG_XXX_LEASINGPAYMENTSLNS`](#lg_xxx_leasingpaymentslns) | Leasing payment plan lines |
 | [`L_FAREGEXPC`](#l_faregexpc) | Fixed asset expense codes * |
 | [`L_FAREGTYPES`](#l_faregtypes) | Fixed asset types * |
 
@@ -69,50 +69,70 @@ Fixed asset records
 | `BEGREVALX` | float |  | Registered fixed asset revaluation (RC) |
 | `BEGDEPRX` | float |  | Registered fixed asset depreciation (RC) |
 | `BEGREVDEPRX` | float |  | Registered fixed asset revaluation depreciation (RC) |
-| `OPVALS_BEGREVAL` | float |  | Registered fixed asset revaluation (at opening) † |
-| `OPVALS_BEGDEPR` | float |  | Registered fixed asset depreciation (at opening) † |
-| `OPVALS_BEGREVDEPR` | float |  | Registered fixed asset revaluation depreciation (at opening) † |
-| `OPVALSX_BEGREVAL` | float |  | Registered fixed asset revaluation (at opening, RC) † |
-| `OPVALSX_BEGDEPR` | float |  | Registered fixed asset depreciation (at opening, RC) † |
-| `OPVALSX_BEGREVDEPR` | float |  | Registered fixed asset revaluation depreciation (at opening, RC) † |
-| `DATEOFDEPR2` | int |  | Depreciation start 2 † |
-| `PARTDEP2` | smallint |  | Partial depreciation 2 † |
-| `DEPRTYPE3` | smallint |  | Inflation accounting depreciation type † |
-| `DEPRRATE3` | float |  | Inflation accounting depreciation rate † |
-| `DEPRDUR3` | smallint |  | Inflation accounting depreciation duration † |
-| `PARTDEP3` | smallint |  | Inflation accounting partial depreciation † |
-| `DATEOFDEPR3` | int |  | Inflation accounting depreciation date † |
-| `OPVALSINF_BEGREVAL` | float |  | Inflation accounting depreciation increase † |
-| `OPVALSINF_BEGDEPR` | float |  | Inflation accounting fixed asset depreciation (carry-forward) † |
-| `OPVALSINF_BEGREVDEPR` | float |  | Inflation accounting fixed asset revaluation depreciation (carry-forward) † |
-| `OPVALSINFX_BEGREVAL` | float |  | Inflation accounting fixed asset revaluation (carry-forward, RC) † |
-| `OPVALSINFX_BEGDEPR` | float |  | Inflation accounting fixed asset depreciation (carry-forward, RC) † |
-| `OPVALSINFX_BEGREVDEPR` | float |  | Inflation accounting fixed asset revaluation depreciation (carry-forward, RC) † |
-| `DIFFPRICE` | float |  | Price difference † |
-| `DIFFREPPRICE` | float |  | Price difference (RC) † |
-| `INFIDX` | float |  | Inflation index † |
-| `INVDISCINCL` | smallint |  | Investment allowance rate † |
-| `INVDISCRATE` | float |  | Investment allowance rate † |
-| `ANNUALDISTVAL` | smallint |  | Cost spread over years will be used † |
-| `INFLBASEDVALUE` | float |  | Inflation adjustment base amount † |
-| `REGDEFINITION` | varchar | 51 | Fixed asset record description † |
-| `DEPRTYPE4` | smallint |  | Inflation accounting depreciation type † |
-| `DEPRRATE4` | float |  | Inflation accounting depreciation rate † |
-| `DEPRDUR4` | smallint |  | Inflation accounting depreciation duration † |
-| `PARTDEP4` | smallint |  | Inflation accounting partial depreciation † |
-| `DATEOFDEPR4` | int |  | Inflation accounting depreciation date † |
-| `OPVALSINF2_BEGREVAL` | float |  | Inflation accounting depreciation increase † |
-| `OPVALSINF2_BEGDEPR` | float |  | Inflation accounting fixed asset depreciation (carry-forward) † |
-| `OPVALSINF2_BEGREVDEPR` | float |  | Inflation accounting fixed asset revaluation depreciation (carry-forward) † |
-| `OPVALSINFX2_BEGREVAL` | float |  | Inflation accounting fixed asset revaluation (carry-forward, RC) † |
-| `OPVALSINFX2_BEGDEPR` | float |  | Inflation accounting fixed asset depreciation (carry-forward, RC) † |
-| `OPVALSINFX2_BEGREVDEPR` | float |  | Inflation accounting fixed asset revaluation depreciation (carry-forward, RC) † |
-| `INFIDX2` | float |  | Inflation index 2 † |
-| `ANNUALDISTVAL2` | smallint |  | Cost spread over years will be used † |
-| `INFLBASEDVALUE2` | float |  | Inflation adjustment base amount † |
-| `DATEACTIVE` | int |  | Capitalization date † |
+| `OPVALS_BEGREVAL` | float |  | Registered fixed asset revaluation (at opening) |
+| `OPVALS_BEGDEPR` | float |  | Registered fixed asset depreciation (at opening) |
+| `OPVALS_BEGREVDEPR` | float |  | Registered fixed asset revaluation depreciation (at opening) |
+| `OPVALSX_BEGREVAL` | float |  | Registered fixed asset revaluation (at opening, RC) |
+| `OPVALSX_BEGDEPR` | float |  | Registered fixed asset depreciation (at opening, RC) |
+| `OPVALSX_BEGREVDEPR` | float |  | Registered fixed asset revaluation depreciation (at opening, RC) |
+| `DATEOFDEPR2` | int |  | Depreciation start 2 |
+| `PARTDEP2` | smallint |  | Partial depreciation 2 |
+| `DEPRTYPE3` | smallint |  | Inflation accounting depreciation type |
+| `DEPRRATE3` | float |  | Inflation accounting depreciation rate |
+| `DEPRDUR3` | smallint |  | Inflation accounting depreciation duration |
+| `PARTDEP3` | smallint |  | Inflation accounting partial depreciation |
+| `DATEOFDEPR3` | int |  | Inflation accounting depreciation date |
+| `OPVALSINF_BEGREVAL` | float |  | Inflation accounting depreciation increase |
+| `OPVALSINF_BEGDEPR` | float |  | Inflation accounting fixed asset depreciation (carry-forward) |
+| `OPVALSINF_BEGREVDEPR` | float |  | Inflation accounting fixed asset revaluation depreciation (carry-forward) |
+| `OPVALSINFX_BEGREVAL` | float |  | Inflation accounting fixed asset revaluation (carry-forward, RC) |
+| `OPVALSINFX_BEGDEPR` | float |  | Inflation accounting fixed asset depreciation (carry-forward, RC) |
+| `OPVALSINFX_BEGREVDEPR` | float |  | Inflation accounting fixed asset revaluation depreciation (carry-forward, RC) |
+| `DIFFPRICE` | float |  | Price difference |
+| `DIFFREPPRICE` | float |  | Price difference (RC) |
+| `INFIDX` | float |  | Inflation index |
+| `INVDISCINCL` | smallint |  | Investment allowance rate |
+| `INVDISCRATE` | float |  | Investment allowance rate |
+| `ANNUALDISTVAL` | smallint |  | Cost spread over years will be used |
+| `INFLBASEDVALUE` | float |  | Inflation adjustment base amount |
+| `REGDEFINITION` | varchar | 51 | Fixed asset record description |
+| `DEPRTYPE4` | smallint |  | Inflation accounting depreciation type |
+| `DEPRRATE4` | float |  | Inflation accounting depreciation rate |
+| `DEPRDUR4` | smallint |  | Inflation accounting depreciation duration |
+| `PARTDEP4` | smallint |  | Inflation accounting partial depreciation |
+| `DATEOFDEPR4` | int |  | Inflation accounting depreciation date |
+| `OPVALSINF2_BEGREVAL` | float |  | Inflation accounting depreciation increase |
+| `OPVALSINF2_BEGDEPR` | float |  | Inflation accounting fixed asset depreciation (carry-forward) |
+| `OPVALSINF2_BEGREVDEPR` | float |  | Inflation accounting fixed asset revaluation depreciation (carry-forward) |
+| `OPVALSINFX2_BEGREVAL` | float |  | Inflation accounting fixed asset revaluation (carry-forward, RC) |
+| `OPVALSINFX2_BEGDEPR` | float |  | Inflation accounting fixed asset depreciation (carry-forward, RC) |
+| `OPVALSINFX2_BEGREVDEPR` | float |  | Inflation accounting fixed asset revaluation depreciation (carry-forward, RC) |
+| `INFIDX2` | float |  | Inflation index 2 |
+| `ANNUALDISTVAL2` | smallint |  | Cost spread over years will be used |
+| `INFLBASEDVALUE2` | float |  | Inflation adjustment base amount |
+| `DATEACTIVE` | int |  | Capitalization date |
+| `ACCFICHEREF` | int |  | G/L slip reference |
+| `DEPRSTPREASN` | smallint |  | Depreciation stop reason |
+| `DEPRSTPDATE` | datetime |  | Depreciation stop date |
+| `CAPACITYUNIT` | varchar | 51 | Capacity unit |
+| `CURRTYPE` | smallint |  | Currency type |
+| `CYPHCODE` | varchar | 11 | Authorization code |
+| `APPROVE` | smallint |  | Approval status |
+| `APPROVEDATE` | datetime |  | Approval date |
+| `PROJECTREF` | int |  | Project reference |
+| `TFRSVALUE` | float |  | TFRS (IFRS) value |
+| `SOURCEINDEX` | smallint |  | Warehouse number |
+| `CENTERREF` | int |  | Cost center reference |
+| `FAUSEFULLIFECODE` | varchar | 11 | Useful life code |
+| `FAUSEFULLIFECODE2 … FAUSEFULLIFECODE5` | varchar | 11 | Useful life code (4 fields) |
+| `TOTREVAMOUNT` | float |  | Total revaluation amount |
+| `MAINTBEGDATE` | datetime |  | Maintenance start date |
+| `MAINTTYPE` | smallint |  | Maintenance type |
+| `OTVAMOUNT` | float |  | Special consumption tax (ÖTV) amount |
+| `WSREF` | int |  | Workstation reference |
+| `SPECODE` | varchar | 11 | Special code |
 
-System fields: `SITEID, RECSTATUS, ORGLOGICREF`
+System fields: `SITEID, RECSTATUS, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, GUID`
 
 **Related tables**
 
@@ -170,15 +190,22 @@ Annual depreciation and revaluation data of fixed assets
 | `RACCFLAG` | smallint |  | Revaluation G/L posting flag |
 | `VACCFLAG` | smallint |  | VAT G/L posting flag |
 | `CALCMON` | smallint |  | Calculated period end |
-| `ACCFICHEREF` | int |  | G/L slip reference † |
-| `LOCFIGS2_PERDREVAL` | float |  | Periodic asset revaluation † |
-| `LOCFIGS2_PERDACCDEPRRV` | float |  | Periodic accumulated depreciation revaluation † |
-| `LOCFIGS2_PERDDEPR` | float |  | Periodic depreciation † |
-| `CURFIGS2_PERDREVAL` | float |  | Periodic asset revaluation (RC) † |
-| `CURFIGS2_PERDACCDEPRRV` | float |  | Periodic accumulated depreciation revaluation (RC) † |
-| `CURFIGS2_PERDDEPR` | float |  | Periodic depreciation (RC) † |
-| `INFIDX` | float |  | Inflation index † |
-| `CLOSED` | smallint |  | Depreciation table closing † |
+| `ACCFICHEREF` | int |  | G/L slip reference |
+| `LOCFIGS2_PERDREVAL` | float |  | Periodic asset revaluation |
+| `LOCFIGS2_PERDACCDEPRRV` | float |  | Periodic accumulated depreciation revaluation |
+| `LOCFIGS2_PERDDEPR` | float |  | Periodic depreciation |
+| `CURFIGS2_PERDREVAL` | float |  | Periodic asset revaluation (RC) |
+| `CURFIGS2_PERDACCDEPRRV` | float |  | Periodic accumulated depreciation revaluation (RC) |
+| `CURFIGS2_PERDDEPR` | float |  | Periodic depreciation (RC) |
+| `INFIDX` | float |  | Inflation index |
+| `CLOSED` | smallint |  | Depreciation table closing |
+| `BRANCH` | smallint |  | Division number |
+| `CURFIGS2_PERDDEPRKKEG` | float |  | Periodic depreciation non-deductible expense amount (reporting currency) |
+| `CURFIGS2_REVFUND` | float |  | Revaluation fund (reporting currency) |
+| `REVACCFICHEREF` | int |  | Revaluation accounting voucher reference |
+| `CURFIGS_NETVALRV` | float |  | Net value after revaluation (reporting currency) |
+| `CURFIGS_NETFAVAL` | float |  | Net fixed asset value (reporting currency) |
+| `CURFIGS_TOTCOST` | float |  | Total cost (reporting currency) |
 
 **Related tables**
 
@@ -189,7 +216,7 @@ Annual depreciation and revaluation data of fixed assets
 
 ## LG_XXX_FAYEARSTOP
 
-Periods in which depreciation is suspended *
+Periods in which depreciation is suspended
 
 **Fields**
 
@@ -206,7 +233,7 @@ Periods in which depreciation is suspended *
 
 ## LG_XXX_FATRANS
 
-Fixed asset custody transactions *
+Fixed asset custody transactions
 
 **Fields**
 
@@ -215,7 +242,7 @@ Fixed asset custody transactions *
 | `LOGICALREF` | int |  | Record number |
 | `PERREF` | int |  | Employee reference * |
 | `EMPGRPREF` | int |  | Employee group reference |
-| `FAREF` | int |  | Fixed asset reference * |
+| `FAREF` | int |  | Fixed asset reference |
 | `TRCODE` | smallint |  | Transaction type |
 | `FICHENO` | varchar |  | Slip number |
 | `DOCODE` | varchar |  | Document number |
@@ -224,7 +251,7 @@ Fixed asset custody transactions *
 | `BRANCH` | smallint |  | Division |
 | `FACTORY` | smallint |  | Factory |
 | `DEPARTMENT` | smallint |  | Department |
-| `WAREHOUSE` | smallint |  | Warehouse * |
+| `WAREHOUSE` | smallint |  | Warehouse |
 | `FADEPARTMENT` | varchar |  | Department of the fixed asset * |
 | `AMOUNT` | float |  | Quantity/amount |
 | `DATE_` | datetime |  | Date |
@@ -233,7 +260,7 @@ Fixed asset custody transactions *
 | `PLNDUEDATE` | datetime |  | Planned due date * |
 | `DUEDATE` | datetime |  | Due date |
 | `FASTATUS` | smallint |  | Fixed asset status * |
-| `EXP` | varchar |  | Description * |
+| `EXP` | varchar |  | Description |
 | `ISEMPGRP` | smallint |  | Is an employee group * |
 | `FATRANSREF` | int |  | Fixed asset transaction reference * |
 | `OLDAMNT` | float |  | Previous quantity * |
@@ -252,7 +279,7 @@ Expenses linked to a fixed asset *
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
-| `FAREGISTREF` | int |  | Fixed asset record reference * |
+| `FAREGISTREF` | int |  | Fixed asset record reference |
 | `FAEXPITEMREF` | int |  | Expense item reference * |
 | `FAEXSTFCREF` | int |  | Material slip reference of the expense * |
 | `FAEXSTLINEREF` | int |  | Material transaction reference of the expense * |
@@ -265,7 +292,7 @@ System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
 ## LG_XXX_FAREGNEWVALUE
 
-Fixed asset new value records *
+Fixed asset new value records
 
 **Fields**
 
@@ -274,18 +301,18 @@ Fixed asset new value records *
 | `LOGICALREF` | int |  | Record number |
 | `FAREGREF` | int |  | Fixed asset record reference |
 | `DATE_` | datetime |  | Date |
-| `NEWVALUE` | float |  | New value * |
+| `NEWVALUE` | float |  | New value |
 | `LINENO_` | smallint |  | Line number |
 | `ACCFLG` | smallint |  | Posted to G/L flag * |
 | `ACCFICHEREF` | int |  | G/L slip reference |
 | `REPORTRATE` | float |  | RC exchange rate |
-| `NEWREPORTNET` | float |  | New value (RC) * |
+| `NEWREPORTNET` | float |  | New value (RC) |
 | `DEPTABTYP` | smallint |  | Depreciation table type * |
 | `LINEEXP` | varchar |  | Line description |
 
 ## LG_XXX_FAPRODNUMS
 
-Monthly production quantities of the fixed asset *
+Monthly production quantities of the fixed asset
 
 **Fields**
 
@@ -301,25 +328,25 @@ System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
 ## LG_XXX_GUARANTEELINE
 
-Fixed asset warranty information *
+Fixed asset warranty information
 
 **Fields**
 
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
-| `FAREF` | int |  | Fixed asset reference * |
-| `GRNTDOCNO` | varchar |  | Warranty document number * |
+| `FAREF` | int |  | Fixed asset reference |
+| `GRNTDOCNO` | varchar |  | Warranty document number |
 | `BEGDATE` | datetime |  | Start date |
 | `ENDDATE` | datetime |  | End date |
-| `EXP` | varchar |  | Description * |
+| `EXP` | varchar |  | Description |
 | `LINENO_` | smallint |  | Line number |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC`
 
 ## LG_XXX_MAINTANENCELINE
 
-Fixed asset maintenance records *
+Fixed asset maintenance records
 
 **Fields**
 
@@ -328,11 +355,11 @@ Fixed asset maintenance records *
 | `LOGICALREF` | int |  | Record number |
 | `MNTLOCTYPE` | smallint |  | Maintenance location type * |
 | `CLIENTREF` | int |  | Customer/vendor account reference |
-| `FAREF` | int |  | Fixed asset reference * |
+| `FAREF` | int |  | Fixed asset reference |
 | `DATE_` | datetime |  | Date |
 | `AMOUNT` | float |  | Quantity/amount |
 | `TOTAL` | float |  | Total |
-| `EXP` | varchar |  | Description * |
+| `EXP` | varchar |  | Description |
 | `LINENO_` | smallint |  | Line number |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC`
@@ -346,7 +373,7 @@ Mobile device/line records *
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
-| `TELNUMBER` | varchar |  | Phone number * |
+| `TELNUMBER` | varchar |  | Phone number |
 | `DEFINITION_` | varchar |  | Description |
 | `CYPHCODE` | varchar |  | Authorization code |
 | `SPECODE` | varchar |  | Special code |
@@ -354,7 +381,7 @@ Mobile device/line records *
 
 ## LG_XXX_LEASINGREG
 
-Leasing (financial leasing) records *
+Leasing (financial leasing) records
 
 **Fields**
 
@@ -374,36 +401,36 @@ Leasing (financial leasing) records *
 | `ACCOUNTED` | smallint |  | Posted to G/L |
 | `ACCFICHEREF` | int |  | G/L slip reference |
 | `RIGHTSACCREF` | int |  | Rights account reference * |
-| `SDEBTCOSTACCREF` | int |  | Short-term borrowing cost account reference * |
+| `SDEBTCOSTACCREF` | int |  | Short-term borrowing cost account reference |
 | `LDEBTCOSTACCREF` | int |  | Long-term borrowing cost account reference * |
-| `SDEBTACCREF` | int |  | Short-term debt account reference * |
+| `SDEBTACCREF` | int |  | Short-term debt account reference |
 | `LDEBTACCREF` | int |  | Long-term debt account reference * |
 | `RIGHTSCNTRREF` | int |  | Rights cost center reference * |
-| `SDEBTCOSTCNTRREF` | int |  | Short-term borrowing cost cost center reference * |
+| `SDEBTCOSTCNTRREF` | int |  | Short-term borrowing cost cost center reference |
 | `LDEBTCOSTCNTRREF` | int |  | Long-term borrowing cost cost center reference * |
-| `SDEBTCNTRREF` | int |  | Short-term debt cost center reference * |
+| `SDEBTCNTRREF` | int |  | Short-term debt cost center reference |
 | `LDEBTCNTRREF` | int |  | Long-term debt cost center reference * |
-| `PRINTDATE` | datetime |  | Print date * |
+| `PRINTDATE` | datetime |  | Print date |
 | `RENTTYPE` | smallint |  | Rental type * |
 | `CLIENTREF` | int |  | Customer/vendor account reference |
-| `INTACCREF` | int |  | Interest account reference * |
+| `INTACCREF` | int |  | Interest account reference |
 | `DEPACCREF` | int |  | Depreciation account reference * |
-| `INTCNTRREF` | int |  | Interest cost center reference * |
+| `INTCNTRREF` | int |  | Interest cost center reference |
 | `DEPCNTRREF` | int |  | Depreciation cost center reference * |
 
 System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC`
 
 ## LG_XXX_LEASINGREGLN
 
-Fixed assets linked to a leasing record *
+Fixed assets linked to a leasing record
 
 **Fields**
 
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
-| `LEASINGREGREF` | int |  | Leasing record reference * |
-| `FIXASSETREF` | int |  | Fixed asset reference * |
+| `LEASINGREGREF` | int |  | Leasing record reference |
+| `FIXASSETREF` | int |  | Fixed asset reference |
 | `AMOUNT` | float |  | Quantity/amount |
 | `UOMREF` | int |  | Unit reference |
 | `DESCRIPTION` | varchar |  | Description |
@@ -411,7 +438,7 @@ Fixed assets linked to a leasing record *
 
 ## LG_XXX_LEASINGPAYMENTS
 
-Leasing payment plans *
+Leasing payment plans
 
 **Fields**
 
@@ -419,22 +446,22 @@ Leasing payment plans *
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
 | `FICHEREF` | int |  | Slip reference |
-| `PAYMENTSTARTDATE` | datetime |  | Payment start date * |
+| `PAYMENTSTARTDATE` | datetime |  | Payment start date |
 | `INTRATE` | float |  | Interest rate |
-| `PAYMENTCOUNT` | smallint |  | Number of payments * |
-| `PAYMENTPERIOD` | smallint |  | Payment interval * |
+| `PAYMENTCOUNT` | smallint |  | Number of payments |
+| `PAYMENTPERIOD` | smallint |  | Payment interval |
 | `VATRATE` | float |  | VAT rate |
 | `CASHAMOUNT` | float |  | Cash (discounted) |
-| `INTERESTTYPE` | smallint |  | Interest type * |
+| `INTERESTTYPE` | smallint |  | Interest type |
 | `WFSTATUS` | int |  | Workflow status |
-| `LEASINGREF` | int |  | Leasing record reference * |
-| `PAYMENTENDDATE` | datetime |  | Payment end date * |
+| `LEASINGREF` | int |  | Leasing record reference |
+| `PAYMENTENDDATE` | datetime |  | Payment end date |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC`
 
 ## LG_XXX_LEASINGPAYMENTSLNS
 
-Leasing payment plan lines *
+Leasing payment plan lines
 
 **Fields**
 
@@ -443,8 +470,8 @@ Leasing payment plan lines *
 | `LOGICALREF` | int |  | Record number |
 | `FICHEREF` | int |  | Slip reference |
 | `LINENR` | smallint |  | Line number |
-| `PAYMENTDATE` | datetime |  | Payment date * |
-| `PAYMENTTOTAL` | float |  | Payment amount * |
+| `PAYMENTDATE` | datetime |  | Payment date |
+| `PAYMENTTOTAL` | float |  | Payment amount |
 | `INTTOTAL` | float |  | Interest amount |
 | `MAINTOTAL` | float |  | Principal amount * |
 | `MAINREMAINED` | float |  | Remaining principal * |
@@ -455,12 +482,12 @@ Leasing payment plan lines *
 | `PAYMENTTYPE` | smallint |  | Payment type |
 | `WFSTATUS` | int |  | Workflow status |
 | `BNACCREF` | int |  | Bank account reference |
-| `LEASINGREF` | int |  | Leasing record reference * |
+| `LEASINGREF` | int |  | Leasing record reference |
 | `TRANSTYPE` | smallint |  | Transaction type |
 | `PARENTREF` | int |  | Parent record reference |
 | `BNFCHREF` | int |  | Bank slip reference |
 | `INTRATE` | float |  | Interest rate |
-| `NPVTODAYVAL` | float |  | Net present value * |
+| `NPVTODAYVAL` | float |  | Net present value |
 | `TENANCY` | float |  | Rent amount * |
 | `RENTOBL` | float |  | Lease liability * |
 | `DEPRECIATION` | float |  | Depreciation * |
@@ -478,8 +505,8 @@ Fixed asset expense codes *
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
-| `RCODE` | varchar |  | Code * |
-| `RDEF` | varchar |  | Description * |
+| `RCODE` | varchar |  | Code |
+| `RDEF` | varchar |  | Description |
 
 ## L_FAREGTYPES
 
@@ -490,5 +517,5 @@ Fixed asset types *
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
-| `RCODE` | varchar |  | Code * |
-| `RDEF` | varchar |  | Description * |
+| `RCODE` | varchar |  | Code |
+| `RDEF` | varchar |  | Description |

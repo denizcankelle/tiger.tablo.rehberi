@@ -1,0 +1,15 @@
+-- Trial balance: debit, credit and balance of ledger accounts
+-- Only accounts with movements are listed. In a closed period choose an end date before the closing entry.
+WITH P AS (
+    SELECT CAST('2026-01-01' AS date) AS BAS, CAST('2026-12-31' AS date) AS BIT
+)
+SELECT h.CODE AS ACCOUNT_CODE, h.DEFINITION_ AS ACCOUNT_NAME,
+       SUM(s.DEBIT) AS TOTAL_DEBIT, SUM(s.CREDIT) AS TOTAL_CREDIT,
+       CASE WHEN SUM(s.DEBIT) > SUM(s.CREDIT) THEN SUM(s.DEBIT) - SUM(s.CREDIT) ELSE 0 END AS DEBIT_BALANCE,
+       CASE WHEN SUM(s.CREDIT) > SUM(s.DEBIT) THEN SUM(s.CREDIT) - SUM(s.DEBIT) ELSE 0 END AS CREDIT_BALANCE
+FROM LG_001_01_EMFLINE s
+JOIN P ON s.DATE_ BETWEEN P.BAS AND P.BIT
+JOIN LG_001_EMUHACC h ON h.LOGICALREF = s.ACCOUNTREF
+WHERE s.CANCELLED = 0
+GROUP BY h.CODE, h.DEFINITION_
+ORDER BY h.CODE;

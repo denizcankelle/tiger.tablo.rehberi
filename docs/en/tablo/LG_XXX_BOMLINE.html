@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LG_XXX_BOMLINE table: Product BOM lines | Logo Tiger</title>
-<meta name="description" content="Logo Tiger table LG_XXX_BOMLINE: Product BOM lines. Descriptions and types of its 41 fields: LOGICALREF, BOMREVREF, LINETYPE, LINENO_, OUTITEMREF, ITEMREF.">
+<meta name="description" content="Logo Tiger table LG_XXX_BOMLINE: Product BOM lines. Descriptions and types of its 47 fields: LOGICALREF, BOMREVREF, LINETYPE, LINENO_, OUTITEMREF, ITEMREF.">
 <link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_BOMLINE.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_BOMLINE.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_BOMLINE.html">
@@ -45,22 +45,28 @@
 <tr><td><code>PRODUCTION</code></td><td>Production</td><td>smallint</td></tr>
 <tr><td><code>COST</code></td><td>Cost</td><td>smallint</td></tr>
 <tr><td><code>COSTRATE</code></td><td>Cost rate</td><td>float</td></tr>
-<tr><td><code>FORMULA</code></td><td>Formula †</td><td>varchar (121)</td></tr>
-<tr><td><code>WFSTATUS</code></td><td>Not in use †</td><td>int</td></tr>
-<tr><td><code>BOMMASTERREF</code></td><td>Product BOM reference †</td><td>int</td></tr>
-<tr><td><code>LINECLSTYPE</code></td><td>Line type (0: Material, 10: Material class) †</td><td>smallint</td></tr>
-<tr><td><code>DETLINE</code></td><td>Detail line †</td><td>smallint</td></tr>
-<tr><td><code>PREVLINEREF</code></td><td>Parent material line reference †</td><td>int</td></tr>
-<tr><td><code>ROUTLINEREF</code></td><td>Production routing line reference †</td><td>int</td></tr>
-<tr><td><code>OPERATIONREF</code></td><td>Operation reference †</td><td>int</td></tr>
-<tr><td><code>FORMULAITEMREF</code></td><td>Formula material reference †</td><td>int</td></tr>
-<tr><td><code>NEXTLEVREVREF</code></td><td>BOM revision reference of the next level †</td><td>int</td></tr>
-<tr><td><code>EFFECTOPTIME</code></td><td>Affects operation time †</td><td>smallint</td></tr>
-<tr><td><code>DREF</code></td><td>Distribution template reference †</td><td>int</td></tr>
-<tr><td><code>BYDEFAULTEXISTS</code></td><td>Exists by default * †</td><td>smallint</td></tr>
-<tr><td><code>GROSSUINFO1</code></td><td>Gross conversion factor 1 †</td><td>float</td></tr>
-<tr><td><code>GROSSUINFO2</code></td><td>Gross conversion factor 2 †</td><td>float</td></tr>
-<tr><td><code>USESTDCOST</code></td><td>Standard cost usage †</td><td>smallint</td></tr>
+<tr><td><code>FORMULA</code></td><td>Formula</td><td>varchar (121)</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Not in use</td><td>int</td></tr>
+<tr><td><code>BOMMASTERREF</code></td><td>Product BOM reference</td><td>int</td></tr>
+<tr><td><code>LINECLSTYPE</code></td><td>Line type (0: Material, 10: Material class)</td><td>smallint</td></tr>
+<tr><td><code>DETLINE</code></td><td>Detail line</td><td>smallint</td></tr>
+<tr><td><code>PREVLINEREF</code></td><td>Parent material line reference</td><td>int</td></tr>
+<tr><td><code>ROUTLINEREF</code></td><td>Production routing line reference</td><td>int</td></tr>
+<tr><td><code>OPERATIONREF</code></td><td>Operation reference</td><td>int</td></tr>
+<tr><td><code>FORMULAITEMREF</code></td><td>Formula material reference</td><td>int</td></tr>
+<tr><td><code>NEXTLEVREVREF</code></td><td>BOM revision reference of the next level</td><td>int</td></tr>
+<tr><td><code>EFFECTOPTIME</code></td><td>Affects operation time</td><td>smallint</td></tr>
+<tr><td><code>DREF</code></td><td>Distribution template reference</td><td>int</td></tr>
+<tr><td><code>BYDEFAULTEXISTS</code></td><td>Exists by default *</td><td>smallint</td></tr>
+<tr><td><code>GROSSUINFO1</code></td><td>Gross conversion factor 1</td><td>float</td></tr>
+<tr><td><code>GROSSUINFO2</code></td><td>Gross conversion factor 2</td><td>float</td></tr>
+<tr><td><code>USESTDCOST</code></td><td>Standard cost usage</td><td>smallint</td></tr>
+<tr><td><code>OVERLAPTYPE</code></td><td>Overlap type</td><td>smallint</td></tr>
+<tr><td><code>OVERLAPVALUE</code></td><td>Overlapping value</td><td>float</td></tr>
+<tr><td><code>OVERLAPUNIT</code></td><td>Overlapping unit</td><td>smallint</td></tr>
+<tr><td><code>BOMTYPE</code></td><td>Bill of materials type</td><td>smallint</td></tr>
+<tr><td><code>VARIANTREF</code></td><td>Variant reference</td><td>int</td></tr>
+<tr><td><code>OPTIONAL</code></td><td>Optional</td><td>smallint</td></tr>
 </tbody></table>
 <p>System fields: <code>SITEID, ORGLOGICREF, RECSTATUS</code></p>
 <h2>Related tables</h2>

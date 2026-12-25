@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LG_XXX_XX_CLFLINE table: Customer/vendor account transactions | Logo Tiger</title>
-<meta name="description" content="Logo Tiger table LG_XXX_XX_CLFLINE: Customer/vendor account transactions. Descriptions and types of its 54 fields: LOGICALREF, CLIENTREF, CLACCREF, CLCENTERREF, CASHCENTERREF, CASHACCOUNTREF.">
+<meta name="description" content="Logo Tiger table LG_XXX_XX_CLFLINE: Customer/vendor account transactions. Descriptions and types of its 91 fields: LOGICALREF, CLIENTREF, CLACCREF, CLCENTERREF, CASHCENTERREF, CASHACCOUNTREF.">
 <link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_CLFLINE.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_CLFLINE.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_CLFLINE.html">
@@ -56,26 +56,63 @@
 <tr><td><code>TRADINGGRP</code></td><td>Trading group</td><td>varchar (17)</td></tr>
 <tr><td><code>LINEEXCTYP</code></td><td>Currency type (line)</td><td>smallint</td></tr>
 <tr><td><code>ONLYONEPAYLINE</code></td><td>Single-line payment plan</td><td>smallint</td></tr>
-<tr><td><code>DISCFLAG</code></td><td>Discount line flag †</td><td>smallint</td></tr>
-<tr><td><code>DISCRATE</code></td><td>Discount rate †</td><td>float</td></tr>
-<tr><td><code>VATRATE</code></td><td>VAT rate †</td><td>float</td></tr>
-<tr><td><code>CASHAMOUNT</code></td><td>Cash (discounted) †</td><td>float</td></tr>
-<tr><td><code>DISCACCREF</code></td><td>Discount G/L account reference †</td><td>int</td></tr>
-<tr><td><code>DISCCENREF</code></td><td>Discount cost center reference †</td><td>int</td></tr>
-<tr><td><code>VATRACCREF</code></td><td>VAT G/L account reference †</td><td>int</td></tr>
-<tr><td><code>VATRCENREF</code></td><td>VAT cost center reference †</td><td>int</td></tr>
-<tr><td><code>PAYMENTREF</code></td><td>Payment plan reference †</td><td>int</td></tr>
-<tr><td><code>VATAMOUNT</code></td><td>VAT amount †</td><td>float</td></tr>
-<tr><td><code>INFIDX</code></td><td>Inflation index †</td><td>float</td></tr>
-<tr><td><code>POSCOMMACCREF</code></td><td>G/L account reference †</td><td>int</td></tr>
-<tr><td><code>POSCOMMCENREF</code></td><td>Cost center reference †</td><td>int</td></tr>
-<tr><td><code>POINTCOMMACCREF</code></td><td>G/L account reference †</td><td>int</td></tr>
-<tr><td><code>POINTCOMMCENREF</code></td><td>Cost center reference †</td><td>int</td></tr>
-<tr><td><code>CHEQINFO</code></td><td>Check information †</td><td>varchar (121)</td></tr>
-<tr><td><code>CREDITCNO</code></td><td>Description 2 †</td><td>varchar (25)</td></tr>
-<tr><td><code>CLPRJREF</code></td><td>Project reference †</td><td>int</td></tr>
+<tr><td><code>DISCFLAG</code></td><td>Discount line flag</td><td>smallint</td></tr>
+<tr><td><code>DISCRATE</code></td><td>Discount rate</td><td>float</td></tr>
+<tr><td><code>VATRATE</code></td><td>VAT rate</td><td>float</td></tr>
+<tr><td><code>CASHAMOUNT</code></td><td>Cash (discounted)</td><td>float</td></tr>
+<tr><td><code>DISCACCREF</code></td><td>Discount G/L account reference</td><td>int</td></tr>
+<tr><td><code>DISCCENREF</code></td><td>Discount cost center reference</td><td>int</td></tr>
+<tr><td><code>VATRACCREF</code></td><td>VAT G/L account reference</td><td>int</td></tr>
+<tr><td><code>VATRCENREF</code></td><td>VAT cost center reference</td><td>int</td></tr>
+<tr><td><code>PAYMENTREF</code></td><td>Payment plan reference</td><td>int</td></tr>
+<tr><td><code>VATAMOUNT</code></td><td>VAT amount</td><td>float</td></tr>
+<tr><td><code>INFIDX</code></td><td>Inflation index</td><td>float</td></tr>
+<tr><td><code>POSCOMMACCREF</code></td><td>G/L account reference</td><td>int</td></tr>
+<tr><td><code>POSCOMMCENREF</code></td><td>Cost center reference</td><td>int</td></tr>
+<tr><td><code>POINTCOMMACCREF</code></td><td>G/L account reference</td><td>int</td></tr>
+<tr><td><code>POINTCOMMCENREF</code></td><td>Cost center reference</td><td>int</td></tr>
+<tr><td><code>CHEQINFO</code></td><td>Check information</td><td>varchar (121)</td></tr>
+<tr><td><code>CREDITCNO</code></td><td>Description 2</td><td>varchar (25)</td></tr>
+<tr><td><code>CLPRJREF</code></td><td>Project reference</td><td>int</td></tr>
+<tr><td><code>STATUS</code></td><td>Status</td><td>smallint</td></tr>
+<tr><td><code>EXIMFILEREF</code></td><td>Import/export file reference</td><td>int</td></tr>
+<tr><td><code>MONTH_</code></td><td>Month</td><td>smallint</td></tr>
+<tr><td><code>YEAR_</code></td><td>Year</td><td>smallint</td></tr>
+<tr><td><code>AFFECTCOLLATRL</code></td><td>Affects collateral risk</td><td>smallint</td></tr>
+<tr><td><code>GRPFIRMTRANS</code></td><td>Intercompany (group company) transaction</td><td>smallint</td></tr>
+<tr><td><code>AFFECTRISK</code></td><td>Affects risk</td><td>smallint</td></tr>
+<tr><td><code>APPROVENUM</code></td><td>Approval number</td><td>varchar (17)</td></tr>
+<tr><td><code>SALESMANREF</code></td><td>Salesperson reference</td><td>int</td></tr>
+<tr><td><code>BANKACCREF</code></td><td>Bank account reference</td><td>int</td></tr>
+<tr><td><code>BNACCREF</code></td><td>Bank GL account reference</td><td>int</td></tr>
+<tr><td><code>BNCENTERREF</code></td><td>Bank cost center reference</td><td>int</td></tr>
+<tr><td><code>DOCDATE</code></td><td>Document date</td><td>datetime</td></tr>
+<tr><td><code>INSTALREF</code></td><td>Installment reference</td><td>int</td></tr>
+<tr><td><code>DEVIR</code></td><td>Carry-forward</td><td>smallint</td></tr>
+<tr><td><code>FTIME</code></td><td>Slip time</td><td>int</td></tr>
+<tr><td><code>OFFERREF</code></td><td>Quotation reference</td><td>int</td></tr>
+<tr><td><code>EMFLINEREF</code></td><td>Accounting voucher line reference</td><td>int</td></tr>
+<tr><td><code>FROMEXCHDIFF</code></td><td>Created from exchange difference process</td><td>smallint</td></tr>
+<tr><td><code>CANDEDUCT</code></td><td>Withholding applicable</td><td>smallint</td></tr>
+<tr><td><code>DEDUCTIONPART1</code></td><td>Withholding rate (numerator)</td><td>smallint</td></tr>
+<tr><td><code>DEDUCTIONPART2</code></td><td>Withholding rate (denominator)</td><td>smallint</td></tr>
+<tr><td><code>UNDERDEDUCTLIMIT</code></td><td>Below the VAT withholding limit</td><td>smallint</td></tr>
+<tr><td><code>VATDEDUCTRATE</code></td><td>VAT withholding rate</td><td>float</td></tr>
+<tr><td><code>VATDEDUCTACCREF</code></td><td>Withholding VAT GL account reference</td><td>int</td></tr>
+<tr><td><code>VATDEDUCTCENREF</code></td><td>Withholding VAT cost center reference</td><td>int</td></tr>
+<tr><td><code>PAIDINCASH</code></td><td>Paid</td><td>smallint</td></tr>
+<tr><td><code>BRUTAMOUNT</code></td><td>Gross amount</td><td>float</td></tr>
+<tr><td><code>NETAMOUNT</code></td><td>Net amount</td><td>float</td></tr>
+<tr><td><code>BRUTAMOUNTTR</code></td><td>Gross amount (transaction currency)</td><td>float</td></tr>
+<tr><td><code>NETAMOUNTTR</code></td><td>Net amount in transaction currency</td><td>float</td></tr>
+<tr><td><code>BRUTAMOUNTREP</code></td><td>Gross amount (reporting currency)</td><td>float</td></tr>
+<tr><td><code>NETAMOUNTREP</code></td><td>Net amount in reporting currency</td><td>float</td></tr>
+<tr><td><code>PRINTDATE</code></td><td>Print date</td><td>datetime</td></tr>
+<tr><td><code>AFFECTCOST</code></td><td>Affects cost</td><td>smallint</td></tr>
+<tr><td><code>EXIMFILECODECLF</code></td><td>Import/export file code</td><td>varchar (25)</td></tr>
+<tr><td><code>SPECODE2</code></td><td>Special code 2</td><td>varchar (41)</td></tr>
 </tbody></table>
-<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREATEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, CAPIBLOCK_CREADEDDATE, SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREATEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, CAPIBLOCK_CREADEDDATE, SITEID, RECSTATUS, ORGLOGICREF, ORGLOGOID, GUID</code></p>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>SOURCEFREF</code></td><td><a href="LG_XXX_XX_CSTRANS.html"><code>LG_XXX_XX_CSTRANS</code></a></td><td>TRCODE=3 AND MODULENR=61</td></tr>

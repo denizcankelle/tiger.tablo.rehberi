@@ -16,14 +16,14 @@
 <main>
 <nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m14">Fixed Assets and Leasing</a></nav>
 <h1><code>LG_XXX_FATRANS</code> table</h1>
-<p>Fixed asset custody transactions *. Part of the Fixed Assets and Leasing module in the Logo Tiger database.</p>
+<p>Fixed asset custody transactions. Part of the Fixed Assets and Leasing module in the Logo Tiger database.</p>
 <p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_FATRANS</code>.</p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
 <tr><td><code>PERREF</code></td><td>Employee reference *</td><td>int</td></tr>
 <tr><td><code>EMPGRPREF</code></td><td>Employee group reference</td><td>int</td></tr>
-<tr><td><code>FAREF</code></td><td>Fixed asset reference *</td><td>int</td></tr>
+<tr><td><code>FAREF</code></td><td>Fixed asset reference</td><td>int</td></tr>
 <tr><td><code>TRCODE</code></td><td>Transaction type</td><td>smallint</td></tr>
 <tr><td><code>FICHENO</code></td><td>Slip number</td><td>varchar</td></tr>
 <tr><td><code>DOCODE</code></td><td>Document number</td><td>varchar</td></tr>
@@ -32,7 +32,7 @@
 <tr><td><code>BRANCH</code></td><td>Division</td><td>smallint</td></tr>
 <tr><td><code>FACTORY</code></td><td>Factory</td><td>smallint</td></tr>
 <tr><td><code>DEPARTMENT</code></td><td>Department</td><td>smallint</td></tr>
-<tr><td><code>WAREHOUSE</code></td><td>Warehouse *</td><td>smallint</td></tr>
+<tr><td><code>WAREHOUSE</code></td><td>Warehouse</td><td>smallint</td></tr>
 <tr><td><code>FADEPARTMENT</code></td><td>Department of the fixed asset *</td><td>varchar</td></tr>
 <tr><td><code>AMOUNT</code></td><td>Quantity/amount</td><td>float</td></tr>
 <tr><td><code>DATE_</code></td><td>Date</td><td>datetime</td></tr>
@@ -41,7 +41,7 @@
 <tr><td><code>PLNDUEDATE</code></td><td>Planned due date *</td><td>datetime</td></tr>
 <tr><td><code>DUEDATE</code></td><td>Due date</td><td>datetime</td></tr>
 <tr><td><code>FASTATUS</code></td><td>Fixed asset status *</td><td>smallint</td></tr>
-<tr><td><code>EXP</code></td><td>Description *</td><td>varchar</td></tr>
+<tr><td><code>EXP</code></td><td>Description</td><td>varchar</td></tr>
 <tr><td><code>ISEMPGRP</code></td><td>Is an employee group *</td><td>smallint</td></tr>
 <tr><td><code>FATRANSREF</code></td><td>Fixed asset transaction reference *</td><td>int</td></tr>
 <tr><td><code>OLDAMNT</code></td><td>Previous quantity *</td><td>float</td></tr>

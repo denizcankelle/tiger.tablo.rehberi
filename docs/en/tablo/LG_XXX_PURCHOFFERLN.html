@@ -16,7 +16,7 @@
 <main>
 <nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m4">Orders, Requisitions and Quotations</a></nav>
 <h1><code>LG_XXX_PURCHOFFERLN</code> table</h1>
-<p>Purchase quotation/contract lines *. Part of the Orders, Requisitions and Quotations module in the Logo Tiger database.</p>
+<p>Purchase quotation/contract lines. Part of the Orders, Requisitions and Quotations module in the Logo Tiger database.</p>
 <p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_PURCHOFFERLN</code>.</p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -131,8 +131,8 @@
 <tr><td><code>AFFECTCOLLATRL</code></td><td>Affects collateral risk (0: Does not affect, 1: Affects)</td><td>smallint</td></tr>
 <tr><td><code>FCTYP</code></td><td>Slip type *</td><td>smallint</td></tr>
 <tr><td><code>PURCHOFFNR</code></td><td>Purchase quotation number *</td><td>smallint</td></tr>
-<tr><td><code>DEMFICHEREF</code></td><td>Demand slip reference *</td><td>int</td></tr>
-<tr><td><code>DEMTRANSREF</code></td><td>Demand line reference *</td><td>int</td></tr>
+<tr><td><code>DEMFICHEREF</code></td><td>Demand slip reference</td><td>int</td></tr>
+<tr><td><code>DEMTRANSREF</code></td><td>Demand line reference</td><td>int</td></tr>
 <tr><td><code>ALTPROMFLAG</code></td><td>Alternative promotion applied</td><td>smallint</td></tr>
 <tr><td><code>VARIANTREF</code></td><td>Variant reference</td><td>int</td></tr>
 <tr><td><code>REFLVATACCREF</code></td><td>Reflected VAT G/L account reference</td><td>int</td></tr>
@@ -162,7 +162,7 @@
 <tr><td><code>ORGAMOUNT</code></td><td>Original quantity *</td><td>float</td></tr>
 <tr><td><code>ORGPRICE</code></td><td>Original price *</td><td>float</td></tr>
 <tr><td><code>SPECODE2</code></td><td>Special code 2</td><td>varchar</td></tr>
-<tr><td><code>RESERVEDATE</code></td><td>Reservation date *</td><td>datetime</td></tr>
+<tr><td><code>RESERVEDATE</code></td><td>Reservation date</td><td>datetime</td></tr>
 <tr><td><code>CANDEDUCT</code></td><td>Apply VAT withholding</td><td>smallint</td></tr>
 <tr><td><code>UNDERDEDUCTLIMIT</code></td><td>Below the VAT withholding limit</td><td>smallint</td></tr>
 <tr><td><code>GLOBALID</code></td><td>Global identifier</td><td>varchar</td></tr>
@@ -172,26 +172,26 @@
 <tr><td><code>GUID</code></td><td>Unique record identifier (GUID)</td><td>varchar</td></tr>
 <tr><td><code>DISTEXPVAT</code></td><td>Distributed expense VAT *</td><td>float</td></tr>
 <tr><td><code>SHIPPEDAMNTSUGG</code></td><td>Shipped quantity (suggested) *</td><td>float</td></tr>
-<tr><td><code>RESERVEAMOUNT</code></td><td>Reserved quantity *</td><td>float</td></tr>
-<tr><td><code>DEDUCTCODE</code></td><td>VAT withholding code *</td><td>varchar</td></tr>
-<tr><td><code>BOMTYPE</code></td><td>BOM type *</td><td>smallint</td></tr>
+<tr><td><code>RESERVEAMOUNT</code></td><td>Reserved quantity</td><td>float</td></tr>
+<tr><td><code>DEDUCTCODE</code></td><td>VAT withholding code</td><td>varchar</td></tr>
+<tr><td><code>BOMTYPE</code></td><td>BOM type</td><td>smallint</td></tr>
 <tr><td><code>DEVIR</code></td><td>Carry-forward</td><td>smallint</td></tr>
 <tr><td><code>FAREGREF</code></td><td>Fixed asset record reference</td><td>int</td></tr>
-<tr><td><code>VATEXCEPTCODE</code></td><td>VAT exemption code *</td><td>varchar</td></tr>
-<tr><td><code>VATEXCEPTREASON</code></td><td>VAT exemption reason *</td><td>varchar</td></tr>
-<tr><td><code>ATAXEXCEPTCODE</code></td><td>Additional tax exemption code *</td><td>varchar</td></tr>
-<tr><td><code>ATAXEXCEPTREASON</code></td><td>Additional tax exemption reason *</td><td>varchar</td></tr>
-<tr><td><code>CPACODE</code></td><td>CPA code *</td><td>varchar</td></tr>
+<tr><td><code>VATEXCEPTCODE</code></td><td>VAT exemption code</td><td>varchar</td></tr>
+<tr><td><code>VATEXCEPTREASON</code></td><td>VAT exemption reason</td><td>varchar</td></tr>
+<tr><td><code>ATAXEXCEPTCODE</code></td><td>Additional tax exemption code</td><td>varchar</td></tr>
+<tr><td><code>ATAXEXCEPTREASON</code></td><td>Additional tax exemption reason</td><td>varchar</td></tr>
+<tr><td><code>CPACODE</code></td><td>CPA code</td><td>varchar</td></tr>
 <tr><td><code>GTIPCODE</code></td><td>GTIP code (Turkish customs tariff number)</td><td>varchar</td></tr>
 <tr><td><code>PUBLICCOUNTRYREF</code></td><td>Country reference *</td><td>int</td></tr>
 <tr><td><code>DISTDISCVAT</code></td><td>Distributed discount VAT *</td><td>float</td></tr>
 <tr><td><code>ITMDISC</code></td><td>Material discount *</td><td>smallint</td></tr>
 <tr><td><code>ADDTAXREF</code></td><td>Additional tax reference</td><td>int</td></tr>
-<tr><td><code>ADDTAXEFFECTKDV</code></td><td>Additional tax affects the VAT base *</td><td>smallint</td></tr>
-<tr><td><code>ADDTAXINLINENET</code></td><td>Additional tax included in the line net amount *</td><td>smallint</td></tr>
-<tr><td><code>DRAFTSTOCKNAME</code></td><td>Draft material name *</td><td>varchar</td></tr>
-<tr><td><code>DRAFTSTOCKNAME2</code></td><td>Draft material name 2 *</td><td>varchar</td></tr>
-<tr><td><code>DRAFTSTOCKNAME3</code></td><td>Draft material name 3 *</td><td>varchar</td></tr>
+<tr><td><code>ADDTAXEFFECTKDV</code></td><td>Additional tax affects the VAT base</td><td>smallint</td></tr>
+<tr><td><code>ADDTAXINLINENET</code></td><td>Additional tax included in the line net amount</td><td>smallint</td></tr>
+<tr><td><code>DRAFTSTOCKNAME</code></td><td>Draft material name</td><td>varchar</td></tr>
+<tr><td><code>DRAFTSTOCKNAME2</code></td><td>Draft material name 2</td><td>varchar</td></tr>
+<tr><td><code>DRAFTSTOCKNAME3</code></td><td>Draft material name 3</td><td>varchar</td></tr>
 <tr><td><code>PARENTSTOCKREF</code></td><td>Parent material reference *</td><td>int</td></tr>
 <tr><td><code>PURCHOFFCAPTION</code></td><td>Purchase quotation title *</td><td>varchar</td></tr>
 </tbody></table>

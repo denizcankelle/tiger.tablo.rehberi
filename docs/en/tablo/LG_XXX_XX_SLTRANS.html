@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LG_XXX_XX_SLTRANS table: Serial/lot and storage location transactions | Logo Tiger</title>
-<meta name="description" content="Logo Tiger table LG_XXX_XX_SLTRANS: Serial/lot and storage location transactions. Descriptions and types of its 50 fields: LOGICALREF, STFICHEREF, STTRANSREF, INTRANSREF, INSLTRANSREF, INSLAMOUNT.">
+<meta name="description" content="Logo Tiger table LG_XXX_XX_SLTRANS: Serial/lot and storage location transactions. Descriptions and types of its 64 fields: LOGICALREF, STFICHEREF, STTRANSREF, INTRANSREF, INSLTRANSREF, INSLAMOUNT.">
 <link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_SLTRANS.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_SLTRANS.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_SLTRANS.html">
@@ -54,24 +54,38 @@
 <tr><td><code>LPRODSTAT</code></td><td>Status (0: Actual, 1: Planned)</td><td>smallint</td></tr>
 <tr><td><code>SOURCETYPE</code></td><td>Source type (0: Warehouse, 1: Workstation)</td><td>smallint</td></tr>
 <tr><td><code>SOURCEWSREF</code></td><td>Source workstation reference</td><td>int</td></tr>
-<tr><td><code>WFSTATUS</code></td><td>Not in use †</td><td>int</td></tr>
-<tr><td><code>DISTORDREF</code></td><td>Distribution order reference †</td><td>int</td></tr>
-<tr><td><code>DISTORDLNREF</code></td><td>Distribution order line reference †</td><td>int</td></tr>
-<tr><td><code>INDORDSLTRNREF</code></td><td>Lot/serial transaction reference in distribution †</td><td>int</td></tr>
-<tr><td><code>GROSSUINFO1</code></td><td>Gross conversion factor 1 †</td><td>float</td></tr>
-<tr><td><code>GROSSUINFO2</code></td><td>Gross conversion factor 2 †</td><td>float</td></tr>
-<tr><td><code>ATAXPRCOST</code></td><td>Additional tax cost †</td><td>float</td></tr>
-<tr><td><code>ATAXPRCOSTCURR</code></td><td>Additional tax cost (reporting currency) †</td><td>float</td></tr>
-<tr><td><code>INFIDX</code></td><td>Inflation index †</td><td>float</td></tr>
-<tr><td><code>ORGLOGOID</code></td><td>Data center †</td><td>varchar (25)</td></tr>
-<tr><td><code>LINEEXP</code></td><td>Line description †</td><td>varchar (31)</td></tr>
-<tr><td><code>EXIMFCTYPE</code></td><td>Import/export slip type †</td><td>smallint</td></tr>
-<tr><td><code>EXIMFILEREF</code></td><td>INVEXIMINFO reference †</td><td>int</td></tr>
-<tr><td><code>EXIMPROCNR</code></td><td>Import/export transaction order †</td><td>smallint</td></tr>
-<tr><td><code>MAINSLLNREF</code></td><td>Lot/serial transactions †</td><td>int</td></tr>
-<tr><td><code>MADEOFSHRED</code></td><td>Created by splitting (0: No; 1: Yes) †</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Not in use</td><td>int</td></tr>
+<tr><td><code>DISTORDREF</code></td><td>Distribution order reference</td><td>int</td></tr>
+<tr><td><code>DISTORDLNREF</code></td><td>Distribution order line reference</td><td>int</td></tr>
+<tr><td><code>INDORDSLTRNREF</code></td><td>Lot/serial transaction reference in distribution</td><td>int</td></tr>
+<tr><td><code>GROSSUINFO1</code></td><td>Gross conversion factor 1</td><td>float</td></tr>
+<tr><td><code>GROSSUINFO2</code></td><td>Gross conversion factor 2</td><td>float</td></tr>
+<tr><td><code>ATAXPRCOST</code></td><td>Additional tax cost</td><td>float</td></tr>
+<tr><td><code>ATAXPRCOSTCURR</code></td><td>Additional tax cost (reporting currency)</td><td>float</td></tr>
+<tr><td><code>INFIDX</code></td><td>Inflation index</td><td>float</td></tr>
+<tr><td><code>ORGLOGOID</code></td><td>Data center</td><td>varchar (25)</td></tr>
+<tr><td><code>LINEEXP</code></td><td>Line description</td><td>varchar (31)</td></tr>
+<tr><td><code>EXIMFCTYPE</code></td><td>Import/export slip type</td><td>smallint</td></tr>
+<tr><td><code>EXIMFILEREF</code></td><td>INVEXIMINFO reference</td><td>int</td></tr>
+<tr><td><code>EXIMPROCNR</code></td><td>Import/export transaction order</td><td>smallint</td></tr>
+<tr><td><code>MAINSLLNREF</code></td><td>Lot/serial transactions</td><td>int</td></tr>
+<tr><td><code>MADEOFSHRED</code></td><td>Created by splitting (0: No; 1: Yes)</td><td>smallint</td></tr>
+<tr><td><code>STATUS</code></td><td>Status</td><td>smallint</td></tr>
+<tr><td><code>VARIANTREF</code></td><td>Variant reference</td><td>int</td></tr>
+<tr><td><code>GRPBEGCODE</code></td><td>Group start code</td><td>varchar (101)</td></tr>
+<tr><td><code>GRPENDCODE</code></td><td>Group end code</td><td>varchar (101)</td></tr>
+<tr><td><code>OUTCOSTUFRS</code></td><td>Issue cost (IFRS)</td><td>float</td></tr>
+<tr><td><code>OUTCOSTCURRUFRS</code></td><td>Outgoing cost (reporting currency, IFRS)</td><td>float</td></tr>
+<tr><td><code>DIFFPRCOSTUFRS</code></td><td>Price difference cost (IFRS)</td><td>float</td></tr>
+<tr><td><code>DIFFPRCOSTCURRUFRS</code></td><td>Price difference cost (reporting currency, IFRS)</td><td>float</td></tr>
+<tr><td><code>INFIDXUFRS</code></td><td>IFRS inflation index</td><td>float</td></tr>
+<tr><td><code>PRDORDREF</code></td><td>Production order reference</td><td>int</td></tr>
+<tr><td><code>NOTSHIPPED</code></td><td>Not shipped</td><td>smallint</td></tr>
+<tr><td><code>SPECODE</code></td><td>Special code</td><td>varchar (17)</td></tr>
+<tr><td><code>SPECODE2</code></td><td>Special code 2</td><td>varchar (41)</td></tr>
+<tr><td><code>TIBBICIHAZURTDATE</code></td><td>Medical device production date</td><td>datetime</td></tr>
 </tbody></table>
-<p>System fields: <code>SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<p>System fields: <code>SITEID, RECSTATUS, ORGLOGICREF, GUID</code></p>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>STFICHEREF</code></td><td><a href="LG_XXX_XX_STFICHE.html"><code>LG_XXX_XX_STFICHE</code></a></td><td></td></tr>

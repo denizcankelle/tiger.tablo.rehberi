@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LG_XXX_XX_CLFICHE tablosu: Cari hesap fişlerinin başlık bilgileri | Logo Tiger</title>
-<meta name="description" content="Logo Tiger LG_XXX_XX_CLFICHE tablosu: Cari hesap fişlerinin başlık bilgileri. 40 alanın Türkçe açıklaması ve tipi: LOGICALREF, FICHENO, DATE_, DOCODE, TRCODE, SPECCODE.">
+<meta name="description" content="Logo Tiger LG_XXX_XX_CLFICHE tablosu: Cari hesap fişlerinin başlık bilgileri. 60 alanın Türkçe açıklaması ve tipi: LOGICALREF, FICHENO, DATE_, DOCODE, TRCODE, SPECCODE.">
 <link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_CLFICHE.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_CLFICHE.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_CLFICHE.html">
@@ -48,20 +48,40 @@
 <tr><td><code>GENEXCTYP</code></td><td>Döviz Türü (Genel)</td><td>smallint</td></tr>
 <tr><td><code>LINEEXCTYP</code></td><td>Döviz Türü (Satır)</td><td>smallint</td></tr>
 <tr><td><code>TEXTINC</code></td><td>Detay açıklama var (1: Evet, 0: Hayır)</td><td>smallint</td></tr>
-<tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil †</td><td>int</td></tr>
-<tr><td><code>TIME</code></td><td>Zaman (yeni sürümde <code>FTIME</code>) †</td><td>int</td></tr>
-<tr><td><code>CLCARDREF</code></td><td>Müşteri Kartı referansı †</td><td>int</td></tr>
-<tr><td><code>BANKACCREF</code></td><td>Banka Hesabı referansı †</td><td>int</td></tr>
-<tr><td><code>BNACCREF</code></td><td>EMUHACC LOGICALREF †</td><td>int</td></tr>
-<tr><td><code>BNCENTERREF</code></td><td>EMCENTER LOGICALREF †</td><td>int</td></tr>
-<tr><td><code>TRADINGGRP</code></td><td>Ticari İşlem Grubu †</td><td>varchar (17)</td></tr>
-<tr><td><code>POSCOMMACCREF</code></td><td>Genel Muhasebe Hesapları Referansı †</td><td>int</td></tr>
-<tr><td><code>POSCOMMCENREF</code></td><td>Masraf Merkezi Referansı †</td><td>int</td></tr>
-<tr><td><code>POINTCOMMACCREF</code></td><td>Genel Muhasebe Hesapları Referansı †</td><td>int</td></tr>
-<tr><td><code>POINTCOMMCENREF</code></td><td>Masraf Merkezi Referansı †</td><td>int</td></tr>
-<tr><td><code>PROJECTREF</code></td><td>Proje Referansı †</td><td>int</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil</td><td>int</td></tr>
+<tr><td><code>TIME</code></td><td>Zaman (yeni sürümde <code>FTIME</code>)</td><td>int</td></tr>
+<tr><td><code>CLCARDREF</code></td><td>Müşteri Kartı referansı</td><td>int</td></tr>
+<tr><td><code>BANKACCREF</code></td><td>Banka Hesabı referansı</td><td>int</td></tr>
+<tr><td><code>BNACCREF</code></td><td>EMUHACC LOGICALREF</td><td>int</td></tr>
+<tr><td><code>BNCENTERREF</code></td><td>EMCENTER LOGICALREF</td><td>int</td></tr>
+<tr><td><code>TRADINGGRP</code></td><td>Ticari İşlem Grubu</td><td>varchar (17)</td></tr>
+<tr><td><code>POSCOMMACCREF</code></td><td>Genel Muhasebe Hesapları Referansı</td><td>int</td></tr>
+<tr><td><code>POSCOMMCENREF</code></td><td>Masraf Merkezi Referansı</td><td>int</td></tr>
+<tr><td><code>POINTCOMMACCREF</code></td><td>Genel Muhasebe Hesapları Referansı</td><td>int</td></tr>
+<tr><td><code>POINTCOMMCENREF</code></td><td>Masraf Merkezi Referansı</td><td>int</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Proje Referansı</td><td>int</td></tr>
+<tr><td><code>GENEXP5</code></td><td>Genel açıklama 5</td><td>varchar (51)</td></tr>
+<tr><td><code>GENEXP6</code></td><td>Genel açıklama 6</td><td>varchar (51)</td></tr>
+<tr><td><code>STATUS</code></td><td>Durum</td><td>smallint</td></tr>
+<tr><td><code>AFFECTCOLLATRL</code></td><td>Teminat riskini etkiler</td><td>smallint</td></tr>
+<tr><td><code>GRPFIRMTRANS</code></td><td>Grup şirketleri arası işlem</td><td>smallint</td></tr>
+<tr><td><code>AFFECTRISK</code></td><td>Riski etkiler</td><td>smallint</td></tr>
+<tr><td><code>POSTERMINALNR</code></td><td>POS terminal numarası</td><td>int</td></tr>
+<tr><td><code>POSTERMINALNUM</code></td><td>POS terminal numarası</td><td>varchar (31)</td></tr>
+<tr><td><code>APPROVE</code></td><td>Onay durumu</td><td>smallint</td></tr>
+<tr><td><code>APPROVEDATE</code></td><td>Onay tarihi</td><td>datetime</td></tr>
+<tr><td><code>SALESMANREF</code></td><td>Satış elemanı referansı</td><td>int</td></tr>
+<tr><td><code>CSTRANSREF</code></td><td>Çek/senet hareketi referansı</td><td>int</td></tr>
+<tr><td><code>DOCDATE</code></td><td>Belge tarihi</td><td>datetime</td></tr>
+<tr><td><code>DEVIR</code></td><td>Devir</td><td>smallint</td></tr>
+<tr><td><code>PRINTDATE</code></td><td>Yazdırılma tarihi</td><td>datetime</td></tr>
+<tr><td><code>EINVOICE</code></td><td>E-Fatura</td><td>smallint</td></tr>
+<tr><td><code>HOUR_</code></td><td>Saat</td><td>smallint</td></tr>
+<tr><td><code>MINUTE_</code></td><td>Dakika</td><td>smallint</td></tr>
+<tr><td><code>DEDUCTCODE</code></td><td>Tevkifat kodu</td><td>varchar (11)</td></tr>
+<tr><td><code>ELECTDOC</code></td><td>Elektronik belge</td><td>smallint</td></tr>
 </tbody></table>
-<p>Sistem alanları: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREATEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, CAPIBLOCK_CREADEDDATE, RECSTATUS</code></p>
+<p>Sistem alanları: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREATEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, CAPIBLOCK_CREADEDDATE, RECSTATUS, ORGLOGOID, GUID</code></p>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>INVOREF</code></td><td><a href="LG_XXX_XX_CLFLINE.html"><code>LG_XXX_XX_CLFLINE</code></a></td><td></td></tr>

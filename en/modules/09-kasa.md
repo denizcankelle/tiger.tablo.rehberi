@@ -8,7 +8,7 @@
 | [`LG_XXX_XX_KSLINES`](#lg_xxx_xx_kslines) | Cash desk transactions |
 | [`LG_XXX_XX_CSHTOTS`](#lg_xxx_xx_cshtots) | Daily cash desk totals |
 | [`LG_XXX_XX_GNTOTCSH`](#lg_xxx_xx_gntotcsh) | General cash desk totals |
-| [`LG_XXX_XX_KSDISTDETLINES`](#lg_xxx_xx_ksdistdetlines) | G/L distribution details of cash desk transactions * |
+| [`LG_XXX_XX_KSDISTDETLINES`](#lg_xxx_xx_ksdistdetlines) | G/L distribution details of cash desk transactions |
 
 ## LG_XXX_KSCARD
 
@@ -27,9 +27,12 @@ Cash desk cards
 | `ADDR1` | varchar | 51 | Address line |
 | `ADDR2` | varchar | 51 | Address line |
 | `ACTIVE` | smallint |  | 0: In use, 1: Not in use |
-| `WFSTATUS` | int |  | Not in use † |
+| `WFSTATUS` | int |  | Not in use |
+| `CCURRENCY` | smallint |  | Currency type |
+| `CURRATETYPE` | smallint |  | Exchange rate type |
+| `BRANCH` | smallint |  | Division number |
 
-System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, RECSTATUS`
+System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, RECSTATUS, GUID`
 
 ## LG_XXX_XX_KSLINES
 
@@ -76,29 +79,76 @@ Cash desk transactions
 | `LINEEXCTYP` | smallint |  | Currency type (line) |
 | `TRADINGGRP` | varchar | 17 | Trading group |
 | `TEXTINC` | smallint |  | Has a detailed description (1: Yes, 0: No) |
-| `WFSTATUS` | int |  | Not in use † |
-| `GPOPTYPE` | smallint |  | Expense voucher service type (0: Material, 1: Service) † |
-| `GPINCOMETACRAT` | float |  | Expense voucher withholding tax rate † |
-| `GPFUNDSHARERAT` | float |  | Expense voucher fund share rate † |
-| `GPPLATE` | varchar | 17 | Expense voucher † |
-| `GPTAXACC` | int |  | Expense voucher withholding tax G/L account reference † |
-| `GPFUNDACC` | int |  | Expense voucher fund share G/L account reference † |
-| `GPADDR` | varchar | 51 | Expense voucher address † |
-| `SMMVATRATE` | float |  | Self-employment receipt VAT rate † |
-| `SMMVATACREF` | int |  | Self-employment receipt VAT G/L account reference † |
-| `SMMVATCENTREF` | int |  | Self-employment receipt VAT cost center reference † |
-| `SMMDOCODE` | varchar | 9 | Self-employment receipt document number † |
-| `INFIDX` | float |  | Inflation index † |
-| `TRANGRPNO` | varchar | 9 | Transaction group no. † |
-| `TRANGRPLINENO` | smallint |  | Transaction group line no. † |
-| `ORGLOGOID` | varchar | 25 | Data center † |
-| `VATINC` | smallint |  | VAT included / excluded † |
-| `VATRAT` | float |  | VAT rate † |
-| `VATACCREF` | int |  | VAT G/L account reference † |
-| `VATTOT` | float |  | VAT amount † |
-| `PROJECTREF` | int |  | Project reference † |
+| `WFSTATUS` | int |  | Not in use |
+| `GPOPTYPE` | smallint |  | Expense voucher service type (0: Material, 1: Service) |
+| `GPINCOMETACRAT` | float |  | Expense voucher withholding tax rate |
+| `GPFUNDSHARERAT` | float |  | Expense voucher fund share rate |
+| `GPPLATE` | varchar | 17 | Expense voucher |
+| `GPTAXACC` | int |  | Expense voucher withholding tax G/L account reference |
+| `GPFUNDACC` | int |  | Expense voucher fund share G/L account reference |
+| `GPADDR` | varchar | 51 | Expense voucher address |
+| `SMMVATRATE` | float |  | Self-employment receipt VAT rate |
+| `SMMVATACREF` | int |  | Self-employment receipt VAT G/L account reference |
+| `SMMVATCENTREF` | int |  | Self-employment receipt VAT cost center reference |
+| `SMMDOCODE` | varchar | 9 | Self-employment receipt document number |
+| `INFIDX` | float |  | Inflation index |
+| `TRANGRPNO` | varchar | 9 | Transaction group no. |
+| `TRANGRPLINENO` | smallint |  | Transaction group line no. |
+| `ORGLOGOID` | varchar | 25 | Data center |
+| `VATINC` | smallint |  | VAT included / excluded |
+| `VATRAT` | float |  | VAT rate |
+| `VATACCREF` | int |  | VAT G/L account reference |
+| `VATTOT` | float |  | VAT amount |
+| `PROJECTREF` | int |  | Project reference |
+| `CSTRANSREF` | int |  | Cheque/promissory note transaction reference |
+| `STATUS` | smallint |  | Status |
+| `WFLOWCRDREF` | int |  | Workflow card reference |
+| `AFFECTCOLLATRL` | smallint |  | Affects collateral risk |
+| `GRPFIRMTRANS` | smallint |  | Intercompany (group company) transaction |
+| `TRANNO` | varchar | 17 | Transaction number |
+| `DOCODE` | varchar | 33 | Document number |
+| `AFFECTRISK` | smallint |  | Affects risk |
+| `REFLECTED` | smallint |  | Reflected |
+| `REFLACCFICHEREF` | int |  | Reflection accounting voucher reference |
+| `CANCELLEDREFLACC` | smallint |  | Reflection accounting posting cancelled |
+| `TAXNR` | varchar | 12 | Tax number |
+| `APPROVE` | smallint |  | Approval status |
+| `APPROVEDATE` | datetime |  | Approval date |
+| `TCKNO` | varchar | 12 | Turkish national ID number |
+| `ISPERSCOMP` | smallint |  | Sole proprietorship |
+| `EXIMFILEREF` | int |  | Import/export file reference |
+| `SALESMANREF` | int |  | Salesperson reference |
+| `DOCDATE` | datetime |  | Document date |
+| `OFFERREF` | int |  | Quotation reference |
+| `EMFLINEREF` | int |  | Accounting voucher line reference |
+| `CANDEDUCT` | smallint |  | Withholding applicable |
+| `DEDUCTIONPART1` | smallint |  | Withholding rate (numerator) |
+| `DEDUCTIONPART2` | smallint |  | Withholding rate (denominator) |
+| `UNDERDEDUCTLIMIT` | smallint |  | Below the VAT withholding limit |
+| `VATDEDUCTRATE` | float |  | VAT withholding rate |
+| `VATDEDUCTACCREF` | int |  | Withholding VAT GL account reference |
+| `VATDEDUCTCENREF` | int |  | Withholding VAT cost center reference |
+| `CLTRCURR` | smallint |  | Account transaction currency |
+| `CLTRRATE` | float |  | Account transaction currency rate |
+| `CLTRNET` | float |  | Net amount in account transaction currency |
+| `BRUTAMOUNT` | float |  | Gross amount |
+| `NETAMOUNT` | float |  | Net amount |
+| `BRUTAMOUNTTR` | float |  | Gross amount (transaction currency) |
+| `NETAMOUNTTR` | float |  | Net amount in transaction currency |
+| `BRUTAMOUNTREP` | float |  | Gross amount (reporting currency) |
+| `NETAMOUNTREP` | float |  | Net amount in reporting currency |
+| `SMMSERIALCODE` | varchar | 17 | Self-employment receipt serial code |
+| `CASHACCREF` | int |  | Cash desk G/L account reference |
+| `CASHCENREF` | int |  | Cash desk cost center reference |
+| `PRINTDATE` | datetime |  | Print date |
+| `AFFECTCOST` | smallint |  | Affects cost |
+| `CUSTTITLE2` | varchar | 51 | Title (second line) |
+| `EINVOICE` | smallint |  | E-Invoice |
+| `DEDUCTCODE` | varchar | 11 | VAT withholding code |
+| `TIME_` | int |  | Time |
+| `ELECTDOC` | smallint |  | Electronic document |
 
-System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREATEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, CAPIBLOCK_CREADEDDATE, RECSTATUS`
+System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREATEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, CAPIBLOCK_CREADEDDATE, RECSTATUS, GUID`
 
 **Related tables**
 
@@ -134,7 +184,8 @@ Daily cash desk totals
 | `DAY_` | smallint |  | Day |
 | `DEBIT` | float |  | Debit |
 | `CREDIT` | float |  | Credit |
-| `DATE_` | datetime |  | Date † |
+| `DATE_` | datetime |  | Date |
+| `CURRTYP` | smallint |  | Currency type |
 
 **Related tables**
 
@@ -158,7 +209,7 @@ General cash desk totals
 
 ## LG_XXX_XX_KSDISTDETLINES
 
-G/L distribution details of cash desk transactions *
+G/L distribution details of cash desk transactions
 
 **Fields**
 

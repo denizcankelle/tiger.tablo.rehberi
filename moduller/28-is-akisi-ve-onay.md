@@ -8,11 +8,11 @@
 | [`LG_XXX_WORKFLOWLINE`](#lg_xxx_workflowline) | İş akış satırları | 28 |
 | [`LG_XXX_WFLOWROLE`](#lg_xxx_wflowrole) | İş akış rolleri | 21 |
 | [`LG_XXX_WFLOWROLELN`](#lg_xxx_wflowroleln) | İş akış rolündeki kullanıcılar | 5 |
-| [`LG_XXX_WFTASK`](#lg_xxx_wftask) | İş akış görevleri * | 99 |
+| [`LG_XXX_WFTASK`](#lg_xxx_wftask) | İş akış görevleri | 99 |
 | [`LG_XXX_WFTASKPER`](#lg_xxx_wftaskper) | Periyodik görev tanımları * | 7 |
-| [`LG_XXX_XX_APPROVAL`](#lg_xxx_xx_approval) | Onay kayıtları | 92 |
+| [`LG_XXX_XX_APPROVAL`](#lg_xxx_xx_approval) | Onay kayıtları | 93 |
 | [`LG_XXX_XX_APPROVERS`](#lg_xxx_xx_approvers) | Onaylayanlar | 8 |
-| [`LG_XXX_XX_APPROVE`](#lg_xxx_xx_approve) | Dönem/işyeri onayları * | 6 |
+| [`LG_XXX_XX_APPROVE`](#lg_xxx_xx_approve) | Dönem/işyeri onayları | 6 |
 | [`LG_XXX_APPROVEUSER`](#lg_xxx_approveuser) | Kayıtları onaylayacak kullanıcılar * | 8 |
 | [`LG_XXX_XX_RULES`](#lg_xxx_xx_rules) | Onay kuralları * | 13 |
 | [`LG_XXX_XX_RULEHISTORY`](#lg_xxx_xx_rulehistory) | Onay kuralı geçmişi * | 9 |
@@ -44,7 +44,7 @@
 | `ENDDATE` | datetime |  | Bitiş Tarihi |
 | `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir |
 | `WFSTATUS` | int |  | Kullanımda Değil |
-| `NEXTWFREF` | int |  | Sonraki iş akışı referansı * |
+| `NEXTWFREF` | int |  | Sonraki iş akışı referansı |
 | `STATUSGRPA` | smallint |  | Statü grubu A * |
 | `STATUSGRPB` | smallint |  | Statü grubu B * |
 | `STATUSGRPC` | smallint |  | Statü grubu C * |
@@ -52,9 +52,9 @@
 | `STATUSGRPE` | smallint |  | Statü grubu E * |
 | `STATUSGRPF` | smallint |  | Statü grubu F * |
 | `CARDTYPE` | smallint |  | Kart Türü |
-| `MODULE_` | smallint |  | Modül * |
+| `MODULE_` | smallint |  | Modül |
 | `PROCTYPE` | smallint |  | İşlem türü |
-| `MSGTEMPREF` | int |  | Mesaj şablonu referansı * |
+| `MSGTEMPREF` | int |  | Mesaj şablonu referansı |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
@@ -95,7 +95,7 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 | `TASKTYPE` | smallint |  | Görev tipi |
 | `TASKDEF` | varchar | 251 | Görev Tanımı |
 | `PROCESSTYPE` | smallint |  | Hareket türü |
-| `REMINDER` | smallint |  | Hatırlatma * |
+| `REMINDER` | smallint |  | Hatırlatma |
 | `BMAILTO` | varchar |  | E-posta alıcısı * |
 | `BMAILCC` | varchar |  | E-posta bilgi (CC) * |
 | `BMAILBCC` | varchar |  | E-posta gizli bilgi (BCC) * |
@@ -103,7 +103,7 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 | `NOTIFICATION` | smallint |  | Bildirim * |
 | `EMAIL` | smallint |  | E-posta * |
 | `SMS` | smallint |  | SMS * |
-| `MSGTEMPREF` | int |  | Mesaj şablonu referansı * |
+| `MSGTEMPREF` | int |  | Mesaj şablonu referansı |
 | `MOBILE` | smallint |  | Mobil * |
 
 **İlişkiler**
@@ -166,7 +166,7 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 
 ## LG_XXX_WFTASK
 
-İş akış görevleri *
+İş akış görevleri
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -185,25 +185,25 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 | `ENDDATE` | datetime |  | Bitiş Tarihi |
 | `ENDTIME` | int |  | Bitiş saati |
 | `STATUS` | smallint |  | Durum |
-| `COMPLETEDPER` | smallint |  | Tamamlanma yüzdesi * |
+| `COMPLETEDPER` | smallint |  | Tamamlanma yüzdesi |
 | `USERNR` | smallint |  | Kullanıcı numarası |
 | `WFROLEREF` | int |  | İş Akışı Rolü referansı |
 | `TASKTYPE` | smallint |  | Görev tipi |
 | `PROCESSTYPE` | smallint |  | Hareket türü |
 | `PERTASKREF` | int |  | Periyodik görev referansı |
-| `REMINDCOUNT` | int |  | Hatırlatma sayısı * |
-| `REMINDER` | smallint |  | Hatırlatma * |
-| `REMINDDATE` | datetime |  | Hatırlatma tarihi * |
-| `REMINDTIME` | int |  | Hatırlatma saati * |
+| `REMINDCOUNT` | int |  | Hatırlatma sayısı |
+| `REMINDER` | smallint |  | Hatırlatma |
+| `REMINDDATE` | datetime |  | Hatırlatma tarihi |
+| `REMINDTIME` | int |  | Hatırlatma saati |
 | `REMINDDAY` | smallint |  | Hatırlatma günü * |
 | `REMINDMINUTE` | smallint |  | Hatırlatma dakikası * |
 | `DEFINITION_` | varchar |  | Açıklama |
 | `WORKPLACETYPE` | int |  | İşyeri türü * |
-| `RECORDREF` | int |  | Kayıt referansı * |
+| `RECORDREF` | int |  | Kayıt referansı |
 | `RECORDPERIOD` | smallint |  | Kayıt dönemi * |
 | `PARENTTASKREF` | int |  | Üst görev referansı |
 | `RECORDCUROP` | smallint |  | Kaydın geçerli işlemi * |
-| `APPROVESTAT` | smallint |  | Onay durumu * |
+| `APPROVESTAT` | smallint |  | Onay durumu |
 | `WARNED` | smallint |  | Uyarıldı * |
 | `TASKGRPNR` | smallint |  | Görev grubu numarası * |
 | `ACTENDDATE` | datetime |  | Gerçekleşen Bitiş Tarihi |
@@ -218,7 +218,7 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 | `ENDMAILGROUP` | varchar |  | Bitiş e-posta grubu * |
 | `BEGINALERT` | smallint |  | Başlangıçta uyar * |
 | `ENDALERT` | smallint |  | Bitişte uyar * |
-| `REPEATTYPE` | smallint |  | Tekrar türü * |
+| `REPEATTYPE` | smallint |  | Tekrar türü |
 | `REPDATE` | datetime |  | Tekrar tarihi * |
 | `REPTIME` | int |  | Tekrar saati * |
 | `REPMONTH` | smallint |  | Tekrar ayı * |
@@ -232,10 +232,10 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 | `REPMINSPIN` | smallint |  | Tekrar aralığı (dakika) * |
 | `BEGINREPEATINGTIME` | int |  | Tekrar başlangıç saati * |
 | `BEGINREPEATINGDATE` | datetime |  | Tekrar başlangıç tarihi * |
-| `ENDREPEATINGTYPE` | smallint |  | Tekrar bitiş türü * |
-| `ENDREPEATINGDATE` | datetime |  | Tekrar bitiş tarihi * |
-| `ENDREPEATINGTIME` | int |  | Tekrar bitiş saati * |
-| `ENDREPEATINGCOUNT` | smallint |  | Tekrar sayısı * |
+| `ENDREPEATINGTYPE` | smallint |  | Tekrar bitiş türü |
+| `ENDREPEATINGDATE` | datetime |  | Tekrar bitiş tarihi |
+| `ENDREPEATINGTIME` | int |  | Tekrar bitiş saati |
+| `ENDREPEATINGCOUNT` | smallint |  | Tekrar sayısı |
 | `PRIORITY` | smallint |  | Öncelik |
 | `TASKPARAMS` | int |  | Görev parametreleri * |
 | `WAITTIME` | smallint |  | Bekleme süresi * |
@@ -245,9 +245,9 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 | `BMAILBCC` | varchar |  | E-posta gizli bilgi (BCC) * |
 | `BMAILUSER` | varchar |  | Başlangıç e-postası kullanıcıları * |
 | `BMAILROLE` | varchar |  | Başlangıç e-postası rolleri * |
-| `EMAILTO` | varchar |  | E-posta alıcısı * |
-| `EMAILCC` | varchar |  | E-posta bilgi (CC) * |
-| `EMAILBCC` | varchar |  | E-posta gizli bilgi (BCC) * |
+| `EMAILTO` | varchar |  | E-posta alıcısı |
+| `EMAILCC` | varchar |  | E-posta bilgi (CC) |
+| `EMAILBCC` | varchar |  | E-posta gizli bilgi (BCC) |
 | `EMAILROLE` | varchar |  | Bitiş e-postası rolleri * |
 | `EMAILUSER` | varchar |  | Bitiş e-postası kullanıcıları * |
 | `MAILTYPE` | smallint |  | E-posta türü * |
@@ -280,10 +280,10 @@ Periyodik görev tanımları *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `PERIODTYPE` | smallint |  | Dönem türü * |
+| `PERIODTYPE` | smallint |  | Dönem türü |
 | `PERIOD` | smallint |  | Periyot |
 | `WEEKDAYS` | smallint |  | Haftanın günleri * |
-| `MONTHDAYS` | smallint |  | Ayın günleri * |
+| `MONTHDAYS` | smallint |  | Ayın günleri |
 | `PERIODENDDATE` | datetime |  | Periyot kapanış tarihi |
 | `NONWORKDAYS` | smallint |  | Çalışılmayan günler * |
 
@@ -299,26 +299,26 @@ Onay kayıtları
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `DOCNR` | varchar |  | Doküman numarası * |
-| `GENEXP` | varchar |  | Genel açıklama * |
+| `DOCNR` | varchar |  | Doküman numarası |
+| `GENEXP` | varchar |  | Genel açıklama |
 | `DATE_` | datetime |  | Tarih |
 | `RECTYPE` | smallint |  | Kayıt türü |
 | `STATUS` | smallint |  | Durum |
 | `APPROVED` | smallint |  | Onay Bilgisi |
 | `TRANSREF` | int |  | Hareket referansı |
 | `LINECOUNT` | smallint |  | Satır sayısı * |
-| `SENDER` | varchar |  | Gönderen * |
+| `SENDER` | varchar |  | Gönderen |
 | `EXPLAIN` | varchar |  | Açıklama |
-| `FILENAME` | varchar |  | Dosya adı * |
+| `FILENAME` | varchar |  | Dosya adı |
 | `TRCODE` | smallint |  | Hareket türü |
 | `DOCREF` | int |  | Belge referansı |
 | `ATTRIBUTE` | smallint |  | Öznitelik * |
-| `ERRORCODE` | smallint |  | Hata kodu * |
+| `ERRORCODE` | smallint |  | Hata kodu |
 | `TIME` | int |  | Zaman |
 | `SCROSS` | smallint |  | Çapraz imza işareti * |
 | `SUBTYPE` | smallint |  | Alt tür * |
 | `DECRYPTED` | smallint |  | Şifresi çözüldü * |
-| `APPROVERGROUPREF` | int |  | Onaylayan grubu referansı * |
+| `APPROVERGROUPREF` | int |  | Onaylayan grubu referansı |
 | `CUSTOMDATA1` | varchar |  | Özel veri 1 * |
 | `CUSTOMDATA2` | varchar |  | Özel veri 2 * |
 | `CUSTOMDATA3` | varchar |  | Özel veri 3 * |
@@ -328,45 +328,45 @@ Onay kayıtları
 | `OPTYPE` | smallint |  | 0: Ekleme 1: Güncelleme 2: Silme |
 | `DISPCOLOR` | smallint |  | Görüntüleme rengi * |
 | `ARPREF` | int |  | Cari Hesap referansı |
-| `ENVELOPETYPE` | smallint |  | Zarf türü * |
+| `ENVELOPETYPE` | smallint |  | Zarf türü |
 | `CONFIRMRES` | smallint |  | Onay sonucu * |
 | `PROFILEID` | smallint |  | e-Belge senaryosu (profil) * |
-| `ENVELOPEREF` | int |  | Zarf referansı * |
+| `ENVELOPEREF` | int |  | Zarf referansı |
 | `RESPCODE` | smallint |  | Yanıt kodu * |
-| `READFLAG` | smallint |  | Okundu işareti * |
-| `GBLABEL` | varchar |  | Gönderici birim etiketi (GB) * |
+| `READFLAG` | smallint |  | Okundu işareti |
+| `GBLABEL` | varchar |  | Gönderici birim etiketi (GB) |
 | `PKLABEL` | varchar |  | Posta kutusu etiketi (PK) * |
 | `APPRFLOWSTAT` | smallint |  | Onay akışı durumu * |
 | `APPRFLOWGRP` | smallint |  | Onay akışı grubu * |
-| `DOCDATE` | datetime |  | Belge tarihi * |
-| `DOCTOTAL` | float |  | Belge toplamı * |
+| `DOCDATE` | datetime |  | Belge tarihi |
+| `DOCTOTAL` | float |  | Belge toplamı |
 | `DOCEXPLAIN` | varchar |  | Belge açıklaması * |
 | `APPRFLOWACTION` | smallint |  | Onay akışı işlemi * |
-| `RESPONSECODE` | smallint |  | Yanıt kodu * |
-| `RESPONSEDESC` | varchar |  | Yanıt açıklaması * |
-| `ENVELOPEID` | varchar |  | Zarf kimliği * |
+| `RESPONSECODE` | smallint |  | Yanıt kodu |
+| `RESPONSEDESC` | varchar |  | Yanıt açıklaması |
+| `ENVELOPEID` | varchar |  | Zarf kimliği |
 | `REFERENCEID` | varchar |  | Referans kimliği * |
 | `SENDERTITLE` | varchar |  | Gönderici unvanı * |
-| `RESPONSESTATUS` | smallint |  | Yanıt durumu * |
+| `RESPONSESTATUS` | smallint |  | Yanıt durumu |
 | `DESPMATCHINGSTAT` | smallint |  | İrsaliye eşleştirme durumu * |
-| `EMAILCOUNT` | smallint |  | E-posta gönderim sayısı * |
+| `EMAILCOUNT` | smallint |  | E-posta gönderim sayısı |
 | `SERVERREF` | int |  | Sunucu kaydı referansı * |
-| `PRINTCOUNT` | int |  | Yazdırma sayısı * |
+| `PRINTCOUNT` | int |  | Yazdırma sayısı |
 | `BRANCH` | smallint |  | İşyeri |
 | `DATATYPE` | smallint |  | Veri türü |
 | `DATASIZE` | int |  | Veri boyutu |
-| `EARCREPREF` | int |  | e-Arşiv raporu referansı * |
+| `EARCREPREF` | int |  | e-Arşiv raporu referansı |
 | `OTHERWORKSP` | smallint |  | Diğer çalışma alanı * |
-| `GIBRESPONSE` | smallint |  | GİB yanıtı * |
+| `GIBRESPONSE` | smallint |  | GİB yanıtı |
 | `RCVRESPONSE` | smallint |  | Alıcı yanıtı * |
 | `LIFECYCLE` | smallint |  | Belge yaşam döngüsü * |
 | `CURRENTDATE` | datetime |  | İşlem tarihi * |
 | `CURRENTTIME` | int |  | İşlem saati * |
 | `CYPHCODE` | varchar |  | Yetki Kodu |
-| `EARCSENDMOD` | smallint |  | e-Arşiv gönderim şekli * |
+| `EARCSENDMOD` | smallint |  | e-Arşiv gönderim şekli |
 | `CANCELLED` | smallint |  | İptal Edilmiş |
-| `DOCTAXTOTAL` | float |  | Belge vergi toplamı * |
-| `DOCTAXEXCLUSIVETOTAL` | float |  | Belge vergisiz toplamı * |
+| `DOCTAXTOTAL` | float |  | Belge vergi toplamı |
+| `DOCTAXEXCLUSIVETOTAL` | float |  | Belge vergisiz toplamı |
 | `DOCCURRENCY` | varchar |  | Belge dövizi * |
 | `SECONDKEY` | varchar |  | İkinci anahtar * |
 | `SENDDATE` | datetime |  | Gönderim tarihi * |
@@ -375,21 +375,22 @@ Onay kayıtları
 | `REPORTSTATDESC` | varchar |  | Rapor durum açıklaması * |
 | `GENEXP2` | varchar |  | Genel açıklama 2 |
 | `EDESPUSERTYP` | smallint |  | e-İrsaliye kullanıcı türü * |
-| `CLRETAILDEF` | varchar |  | Perakende müşteri unvanı * |
-| `CLRETAILVKN` | varchar |  | Perakende müşteri vergi/kimlik numarası * |
-| `CLRETAILEMAIL` | varchar |  | Perakende müşteri e-postası * |
-| `DESPSHIPDATE` | datetime |  | Sevk tarihi * |
-| `DESPSHIPTIME` | int |  | Sevk saati * |
-| `APPROVERUSER` | varchar |  | Onaylayan kullanıcı * |
+| `CLRETAILDEF` | varchar |  | Perakende müşteri unvanı |
+| `CLRETAILVKN` | varchar |  | Perakende müşteri vergi/kimlik numarası |
+| `CLRETAILEMAIL` | varchar |  | Perakende müşteri e-postası |
+| `DESPSHIPDATE` | datetime |  | Sevk tarihi |
+| `DESPSHIPTIME` | int |  | Sevk saati |
+| `APPROVERUSER` | varchar |  | Onaylayan kullanıcı |
 | `USERNAME` | varchar |  | Kullanıcı adı |
-| `EDOCTYPE` | smallint |  | e-Belge türü * |
-| `DOCTOTALLOCAL` | float |  | Belge toplamı (yerel para) * |
+| `EDOCTYPE` | smallint |  | e-Belge türü |
+| `DOCTOTALLOCAL` | float |  | Belge toplamı (yerel para) |
 | `DEPARTMENT` | smallint |  | Bölüm |
 | `FACTORY` | smallint |  | Fabrika |
-| `WAREHOUSE` | smallint |  | Ambar * |
+| `WAREHOUSE` | smallint |  | Ambar |
 | `TEMPCODE` | varchar |  | Şablon kodu * |
-| `EINVOICETYP` | smallint |  | e-Fatura türü * |
-| `LDATA` | image |  | İkili veri içeriği * |
+| `EINVOICETYP` | smallint |  | e-Fatura türü |
+| `LDATA` | image |  | İkili veri içeriği |
+| `FICHENO` | varchar | 17 | Fiş numarası |
 
 **İndeksler:** `RECTYPE` + `FILENAME`; `RECTYPE` + `TRCODE`; `CUSTOMDATA1`; `CUSTOMDATA2`; `OPTYPE` + `STATUS`; `RECTYPE` + `STATUS` + `OPTYPE`; `FILENAME`; `OPTYPE` + `FILENAME` + `ENVELOPEID`; `ENVELOPEREF`; `DOCNR`; `TRANSREF`; `CURRENTDATE`
 
@@ -405,7 +406,7 @@ Onaylayanlar
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `APPROVALREF` | int |  | Onay kaydı referansı * |
+| `APPROVALREF` | int |  | Onay kaydı referansı |
 | `USERNAME` | varchar |  | Kullanıcı adı |
 | `EXPLAIN` | varchar |  | Açıklama |
 | `STATUS` | smallint |  | Durum |
@@ -418,7 +419,7 @@ Onaylayanlar
 
 ## LG_XXX_XX_APPROVE
 
-Dönem/işyeri onayları *
+Dönem/işyeri onayları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -427,7 +428,7 @@ Dönem/işyeri onayları *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `BRANCHNR` | smallint |  | İşyeri numarası * |
+| `BRANCHNR` | smallint |  | İşyeri numarası |
 | `MODNR` | smallint |  | Modül numarası |
 | `APPROVEDATE` | datetime |  | Kilit/onay tarihi |
 | `USERTYPE` | smallint |  | Kullanıcı türü * |
@@ -447,8 +448,8 @@ Kayıtları onaylayacak kullanıcılar *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `RECORDREF` | int |  | Kayıt referansı * |
-| `RECORDTYPE` | smallint |  | Kayıt türü * |
+| `RECORDREF` | int |  | Kayıt referansı |
+| `RECORDTYPE` | smallint |  | Kayıt türü |
 | `USERNR` | smallint |  | Kullanıcı numarası |
 | `STATUS` | smallint |  | Durum |
 
@@ -467,17 +468,17 @@ Onay kuralları *
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `CODE` | varchar |  | Kod |
-| `DEF` | varchar |  | Açıklama * |
+| `DEF` | varchar |  | Açıklama |
 | `PRIORITY` | smallint |  | Öncelik |
 | `DOCTYPE` | smallint |  | Belge türü |
-| `EVENTKIND` | smallint |  | Olay türü * |
-| `RULETYPE` | smallint |  | Kural türü * |
-| `DISABLED` | smallint |  | Devre dışı * |
+| `EVENTKIND` | smallint |  | Olay türü |
+| `RULETYPE` | smallint |  | Kural türü |
+| `DISABLED` | smallint |  | Devre dışı |
 | `DATASOURCETYP` | smallint |  | Veri kaynağı türü * |
-| `VERSION` | smallint |  | Sürüm * |
-| `PWD` | varchar |  | Parola * |
+| `VERSION` | smallint |  | Sürüm |
+| `PWD` | varchar |  | Parola |
 | `WTHEVKNDSEND` | smallint |  | Gönderimde olay türü dahil * |
-| `LDATA` | image |  | İkili veri içeriği * |
+| `LDATA` | image |  | İkili veri içeriği |
 
 **İndeksler:** `CODE` + `RULETYPE`; `PRIORITY` + `DOCTYPE`
 
@@ -493,14 +494,14 @@ Onay kuralı geçmişi *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `APPROVALREF` | int |  | Onay kaydı referansı * |
-| `RULEREF` | int |  | Kural referansı * |
+| `APPROVALREF` | int |  | Onay kaydı referansı |
+| `RULEREF` | int |  | Kural referansı |
 | `DATE_` | datetime |  | Tarih |
 | `TIME_` | int |  | Zaman |
 | `ACTION_` | smallint |  | İşlem * |
-| `EVENT` | smallint |  | Olay * |
+| `EVENT` | smallint |  | Olay |
 | `DOCTYPE` | smallint |  | Belge türü |
-| `LDATA` | image |  | İkili veri içeriği * |
+| `LDATA` | image |  | İkili veri içeriği |
 
 **İndeksler:** `DOCTYPE` + `APPROVALREF`
 
@@ -520,6 +521,6 @@ Fiş statüsü tanımları *
 | `NAME` | varchar |  | Ad/açıklama |
 | `ACTIVE` | smallint |  | Kullanım durumu (0: kullanımda, 1: kullanım dışı) |
 | `LINENR` | smallint |  | Satır numarası |
-| `DEFAULT_` | smallint |  | Öndeğer * |
+| `DEFAULT_` | smallint |  | Öndeğer |
 
 **İndeksler:** `TYP` + `NAME`

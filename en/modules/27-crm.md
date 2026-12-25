@@ -19,8 +19,8 @@
 | [`LG_SLSDOC`](#lg_slsdoc) | Sales documents * |
 | [`LG_SATI`](#lg_sati) | Sales activity tree |
 | [`LG_SATIFILTER`](#lg_satifilter) | Sales activity tree filters |
-| [`LG_XXX_SECTORMAIN`](#lg_xxx_sectormain) | Main sectors * |
-| [`LG_XXX_SECTORSUB`](#lg_xxx_sectorsub) | Subsectors * |
+| [`LG_XXX_SECTORMAIN`](#lg_xxx_sectormain) | Main sectors |
+| [`LG_XXX_SECTORSUB`](#lg_xxx_sectorsub) | Subsectors |
 | [`LG_XXX_MBSCRMRELF`](#lg_xxx_mbscrmrelf) | CRM matching records (by company) |
 | [`LG_XXX_XX_MBSCRMRELP`](#lg_xxx_xx_mbscrmrelp) | CRM matching records (by period) |
 | [`LG_OFFER`](#lg_offer) | Offers † |
@@ -448,7 +448,7 @@ Sales activity tree filters
 
 ## LG_XXX_SECTORMAIN
 
-Main sectors *
+Main sectors
 
 **Fields**
 
@@ -466,7 +466,7 @@ System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOU
 
 ## LG_XXX_SECTORSUB
 
-Subsectors *
+Subsectors
 
 **Fields**
 

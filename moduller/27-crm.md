@@ -19,13 +19,13 @@
 | [`LG_SLSDOC`](#lg_slsdoc) | Satış dokümanları * | 6 |
 | [`LG_SATI`](#lg_sati) | Satış faaliyetleri ağacı | 8 |
 | [`LG_SATIFILTER`](#lg_satifilter) | Satış faaliyetleri ağacı filtreleri | 23 |
-| [`LG_XXX_SECTORMAIN`](#lg_xxx_sectormain) | Ana sektörler * | 17 |
-| [`LG_XXX_SECTORSUB`](#lg_xxx_sectorsub) | Alt sektörler * | 4 |
+| [`LG_XXX_SECTORMAIN`](#lg_xxx_sectormain) | Ana sektörler | 17 |
+| [`LG_XXX_SECTORSUB`](#lg_xxx_sectorsub) | Alt sektörler | 4 |
 | [`LG_XXX_MBSCRMRELF`](#lg_xxx_mbscrmrelf) | CRM eşleştirme kayıtları (firma bazında) | 20 |
 | [`LG_XXX_XX_MBSCRMRELP`](#lg_xxx_xx_mbscrmrelp) | CRM eşleştirme kayıtları (dönem bazında) | 20 |
-| [`LG_OFFER`](#lg_offer) | Teklifler † | 16 |
-| [`LG_OFFALTER`](#lg_offalter) | Teklif alternatifleri (tutar ve koşullarıyla) † | 66 |
-| [`LG_OFFTRNS`](#lg_offtrns) | Teklif satırları † | 103 |
+| [`LG_OFFER`](#lg_offer) | Teklifler † | 19 |
+| [`LG_OFFALTER`](#lg_offalter) | Teklif alternatifleri (tutar ve koşullarıyla) † | 79 |
+| [`LG_OFFTRNS`](#lg_offtrns) | Teklif satırları † | 106 |
 
 ## LG_CSTVND
 
@@ -521,7 +521,7 @@ Satış faaliyetleri ağacı filtreleri
 
 ## LG_XXX_SECTORMAIN
 
-Ana sektörler *
+Ana sektörler
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -544,7 +544,7 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 
 ## LG_XXX_SECTORSUB
 
-Alt sektörler *
+Alt sektörler
 
 **Birincil anahtar:** `LOGICALREF`
 

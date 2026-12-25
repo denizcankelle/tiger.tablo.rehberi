@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LG_XXX_FAREGIST table: Fixed asset records | Logo Tiger</title>
-<meta name="description" content="Logo Tiger table LG_XXX_FAREGIST: Fixed asset records. Descriptions and types of its 82 fields: LOGICALREF, REGCODE, BRANCH, DEPARTMENT, TRANSFER, CRDREF.">
+<meta name="description" content="Logo Tiger table LG_XXX_FAREGIST: Fixed asset records. Descriptions and types of its 102 fields: LOGICALREF, REGCODE, BRANCH, DEPARTMENT, TRANSFER, CRDREF.">
 <link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_FAREGIST.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_FAREGIST.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_FAREGIST.html">
@@ -60,50 +60,70 @@
 <tr><td><code>BEGREVALX</code></td><td>Registered fixed asset revaluation (RC)</td><td>float</td></tr>
 <tr><td><code>BEGDEPRX</code></td><td>Registered fixed asset depreciation (RC)</td><td>float</td></tr>
 <tr><td><code>BEGREVDEPRX</code></td><td>Registered fixed asset revaluation depreciation (RC)</td><td>float</td></tr>
-<tr><td><code>OPVALS_BEGREVAL</code></td><td>Registered fixed asset revaluation (at opening) †</td><td>float</td></tr>
-<tr><td><code>OPVALS_BEGDEPR</code></td><td>Registered fixed asset depreciation (at opening) †</td><td>float</td></tr>
-<tr><td><code>OPVALS_BEGREVDEPR</code></td><td>Registered fixed asset revaluation depreciation (at opening) †</td><td>float</td></tr>
-<tr><td><code>OPVALSX_BEGREVAL</code></td><td>Registered fixed asset revaluation (at opening, RC) †</td><td>float</td></tr>
-<tr><td><code>OPVALSX_BEGDEPR</code></td><td>Registered fixed asset depreciation (at opening, RC) †</td><td>float</td></tr>
-<tr><td><code>OPVALSX_BEGREVDEPR</code></td><td>Registered fixed asset revaluation depreciation (at opening, RC) †</td><td>float</td></tr>
-<tr><td><code>DATEOFDEPR2</code></td><td>Depreciation start 2 †</td><td>int</td></tr>
-<tr><td><code>PARTDEP2</code></td><td>Partial depreciation 2 †</td><td>smallint</td></tr>
-<tr><td><code>DEPRTYPE3</code></td><td>Inflation accounting depreciation type †</td><td>smallint</td></tr>
-<tr><td><code>DEPRRATE3</code></td><td>Inflation accounting depreciation rate †</td><td>float</td></tr>
-<tr><td><code>DEPRDUR3</code></td><td>Inflation accounting depreciation duration †</td><td>smallint</td></tr>
-<tr><td><code>PARTDEP3</code></td><td>Inflation accounting partial depreciation †</td><td>smallint</td></tr>
-<tr><td><code>DATEOFDEPR3</code></td><td>Inflation accounting depreciation date †</td><td>int</td></tr>
-<tr><td><code>OPVALSINF_BEGREVAL</code></td><td>Inflation accounting depreciation increase †</td><td>float</td></tr>
-<tr><td><code>OPVALSINF_BEGDEPR</code></td><td>Inflation accounting fixed asset depreciation (carry-forward) †</td><td>float</td></tr>
-<tr><td><code>OPVALSINF_BEGREVDEPR</code></td><td>Inflation accounting fixed asset revaluation depreciation (carry-forward) †</td><td>float</td></tr>
-<tr><td><code>OPVALSINFX_BEGREVAL</code></td><td>Inflation accounting fixed asset revaluation (carry-forward, RC) †</td><td>float</td></tr>
-<tr><td><code>OPVALSINFX_BEGDEPR</code></td><td>Inflation accounting fixed asset depreciation (carry-forward, RC) †</td><td>float</td></tr>
-<tr><td><code>OPVALSINFX_BEGREVDEPR</code></td><td>Inflation accounting fixed asset revaluation depreciation (carry-forward, RC) †</td><td>float</td></tr>
-<tr><td><code>DIFFPRICE</code></td><td>Price difference †</td><td>float</td></tr>
-<tr><td><code>DIFFREPPRICE</code></td><td>Price difference (RC) †</td><td>float</td></tr>
-<tr><td><code>INFIDX</code></td><td>Inflation index †</td><td>float</td></tr>
-<tr><td><code>INVDISCINCL</code></td><td>Investment allowance rate †</td><td>smallint</td></tr>
-<tr><td><code>INVDISCRATE</code></td><td>Investment allowance rate †</td><td>float</td></tr>
-<tr><td><code>ANNUALDISTVAL</code></td><td>Cost spread over years will be used †</td><td>smallint</td></tr>
-<tr><td><code>INFLBASEDVALUE</code></td><td>Inflation adjustment base amount †</td><td>float</td></tr>
-<tr><td><code>REGDEFINITION</code></td><td>Fixed asset record description †</td><td>varchar (51)</td></tr>
-<tr><td><code>DEPRTYPE4</code></td><td>Inflation accounting depreciation type †</td><td>smallint</td></tr>
-<tr><td><code>DEPRRATE4</code></td><td>Inflation accounting depreciation rate †</td><td>float</td></tr>
-<tr><td><code>DEPRDUR4</code></td><td>Inflation accounting depreciation duration †</td><td>smallint</td></tr>
-<tr><td><code>PARTDEP4</code></td><td>Inflation accounting partial depreciation †</td><td>smallint</td></tr>
-<tr><td><code>DATEOFDEPR4</code></td><td>Inflation accounting depreciation date †</td><td>int</td></tr>
-<tr><td><code>OPVALSINF2_BEGREVAL</code></td><td>Inflation accounting depreciation increase †</td><td>float</td></tr>
-<tr><td><code>OPVALSINF2_BEGDEPR</code></td><td>Inflation accounting fixed asset depreciation (carry-forward) †</td><td>float</td></tr>
-<tr><td><code>OPVALSINF2_BEGREVDEPR</code></td><td>Inflation accounting fixed asset revaluation depreciation (carry-forward) †</td><td>float</td></tr>
-<tr><td><code>OPVALSINFX2_BEGREVAL</code></td><td>Inflation accounting fixed asset revaluation (carry-forward, RC) †</td><td>float</td></tr>
-<tr><td><code>OPVALSINFX2_BEGDEPR</code></td><td>Inflation accounting fixed asset depreciation (carry-forward, RC) †</td><td>float</td></tr>
-<tr><td><code>OPVALSINFX2_BEGREVDEPR</code></td><td>Inflation accounting fixed asset revaluation depreciation (carry-forward, RC) †</td><td>float</td></tr>
-<tr><td><code>INFIDX2</code></td><td>Inflation index 2 †</td><td>float</td></tr>
-<tr><td><code>ANNUALDISTVAL2</code></td><td>Cost spread over years will be used †</td><td>smallint</td></tr>
-<tr><td><code>INFLBASEDVALUE2</code></td><td>Inflation adjustment base amount †</td><td>float</td></tr>
-<tr><td><code>DATEACTIVE</code></td><td>Capitalization date †</td><td>int</td></tr>
+<tr><td><code>OPVALS_BEGREVAL</code></td><td>Registered fixed asset revaluation (at opening)</td><td>float</td></tr>
+<tr><td><code>OPVALS_BEGDEPR</code></td><td>Registered fixed asset depreciation (at opening)</td><td>float</td></tr>
+<tr><td><code>OPVALS_BEGREVDEPR</code></td><td>Registered fixed asset revaluation depreciation (at opening)</td><td>float</td></tr>
+<tr><td><code>OPVALSX_BEGREVAL</code></td><td>Registered fixed asset revaluation (at opening, RC)</td><td>float</td></tr>
+<tr><td><code>OPVALSX_BEGDEPR</code></td><td>Registered fixed asset depreciation (at opening, RC)</td><td>float</td></tr>
+<tr><td><code>OPVALSX_BEGREVDEPR</code></td><td>Registered fixed asset revaluation depreciation (at opening, RC)</td><td>float</td></tr>
+<tr><td><code>DATEOFDEPR2</code></td><td>Depreciation start 2</td><td>int</td></tr>
+<tr><td><code>PARTDEP2</code></td><td>Partial depreciation 2</td><td>smallint</td></tr>
+<tr><td><code>DEPRTYPE3</code></td><td>Inflation accounting depreciation type</td><td>smallint</td></tr>
+<tr><td><code>DEPRRATE3</code></td><td>Inflation accounting depreciation rate</td><td>float</td></tr>
+<tr><td><code>DEPRDUR3</code></td><td>Inflation accounting depreciation duration</td><td>smallint</td></tr>
+<tr><td><code>PARTDEP3</code></td><td>Inflation accounting partial depreciation</td><td>smallint</td></tr>
+<tr><td><code>DATEOFDEPR3</code></td><td>Inflation accounting depreciation date</td><td>int</td></tr>
+<tr><td><code>OPVALSINF_BEGREVAL</code></td><td>Inflation accounting depreciation increase</td><td>float</td></tr>
+<tr><td><code>OPVALSINF_BEGDEPR</code></td><td>Inflation accounting fixed asset depreciation (carry-forward)</td><td>float</td></tr>
+<tr><td><code>OPVALSINF_BEGREVDEPR</code></td><td>Inflation accounting fixed asset revaluation depreciation (carry-forward)</td><td>float</td></tr>
+<tr><td><code>OPVALSINFX_BEGREVAL</code></td><td>Inflation accounting fixed asset revaluation (carry-forward, RC)</td><td>float</td></tr>
+<tr><td><code>OPVALSINFX_BEGDEPR</code></td><td>Inflation accounting fixed asset depreciation (carry-forward, RC)</td><td>float</td></tr>
+<tr><td><code>OPVALSINFX_BEGREVDEPR</code></td><td>Inflation accounting fixed asset revaluation depreciation (carry-forward, RC)</td><td>float</td></tr>
+<tr><td><code>DIFFPRICE</code></td><td>Price difference</td><td>float</td></tr>
+<tr><td><code>DIFFREPPRICE</code></td><td>Price difference (RC)</td><td>float</td></tr>
+<tr><td><code>INFIDX</code></td><td>Inflation index</td><td>float</td></tr>
+<tr><td><code>INVDISCINCL</code></td><td>Investment allowance rate</td><td>smallint</td></tr>
+<tr><td><code>INVDISCRATE</code></td><td>Investment allowance rate</td><td>float</td></tr>
+<tr><td><code>ANNUALDISTVAL</code></td><td>Cost spread over years will be used</td><td>smallint</td></tr>
+<tr><td><code>INFLBASEDVALUE</code></td><td>Inflation adjustment base amount</td><td>float</td></tr>
+<tr><td><code>REGDEFINITION</code></td><td>Fixed asset record description</td><td>varchar (51)</td></tr>
+<tr><td><code>DEPRTYPE4</code></td><td>Inflation accounting depreciation type</td><td>smallint</td></tr>
+<tr><td><code>DEPRRATE4</code></td><td>Inflation accounting depreciation rate</td><td>float</td></tr>
+<tr><td><code>DEPRDUR4</code></td><td>Inflation accounting depreciation duration</td><td>smallint</td></tr>
+<tr><td><code>PARTDEP4</code></td><td>Inflation accounting partial depreciation</td><td>smallint</td></tr>
+<tr><td><code>DATEOFDEPR4</code></td><td>Inflation accounting depreciation date</td><td>int</td></tr>
+<tr><td><code>OPVALSINF2_BEGREVAL</code></td><td>Inflation accounting depreciation increase</td><td>float</td></tr>
+<tr><td><code>OPVALSINF2_BEGDEPR</code></td><td>Inflation accounting fixed asset depreciation (carry-forward)</td><td>float</td></tr>
+<tr><td><code>OPVALSINF2_BEGREVDEPR</code></td><td>Inflation accounting fixed asset revaluation depreciation (carry-forward)</td><td>float</td></tr>
+<tr><td><code>OPVALSINFX2_BEGREVAL</code></td><td>Inflation accounting fixed asset revaluation (carry-forward, RC)</td><td>float</td></tr>
+<tr><td><code>OPVALSINFX2_BEGDEPR</code></td><td>Inflation accounting fixed asset depreciation (carry-forward, RC)</td><td>float</td></tr>
+<tr><td><code>OPVALSINFX2_BEGREVDEPR</code></td><td>Inflation accounting fixed asset revaluation depreciation (carry-forward, RC)</td><td>float</td></tr>
+<tr><td><code>INFIDX2</code></td><td>Inflation index 2</td><td>float</td></tr>
+<tr><td><code>ANNUALDISTVAL2</code></td><td>Cost spread over years will be used</td><td>smallint</td></tr>
+<tr><td><code>INFLBASEDVALUE2</code></td><td>Inflation adjustment base amount</td><td>float</td></tr>
+<tr><td><code>DATEACTIVE</code></td><td>Capitalization date</td><td>int</td></tr>
+<tr><td><code>ACCFICHEREF</code></td><td>G/L slip reference</td><td>int</td></tr>
+<tr><td><code>DEPRSTPREASN</code></td><td>Depreciation stop reason</td><td>smallint</td></tr>
+<tr><td><code>DEPRSTPDATE</code></td><td>Depreciation stop date</td><td>datetime</td></tr>
+<tr><td><code>CAPACITYUNIT</code></td><td>Capacity unit</td><td>varchar (51)</td></tr>
+<tr><td><code>CURRTYPE</code></td><td>Currency type</td><td>smallint</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Authorization code</td><td>varchar (11)</td></tr>
+<tr><td><code>APPROVE</code></td><td>Approval status</td><td>smallint</td></tr>
+<tr><td><code>APPROVEDATE</code></td><td>Approval date</td><td>datetime</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Project reference</td><td>int</td></tr>
+<tr><td><code>TFRSVALUE</code></td><td>TFRS (IFRS) value</td><td>float</td></tr>
+<tr><td><code>SOURCEINDEX</code></td><td>Warehouse number</td><td>smallint</td></tr>
+<tr><td><code>CENTERREF</code></td><td>Cost center reference</td><td>int</td></tr>
+<tr><td><code>FAUSEFULLIFECODE</code></td><td>Useful life code</td><td>varchar (11)</td></tr>
+<tr><td><code>FAUSEFULLIFECODE2 … FAUSEFULLIFECODE5</code></td><td>Useful life code (4 fields)</td><td>varchar (11)</td></tr>
+<tr><td><code>TOTREVAMOUNT</code></td><td>Total revaluation amount</td><td>float</td></tr>
+<tr><td><code>MAINTBEGDATE</code></td><td>Maintenance start date</td><td>datetime</td></tr>
+<tr><td><code>MAINTTYPE</code></td><td>Maintenance type</td><td>smallint</td></tr>
+<tr><td><code>OTVAMOUNT</code></td><td>Special consumption tax (ÖTV) amount</td><td>float</td></tr>
+<tr><td><code>WSREF</code></td><td>Workstation reference</td><td>int</td></tr>
+<tr><td><code>SPECODE</code></td><td>Special code</td><td>varchar (11)</td></tr>
 </tbody></table>
-<p>System fields: <code>SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<p>System fields: <code>SITEID, RECSTATUS, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, GUID</code></p>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>CRDREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td></td></tr>

@@ -21,12 +21,12 @@
 | [`LG_XXX_XX_DIIBBOMLINE`](#lg_xxx_xx_diibbomline) | DİİB reçete satırları | 10 |
 | [`LG_XXX_XX_TMPACASGN`](#lg_xxx_xx_tmpacasgn) | DİİB satırı ve dış ticaret satırı kapama eşleşmeleri * | 10 |
 | [`LG_XXX_GERMANYDEF`](#lg_xxx_germanydef) | Almanya'ya özel tanımlar | 12 |
-| [`L_CUSTOM`](#l_custom) | Gümrükler * | 8 |
-| [`L_FREEZONE`](#l_freezone) | Serbest bölgeler * | 8 |
+| [`L_CUSTOM`](#l_custom) | Gümrükler | 8 |
+| [`L_FREEZONE`](#l_freezone) | Serbest bölgeler | 8 |
 | [`L_FRGTYPES`](#l_frgtypes) | Taşıma türleri * | 4 |
-| [`L_REGIMETYP`](#l_regimetyp) | Gümrük rejimi türleri * | 6 |
-| [`L_GTIP_CODE`](#l_gtip_code) | GTİP kodları * | 10 |
-| [`L_GTIP_DEF`](#l_gtip_def) | GTİP kodu açıklamaları * | 4 |
+| [`L_REGIMETYP`](#l_regimetyp) | Gümrük rejimi türleri | 6 |
+| [`L_GTIP_CODE`](#l_gtip_code) | GTİP kodları | 10 |
+| [`L_GTIP_DEF`](#l_gtip_def) | GTİP kodu açıklamaları | 4 |
 | [`L_CPA_CODE`](#l_cpa_code) | CPA (ürün sınıflandırma) kodları * | 5 |
 | [`L_CPA_DEF`](#l_cpa_def) | CPA kodu açıklamaları * | 7 |
 | [`L_CONSCODES`](#l_conscodes) | Konsolosluk kodları * | 7 |
@@ -51,17 +51,17 @@
 | `CONSULTCLREF` | int |  | Cari Hesap |
 | `FREIGHTCLREF` | int |  | Cari Hesap |
 | `COUNTRYTYPE` | smallint |  | Varış/çıkış ülke tipi (1: AB üyesi, 2: AKÇT üyesi, 3: EFTA üyesi, 4: Pan-Avrupa menşe kümülasyonu, 5: Diğer) |
-| `COUNTRYREF` | int |  | Ülke referansı * |
-| `FREEZONEREF` | int |  | Serbest bölge referansı * |
-| `PAYTYPEREF` | int |  | Ödeme türü referansı * |
+| `COUNTRYREF` | int |  | Ülke referansı |
+| `FREEZONEREF` | int |  | Serbest bölge referansı |
+| `PAYTYPEREF` | int |  | Ödeme türü referansı |
 | `BRBANKREF` | int |  | Aracı banka referansı * |
-| `CUSTOMREF` | int |  | Gümrük referansı * |
+| `CUSTOMREF` | int |  | Gümrük referansı |
 | `CUSTDOCNO` | varchar | 25 | GÇB / GGB No |
 | `CUSTDOCDATE` | datetime |  | GGB/GÇB Tarihi |
 | `VEHICLENO` | varchar | 25 | Araç numarası |
 | `RESULTDATE` | datetime |  | İntaç Tarihi |
-| `SHPTYPREF` | int |  | Teslimat şekli referansı * |
-| `SHPAGNREF` | int |  | Taşıyıcı firma referansı * |
+| `SHPTYPREF` | int |  | Teslimat şekli referansı |
+| `SHPAGNREF` | int |  | Taşıyıcı firma referansı |
 | `CURRCREREF` | int |  | İhracat Kredisi referansı |
 | `CURRCREPAR` | float |  | Döviz paritesi |
 | `TOTFREIGHT` | float |  | Navlun |
@@ -70,13 +70,13 @@
 | `EXPRCNTRREF` | int |  | Masraf Merkezi Referansı |
 | `REGTYPREF` | int |  | Rejim türü referansı * |
 | `BANKREFNR` | varchar | 25 | Banka Referans Numarası |
-| `PCKCODESREF` | int |  | Paket kodu referansı * |
+| `PCKCODESREF` | int |  | Kap cinsi referansı |
 | `CAPEUNIT` | float |  | Kap adedi * |
 | `FILELINENR` | smallint |  | Dosya satır numarası * |
 | `EXPRAACCREF` | int |  | Masraf yansıtma hesabı referansı * |
 | `EXPRACNTRREF` | int |  | Masraf yansıtma masraf merkezi referansı * |
 | `RESULTDATE0` | datetime |  | Sonuç tarihi * |
-| `CLOSEDDATE` | datetime |  | Kapanış tarihi * |
+| `CLOSEDDATE` | datetime |  | Kapanış tarihi |
 | `FILEREFNR` | varchar |  | Dosya referans numarası * |
 | `TRNSEXPDSTTYPE` | smallint |  | Nakliye masrafı dağıtım türü * |
 | `GCBETGB` | smallint |  | GÇB/ETGB belge türü * |
@@ -100,25 +100,25 @@
 | `DIIBLINEREF` | int |  | DIIB Satırı referansı |
 | `EXIMCREDITREF` | int |  | İhracat Kredisi referansı |
 | `PRODCLREF` | int |  | Cari Hesap referansı |
-| `CUSTOMREF` | int |  | Gümrük referansı * |
+| `CUSTOMREF` | int |  | Gümrük referansı |
 | `CUSTDOCNO` | varchar | 25 | GGB Formu Numarası |
 | `CUSTDOCDATE` | datetime |  | GGB Formu Tarihi |
 | `EXIMCREPAR` | float |  | Eximbank Paritesi |
 | `DIIBPAR` | float |  | DİİB Paritesi |
 | `COUNTRYTYPE` | smallint |  | Varış/çıkış ülke tipi (1: AB üyesi, 2: AKÇT üyesi, 3: EFTA üyesi, 4: Pan-Avrupa menşe kümülasyonu, 5: Diğer) |
-| `COUNTRYREF` | int |  | Ülke referansı * |
+| `COUNTRYREF` | int |  | Ülke referansı |
 | `PRESTATDOCNO` | varchar | 25 | Ön Statü Belge No |
 | `FZONEOUTDOCNO` | varchar | 25 | Serbest Bölge Belge Kodu |
-| `ORIGINCNTRREF` | int |  | Menşe ülke referansı * |
+| `ORIGINCNTRREF` | int |  | Menşe ülke referansı |
 | `CIFTOTAL` | float |  | CIF Tutar |
 | `TMPALINEREF` | int |  | DIIB Satırı referansı |
 | `TMPAPAR` | float |  | Geçici kabul paritesi |
 | `TMPAREF` | int |  | Geçici kabul referansı * |
-| `LINEFREIGHT` | float |  | Satır navlunu * |
-| `LINEINSURANCE` | float |  | Satır sigortası * |
-| `TAXRATE1` … `TAXRATE5` | float |  | Vergi oranı * (5 alan) |
+| `LINEFREIGHT` | float |  | Satır navlunu |
+| `LINEINSURANCE` | float |  | Satır sigortası |
+| `TAXRATE1` … `TAXRATE5` | float |  | Vergi oranı (5 alan) |
 | `TRACKNR` | varchar |  | Paket/Koli No |
-| `PCKCODESREF` | int |  | Paket kodu referansı * |
+| `PCKCODESREF` | int |  | Kap cinsi referansı |
 | `CAPEUNIT` | float |  | Kap adedi * |
 | `GTIPCODE` | varchar |  | GTIP Kodu |
 
@@ -173,7 +173,7 @@
 | `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 | `PROJECTREF` | int |  | Proje Referansı |
 | `EISRVDSTTYP` | smallint |  | Hizmet dağıtım türü |
-| `PRINTDATE` | datetime |  | Yazdırma tarihi * |
+| `PRINTDATE` | datetime |  | Yazdırma tarihi |
 | `STATUS` | smallint |  | Durum |
 | `FICIMPRATE` | float |  | Fiili ithalat kuru * |
 | `FICIMPCURR` | smallint |  | Fiili ithalat dövizi * |
@@ -237,7 +237,7 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 | `DSTACCREF` | int |  | Genel Muhasebe Hesapları Referansı |
 | `DSTCENTERREF` | int |  | Masraf Merkezi Referansı |
 | `IMPPRICE` | float |  | İthalat fiyatı * |
-| `UNITEXPENSE` | float |  | Birim masraf * |
+| `UNITEXPENSE` | float |  | Birim masraf |
 | `IMPCURR` | smallint |  | İthalat dövizi * |
 | `IMPRATE` | float |  | İthalat kuru * |
 | `TEXTINC` | smallint |  | Ayrıntılı açıklama var |
@@ -249,7 +249,7 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 | `PROJECTREF` | int |  | Proje Referansı |
 | `EXIMFILEREF` | int |  | Dış ticaret operasyon fişi referansı |
 | `EXIMPROCNR` | smallint |  | Dış ticaret işlem numarası |
-| `ORIGINCNTRREF` | int |  | Menşe ülke referansı * |
+| `ORIGINCNTRREF` | int |  | Menşe ülke referansı |
 | `STATUS` | smallint |  | Durum |
 | `SRCEXPACCREF` | int |  | Kaynak gider hesabı referansı * |
 | `SRCEXPCENREF` | int |  | Kaynak masraf merkezi referansı * |
@@ -294,13 +294,13 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 | `APPROVEDATE` | datetime |  | Kilit/onay tarihi |
 | `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 | `PRINTCNT` | smallint |  | Yazdırma sayısı |
-| `PRINTDATE` | datetime |  | Yazdırma tarihi * |
+| `PRINTDATE` | datetime |  | Yazdırma tarihi |
 | `GENEXP1` | varchar |  | Genel açıklama 1 |
 | `GENEXP2` | varchar |  | Genel açıklama 2 |
 | `GENEXP3` | varchar |  | Genel açıklama 3 |
 | `GENEXP4` | varchar |  | Genel açıklama 4 |
-| `GENEXP5` | varchar |  | Genel açıklama 5 * |
-| `GENEXP6` | varchar |  | Genel açıklama 6 * |
+| `GENEXP5` | varchar |  | Genel açıklama 5 |
+| `GENEXP6` | varchar |  | Genel açıklama 6 |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
@@ -333,7 +333,7 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 | `SRVCENTERREF` | int |  | Masraf Merkezi Referansı |
 | `WFSTATUS` | int |  | Kullanımda Değil |
 | `FICHETYPE` | smallint |  | Fiş Türü |
-| `DISTTOTALUFRS` | float |  | Dağıtılan toplam (UFRS) * |
+| `DISTTOTALUFRS` | float |  | Dağıtılan toplam (UFRS) |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
@@ -372,9 +372,9 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 | `WFSTATUS` | int |  | Kullanımda Değil |
 | `IMPPRICE` | float |  | İthalat fiyatı * |
 | `VARIANTREF` | int |  | Varyant referansı |
-| `ADDEXPENSEUFRS` | float |  | Dağıtılan masraf (UFRS) * |
-| `ADDRPEXPENSEUFRS` | float |  | Dağıtılan masraf (UFRS, RD) * |
-| `DISTTOTALUFRS` | float |  | Dağıtılan toplam (UFRS) * |
+| `ADDEXPENSEUFRS` | float |  | Dağıtılan masraf (UFRS) |
+| `ADDRPEXPENSEUFRS` | float |  | Dağıtılan masraf (UFRS, RD) |
+| `DISTTOTALUFRS` | float |  | Dağıtılan toplam (UFRS) |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
@@ -522,7 +522,7 @@ Dahilde işleme izin belgeleri (DİİB)
 | `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir |
 | `FICHETYPE` | smallint |  | Fiş Türü (0=DIIB; 1= Geçici Kabul) |
 | `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
-| `PRINTDATE` | datetime |  | Yazdırma tarihi * |
+| `PRINTDATE` | datetime |  | Yazdırma tarihi |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
 
@@ -552,7 +552,7 @@ DİİB satırları
 | `USAGEAMOUNT` | float |  | Miktar |
 | `LINEEXP` | varchar | 31 | Satır Açıklaması |
 | `SPECODE` | varchar | 11 | Özel Kod |
-| `DIIBLINECODE` | varchar |  | DİİB satır kodu * |
+| `DIIBLINECODE` | varchar |  | DİİB satır kodu |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
@@ -620,8 +620,8 @@ Almanya'ya özel tanımlar
 | `DEFEXP2` | varchar | 51 | Açıklama 2 |
 | `DEFEXP3` | varchar | 51 | Açıklama 3 |
 | `DEFEXP4` | varchar | 51 | Açıklama 4 |
-| `DEFEXP5` | varchar |  | Tanım açıklaması 5 * |
-| `DEFEXP6` | varchar |  | Tanım açıklaması 6 * |
+| `DEFEXP5` | varchar |  | Tanım açıklaması 5 |
+| `DEFEXP6` | varchar |  | Tanım açıklaması 6 |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
@@ -630,7 +630,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
 ## L_CUSTOM
 
-Gümrükler *
+Gümrükler
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -639,10 +639,10 @@ Gümrükler *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `CNTRNR` | int |  | Ülke numarası * |
+| `CNTRNR` | int |  | Ülke numarası |
 | `CODE` | varchar |  | Kod |
 | `NAME` | varchar |  | Ad/açıklama |
-| `EDICODE` | varchar |  | EDI kodu * |
+| `EDICODE` | varchar |  | EDI kodu |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
@@ -651,7 +651,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
 ## L_FREEZONE
 
-Serbest bölgeler *
+Serbest bölgeler
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -660,10 +660,10 @@ Serbest bölgeler *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `CNTRNR` | int |  | Ülke numarası * |
+| `CNTRNR` | int |  | Ülke numarası |
 | `CODE` | varchar |  | Kod |
 | `NAME` | varchar |  | Ad/açıklama |
-| `EDICODE` | varchar |  | EDI kodu * |
+| `EDICODE` | varchar |  | EDI kodu |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
@@ -690,7 +690,7 @@ Taşıma türleri *
 
 ## L_REGIMETYP
 
-Gümrük rejimi türleri *
+Gümrük rejimi türleri
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -700,7 +700,7 @@ Gümrük rejimi türleri *
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `CODE` | varchar |  | Kod |
-| `DEF` | varchar |  | Açıklama * |
+| `DEF` | varchar |  | Açıklama |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
@@ -709,7 +709,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
 ## L_GTIP_CODE
 
-GTİP kodları *
+GTİP kodları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -721,15 +721,15 @@ GTİP kodları *
 | `CODE` | varchar |  | Kod |
 | `LEVEL_` | smallint |  | Seviye |
 | `CODEEMPTY` | smallint |  | Kod boş * |
-| `SELECTABLE` | smallint |  | Seçilebilir * |
-| `TAXRATE1` … `TAXRATE5` | float |  | Vergi oranı * (5 alan) |
+| `SELECTABLE` | smallint |  | Seçilebilir |
+| `TAXRATE1` … `TAXRATE5` | float |  | Vergi oranı (5 alan) |
 
 **İndeksler:** `CODE`; `LEVEL_`
 
 
 ## L_GTIP_DEF
 
-GTİP kodu açıklamaları *
+GTİP kodu açıklamaları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -759,7 +759,7 @@ CPA (ürün sınıflandırma) kodları *
 | `CODE` | varchar |  | Kod |
 | `LEVEL_` | smallint |  | Seviye |
 | `CODEEMPTY` | smallint |  | Kod boş * |
-| `SELECTABLE` | smallint |  | Seçilebilir * |
+| `SELECTABLE` | smallint |  | Seçilebilir |
 
 **İndeksler:** `CODE`; `LEVEL_`
 

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LG_XXX_EMUHACC tablosu: Muhasebe hesap planı | Logo Tiger</title>
-<meta name="description" content="Logo Tiger LG_XXX_EMUHACC tablosu: Muhasebe hesap planı. 28 alanın Türkçe açıklaması ve tipi: LOGICALREF, ACTIVE, CODE, DEFINITION_, EXTNAME, SPECODE.">
+<meta name="description" content="Logo Tiger LG_XXX_EMUHACC tablosu: Muhasebe hesap planı. 36 alanın Türkçe açıklaması ve tipi: LOGICALREF, ACTIVE, CODE, DEFINITION_, EXTNAME, SPECODE.">
 <link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_EMUHACC.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_EMUHACC.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_EMUHACC.html">
@@ -39,17 +39,25 @@
 <tr><td><code>CENTERCTRL</code></td><td>Masraf Merkezi Kontrolü</td><td>smallint</td></tr>
 <tr><td><code>EXTENREF</code></td><td>Dosya Uzantısı Referansı</td><td>int</td></tr>
 <tr><td><code>ORGLOGICALREF</code></td><td>Orijinal Kayıt referansı</td><td>int</td></tr>
-<tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil †</td><td>int</td></tr>
-<tr><td><code>POSTINGONLY</code></td><td>Kullanımda Değil †</td><td>smallint</td></tr>
-<tr><td><code>CATEGORY</code></td><td>Kullanımda Değil †</td><td>int</td></tr>
-<tr><td><code>FTFLAGS</code></td><td>Kullanımda Değil †</td><td>varchar (51)</td></tr>
-<tr><td><code>MONETARY</code></td><td>Parasal / Parasal Olmayan †</td><td>smallint</td></tr>
-<tr><td><code>PROJECTCTRL</code></td><td>Proje kontrol (0=İşleme devam edilecek; 1= Kullanıcı uyarılacak; 2= İşlem durdurulacak) †</td><td>smallint</td></tr>
-<tr><td><code>NOTINFLATED</code></td><td>Enflasyon Hesaplama İşareti (0=Birleştir; 1=Birleştirme) †</td><td>smallint</td></tr>
-<tr><td><code>CURRDIFFDEBTREF</code></td><td>EMUHACC LOGICALREF †</td><td>int</td></tr>
-<tr><td><code>INFDIFFACCREF</code></td><td>Enflasyon Fark Hesabı referansı †</td><td>int</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil</td><td>int</td></tr>
+<tr><td><code>POSTINGONLY</code></td><td>Kullanımda Değil</td><td>smallint</td></tr>
+<tr><td><code>CATEGORY</code></td><td>Kullanımda Değil</td><td>int</td></tr>
+<tr><td><code>FTFLAGS</code></td><td>Kullanımda Değil</td><td>varchar (51)</td></tr>
+<tr><td><code>MONETARY</code></td><td>Parasal / Parasal Olmayan</td><td>smallint</td></tr>
+<tr><td><code>PROJECTCTRL</code></td><td>Proje kontrol (0=İşleme devam edilecek; 1= Kullanıcı uyarılacak; 2= İşlem durdurulacak)</td><td>smallint</td></tr>
+<tr><td><code>NOTINFLATED</code></td><td>Enflasyon Hesaplama İşareti (0=Birleştir; 1=Birleştirme)</td><td>smallint</td></tr>
+<tr><td><code>CURRDIFFDEBTREF</code></td><td>EMUHACC LOGICALREF</td><td>int</td></tr>
+<tr><td><code>INFDIFFACCREF</code></td><td>Enflasyon Fark Hesabı referansı</td><td>int</td></tr>
+<tr><td><code>CCURRENCY</code></td><td>Döviz türü</td><td>smallint</td></tr>
+<tr><td><code>CURRATETYPE</code></td><td>Kur türü</td><td>smallint</td></tr>
+<tr><td><code>TAXNR</code></td><td>Vergi numarası</td><td>varchar (12)</td></tr>
+<tr><td><code>SPECODE2 … SPECODE5</code></td><td>Özel kod (4 alan)</td><td>varchar (11)</td></tr>
+<tr><td><code>TCKNO</code></td><td>T.C. kimlik numarası</td><td>varchar (16)</td></tr>
+<tr><td><code>ISPERSCOMP</code></td><td>Şahıs şirketi</td><td>smallint</td></tr>
+<tr><td><code>TEXTINC</code></td><td>Ek açıklama (metin) var</td><td>smallint</td></tr>
+<tr><td><code>TEXTINCENG</code></td><td>İngilizce ek açıklama (metin) var</td><td>smallint</td></tr>
 </tbody></table>
-<p>Sistem alanları: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS</code></p>
+<p>Sistem alanları: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, GUID</code></p>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>CENTERREF</code></td><td><a href="LG_XXX_EMCENTER.html"><code>LG_XXX_EMCENTER</code></a></td><td></td></tr>

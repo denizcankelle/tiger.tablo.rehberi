@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LG_XXX_XX_CLRNUMS tablosu: Cari hesap risk bilgileri ve toplamları | Logo Tiger</title>
-<meta name="description" content="Logo Tiger LG_XXX_XX_CLRNUMS tablosu: Cari hesap risk bilgileri ve toplamları. 41 alanın Türkçe açıklaması ve tipi: LOGICALREF, CLCARDREF, RISKTYPE, RISKOVER, PS, KC.">
+<meta name="description" content="Logo Tiger LG_XXX_XX_CLRNUMS tablosu: Cari hesap risk bilgileri ve toplamları. 72 alanın Türkçe açıklaması ve tipi: LOGICALREF, CLCARDREF, RISKTYPE, RISKOVER, PS, KC.">
 <link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_CLRNUMS.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_CLRNUMS.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_CLRNUMS.html">
@@ -50,17 +50,48 @@
 <tr><td><code>SENETCURR1_CREDIT</code></td><td>Senet - Alacak</td><td>float</td></tr>
 <tr><td><code>ORDRISKOVER</code></td><td>Sipariş risk aşımı</td><td>smallint</td></tr>
 <tr><td><code>DESPRISKOVER</code></td><td>İrsaliye risk aşımı</td><td>smallint</td></tr>
-<tr><td><code>USEREPRISK</code></td><td>Risk takibinde kullanılacak †</td><td>smallint</td></tr>
-<tr><td><code>REPRISKTOTAL</code></td><td>RD risk toplamı †</td><td>float</td></tr>
-<tr><td><code>REPDESPRISKTOTAL</code></td><td>RD irsaliye risk toplamı †</td><td>float</td></tr>
-<tr><td><code>REPRISKLIMIT</code></td><td>RD risk limiti †</td><td>float</td></tr>
-<tr><td><code>REPRISKBALANCED</code></td><td>RD ayarlanmış risk †</td><td>float</td></tr>
-<tr><td><code>REPPS</code></td><td>RD protestolu senetler †</td><td>float</td></tr>
-<tr><td><code>REPKC</code></td><td>RD karşılıksız çekler †</td><td>float</td></tr>
-<tr><td><code>ORDRISKTOTAL</code></td><td>Sipariş risk toplamı †</td><td>float</td></tr>
-<tr><td><code>ORDRISKTOTALSUGG</code></td><td>Sipariş risk limiti (öneri) †</td><td>float</td></tr>
-<tr><td><code>REPORDRISKTOTAL</code></td><td>RD sipariş risk toplamı †</td><td>float</td></tr>
-<tr><td><code>REPORDRISKTOTALSUGG</code></td><td>RD sipariş risk toplamı (öneri) †</td><td>float</td></tr>
+<tr><td><code>USEREPRISK</code></td><td>Risk takibinde kullanılacak</td><td>smallint</td></tr>
+<tr><td><code>REPRISKTOTAL</code></td><td>RD risk toplamı</td><td>float</td></tr>
+<tr><td><code>REPDESPRISKTOTAL</code></td><td>RD irsaliye risk toplamı</td><td>float</td></tr>
+<tr><td><code>REPRISKLIMIT</code></td><td>RD risk limiti</td><td>float</td></tr>
+<tr><td><code>REPRISKBALANCED</code></td><td>RD ayarlanmış risk</td><td>float</td></tr>
+<tr><td><code>REPPS</code></td><td>RD protestolu senetler</td><td>float</td></tr>
+<tr><td><code>REPKC</code></td><td>RD karşılıksız çekler</td><td>float</td></tr>
+<tr><td><code>ORDRISKTOTAL</code></td><td>Sipariş risk toplamı</td><td>float</td></tr>
+<tr><td><code>ORDRISKTOTALSUGG</code></td><td>Sipariş risk limiti (öneri)</td><td>float</td></tr>
+<tr><td><code>REPORDRISKTOTAL</code></td><td>RD sipariş risk toplamı</td><td>float</td></tr>
+<tr><td><code>REPORDRISKTOTALSUGG</code></td><td>RD sipariş risk toplamı (öneri)</td><td>float</td></tr>
+<tr><td><code>CSTCEKRISKFACTOR</code></td><td>Müşteri çekleri risk faktörü</td><td>float</td></tr>
+<tr><td><code>CSTSENETRISKFACTOR</code></td><td>Müşteri senetleri risk faktörü</td><td>float</td></tr>
+<tr><td><code>ACCRISKOVER</code></td><td>Hesap riski limiti aşımında yapılacak işlem</td><td>smallint</td></tr>
+<tr><td><code>CSTCSRISKOVER</code></td><td>Müşteri çek/senetleri risk limiti aşıldığında yapılacak işlem</td><td>smallint</td></tr>
+<tr><td><code>MYCSRISKOVER</code></td><td>Kendi çek/senetlerimiz risk limiti aşıldığında yapılacak işlem</td><td>smallint</td></tr>
+<tr><td><code>ACCRISKTOTAL</code></td><td>Hesap riski toplamı</td><td>float</td></tr>
+<tr><td><code>REPACCRISKTOTAL</code></td><td>Açık hesap risk toplamı (raporlama dövizi)</td><td>float</td></tr>
+<tr><td><code>CSTCSRISKTOTAL</code></td><td>Müşteri çek/senet risk toplamı</td><td>float</td></tr>
+<tr><td><code>REPCSTCSRISKTOTAL</code></td><td>Müşteri çek/senet risk toplamı (raporlama dövizi)</td><td>float</td></tr>
+<tr><td><code>MYCSRISKTOTAL</code></td><td>Kendi çek/senetlerimiz risk toplamı</td><td>float</td></tr>
+<tr><td><code>REPMYCSRISKTOTAL</code></td><td>Kendi çek/senet risk toplamı (raporlama dövizi)</td><td>float</td></tr>
+<tr><td><code>ACCRISKLIMIT</code></td><td>Hesap riski limiti</td><td>float</td></tr>
+<tr><td><code>REPACCRISKLIMIT</code></td><td>Açık hesap risk limiti (raporlama dövizi)</td><td>float</td></tr>
+<tr><td><code>CSTCSRISKLIMIT</code></td><td>Müşteri çek/senet risk limiti</td><td>float</td></tr>
+<tr><td><code>REPCSTCSRISKLIMIT</code></td><td>Müşteri çek/senet risk limiti (raporlama dövizi)</td><td>float</td></tr>
+<tr><td><code>MYCSRISKLIMIT</code></td><td>Kendi çek/senetlerimiz risk limiti</td><td>float</td></tr>
+<tr><td><code>REPMYCSRISKLIMIT</code></td><td>Kendi çek/senet risk limiti (raporlama dövizi)</td><td>float</td></tr>
+<tr><td><code>DESPRISKLIMIT</code></td><td>İrsaliye risk limiti</td><td>float</td></tr>
+<tr><td><code>REPDESPRISKLIMIT</code></td><td>İrsaliye risk limiti (raporlama dövizi)</td><td>float</td></tr>
+<tr><td><code>ORDRISKLIMIT</code></td><td>Sipariş risk limiti</td><td>float</td></tr>
+<tr><td><code>REPORDRISKLIMIT</code></td><td>Sipariş risk limiti (raporlama dövizi)</td><td>float</td></tr>
+<tr><td><code>ORDRISKLIMITSUGG</code></td><td>Öneri siparişler risk limiti</td><td>float</td></tr>
+<tr><td><code>REPORDRISKLIMITSUGG</code></td><td>Öneri siparişler risk limiti (raporlama dövizi)</td><td>float</td></tr>
+<tr><td><code>ORDRISKOVERSUGG</code></td><td>Öneri siparişler risk limiti aşıldığında yapılacak işlem</td><td>smallint</td></tr>
+<tr><td><code>CSTCSCIRORISKOVER</code></td><td>Ciro edilen müşteri çek/senetleri risk limiti aşıldığında yapılacak işlem</td><td>smallint</td></tr>
+<tr><td><code>CSTCIROCEKRISKFAC</code></td><td>Ciro edilen müşteri çekleri risk faktörü</td><td>float</td></tr>
+<tr><td><code>CSTCIROSENETRISKFAC</code></td><td>Ciro edilen müşteri senetleri risk faktörü</td><td>float</td></tr>
+<tr><td><code>CSTCSCIRORISKLIMIT</code></td><td>Ciro edilen müşteri çek/senet risk limiti</td><td>float</td></tr>
+<tr><td><code>REPCSTCSCIRORISKLIM</code></td><td>Ciro edilen müşteri çek/senet risk limiti (raporlama dövizi)</td><td>float</td></tr>
+<tr><td><code>CSTCSCIRORISKTOTAL</code></td><td>Ciro edilen müşteri çek/senet risk toplamı</td><td>float</td></tr>
+<tr><td><code>REPCSTCSCIRORISKTOT</code></td><td>Ciro edilen müşteri çek/senet risk toplamı (raporlama dövizi)</td><td>float</td></tr>
 </tbody></table>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>

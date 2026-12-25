@@ -9,7 +9,7 @@
 | [`LG_XXX_XX_EMFLINE`](#lg_xxx_xx_emfline) | G/L slip lines |
 | [`LG_XXX_XX_EMUHTOT`](#lg_xxx_xx_emuhtot) | Monthly totals of G/L accounts |
 | [`LG_XXX_EMCENTER`](#lg_xxx_emcenter) | Cost centers |
-| [`LG_XXX_EMUHACCSUBACCASGN`](#lg_xxx_emuhaccsubaccasgn) | Mapping of G/L accounts and subaccounts * |
+| [`LG_XXX_EMUHACCSUBACCASGN`](#lg_xxx_emuhaccsubaccasgn) | Mapping of G/L accounts and subaccounts |
 | [`LG_XXX_CRDACREF`](#lg_xxx_crdacref) | G/L accounts linked to cards |
 | [`LG_XXX_ACCCODES`](#lg_xxx_acccodes) | G/L integration link codes |
 | [`LG_XXX_GLCONNFILT`](#lg_xxx_glconnfilt) | G/L link code filters * |
@@ -25,11 +25,11 @@
 | [`LG_XXX_XX_EMDEMFICHE`](#lg_xxx_xx_emdemfiche) | G/L demand slips * |
 | [`LG_XXX_XX_EMDEMFLINE`](#lg_xxx_xx_emdemfline) | G/L demand slip lines * |
 | [`LG_XXX_XX_EMDEMDETLN`](#lg_xxx_xx_emdemdetln) | G/L demand slip distribution details * |
-| [`LG_XXX_XX_EMFLNINFCOEF`](#lg_xxx_xx_emflninfcoef) | Inflation adjustment coefficients of G/L lines * |
-| [`LG_XXX_XX_JOURNAL`](#lg_xxx_xx_journal) | Journal number tracking * |
+| [`LG_XXX_XX_EMFLNINFCOEF`](#lg_xxx_xx_emflninfcoef) | Inflation adjustment coefficients of G/L lines |
+| [`LG_XXX_XX_JOURNAL`](#lg_xxx_xx_journal) | Journal number tracking |
 | [`LG_XXX_FINTBLHEADER`](#lg_xxx_fintblheader) | Financial statement definitions |
 | [`LG_XXX_FINTABLEITEM`](#lg_xxx_fintableitem) | Financial statement lines |
-| [`LG_XXX_FINTBLLINEACC`](#lg_xxx_fintbllineacc) | Accounts linked to financial statement lines * |
+| [`LG_XXX_FINTBLLINEACC`](#lg_xxx_fintbllineacc) | Accounts linked to financial statement lines |
 
 ## LG_XXX_EMUHACC
 
@@ -58,17 +58,25 @@ Chart of accounts
 | `CENTERCTRL` | smallint |  | Cost center control |
 | `EXTENREF` | int |  | File extension reference |
 | `ORGLOGICALREF` | int |  | Original record reference |
-| `WFSTATUS` | int |  | Not in use † |
-| `POSTINGONLY` | smallint |  | Not in use † |
-| `CATEGORY` | int |  | Not in use † |
-| `FTFLAGS` | varchar | 51 | Not in use † |
-| `MONETARY` | smallint |  | Monetary / non-monetary † |
-| `PROJECTCTRL` | smallint |  | Project control (0=Continue; 1=Warn the user; 2=Stop the transaction) † |
-| `NOTINFLATED` | smallint |  | Inflation calculation flag (0=Combine; 1=Do not combine) † |
-| `CURRDIFFDEBTREF` | int |  | EMUHACC LOGICALREF † |
-| `INFDIFFACCREF` | int |  | Inflation difference account reference † |
+| `WFSTATUS` | int |  | Not in use |
+| `POSTINGONLY` | smallint |  | Not in use |
+| `CATEGORY` | int |  | Not in use |
+| `FTFLAGS` | varchar | 51 | Not in use |
+| `MONETARY` | smallint |  | Monetary / non-monetary |
+| `PROJECTCTRL` | smallint |  | Project control (0=Continue; 1=Warn the user; 2=Stop the transaction) |
+| `NOTINFLATED` | smallint |  | Inflation calculation flag (0=Combine; 1=Do not combine) |
+| `CURRDIFFDEBTREF` | int |  | EMUHACC LOGICALREF |
+| `INFDIFFACCREF` | int |  | Inflation difference account reference |
+| `CCURRENCY` | smallint |  | Currency type |
+| `CURRATETYPE` | smallint |  | Exchange rate type |
+| `TAXNR` | varchar | 12 | Tax number |
+| `SPECODE2 … SPECODE5` | varchar | 11 | Special code (4 fields) |
+| `TCKNO` | varchar | 16 | Turkish national ID number |
+| `ISPERSCOMP` | smallint |  | Sole proprietorship |
+| `TEXTINC` | smallint |  | Has attached text |
+| `TEXTINCENG` | smallint |  | Has attached english text |
 
-System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS`
+System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, GUID`
 
 **Related tables**
 
@@ -100,30 +108,39 @@ G/L slip headers
 | `EXTENREF` | int |  | File extension reference |
 | `GENEXP1` | varchar | 51 | General description |
 | `GENEXP2` | varchar | 51 | General description |
-| `GENEXP3` | varchar | 51 | General description † |
-| `GENEXP4` | varchar | 51 | General description † |
-| `JOURNALNO` | int |  | Journal entry number † |
-| `TOTALACTIVE` | float |  | Total active † |
-| `TOTALPASSIVE` | float |  | Not-in-use total † |
-| `CANCELLED` | smallint |  | Canceled † |
-| `PRINTCNT` | smallint |  | Number of times printed † |
-| `MODULENR` | smallint |  | Module number † |
-| `CANCFREF` | int |  | Not in use † |
-| `EMUTOTACTIVE` | float |  | Total active (EURO) † |
-| `EMUTOTPASSIVE` | float |  | Not-in-use total (EURO) † |
-| `GENEXCTYP` | smallint |  | Currency type (general) † |
-| `LINEEXCTYP` | smallint |  | Currency type (line) † |
-| `ORGLOGICALREF` | int |  | Original record reference † |
-| `REPTOTACTIVE` | float |  | Total active (RC) † |
-| `REPTOTPASSIVE` | float |  | Not-in-use total (RC) † |
-| `TEXTINC` | smallint |  | Contains a detailed description † |
-| `WFSTATUS` | int |  | Not in use † |
-| `CROSSFREF` | int |  | Reversing entry reference † |
-| `CROSSFLAG` | smallint |  | Reversal flag (0: Original; 1: Reversed) † |
-| `DOCTYPE` | smallint |  | Slip cost of sales status (0: Normal; 1: Cost of sales; 2: Cost of sales differences) † |
-| `ORGLOGOID` | varchar | 25 | Data center † |
+| `GENEXP3` | varchar | 51 | General description |
+| `GENEXP4` | varchar | 51 | General description |
+| `JOURNALNO` | int |  | Journal entry number |
+| `TOTALACTIVE` | float |  | Total active |
+| `TOTALPASSIVE` | float |  | Not-in-use total |
+| `CANCELLED` | smallint |  | Canceled |
+| `PRINTCNT` | smallint |  | Number of times printed |
+| `MODULENR` | smallint |  | Module number |
+| `CANCFREF` | int |  | Not in use |
+| `EMUTOTACTIVE` | float |  | Total active (EURO) |
+| `EMUTOTPASSIVE` | float |  | Not-in-use total (EURO) |
+| `GENEXCTYP` | smallint |  | Currency type (general) |
+| `LINEEXCTYP` | smallint |  | Currency type (line) |
+| `ORGLOGICALREF` | int |  | Original record reference |
+| `REPTOTACTIVE` | float |  | Total active (RC) |
+| `REPTOTPASSIVE` | float |  | Not-in-use total (RC) |
+| `TEXTINC` | smallint |  | Contains a detailed description |
+| `WFSTATUS` | int |  | Not in use |
+| `CROSSFREF` | int |  | Reversing entry reference |
+| `CROSSFLAG` | smallint |  | Reversal flag (0: Original; 1: Reversed) |
+| `DOCTYPE` | smallint |  | Slip cost of sales status (0: Normal; 1: Cost of sales; 2: Cost of sales differences) |
+| `ORGLOGOID` | varchar | 25 | Data center |
+| `GENEXP5` | varchar | 51 | General description 5 |
+| `GENEXP6` | varchar | 51 | General description 6 |
+| `STATUS` | smallint |  | Status |
+| `WFLOWCRDREF` | int |  | Workflow card reference |
+| `APPROVE` | smallint |  | Approval status |
+| `APPROVEDATE` | datetime |  | Approval date |
+| `DOCDATE` | datetime |  | Document date |
+| `PRINTDATE` | datetime |  | Print date |
+| `PROJECTREF` | int |  | Project reference |
 
-System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS`
+System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, GUID`
 
 ## LG_XXX_XX_EMFLINE
 
@@ -160,14 +177,35 @@ G/L slip lines
 | `EMUDEBIT` | float |  | Debit (EURO) |
 | `EMUCREDIT` | float |  | Credit (EURO) |
 | `LINEEXCTYP` | smallint |  | Currency type (line) |
-| `CROSSCODE` | varchar | 25 | Offset account code † |
-| `INFIDX` | float |  | Inflation index † |
-| `NOTINFLATED` | smallint |  | Inflation flag (0=Combine; 1=Do not combine) † |
-| `NOTCALCULATED` | smallint |  | Inflation calculation flag (0=Combine; 1=Do not combine) † |
-| `FROMWHERE` | smallint |  | Source † |
-| `OWNERACCREF` | int |  | G/L account reference † |
+| `CROSSCODE` | varchar | 25 | Offset account code |
+| `INFIDX` | float |  | Inflation index |
+| `NOTINFLATED` | smallint |  | Inflation flag (0=Combine; 1=Do not combine) |
+| `NOTCALCULATED` | smallint |  | Inflation calculation flag (0=Combine; 1=Do not combine) |
+| `FROMWHERE` | smallint |  | Source |
+| `OWNERACCREF` | int |  | G/L account reference |
+| `DEPARTMENT` | smallint |  | Department number |
+| `STATUS` | smallint |  | Status |
+| `PARENTLNREF` | int |  | Parent line reference |
+| `MONTH_` | smallint |  | Month |
+| `YEAR_` | smallint |  | Year |
+| `GRPFIRMTRANS` | smallint |  | Intercompany (group company) transaction |
+| `INVOICENO` | varchar | 17 | Invoice number |
+| `CLDEF` | varchar | 201 | Customer/vendor account title |
+| `TAXNR` | varchar | 12 | Tax number |
+| `DOCDATE` | datetime |  | Document date |
+| `LINETYPE` | smallint |  | Line type |
+| `SPECODE2` | varchar | 41 | Special code 2 |
+| `SOURCEFREF` | int |  | Source slip reference |
+| `CLCODE` | varchar | 17 | Customer/vendor account code |
+| `SOURCEFLNREF` | int |  | Source slip line reference |
+| `DISTTEMPREF` | int |  | Distribution template reference |
+| `PROJECTREF` | int |  | Project reference |
+| `TCKNO` | varchar | 16 | Turkish national ID number |
+| `ELECTDOC` | smallint |  | Electronic document |
+| `FAYEARLNREF` | int |  | Fixed asset annual record reference |
+| `TRADINGGRP` | varchar | 17 | Trading group |
 
-System fields: `SITEID, RECSTATUS, ORGLOGICREF`
+System fields: `SITEID, RECSTATUS, ORGLOGICREF, GUID`
 
 **Related tables**
 
@@ -194,9 +232,12 @@ Monthly totals of G/L accounts
 | `CREDIT` | float |  | Credit |
 | `DEBITREM` | float |  | Debit balance |
 | `CREDITREM` | float |  | Credit balance |
-| `DEBITINFL` | float |  | Inflation debit total † |
-| `CREDITINFL` | float |  | Inflation credit total † |
-| `YEAR_` | smallint |  | Year † |
+| `DEBITINFL` | float |  | Inflation debit total |
+| `CREDITINFL` | float |  | Inflation credit total |
+| `YEAR_` | smallint |  | Year |
+| `BRANCH` | smallint |  | Division number |
+| `DEPARTMENT` | smallint |  | Department number |
+| `CURRTYP` | smallint |  | Currency type |
 
 **Related tables**
 
@@ -222,13 +263,17 @@ Cost centers
 | `EXTENREF` | int |  | File extension reference |
 | `ACTIVE` | smallint |  | 0: In use, 1: Not in use |
 | `ORGLOGICALREF` | int |  | Original record reference |
-| `WFSTATUS` | int |  | Not in use † |
+| `WFSTATUS` | int |  | Not in use |
+| `SPECODE4` | varchar | 11 | Special code 4 |
+| `SPECODE5` | varchar | 11 | Special code 5 |
+| `SPECODE2` | varchar | 11 | Special code 2 |
+| `SPECODE3` | varchar | 11 | Special code 3 |
 
 System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS`
 
 ## LG_XXX_EMUHACCSUBACCASGN
 
-Mapping of G/L accounts and subaccounts *
+Mapping of G/L accounts and subaccounts
 
 **Fields**
 
@@ -236,7 +281,7 @@ Mapping of G/L accounts and subaccounts *
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
 | `ACCOUNTREF` | int |  | G/L account reference |
-| `SUBACCOUNTREF` | int |  | Subaccount reference * |
+| `SUBACCOUNTREF` | int |  | Subaccount reference |
 
 ## LG_XXX_CRDACREF
 
@@ -252,7 +297,7 @@ G/L accounts linked to cards
 | `TYP` | smallint |  | Transaction type (for trCode=1: 1: Purchase, 2: Other receipt, 3: Sale, 4: Other issue, 5: Consumption, 6: Scrap, 7: Other receipt, 8: User-defined receipt, 9: User-defined issue, 10: Purchase return, 11: Sales return, 12: Purchase discount, 13: Sales discount, 14: Purchase expense, 15: Sales expense, 16: Promotion received, 17: Promotion given, 18: Promotion VAT, 19: Profit/loss on sale, 20: Depreciation and depletion shares, 21: Revaluations, 22: Deductible next year, 23: Accumulated depreciation, 24: Fixed asset expenses) (for trcode=3: 1: Services, 2: Service discounts, 3: Service expenses, 4: Service promotions, 5: Service returns) |
 | `ACCOUNTREF` | int |  | G/L account reference |
 | `CENTERREF` | int |  | Cost center reference |
-| `PROJECTREF` | int |  | Project reference † |
+| `PROJECTREF` | int |  | Project reference |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
@@ -288,10 +333,15 @@ G/L integration link codes
 | `CALCFORMULA` | varchar | 64 | Calculated formula |
 | `INDEXCODE` | varchar | 25 | Index code |
 | `PREVALUE` | smallint |  | To be used as the default value |
-| `PRDIFF` | smallint |  | Prices † |
-| `PROJECTREF` | int |  | Project reference † |
+| `PRDIFF` | smallint |  | Prices |
+| `PROJECTREF` | int |  | Project reference |
+| `BRANCHNR` | smallint |  | Division number |
+| `SPECODE` | varchar | 25 | Special code |
+| `PRIORITY` | smallint |  | Priority |
+| `MONTH_` | smallint |  | Month |
+| `YEAR_` | smallint |  | Year |
 
-System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC`
+System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF`
 
 **Related tables**
 
@@ -356,7 +406,7 @@ Mapping of G/L slips and source slips *
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
 | `ACCFCREF` | int |  | G/L slip reference * |
-| `FCREF` | int |  | Slip reference * |
+| `FCREF` | int |  | Slip reference |
 | `TYP` | smallint |  | Type |
 
 ## LG_XXX_ACCCRREL
@@ -410,8 +460,8 @@ G/L distribution templates
 | `DEPARTMENT` | smallint |  | Department |
 | `TEXTINC` | smallint |  | Contains a detailed description (1: Yes, 0: No) |
 | `WFSTATUS` | int |  | Not in use |
-| `BEGACCCODE` | varchar |  | Start account code * |
-| `ENDACCCODE` | varchar |  | End account code * |
+| `BEGACCCODE` | varchar |  | Start account code |
+| `ENDACCCODE` | varchar |  | End account code |
 | `ACTIVE` | smallint |  | Usage status (0: In use, 1: Not in use) |
 
 System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF`
@@ -488,13 +538,13 @@ Distribution details before G/L posting *
 | `LINEEXCTYP` | smallint |  | Currency type (line) |
 | `DATE_` | datetime |  | Date |
 | `TSIGN` | smallint |  | Debit/credit sign |
-| `CANCELED` | smallint |  | Canceled * |
+| `CANCELED` | smallint |  | Canceled |
 | `WFSTATUS` | int |  | Workflow status |
 | `STATUS` | smallint |  | Status |
 | `MONTH_` | smallint |  | Month |
 | `YEAR_` | smallint |  | Year |
 | `PREVLINETYPE` | smallint |  | Previous line type * |
-| `MODULNR` | smallint |  | Module number * |
+| `MODULNR` | smallint |  | Module number |
 | `DISTTEMPREF` | int |  | Distribution template reference |
 | `MADDTAXLNREF` | int |  | Multiple additional tax line reference * |
 
@@ -552,8 +602,8 @@ G/L demand slips *
 | `GENEXP2` | varchar |  | General description 2 |
 | `GENEXP3` | varchar |  | General description 3 |
 | `GENEXP4` | varchar |  | General description 4 |
-| `GENEXP5` | varchar |  | General description 5 * |
-| `GENEXP6` | varchar |  | General description 6 * |
+| `GENEXP5` | varchar |  | General description 5 |
+| `GENEXP6` | varchar |  | General description 6 |
 | `JOURNALNO` | int |  | Journal entry number |
 | `TOTALACTIVE` | float |  | Total active |
 | `TOTALPASSIVE` | float |  | Not-in-use total |
@@ -583,12 +633,12 @@ G/L demand slips *
 | `VIAAUTOGL` | smallint |  | Created by automatic G/L posting * |
 | `APPROVE` | smallint |  | Lock/approval status |
 | `APPROVEDATE` | datetime |  | Lock/approval date |
-| `DOCDATE` | datetime |  | Document date * |
+| `DOCDATE` | datetime |  | Document date |
 | `BATCHTYPE` | smallint |  | Batch operation type * |
 | `GUID` | varchar |  | Unique record identifier (GUID) |
 | `LINEBASEDDOCDET` | smallint |  | Line-based document detail * |
 | `ISIMPDISTFC` | smallint |  | Is an import distribution slip * |
-| `PRINTDATE` | datetime |  | Print date * |
+| `PRINTDATE` | datetime |  | Print date |
 | `PROJECTREF` | int |  | Project reference |
 | `PERSBEGDATE` | datetime |  | Periodic start date * |
 | `PERSENDDATE` | datetime |  | Periodic end date * |
@@ -658,12 +708,12 @@ G/L demand slip lines *
 | `CREATEBDGTLN` | smallint |  | Create budget line * |
 | `MONTH_` | smallint |  | Month |
 | `YEAR_` | smallint |  | Year |
-| `GRPFIRMTRANS` | smallint |  | Group company transaction * |
-| `INVOICENO` | varchar |  | Invoice number * |
-| `CLDEF` | varchar |  | Customer/vendor account title * |
+| `GRPFIRMTRANS` | smallint |  | Group company transaction |
+| `INVOICENO` | varchar |  | Invoice number |
+| `CLDEF` | varchar |  | Customer/vendor account title |
 | `TAXNR` | varchar |  | Tax number |
 | `FORTAXDECL` | smallint |  | For the tax return * |
-| `DOCDATE` | datetime |  | Document date * |
+| `DOCDATE` | datetime |  | Document date |
 | `UFRSLNREF` | int |  | IFRS line reference * |
 | `UFRSNETAMNT` | float |  | IFRS net amount * |
 | `GLOBLINENO` | int |  | Consecutive line number * |
@@ -672,20 +722,21 @@ G/L demand slip lines *
 | `SPECODE2` | varchar |  | Special code 2 |
 | `SOURCEFREF` | int |  | Slip reference in the specified module |
 | `GUID` | varchar |  | Unique record identifier (GUID) |
-| `CLCODE` | varchar |  | Customer/vendor account code * |
-| `SOURCEFLNREF` | int |  | Source slip line reference * |
+| `CLCODE` | varchar |  | Customer/vendor account code |
+| `SOURCEFLNREF` | int |  | Source slip line reference |
 | `DISTTEMPREF` | int |  | Distribution template reference |
 | `PROJECTREF` | int |  | Project reference |
-| `TCKNO` | varchar |  | Turkish national ID number * |
+| `TCKNO` | varchar |  | Turkish national ID number |
 | `CASHLINE` | smallint |  | Cash desk line * |
 | `MNTHLINE` | smallint |  | Monthly distribution line * |
 | `MNTHSOURCEREF` | int |  | Monthly distribution source line reference * |
 | `MNTHCOUNT` | smallint |  | Number of months distributed * |
-| `ELECTDOC` | smallint |  | Electronic document * |
+| `ELECTDOC` | smallint |  | Electronic document |
 | `INFLATIONDIFF` | smallint |  | Inflation difference * |
-| `FAYEARLNREF` | int |  | Fixed asset year line reference * |
+| `FAYEARLNREF` | int |  | Fixed asset year line reference |
 | `PREVPERDATE` | datetime |  | Previous period date * |
 | `INFDIFFACCTYP` | smallint |  | Inflation difference account type * |
+| `TRADINGGRP` | varchar | 17 | Trading group |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
@@ -729,7 +780,7 @@ System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
 ## LG_XXX_XX_EMFLNINFCOEF
 
-Inflation adjustment coefficients of G/L lines *
+Inflation adjustment coefficients of G/L lines
 
 **Fields**
 
@@ -744,16 +795,16 @@ Inflation adjustment coefficients of G/L lines *
 
 ## LG_XXX_XX_JOURNAL
 
-Journal number tracking *
+Journal number tracking
 
 **Fields**
 
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
-| `BRANCHNR` | smallint |  | Division number * |
-| `LSTJNDATE` | datetime |  | Last journal date * |
-| `LSTJNUMBER` | int |  | Last journal number * |
+| `BRANCHNR` | smallint |  | Division number |
+| `LSTJNDATE` | datetime |  | Last journal date |
+| `LSTJNUMBER` | int |  | Last journal number |
 
 ## LG_XXX_FINTBLHEADER
 
@@ -809,14 +860,14 @@ Financial statement lines
 | `RATES3` | varchar | 25 | Exchange rate 3 |
 | `RATES4` | varchar | 25 | Exchange rate 4 |
 | `TABLEREF` | int |  | Financial statement reference |
-| `TAXDECLLNREF` | int |  | Tax return line reference * |
-| `FIELDNR` | smallint |  | Field number * |
+| `TAXDECLLNREF` | int |  | Tax return line reference |
+| `FIELDNR` | smallint |  | Field number |
 | `TAXDECLTYP` | smallint |  | Tax return type * |
 | `KDV1TXT` | varchar |  | VAT text 1 * |
 
 ## LG_XXX_FINTBLLINEACC
 
-Accounts linked to financial statement lines *
+Accounts linked to financial statement lines
 
 **Fields**
 

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LG_XXX_XX_EMFICHE table: G/L slip headers | Logo Tiger</title>
-<meta name="description" content="Logo Tiger table LG_XXX_XX_EMFICHE: G/L slip headers. Descriptions and types of its 36 fields: LOGICALREF, TRCODE, FICHENO, DATE_, SPECODE, CYPHCODE.">
+<meta name="description" content="Logo Tiger table LG_XXX_XX_EMFICHE: G/L slip headers. Descriptions and types of its 45 fields: LOGICALREF, TRCODE, FICHENO, DATE_, SPECODE, CYPHCODE.">
 <link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_EMFICHE.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_EMFICHE.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_EMFICHE.html">
@@ -34,30 +34,39 @@
 <tr><td><code>EXTENREF</code></td><td>File extension reference</td><td>int</td></tr>
 <tr><td><code>GENEXP1</code></td><td>General description</td><td>varchar (51)</td></tr>
 <tr><td><code>GENEXP2</code></td><td>General description</td><td>varchar (51)</td></tr>
-<tr><td><code>GENEXP3</code></td><td>General description †</td><td>varchar (51)</td></tr>
-<tr><td><code>GENEXP4</code></td><td>General description †</td><td>varchar (51)</td></tr>
-<tr><td><code>JOURNALNO</code></td><td>Journal entry number †</td><td>int</td></tr>
-<tr><td><code>TOTALACTIVE</code></td><td>Total active †</td><td>float</td></tr>
-<tr><td><code>TOTALPASSIVE</code></td><td>Not-in-use total †</td><td>float</td></tr>
-<tr><td><code>CANCELLED</code></td><td>Canceled †</td><td>smallint</td></tr>
-<tr><td><code>PRINTCNT</code></td><td>Number of times printed †</td><td>smallint</td></tr>
-<tr><td><code>MODULENR</code></td><td>Module number †</td><td>smallint</td></tr>
-<tr><td><code>CANCFREF</code></td><td>Not in use †</td><td>int</td></tr>
-<tr><td><code>EMUTOTACTIVE</code></td><td>Total active (EURO) †</td><td>float</td></tr>
-<tr><td><code>EMUTOTPASSIVE</code></td><td>Not-in-use total (EURO) †</td><td>float</td></tr>
-<tr><td><code>GENEXCTYP</code></td><td>Currency type (general) †</td><td>smallint</td></tr>
-<tr><td><code>LINEEXCTYP</code></td><td>Currency type (line) †</td><td>smallint</td></tr>
-<tr><td><code>ORGLOGICALREF</code></td><td>Original record reference †</td><td>int</td></tr>
-<tr><td><code>REPTOTACTIVE</code></td><td>Total active (RC) †</td><td>float</td></tr>
-<tr><td><code>REPTOTPASSIVE</code></td><td>Not-in-use total (RC) †</td><td>float</td></tr>
-<tr><td><code>TEXTINC</code></td><td>Contains a detailed description †</td><td>smallint</td></tr>
-<tr><td><code>WFSTATUS</code></td><td>Not in use †</td><td>int</td></tr>
-<tr><td><code>CROSSFREF</code></td><td>Reversing entry reference †</td><td>int</td></tr>
-<tr><td><code>CROSSFLAG</code></td><td>Reversal flag (0: Original; 1: Reversed) †</td><td>smallint</td></tr>
-<tr><td><code>DOCTYPE</code></td><td>Slip cost of sales status (0: Normal; 1: Cost of sales; 2: Cost of sales differences) †</td><td>smallint</td></tr>
-<tr><td><code>ORGLOGOID</code></td><td>Data center †</td><td>varchar (25)</td></tr>
+<tr><td><code>GENEXP3</code></td><td>General description</td><td>varchar (51)</td></tr>
+<tr><td><code>GENEXP4</code></td><td>General description</td><td>varchar (51)</td></tr>
+<tr><td><code>JOURNALNO</code></td><td>Journal entry number</td><td>int</td></tr>
+<tr><td><code>TOTALACTIVE</code></td><td>Total active</td><td>float</td></tr>
+<tr><td><code>TOTALPASSIVE</code></td><td>Not-in-use total</td><td>float</td></tr>
+<tr><td><code>CANCELLED</code></td><td>Canceled</td><td>smallint</td></tr>
+<tr><td><code>PRINTCNT</code></td><td>Number of times printed</td><td>smallint</td></tr>
+<tr><td><code>MODULENR</code></td><td>Module number</td><td>smallint</td></tr>
+<tr><td><code>CANCFREF</code></td><td>Not in use</td><td>int</td></tr>
+<tr><td><code>EMUTOTACTIVE</code></td><td>Total active (EURO)</td><td>float</td></tr>
+<tr><td><code>EMUTOTPASSIVE</code></td><td>Not-in-use total (EURO)</td><td>float</td></tr>
+<tr><td><code>GENEXCTYP</code></td><td>Currency type (general)</td><td>smallint</td></tr>
+<tr><td><code>LINEEXCTYP</code></td><td>Currency type (line)</td><td>smallint</td></tr>
+<tr><td><code>ORGLOGICALREF</code></td><td>Original record reference</td><td>int</td></tr>
+<tr><td><code>REPTOTACTIVE</code></td><td>Total active (RC)</td><td>float</td></tr>
+<tr><td><code>REPTOTPASSIVE</code></td><td>Not-in-use total (RC)</td><td>float</td></tr>
+<tr><td><code>TEXTINC</code></td><td>Contains a detailed description</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Not in use</td><td>int</td></tr>
+<tr><td><code>CROSSFREF</code></td><td>Reversing entry reference</td><td>int</td></tr>
+<tr><td><code>CROSSFLAG</code></td><td>Reversal flag (0: Original; 1: Reversed)</td><td>smallint</td></tr>
+<tr><td><code>DOCTYPE</code></td><td>Slip cost of sales status (0: Normal; 1: Cost of sales; 2: Cost of sales differences)</td><td>smallint</td></tr>
+<tr><td><code>ORGLOGOID</code></td><td>Data center</td><td>varchar (25)</td></tr>
+<tr><td><code>GENEXP5</code></td><td>General description 5</td><td>varchar (51)</td></tr>
+<tr><td><code>GENEXP6</code></td><td>General description 6</td><td>varchar (51)</td></tr>
+<tr><td><code>STATUS</code></td><td>Status</td><td>smallint</td></tr>
+<tr><td><code>WFLOWCRDREF</code></td><td>Workflow card reference</td><td>int</td></tr>
+<tr><td><code>APPROVE</code></td><td>Approval status</td><td>smallint</td></tr>
+<tr><td><code>APPROVEDATE</code></td><td>Approval date</td><td>datetime</td></tr>
+<tr><td><code>DOCDATE</code></td><td>Document date</td><td>datetime</td></tr>
+<tr><td><code>PRINTDATE</code></td><td>Print date</td><td>datetime</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Project reference</td><td>int</td></tr>
 </tbody></table>
-<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS</code></p>
+<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, GUID</code></p>
 <h2>Tables that refer to this table</h2>
 <p><a href="LG_XXX_XX_STFICHE.html"><code>LG_XXX_XX_STFICHE</code></a>, <a href="LG_XXX_XX_CLFLINE.html"><code>LG_XXX_XX_CLFLINE</code></a>, <a href="LG_XXX_XX_INVOICE.html"><code>LG_XXX_XX_INVOICE</code></a>, <a href="LG_XXX_XX_CSROLL.html"><code>LG_XXX_XX_CSROLL</code></a>, <a href="LG_XXX_XX_KSLINES.html"><code>LG_XXX_XX_KSLINES</code></a>, <a href="LG_XXX_XX_BNFICHE.html"><code>LG_XXX_XX_BNFICHE</code></a>, <a href="LG_XXX_XX_BNFLINE.html"><code>LG_XXX_XX_BNFLINE</code></a>, <a href="LG_XXX_XX_EMFLINE.html"><code>LG_XXX_XX_EMFLINE</code></a>, <a href="LG_XXX_FAYEAR.html"><code>LG_XXX_FAYEAR</code></a></p>
 <h2>Indexes</h2>

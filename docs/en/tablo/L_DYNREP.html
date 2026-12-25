@@ -21,7 +21,7 @@
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
 <tr><td><code>REPID</code></td><td>Report ID *</td><td>int</td></tr>
-<tr><td><code>MODULEID</code></td><td>Module ID *</td><td>smallint</td></tr>
+<tr><td><code>MODULEID</code></td><td>Module ID</td><td>smallint</td></tr>
 <tr><td><code>REPORTGRPID</code></td><td>Report group ID *</td><td>smallint</td></tr>
 <tr><td><code>ACTIVE</code></td><td>Usage status (0: In use, 1: Not in use)</td><td>smallint</td></tr>
 <tr><td><code>REPORTOWNER</code></td><td>Report owner *</td><td>smallint</td></tr>
@@ -29,9 +29,9 @@
 <tr><td><code>GETTFROMFILTER</code></td><td>Take the title from the filter *</td><td>smallint</td></tr>
 <tr><td><code>PRNTTALLPAGES</code></td><td>Print the title on all pages *</td><td>smallint</td></tr>
 <tr><td><code>GETSHWDETFILTER</code></td><td>Take the detail display from the filter *</td><td>smallint</td></tr>
-<tr><td><code>ENGINEVER</code></td><td>Report engine version *</td><td>int</td></tr>
+<tr><td><code>ENGINEVER</code></td><td>Report engine version</td><td>int</td></tr>
 <tr><td><code>REPORTVER</code></td><td>Report version *</td><td>varchar</td></tr>
-<tr><td><code>DONTPRNTMSTRDETNOTEX</code></td><td>Do not print main lines without details *</td><td>smallint</td></tr>
+<tr><td><code>DONTPRNTMSTRDETNOTEX</code></td><td>Do not print main lines without details</td><td>smallint</td></tr>
 <tr><td><code>NAME</code></td><td>Name/description</td><td>varchar</td></tr>
 <tr><td><code>NAME_LNGLISTID</code></td><td>Report name language list ID *</td><td>int</td></tr>
 <tr><td><code>TITLE</code></td><td>Title</td><td>varchar</td></tr>
@@ -39,7 +39,7 @@
 <tr><td><code>DBTYPE</code></td><td>Database type *</td><td>smallint</td></tr>
 <tr><td><code>USERCANSORTGRP</code></td><td>User groups can sort *</td><td>smallint</td></tr>
 <tr><td><code>FLNAMEFORNAV</code></td><td>File name for navigation *</td><td>varchar</td></tr>
-<tr><td><code>LDATA</code></td><td>Binary data content *</td><td>image</td></tr>
+<tr><td><code>LDATA</code></td><td>Binary data content</td><td>image</td></tr>
 </tbody></table>
 <h2>Indexes</h2>
 <p>REPID</p>

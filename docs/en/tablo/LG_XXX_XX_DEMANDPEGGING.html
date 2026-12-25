@@ -26,7 +26,7 @@
 <tr><td><code>PARENTTYPE</code></td><td>Demand/source type (0=Manual 1=MPS 2=MRP)</td><td>smallint</td></tr>
 <tr><td><code>PARENTREF</code></td><td>MRPHEAD (subtype = 1 ==&gt;)</td><td>int</td></tr>
 <tr><td><code>CHILDTYPE</code></td><td>Demand fulfillment type (0=Purchase order; 1=Production order; 2=Warehouse transfer slip; 3=Fulfilled from stock)</td><td>smallint</td></tr>
-<tr><td><code>CHILDREF</code></td><td>Linked child line reference *</td><td>int</td></tr>
+<tr><td><code>CHILDREF</code></td><td>Linked child line reference</td><td>int</td></tr>
 <tr><td><code>ITEMALTER</code></td><td>Alternative material supply</td><td>smallint</td></tr>
 <tr><td><code>ITEMREF</code></td><td>Material reference</td><td>int</td></tr>
 <tr><td><code>UNITREF</code></td><td>Unit set logical reference</td><td>int</td></tr>
@@ -47,9 +47,9 @@
 <tr><td><code>PRICE</code></td><td>Price</td><td>float</td></tr>
 <tr><td><code>PROJECTREF</code></td><td>Project reference</td><td>int</td></tr>
 <tr><td><code>VARIANTREF</code></td><td>Variant reference</td><td>int</td></tr>
-<tr><td><code>MAINVARIANTREF</code></td><td>Main variant reference *</td><td>int</td></tr>
+<tr><td><code>MAINVARIANTREF</code></td><td>Main variant reference</td><td>int</td></tr>
 <tr><td><code>FICHETYPE</code></td><td>Slip type</td><td>smallint</td></tr>
-<tr><td><code>BOMTYPE</code></td><td>BOM type *</td><td>smallint</td></tr>
+<tr><td><code>BOMTYPE</code></td><td>BOM type</td><td>smallint</td></tr>
 </tbody></table>
 <p>System fields: <code>SITEID, RECSTATUS, ORGLOGICREF</code></p>
 <h2>Related tables</h2>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LG_XXX_CLCARD tablosu: Cari hesap kartları (alıcı ve satıcılar) | Logo Tiger</title>
-<meta name="description" content="Logo Tiger LG_XXX_CLCARD tablosu: Cari hesap kartları (alıcı ve satıcılar). 106 alanın Türkçe açıklaması ve tipi: LOGICALREF, ACTIVE, CARDTYPE, CODE, DEFINITION_, SPECODE.">
+<meta name="description" content="Logo Tiger LG_XXX_CLCARD tablosu: Cari hesap kartları (alıcı ve satıcılar). 211 alanın Türkçe açıklaması ve tipi: LOGICALREF, ACTIVE, CARDTYPE, CODE, DEFINITION_, SPECODE.">
 <link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_CLCARD.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_CLCARD.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_CLCARD.html">
@@ -57,77 +57,182 @@
 <tr><td><code>TEXTINC</code></td><td>Detay açıklama var (0: Hayır, 1: Evet)</td><td>smallint</td></tr>
 <tr><td><code>EDINO</code></td><td>Veri Aktarım No</td><td>varchar (25)</td></tr>
 <tr><td><code>TRADINGGRP</code></td><td>Ticari İşlem Grubu</td><td>varchar (17)</td></tr>
-<tr><td><code>PAYMENTPROC</code></td><td>Borç izleme (0: döviz (1; karma)) †</td><td>smallint</td></tr>
-<tr><td><code>CRATEDIFFPROC</code></td><td>Belirsiz †</td><td>smallint</td></tr>
-<tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil †</td><td>int</td></tr>
-<tr><td><code>PPGROUPCODE</code></td><td>Ödeme planı grup kodu †</td><td>varchar (11)</td></tr>
-<tr><td><code>PPGROUPREF</code></td><td>Ödeme Planları Grup referansı †</td><td>int</td></tr>
-<tr><td><code>TAXOFFCODE</code></td><td>Vergi dairesi kodu †</td><td>varchar (17)</td></tr>
-<tr><td><code>TOWNCODE</code></td><td>İlçe kodu †</td><td>varchar (13)</td></tr>
-<tr><td><code>TOWN</code></td><td>İlçe açıklaması †</td><td>varchar (51)</td></tr>
-<tr><td><code>DISTRICTCODE</code></td><td>Semt Kodu †</td><td>varchar (13)</td></tr>
-<tr><td><code>DISTRICT</code></td><td>Semt Açıklaması †</td><td>varchar (51)</td></tr>
-<tr><td><code>CITYCODE</code></td><td>Şehir Kodu †</td><td>varchar (13)</td></tr>
-<tr><td><code>COUNTRYCODE</code></td><td>Ülke Kodu †</td><td>varchar (13)</td></tr>
-<tr><td><code>ORDSENDMETHOD</code></td><td>Sipariş formu gönderim metodu †</td><td>smallint</td></tr>
-<tr><td><code>ORDSENDEMAILADDR</code></td><td>Sipariş formu gönderimi (e-mail adresi) †</td><td>varchar (31)</td></tr>
-<tr><td><code>ORDSENDFAXNR</code></td><td>Sipariş formu gönderimi (faks numarası) †</td><td>varchar (16)</td></tr>
-<tr><td><code>DSPSENDMETHOD</code></td><td>İrsaliye form gönderimi metodu †</td><td>smallint</td></tr>
-<tr><td><code>DSPSENDEMAILADDR</code></td><td>İrsaliye form gönderimi (e-mail adresi) †</td><td>varchar (31)</td></tr>
-<tr><td><code>DSPSENDFAXNR</code></td><td>İrsaliye form gönderimi (faks numarası) †</td><td>varchar (16)</td></tr>
-<tr><td><code>INVSENDMETHOD</code></td><td>Fatura Gönderim Metodu †</td><td>smallint</td></tr>
-<tr><td><code>INVSENDEMAILADDR</code></td><td>Fatura Gönderimi (E-Mail) †</td><td>varchar (31)</td></tr>
-<tr><td><code>INVSENDFAXNR</code></td><td>Fatura Gönderimi (Faks) †</td><td>varchar (16)</td></tr>
-<tr><td><code>SUBSCRIBERSTAT</code></td><td>Abone durumu †</td><td>smallint</td></tr>
-<tr><td><code>SUBSCRIBEREXT</code></td><td>Abone ek bilgi †</td><td>varchar (17)</td></tr>
-<tr><td><code>AUTOPAIDBANK</code></td><td>Otomatik Ödeme Banka Kodu †</td><td>varchar (25)</td></tr>
-<tr><td><code>PAYMENTTYPE</code></td><td>Ödeme türü †</td><td>smallint</td></tr>
-<tr><td><code>LASTSENDREMLEV</code></td><td>İhtar işlemleri seviyesi †</td><td>int</td></tr>
-<tr><td><code>EXTACCESSFLAGS</code></td><td>1. E-iş ortamında erişilebilir 2. Satış noktalarında erişilebilir †</td><td>int</td></tr>
-<tr><td><code>ORDSENDFORMAT</code></td><td>Sipariş formu gönderim formatı †</td><td>smallint</td></tr>
-<tr><td><code>DSPSENDFORMAT</code></td><td>İrsaliye Formu Gönderim Formatı †</td><td>smallint</td></tr>
-<tr><td><code>INVSENDFORMAT</code></td><td>Fatura Gönderim Formatı †</td><td>smallint</td></tr>
-<tr><td><code>REMSENDFORMAT</code></td><td>İhtar formu gönderim formatı †</td><td>smallint</td></tr>
-<tr><td><code>STORECREDITCARDNO</code></td><td>Mağaza kredi kartı num. †</td><td>varchar (17)</td></tr>
-<tr><td><code>CLORDFREQ</code></td><td>Sipariş sıklığı (gün) †</td><td>smallint</td></tr>
-<tr><td><code>ORDDAY</code></td><td>Sipariş Günleri †</td><td>smallint</td></tr>
-<tr><td><code>LOGOID</code></td><td>Logo ID †</td><td>varchar (25)</td></tr>
-<tr><td><code>LIDCONFIRMED</code></td><td>Logo ID Onaylansın mı? (Evet / Hayır) †</td><td>smallint</td></tr>
-<tr><td><code>EXPREGNO</code></td><td>İhracat Birlik Plaka Numarası †</td><td>varchar (25)</td></tr>
-<tr><td><code>EXPDOCNO</code></td><td>İhracat Belge Numarası †</td><td>varchar (25)</td></tr>
-<tr><td><code>EXPBUSTYPREF</code></td><td>İhracat liman izni †</td><td>int</td></tr>
-<tr><td><code>INVPRINTCNT</code></td><td>Fatura Basım Sayısı †</td><td>smallint</td></tr>
-<tr><td><code>PIECEORDINFLICT</code></td><td>Parçalı sipariş teslimatı †</td><td>smallint</td></tr>
-<tr><td><code>COLLECTINVOICING</code></td><td>Toplu Faturalama †</td><td>smallint</td></tr>
-<tr><td><code>EBUSDATASENDTYPE</code></td><td>E-İş Veri Gönderim Bilgileri †</td><td>smallint</td></tr>
-<tr><td><code>INISTATUSFLAGS</code></td><td>Banka Fişi Ve Satış Faturaları İçin Öndeğer †</td><td>int</td></tr>
-<tr><td><code>SLSORDERSTATUS</code></td><td>Cari hesaptan LDX aracılığıyla gelen sipariş hareketlerinin içeriye hangi statüde alınacağını belirler. †</td><td>smallint</td></tr>
-<tr><td><code>SLSORDERPRICE</code></td><td>Cari hesaptan LDX aracılığıyla gelen sipariş hareketlerinin içeriye hangi statüde alınacağını belirler. †</td><td>smallint</td></tr>
-<tr><td><code>LTRSENDMETHOD</code></td><td>Mektup Yollama Metodu †</td><td>smallint</td></tr>
-<tr><td><code>LTRSENDEMAILADDR</code></td><td>E-Posta Adresi †</td><td>varchar (31)</td></tr>
-<tr><td><code>LTRSENDFAXNR</code></td><td>Faks Numarası †</td><td>varchar (16)</td></tr>
-<tr><td><code>LTRSENDFORMAT</code></td><td>Mektup Yollama Formatı †</td><td>smallint</td></tr>
-<tr><td><code>IMAGEINC</code></td><td>Resim †</td><td>smallint</td></tr>
-<tr><td><code>CELLPHONE</code></td><td>GSM Nr. †</td><td>pstring</td></tr>
-<tr><td><code>SAMEITEMCODEUSE</code></td><td>Aynı malzeme kodları kullanılacak †</td><td>smallint</td></tr>
-<tr><td><code>STATECODE</code></td><td>Eyalet Kodu †</td><td>varchar (13)</td></tr>
-<tr><td><code>STATENAME</code></td><td>Eyalet İsmi †</td><td>varchar (41)</td></tr>
-<tr><td><code>WFLOWCRDREF</code></td><td>İş Akış Kartı Referansı †</td><td>int</td></tr>
-<tr><td><code>SPECODE2</code></td><td>Özel kod 2 ‡</td><td>varchar</td></tr>
-<tr><td><code>SPECODE3</code></td><td>Özel kod 3 ‡</td><td>varchar</td></tr>
-<tr><td><code>SPECODE4</code></td><td>Özel kod 4 ‡</td><td>varchar</td></tr>
-<tr><td><code>SPECODE5</code></td><td>Özel kod 5 ‡</td><td>varchar</td></tr>
-<tr><td><code>NAME</code></td><td>Ad (şahıs şirketi) ‡</td><td>varchar</td></tr>
-<tr><td><code>SURNAME</code></td><td>Soyadı (şahıs şirketi) ‡</td><td>varchar</td></tr>
-<tr><td><code>TCKNO</code></td><td>T.C. kimlik numarası ‡</td><td>varchar</td></tr>
-<tr><td><code>ISPERSCOMP</code></td><td>Şahıs şirketi (0: hayır, 1: evet; evet ise vergi numarası yerine TCKNO kullanılır) ‡</td><td>smallint</td></tr>
-<tr><td><code>ACCEPTEINV</code></td><td>e-Fatura mükellefi (0: hayır, 1: evet) ‡</td><td>smallint</td></tr>
-<tr><td><code>EMAILADDR2</code></td><td>E-posta adresi 2 ‡</td><td>varchar</td></tr>
-<tr><td><code>EMAILADDR3</code></td><td>E-posta adresi 3 ‡</td><td>varchar</td></tr>
-<tr><td><code>LONGITUDE</code></td><td>Boylam ‡</td><td>varchar</td></tr>
-<tr><td><code>LATITUTE</code></td><td>Enlem (alan adı veritabanında da böyle yazılır) ‡</td><td>varchar</td></tr>
+<tr><td><code>PAYMENTPROC</code></td><td>Borç izleme (0: döviz (1; karma))</td><td>smallint</td></tr>
+<tr><td><code>CRATEDIFFPROC</code></td><td>Belirsiz</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil</td><td>int</td></tr>
+<tr><td><code>PPGROUPCODE</code></td><td>Ödeme planı grup kodu</td><td>varchar (11)</td></tr>
+<tr><td><code>PPGROUPREF</code></td><td>Ödeme Planları Grup referansı</td><td>int</td></tr>
+<tr><td><code>TAXOFFCODE</code></td><td>Vergi dairesi kodu</td><td>varchar (17)</td></tr>
+<tr><td><code>TOWNCODE</code></td><td>İlçe kodu</td><td>varchar (13)</td></tr>
+<tr><td><code>TOWN</code></td><td>İlçe açıklaması</td><td>varchar (51)</td></tr>
+<tr><td><code>DISTRICTCODE</code></td><td>Semt Kodu</td><td>varchar (13)</td></tr>
+<tr><td><code>DISTRICT</code></td><td>Semt Açıklaması</td><td>varchar (51)</td></tr>
+<tr><td><code>CITYCODE</code></td><td>Şehir Kodu</td><td>varchar (13)</td></tr>
+<tr><td><code>COUNTRYCODE</code></td><td>Ülke Kodu</td><td>varchar (13)</td></tr>
+<tr><td><code>ORDSENDMETHOD</code></td><td>Sipariş formu gönderim metodu</td><td>smallint</td></tr>
+<tr><td><code>ORDSENDEMAILADDR</code></td><td>Sipariş formu gönderimi (e-mail adresi)</td><td>varchar (31)</td></tr>
+<tr><td><code>ORDSENDFAXNR</code></td><td>Sipariş formu gönderimi (faks numarası)</td><td>varchar (16)</td></tr>
+<tr><td><code>DSPSENDMETHOD</code></td><td>İrsaliye form gönderimi metodu</td><td>smallint</td></tr>
+<tr><td><code>DSPSENDEMAILADDR</code></td><td>İrsaliye form gönderimi (e-mail adresi)</td><td>varchar (31)</td></tr>
+<tr><td><code>DSPSENDFAXNR</code></td><td>İrsaliye form gönderimi (faks numarası)</td><td>varchar (16)</td></tr>
+<tr><td><code>INVSENDMETHOD</code></td><td>Fatura Gönderim Metodu</td><td>smallint</td></tr>
+<tr><td><code>INVSENDEMAILADDR</code></td><td>Fatura Gönderimi (E-Mail)</td><td>varchar (31)</td></tr>
+<tr><td><code>INVSENDFAXNR</code></td><td>Fatura Gönderimi (Faks)</td><td>varchar (16)</td></tr>
+<tr><td><code>SUBSCRIBERSTAT</code></td><td>Abone durumu</td><td>smallint</td></tr>
+<tr><td><code>SUBSCRIBEREXT</code></td><td>Abone ek bilgi</td><td>varchar (17)</td></tr>
+<tr><td><code>AUTOPAIDBANK</code></td><td>Otomatik Ödeme Banka Kodu</td><td>varchar (25)</td></tr>
+<tr><td><code>PAYMENTTYPE</code></td><td>Ödeme türü</td><td>smallint</td></tr>
+<tr><td><code>LASTSENDREMLEV</code></td><td>İhtar işlemleri seviyesi</td><td>int</td></tr>
+<tr><td><code>EXTACCESSFLAGS</code></td><td>1. E-iş ortamında erişilebilir 2. Satış noktalarında erişilebilir</td><td>int</td></tr>
+<tr><td><code>ORDSENDFORMAT</code></td><td>Sipariş formu gönderim formatı</td><td>smallint</td></tr>
+<tr><td><code>DSPSENDFORMAT</code></td><td>İrsaliye Formu Gönderim Formatı</td><td>smallint</td></tr>
+<tr><td><code>INVSENDFORMAT</code></td><td>Fatura Gönderim Formatı</td><td>smallint</td></tr>
+<tr><td><code>REMSENDFORMAT</code></td><td>İhtar formu gönderim formatı</td><td>smallint</td></tr>
+<tr><td><code>STORECREDITCARDNO</code></td><td>Mağaza kredi kartı num.</td><td>varchar (17)</td></tr>
+<tr><td><code>CLORDFREQ</code></td><td>Sipariş sıklığı (gün)</td><td>smallint</td></tr>
+<tr><td><code>ORDDAY</code></td><td>Sipariş Günleri</td><td>smallint</td></tr>
+<tr><td><code>LOGOID</code></td><td>Logo ID</td><td>varchar (25)</td></tr>
+<tr><td><code>LIDCONFIRMED</code></td><td>Logo ID Onaylansın mı? (Evet / Hayır)</td><td>smallint</td></tr>
+<tr><td><code>EXPREGNO</code></td><td>İhracat Birlik Plaka Numarası</td><td>varchar (25)</td></tr>
+<tr><td><code>EXPDOCNO</code></td><td>İhracat Belge Numarası</td><td>varchar (25)</td></tr>
+<tr><td><code>EXPBUSTYPREF</code></td><td>İhracat liman izni</td><td>int</td></tr>
+<tr><td><code>INVPRINTCNT</code></td><td>Fatura Basım Sayısı</td><td>smallint</td></tr>
+<tr><td><code>PIECEORDINFLICT</code></td><td>Parçalı sipariş teslimatı</td><td>smallint</td></tr>
+<tr><td><code>COLLECTINVOICING</code></td><td>Toplu Faturalama</td><td>smallint</td></tr>
+<tr><td><code>EBUSDATASENDTYPE</code></td><td>E-İş Veri Gönderim Bilgileri</td><td>smallint</td></tr>
+<tr><td><code>INISTATUSFLAGS</code></td><td>Banka Fişi Ve Satış Faturaları İçin Öndeğer</td><td>int</td></tr>
+<tr><td><code>SLSORDERSTATUS</code></td><td>Cari hesaptan LDX aracılığıyla gelen sipariş hareketlerinin içeriye hangi statüde alınacağını belirler.</td><td>smallint</td></tr>
+<tr><td><code>SLSORDERPRICE</code></td><td>Cari hesaptan LDX aracılığıyla gelen sipariş hareketlerinin içeriye hangi statüde alınacağını belirler.</td><td>smallint</td></tr>
+<tr><td><code>LTRSENDMETHOD</code></td><td>Mektup Yollama Metodu</td><td>smallint</td></tr>
+<tr><td><code>LTRSENDEMAILADDR</code></td><td>E-Posta Adresi</td><td>varchar (31)</td></tr>
+<tr><td><code>LTRSENDFAXNR</code></td><td>Faks Numarası</td><td>varchar (16)</td></tr>
+<tr><td><code>LTRSENDFORMAT</code></td><td>Mektup Yollama Formatı</td><td>smallint</td></tr>
+<tr><td><code>IMAGEINC</code></td><td>Resim</td><td>smallint</td></tr>
+<tr><td><code>CELLPHONE</code></td><td>GSM Nr.</td><td>pstring</td></tr>
+<tr><td><code>SAMEITEMCODEUSE</code></td><td>Aynı malzeme kodları kullanılacak</td><td>smallint</td></tr>
+<tr><td><code>STATECODE</code></td><td>Eyalet Kodu</td><td>varchar (13)</td></tr>
+<tr><td><code>STATENAME</code></td><td>Eyalet İsmi</td><td>varchar (41)</td></tr>
+<tr><td><code>WFLOWCRDREF</code></td><td>İş Akış Kartı Referansı</td><td>int</td></tr>
+<tr><td><code>SPECODE2</code></td><td>Özel kod 2</td><td>varchar</td></tr>
+<tr><td><code>SPECODE3</code></td><td>Özel kod 3</td><td>varchar</td></tr>
+<tr><td><code>SPECODE4</code></td><td>Özel kod 4</td><td>varchar</td></tr>
+<tr><td><code>SPECODE5</code></td><td>Özel kod 5</td><td>varchar</td></tr>
+<tr><td><code>NAME</code></td><td>Ad (şahıs şirketi)</td><td>varchar</td></tr>
+<tr><td><code>SURNAME</code></td><td>Soyadı (şahıs şirketi)</td><td>varchar</td></tr>
+<tr><td><code>TCKNO</code></td><td>T.C. kimlik numarası</td><td>varchar</td></tr>
+<tr><td><code>ISPERSCOMP</code></td><td>Şahıs şirketi (0: hayır, 1: evet; evet ise vergi numarası yerine TCKNO kullanılır)</td><td>smallint</td></tr>
+<tr><td><code>ACCEPTEINV</code></td><td>e-Fatura mükellefi (0: hayır, 1: evet)</td><td>smallint</td></tr>
+<tr><td><code>EMAILADDR2</code></td><td>E-posta adresi 2</td><td>varchar</td></tr>
+<tr><td><code>EMAILADDR3</code></td><td>E-posta adresi 3</td><td>varchar</td></tr>
+<tr><td><code>LONGITUDE</code></td><td>Boylam</td><td>varchar</td></tr>
+<tr><td><code>LATITUTE</code></td><td>Enlem (alan adı veritabanında da böyle yazılır)</td><td>varchar</td></tr>
+<tr><td><code>PARENTCLREF</code></td><td>Ana cari hesap referansı</td><td>int</td></tr>
+<tr><td><code>TELCODES1</code></td><td>Telefon alan kodu 1</td><td>varchar (9)</td></tr>
+<tr><td><code>TELCODES2</code></td><td>Telefon alan kodu 2</td><td>varchar (9)</td></tr>
+<tr><td><code>FAXCODE</code></td><td>Faks alan kodu</td><td>varchar (9)</td></tr>
+<tr><td><code>PURCHBRWS</code></td><td>Satınalmada kullanılır</td><td>smallint</td></tr>
+<tr><td><code>SALESBRWS</code></td><td>Satış ve dağıtımda kullanılır</td><td>smallint</td></tr>
+<tr><td><code>IMPBRWS</code></td><td>İthalatta kullanılır</td><td>smallint</td></tr>
+<tr><td><code>EXPBRWS</code></td><td>İhracatta kullanılır</td><td>smallint</td></tr>
+<tr><td><code>FINBRWS</code></td><td>Finansta kullanılır</td><td>smallint</td></tr>
+<tr><td><code>GRPFIRMNR</code></td><td>Grup şirketi firma numarası</td><td>smallint</td></tr>
+<tr><td><code>OFFSENDMETHOD</code></td><td>Teklif formu gönderim yöntemi</td><td>smallint</td></tr>
+<tr><td><code>OFFSENDEMAILADDR</code></td><td>Teklif formu gönderimi e-posta adresi</td><td>varchar (251)</td></tr>
+<tr><td><code>OFFSENDFAXNR</code></td><td>Teklif formu gönderimi faks numarası</td><td>varchar (16)</td></tr>
+<tr><td><code>OFFSENDFORMAT</code></td><td>Teklif formu gönderim formatı</td><td>smallint</td></tr>
+<tr><td><code>BANKNAMES1 … BANKNAMES7</code></td><td>Banka adı (7 alan)</td><td>varchar (51)</td></tr>
+<tr><td><code>BANKIBANS1 … BANKIBANS7</code></td><td>Banka hesabı IBAN numarası (7 alan)</td><td>varchar (51)</td></tr>
+<tr><td><code>EXTSENDMETHOD</code></td><td>Ekstre form gönderimi metodu</td><td>smallint</td></tr>
+<tr><td><code>EXTSENDEMAILADDR</code></td><td>Ekstre form gönderimi (e-posta adresi)</td><td>varchar (251)</td></tr>
+<tr><td><code>EXTSENDFAXNR</code></td><td>Ekstre form gönderimi (faks numarası)</td><td>varchar (16)</td></tr>
+<tr><td><code>EXTSENDFORMAT</code></td><td>Ekstre formu gönderim formatı</td><td>smallint</td></tr>
+<tr><td><code>BANKBICS1 … BANKBICS7</code></td><td>Banka BIC kodu (7 alan)</td><td>varchar (25)</td></tr>
+<tr><td><code>INCHARGE2</code></td><td>İlgili kişi 2</td><td>varchar (41)</td></tr>
+<tr><td><code>INCHARGE3</code></td><td>İlgili kişi 3</td><td>varchar (41)</td></tr>
+<tr><td><code>PROFILEID</code></td><td>E-Fatura profili</td><td>smallint</td></tr>
+<tr><td><code>BANKBCURRENCY1 … BANKBCURRENCY7</code></td><td>Banka hesabı döviz türü (7 alan)</td><td>varchar (4)</td></tr>
+<tr><td><code>SHIPBEGTIME1</code></td><td>Sevkiyat başlangıç saati 1</td><td>int</td></tr>
+<tr><td><code>SHIPBEGTIME2</code></td><td>Sevkiyat başlangıç saati 2</td><td>int</td></tr>
+<tr><td><code>SHIPBEGTIME3</code></td><td>Sevkiyat başlangıç saati 3</td><td>int</td></tr>
+<tr><td><code>SHIPENDTIME1</code></td><td>Sevkiyat bitiş saati 1</td><td>int</td></tr>
+<tr><td><code>SHIPENDTIME2</code></td><td>Sevkiyat bitiş saati 2</td><td>int</td></tr>
+<tr><td><code>SHIPENDTIME3</code></td><td>Sevkiyat bitiş saati 3</td><td>int</td></tr>
+<tr><td><code>DBSLIMIT1 … DBSLIMIT7</code></td><td>DBS limiti (7 alan)</td><td>float</td></tr>
+<tr><td><code>DBSTOTAL1 … DBSTOTAL7</code></td><td>DBS toplamı (7 alan)</td><td>float</td></tr>
+<tr><td><code>DBSBANKNO1 … DBSBANKNO7</code></td><td>DBS banka numarası (7 alan)</td><td>smallint</td></tr>
+<tr><td><code>DBSRISKCNTRL1 … DBSRISKCNTRL7</code></td><td>DBS risk kontrolü (7 alan)</td><td>smallint</td></tr>
+<tr><td><code>DBSBANKCURRENCY1 … DBSBANKCURRENCY7</code></td><td>DBS döviz türü (7 alan)</td><td>smallint</td></tr>
+<tr><td><code>BANKCORRPACC1 … BANKCORRPACC7</code></td><td>Banka muhabir hesabı (7 alan)</td><td>varchar (51)</td></tr>
+<tr><td><code>BANKVOEN1 … BANKVOEN7</code></td><td>Banka VÖEN numarası (7 alan)</td><td>varchar (51)</td></tr>
+<tr><td><code>DEFINITION2</code></td><td>Cari hesap unvanı 2</td><td>varchar (201)</td></tr>
+<tr><td><code>TELEXTNUMS1</code></td><td>Telefon dahili numarası 1</td><td>varchar (9)</td></tr>
+<tr><td><code>TELEXTNUMS2</code></td><td>Telefon dahili numarası 2</td><td>varchar (9)</td></tr>
+<tr><td><code>FAXEXTNUM</code></td><td>Faks dahili numarası</td><td>varchar (9)</td></tr>
+<tr><td><code>FACEBOOKURL</code></td><td>Facebook adresi</td><td>varchar (121)</td></tr>
+<tr><td><code>TWITTERURL</code></td><td>Twitter adresi</td><td>varchar (121)</td></tr>
+<tr><td><code>APPLEID</code></td><td>Apple kimliği</td><td>varchar (121)</td></tr>
+<tr><td><code>SKYPEID</code></td><td>Skype kimliği</td><td>varchar (121)</td></tr>
+<tr><td><code>GLOBALID</code></td><td>Global kimlik</td><td>varchar (51)</td></tr>
+<tr><td><code>POSTLABELCODE</code></td><td>E-Fatura posta kutusu etiketi</td><td>varchar (101)</td></tr>
+<tr><td><code>SENDERLABELCODE</code></td><td>E-Fatura gönderici birim etiketi</td><td>varchar (101)</td></tr>
+<tr><td><code>DEFBNACCREF</code></td><td>Varsayılan banka hesabı referansı</td><td>int</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Proje referansı</td><td>int</td></tr>
+<tr><td><code>SENDMOD</code></td><td>Gönderim şekli</td><td>smallint</td></tr>
+<tr><td><code>CURRATETYPE</code></td><td>Kur türü</td><td>smallint</td></tr>
+<tr><td><code>INSTEADOFDESP</code></td><td>İrsaliye yerine geçer</td><td>smallint</td></tr>
+<tr><td><code>FBSSENDMETHOD</code></td><td>BS formu gönderimi metodu</td><td>smallint</td></tr>
+<tr><td><code>FBSSENDEMAILADDR</code></td><td>BS formu gönderimi (e-posta adresi)</td><td>varchar (251)</td></tr>
+<tr><td><code>FBSSENDFORMAT</code></td><td>BS formu gönderim formatı</td><td>smallint</td></tr>
+<tr><td><code>FBSSENDFAXNR</code></td><td>BS formu gönderimi (faks numarası)</td><td>varchar (16)</td></tr>
+<tr><td><code>FBASENDMETHOD</code></td><td>BA formu gönderimi metodu</td><td>smallint</td></tr>
+<tr><td><code>FBASENDEMAILADDR</code></td><td>BA formu gönderimi (e-posta adresi)</td><td>varchar (251)</td></tr>
+<tr><td><code>FBASENDFORMAT</code></td><td>BA formu gönderim formatı</td><td>smallint</td></tr>
+<tr><td><code>FBASENDFAXNR</code></td><td>BA formu gönderimi (faks numarası)</td><td>varchar (16)</td></tr>
+<tr><td><code>SECTORMAINREF</code></td><td>Ana sektör referansı</td><td>int</td></tr>
+<tr><td><code>SECTORSUBREF</code></td><td>Alt sektör referansı</td><td>int</td></tr>
+<tr><td><code>EARCEMAILADDR1</code></td><td>E-Arşiv e-posta adresi 1</td><td>varchar (251)</td></tr>
+<tr><td><code>EARCEMAILADDR2</code></td><td>E-Arşiv e-posta adresi 2</td><td>varchar (251)</td></tr>
+<tr><td><code>EARCEMAILADDR3</code></td><td>E-Arşiv e-posta adresi 3</td><td>varchar (251)</td></tr>
+<tr><td><code>FACTORYDIVNR</code></td><td>Fabrika işyeri numarası</td><td>smallint</td></tr>
+<tr><td><code>FACTORYNR</code></td><td>Fabrika numarası</td><td>smallint</td></tr>
+<tr><td><code>ACCEPTEDESP</code></td><td>E-İrsaliye kullanıcısı</td><td>smallint</td></tr>
+<tr><td><code>PROFILEIDDESP</code></td><td>E-İrsaliye profili</td><td>smallint</td></tr>
+<tr><td><code>POSTLABELCODEDESP</code></td><td>E-İrsaliye posta kutusu etiketi</td><td>varchar (101)</td></tr>
+<tr><td><code>SENDERLABELCODEDESP</code></td><td>E-İrsaliye gönderici birim etiketi</td><td>varchar (101)</td></tr>
+<tr><td><code>EXIMSENDEMAILADDR</code></td><td>İthalat/ihracat form gönderimi (e-posta adresi)</td><td>varchar (251)</td></tr>
+<tr><td><code>EXIMSENDMETHOD</code></td><td>İthalat/ihracat form gönderimi metodu</td><td>smallint</td></tr>
+<tr><td><code>EXIMSENDFAXNR</code></td><td>İthalat/ihracat form gönderimi (faks numarası)</td><td>varchar (16)</td></tr>
+<tr><td><code>EXIMSENDFORMAT</code></td><td>İthalat/ihracat formu gönderim formatı</td><td>smallint</td></tr>
+<tr><td><code>KVKKANONYDATE</code></td><td>KVKK anonimleştirme tarihi</td><td>datetime</td></tr>
+<tr><td><code>KVKKBEGDATE</code></td><td>KVKK izin başlangıç tarihi</td><td>datetime</td></tr>
+<tr><td><code>KVKKPERMSTATUS</code></td><td>KVKK izin durumu</td><td>smallint</td></tr>
+<tr><td><code>KVKKENDDATE</code></td><td>KVKK izin bitiş tarihi</td><td>datetime</td></tr>
+<tr><td><code>KVKKANONYSTATUS</code></td><td>KVKK anonimleştirme durumu</td><td>smallint</td></tr>
+<tr><td><code>KVKKCANCELDATE</code></td><td>KVKK izin iptal tarihi</td><td>datetime</td></tr>
+<tr><td><code>EXIMPAYTYPREF</code></td><td>Dış ticaret ödeme şekli referansı</td><td>int</td></tr>
+<tr><td><code>EXIMCUSTOMREF</code></td><td>Gümrük referansı</td><td>int</td></tr>
+<tr><td><code>EXIMFRGHTCLREF</code></td><td>Nakliyeci cari hesap referansı</td><td>int</td></tr>
+<tr><td><code>DISPPRINTCNT</code></td><td>İrsaliye basım sayısı</td><td>smallint</td></tr>
+<tr><td><code>ORDPRINTCNT</code></td><td>Sipariş basım sayısı</td><td>smallint</td></tr>
+<tr><td><code>EXIMREGTYPREF</code></td><td>Rejim türü referansı</td><td>int</td></tr>
+<tr><td><code>EXIMNTFYCLREF</code></td><td>İhbar edilecek (notify) cari hesap referansı</td><td>int</td></tr>
+<tr><td><code>EXIMCNSLTCLREF</code></td><td>Gümrük müşaviri cari hesap referansı</td><td>int</td></tr>
+<tr><td><code>INCHTELCODES2</code></td><td>2. ilgili kişi telefon alan kodu</td><td>varchar (9)</td></tr>
+<tr><td><code>INCHTELCODES3</code></td><td>3. ilgili kişi telefon alan kodu</td><td>varchar (9)</td></tr>
+<tr><td><code>INCHTELCODES1</code></td><td>1. ilgili kişi telefon alan kodu</td><td>varchar (9)</td></tr>
+<tr><td><code>INCHTELNRS1</code></td><td>1. ilgili kişi telefon numarası</td><td>varchar (51)</td></tr>
+<tr><td><code>INCHTELNRS2</code></td><td>2. ilgili kişi telefon numarası</td><td>varchar (51)</td></tr>
+<tr><td><code>INCHTELNRS3</code></td><td>3. ilgili kişi telefon numarası</td><td>varchar (51)</td></tr>
+<tr><td><code>INCHTELEXTNUMS3</code></td><td>3. ilgili kişi dahili telefon numarası</td><td>varchar (9)</td></tr>
+<tr><td><code>INCHTELEXTNUMS1</code></td><td>1. ilgili kişi dahili telefon numarası</td><td>varchar (9)</td></tr>
+<tr><td><code>INCHTELEXTNUMS2</code></td><td>2. ilgili kişi dahili telefon numarası</td><td>varchar (9)</td></tr>
+<tr><td><code>INSTAGRAMURL</code></td><td>Instagram adresi</td><td>varchar (121)</td></tr>
+<tr><td><code>LINKEDINURL</code></td><td>LinkedIn adresi</td><td>varchar (121)</td></tr>
+<tr><td><code>WHATSAPPID</code></td><td>WhatsApp kimliği</td><td>varchar (121)</td></tr>
+<tr><td><code>COMMRECORDNO</code></td><td>Ticaret sicil numarası</td><td>varchar (33)</td></tr>
+<tr><td><code>MERSISNO</code></td><td>MERSİS numarası</td><td>varchar (17)</td></tr>
 </tbody></table>
-<p>Sistem alanları: <code>SITEID, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, RECSTATUS</code></p>
+<p>Sistem alanları: <code>SITEID, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, RECSTATUS, ORGLOGOID, GUID</code></p>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>PAYMENTREF</code></td><td><a href="LG_XXX_PAYPLANS.html"><code>LG_XXX_PAYPLANS</code></a></td><td></td></tr>

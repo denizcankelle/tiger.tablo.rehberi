@@ -4,16 +4,16 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`LG_XXX_XX_PRDCOST`](#lg_xxx_xx_prdcost) | Maliyet dönemi kapama kayıtları | 20 |
-| [`LG_XXX_XX_STLINECOST`](#lg_xxx_xx_stlinecost) | Malzeme hareketlerinin maliyet bileşenleri * | 32 |
+| [`LG_XXX_XX_PRDCOST`](#lg_xxx_xx_prdcost) | Maliyet dönemi kapama kayıtları | 21 |
+| [`LG_XXX_XX_STLINECOST`](#lg_xxx_xx_stlinecost) | Malzeme hareketlerinin maliyet bileşenleri | 32 |
 | [`LG_XXX_STDCOST`](#lg_xxx_stdcost) | Kaynakların standart maliyetleri | 22 |
 | [`LG_XXX_STDCOSTPERIOD`](#lg_xxx_stdcostperiod) | Standart maliyet dönemleri | 9 |
 | [`LG_XXX_STDUNITCOST`](#lg_xxx_stdunitcost) | Standart birim maliyetler | 15 |
 | [`LG_XXX_STDBOMCOST`](#lg_xxx_stdbomcost) | Standart reçete maliyetleri | 78 |
-| [`LG_XXX_DISPLINECOST`](#lg_xxx_displinecost) | İş emri maliyetleri * | 37 |
-| [`LG_XXX_XX_COSTDISTFC`](#lg_xxx_xx_costdistfc) | Maliyet dağıtım fişleri * | 32 |
-| [`LG_XXX_XX_COSTDISTLN`](#lg_xxx_xx_costdistln) | Maliyet dağıtım satırları * | 19 |
-| [`LG_XXX_XX_COSTDISTPEG`](#lg_xxx_xx_costdistpeg) | Dağıtılan maliyetlerin hareket bağlantıları * | 35 |
+| [`LG_XXX_DISPLINECOST`](#lg_xxx_displinecost) | İş emri maliyetleri | 37 |
+| [`LG_XXX_XX_COSTDISTFC`](#lg_xxx_xx_costdistfc) | Maliyet dağıtım fişleri | 32 |
+| [`LG_XXX_XX_COSTDISTLN`](#lg_xxx_xx_costdistln) | Maliyet dağıtım satırları | 19 |
+| [`LG_XXX_XX_COSTDISTPEG`](#lg_xxx_xx_costdistpeg) | Dağıtılan maliyetlerin hareket bağlantıları | 35 |
 | [`LG_XXX_UCOSTCONTROL`](#lg_xxx_ucostcontrol) | Maliyet kontrol tanımları * | 9 |
 | [`LG_XXX_OVERHEADS`](#lg_xxx_overheads) | Genel gider kartları | 33 |
 | [`LG_XXX_OVRHDACCREF`](#lg_xxx_ovrhdaccref) | Genel gider ve muhasebe hesabı bağlantıları | 4 |
@@ -29,7 +29,7 @@
 | [`LG_XXX_XX_REFLECTASGN`](#lg_xxx_xx_reflectasgn) | Yansıtma ve muhasebe fişi bağlantıları | 8 |
 | [`LG_XXX_AVGCURRS`](#lg_xxx_avgcurrs) | Dönemlik ortalama kurlar | 4 |
 | [`LG_XXX_FAANNCOST`](#lg_xxx_faanncost) | Sabit kıymetlerin yıllık maliyetleri | 6 |
-| [`LG_XXX_XX_STLNINFCOEF`](#lg_xxx_xx_stlninfcoef) | Malzeme hareketlerinin enflasyon düzeltme katsayıları * | 19 |
+| [`LG_XXX_XX_STLNINFCOEF`](#lg_xxx_xx_stlninfcoef) | Malzeme hareketlerinin enflasyon düzeltme katsayıları | 19 |
 | [`LG_XXX_ROFMMAIN`](#lg_xxx_rofmmain) | Reel olmayan finansman maliyeti (ROFM) başlıkları * | 14 |
 | [`LG_XXX_ROFMSUB`](#lg_xxx_rofmsub) | Reel olmayan finansman maliyeti (ROFM) satırları * | 8 |
 
@@ -59,10 +59,11 @@ Maliyet dönemi kapama kayıtları
 | `TOTDIFFVAL` | float |  | Fiyat farkı miktarı |
 | `TOTDIFFCURR` | float |  | RD fiyat farkı tutarı |
 | `MAINUNITREF` | int |  | Ana Birim referansı |
-| `TOTATAXVAL` | float |  | Ek Vergi Toplamı † |
-| `TOTATAXCURR` | float |  | Ek Vergi Toplamı (Raporlama Dövizi) † |
-| `TOTINF` | float |  | Toplam enflasyon değeri † |
-| `TOTDIFFINF` | float |  | Toplam fiyat farkı endeks değeri † |
+| `TOTATAXVAL` | float |  | Ek Vergi Toplamı |
+| `TOTATAXCURR` | float |  | Ek Vergi Toplamı (Raporlama Dövizi) |
+| `TOTINF` | float |  | Toplam enflasyon değeri |
+| `TOTDIFFINF` | float |  | Toplam fiyat farkı endeks değeri |
+| `VARIANTREF` | int |  | Varyant referansı |
 
 **İlişkiler**
 
@@ -76,7 +77,7 @@ Maliyet dönemi kapama kayıtları
 
 ## LG_XXX_XX_STLINECOST
 
-Malzeme hareketlerinin maliyet bileşenleri *
+Malzeme hareketlerinin maliyet bileşenleri
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -231,12 +232,12 @@ Standart reçete maliyetleri
 | `STDUNITCOSTTRCURR` | float |  | Standart birim maliyeti (İD) |
 | `STDUNITCOSTREPCURR` | float |  | Standart birim maliyeti (RD) |
 | `VARIANTREF` | int |  | Varyant referansı |
-| `STDOVHDCOSTLOCAL2` … `STDOVHDCOSTLOCAL10` | float |  | Standart genel gider (yerel para) * (9 alan) |
-| `STDOVHDCOSTTRCURR2` … `STDOVHDCOSTTRCURR10` | float |  | Standart genel gider (işlem dövizi) * (9 alan) |
-| `STDOVHDCOSTREPCURR2` … `STDOVHDCOSTREPCURR10` | float |  | Standart genel gider (RD) * (9 alan) |
-| `OVHDCOSTFORMULA2` … `OVHDCOSTFORMULA10` | varchar |  | Genel gider maliyet formülü * (9 alan) |
-| `OVHDCOSTREPFORMULA2` … `OVHDCOSTREPFORMULA10` | varchar |  | Genel gider maliyet formülü (RD) * (9 alan) |
-| `BOMTYPE` | smallint |  | Reçete türü * |
+| `STDOVHDCOSTLOCAL2` … `STDOVHDCOSTLOCAL10` | float |  | Standart genel gider (yerel para) (9 alan) |
+| `STDOVHDCOSTTRCURR2` … `STDOVHDCOSTTRCURR10` | float |  | Standart genel gider (işlem dövizi) (9 alan) |
+| `STDOVHDCOSTREPCURR2` … `STDOVHDCOSTREPCURR10` | float |  | Standart genel gider (RD) (9 alan) |
+| `OVHDCOSTFORMULA2` … `OVHDCOSTFORMULA10` | varchar |  | Genel gider maliyet formülü (9 alan) |
+| `OVHDCOSTREPFORMULA2` … `OVHDCOSTREPFORMULA10` | varchar |  | Genel gider maliyet formülü (RD) (9 alan) |
+| `BOMTYPE` | smallint |  | Reçete türü |
 | `AMOUNT` | float |  | Miktar/tutar |
 | `UOMREF` | int |  | Birim referansı |
 
@@ -256,7 +257,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
 ## LG_XXX_DISPLINECOST
 
-İş emri maliyetleri *
+İş emri maliyetleri
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -269,27 +270,27 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 | `DISPLINEREF` | int |  | İş emri referansı |
 | `PRDREF` | int |  | Dönem referansı * |
 | `COSTTYPE` | smallint |  | Maliyet türü * |
-| `MATERIALCOST` | float |  | Malzeme maliyeti * |
-| `EQUIPTCOST` | float |  | Ekipman maliyeti * |
-| `WSCOST` | float |  | İş istasyonu maliyeti * |
-| `LABORCOST` | float |  | İşçilik maliyeti * |
-| `OVERHCOST` | float |  | Genel gider maliyeti * |
-| `TOTALCOST` | float |  | Toplam maliyet * |
-| `MATERIALRPCOST` | float |  | Malzeme maliyeti (RD) * |
-| `EQUIPTRPCOST` | float |  | Ekipman maliyeti (RD) * |
-| `WSRPCOST` | float |  | İş istasyonu maliyeti (RD) * |
-| `LABORRPCOST` | float |  | İşçilik maliyeti (RD) * |
-| `OVERHRPCOST` | float |  | Genel gider maliyeti (RD) * |
-| `TOTALRPCOST` | float |  | Toplam maliyet (RD) * |
-| `OVERHCOSTG1` … `OVERHCOSTG10` | float |  | Genel gider maliyeti, grup * (10 alan) |
-| `OVERHRPCOSTG1` … `OVERHRPCOSTG10` | float |  | Genel gider maliyeti, grup (RD) * (10 alan) |
+| `MATERIALCOST` | float |  | Malzeme maliyeti |
+| `EQUIPTCOST` | float |  | Ekipman maliyeti |
+| `WSCOST` | float |  | İş istasyonu maliyeti |
+| `LABORCOST` | float |  | İşçilik maliyeti |
+| `OVERHCOST` | float |  | Genel gider maliyeti |
+| `TOTALCOST` | float |  | Toplam maliyet |
+| `MATERIALRPCOST` | float |  | Malzeme maliyeti (RD) |
+| `EQUIPTRPCOST` | float |  | Ekipman maliyeti (RD) |
+| `WSRPCOST` | float |  | İş istasyonu maliyeti (RD) |
+| `LABORRPCOST` | float |  | İşçilik maliyeti (RD) |
+| `OVERHRPCOST` | float |  | Genel gider maliyeti (RD) |
+| `TOTALRPCOST` | float |  | Toplam maliyet (RD) |
+| `OVERHCOSTG1` … `OVERHCOSTG10` | float |  | Genel gider maliyeti, grup (10 alan) |
+| `OVERHRPCOSTG1` … `OVERHRPCOSTG10` | float |  | Genel gider maliyeti, grup (RD) (10 alan) |
 
 **İndeksler:** `DISPLINEREF` + `PRDREF`; `DISPLINEREF` + `PRDREF` + `COSTTYPE`; `DISPLINEREF` + `COSTTYPE`; `PRODORDREF` + `DISPLINEREF` + `PRDREF` + `COSTTYPE`
 
 
 ## LG_XXX_XX_COSTDISTFC
 
-Maliyet dağıtım fişleri *
+Maliyet dağıtım fişleri
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -313,8 +314,8 @@ Maliyet dağıtım fişleri *
 | `APPROVEDATE` | datetime |  | Kilit/onay tarihi |
 | `TRCODE` | smallint |  | Hareket türü |
 | `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
-| `PARENTFCTYPE` | smallint |  | Üst fiş türü * |
-| `PARENTFCREF` | int |  | Üst fiş referansı * |
+| `PARENTFCTYPE` | smallint |  | Üst fiş türü |
+| `PARENTFCREF` | int |  | Üst fiş referansı |
 | `PROJECTREF` | int |  | Proje Referansı |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
@@ -324,7 +325,7 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 
 ## LG_XXX_XX_COSTDISTLN
 
-Maliyet dağıtım satırları *
+Maliyet dağıtım satırları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -336,7 +337,7 @@ Maliyet dağıtım satırları *
 | `SRVREF` | int |  | Hizmet Kartları referansı |
 | `DATE_` | datetime |  | Tarih |
 | `FTIME` | int |  | Saat |
-| `COSTDISTFCREF` | int |  | Maliyet dağıtım fişi referansı * |
+| `COSTDISTFCREF` | int |  | Maliyet dağıtım fişi referansı |
 | `SRVFICHEREF` | int |  | Hizmet fişi referansı * |
 | `SRVTRANSREF` | int |  | Malzeme Hareketleri referansı |
 | `LINENR` | smallint |  | Satır numarası |
@@ -346,7 +347,7 @@ Maliyet dağıtım satırları *
 | `SRVCENTERREF` | int |  | Masraf Merkezi Referansı |
 | `WFSTATUS` | int |  | İş akışı durumu |
 | `TRCODE` | smallint |  | Hareket türü |
-| `DISTTOTALUFRS` | float |  | Dağıtılan toplam (UFRS) * |
+| `DISTTOTALUFRS` | float |  | Dağıtılan toplam (UFRS) |
 | `FICHETYPE` | smallint |  | Fiş Türü |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
@@ -356,7 +357,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
 ## LG_XXX_XX_COSTDISTPEG
 
-Dağıtılan maliyetlerin hareket bağlantıları *
+Dağıtılan maliyetlerin hareket bağlantıları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -365,8 +366,8 @@ Dağıtılan maliyetlerin hareket bağlantıları *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `COSTDISTFCREF` | int |  | Maliyet dağıtım fişi referansı * |
-| `COSTDISTLNREF` | int |  | Maliyet dağıtım satırı referansı * |
+| `COSTDISTFCREF` | int |  | Maliyet dağıtım fişi referansı |
+| `COSTDISTLNREF` | int |  | Maliyet dağıtım satırı referansı |
 | `SRVFICHEREF` | int |  | Hizmet fişi referansı * |
 | `SRVTRANSREF` | int |  | Malzeme Hareketleri referansı |
 | `INVOICEREF` | int |  | Fatura Referansı |
@@ -391,9 +392,9 @@ Dağıtılan maliyetlerin hareket bağlantıları *
 | `RECVSTTRANSREF` | int |  | Dağıtımı alan malzeme hareketi referansı * |
 | `VARIANTREF` | int |  | Varyant referansı |
 | `TRCODE` | smallint |  | Hareket türü |
-| `ADDEXPENSEUFRS` | float |  | Dağıtılan masraf (UFRS) * |
-| `ADDRPEXPENSEUFRS` | float |  | Dağıtılan masraf (UFRS, RD) * |
-| `DISTTOTALUFRS` | float |  | Dağıtılan toplam (UFRS) * |
+| `ADDEXPENSEUFRS` | float |  | Dağıtılan masraf (UFRS) |
+| `ADDRPEXPENSEUFRS` | float |  | Dağıtılan masraf (UFRS, RD) |
+| `DISTTOTALUFRS` | float |  | Dağıtılan toplam (UFRS) |
 | `PRDCOSTTRREF` | int |  | Üretim maliyeti hareketi referansı * |
 | `TRANTYPE` | smallint |  | Tür |
 
@@ -420,7 +421,7 @@ Maliyet kontrol tanımları *
 | `SUCCESSTYPE` | smallint |  | Başarı durumu * |
 | `ACTIONTYPE` | smallint |  | Hareket |
 | `ACTIVE` | smallint |  | Kullanım durumu (0: kullanımda, 1: kullanım dışı) |
-| `LDATA` | image |  | İkili veri içeriği * |
+| `LDATA` | image |  | İkili veri içeriği |
 
 
 ## LG_XXX_OVERHEADS
@@ -514,8 +515,8 @@ Genel gider yerleri
 | `WFSTATUS` | int |  | Kullanımda Değil |
 | `PRINTCNT` | smallint |  | Basılmış Olanların Sayısı |
 | `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
-| `PRINTDATE` | datetime |  | Yazdırma tarihi * |
-| `EXPCENTERSPECODE` | varchar |  | Masraf merkezi özel kodu * |
+| `PRINTDATE` | datetime |  | Yazdırma tarihi |
+| `EXPCENTERSPECODE` | varchar |  | Masraf merkezi özel kodu |
 | `EXPBRANCH` | smallint |  | Masraf işyeri * |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
@@ -658,7 +659,7 @@ Gerçekleşen genel gider yüklemeleri
 | `LOADRATE` | float |  | Yükleme Oranı |
 | `ACCOUNTED` | smallint |  | Muhasebeleşmiş |
 | `TYP` | smallint |  | Tür |
-| `EXPCENTERSPECODE` | varchar |  | Masraf merkezi özel kodu * |
+| `EXPCENTERSPECODE` | varchar |  | Masraf merkezi özel kodu |
 | `EXPBRANCH` | smallint |  | Masraf işyeri * |
 
 **İlişkiler**
@@ -872,7 +873,7 @@ Sabit kıymetlerin yıllık maliyetleri
 
 ## LG_XXX_XX_STLNINFCOEF
 
-Malzeme hareketlerinin enflasyon düzeltme katsayıları *
+Malzeme hareketlerinin enflasyon düzeltme katsayıları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -903,7 +904,7 @@ Reel olmayan finansman maliyeti (ROFM) başlıkları *
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `YEAR_` | smallint |  | Yıl |
 | `MONTH_` | smallint |  | Ay |
-| `GENEXP` | varchar |  | Genel açıklama * |
+| `GENEXP` | varchar |  | Genel açıklama |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
 

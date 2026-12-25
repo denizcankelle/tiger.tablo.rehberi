@@ -1,6 +1,6 @@
 # Doküman, Geçmiş ve Tasarım Modülü
 
-[← Ana sayfa](../README.md) · 30 tablo
+[← Ana sayfa](../README.md) · 32 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
@@ -8,32 +8,34 @@
 | [`LG_XXX_XX_PERDOC`](#lg_xxx_xx_perdoc) | Dönem dokümanları (ör. malzeme resmi) | 6 |
 | [`LG_XXX_FIRMDOC`](#lg_xxx_firmdoc) | Firma dokümanları | 6 |
 | [`LG_FIRMDOC`](#lg_firmdoc) | Firmalar için ortak dokümanlar * | 6 |
-| [`LG_XXX_RELATEDDOCS`](#lg_xxx_relateddocs) | Akreditife bağlı belgeler * | 6 |
+| [`LG_XXX_RELATEDDOCS`](#lg_xxx_relateddocs) | Akreditife bağlı belgeler | 6 |
 | [`LG_XXX_XX_FICHEOBJECT`](#lg_xxx_xx_ficheobject) | Fişe bağlı nesneler * | 5 |
 | [`LG_XXX_XX_DOCPRINT`](#lg_xxx_xx_docprint) | Belge yazdırma kayıtları * | 18 |
 | [`LG_XXX_XX_DOCSCHEMA`](#lg_xxx_xx_docschema) | Belge aktarım şemaları * | 13 |
 | [`LG_XXX_XX_DOCSELLIST`](#lg_xxx_xx_docsellist) | Belge seçim listeleri * | 8 |
 | [`LG_XXX_XX_LABELS`](#lg_xxx_xx_labels) | Kayıt etiketleri * | 17 |
 | [`LG_HISTORY`](#lg_history) | Kayıt değişiklik geçmişi (ortak) | 12 |
-| [`LG_XXX_HISTORY`](#lg_xxx_history) | Kayıt değişiklik geçmişi (firma bazında) * | 12 |
-| [`LG_XXX_XX_HISTORY`](#lg_xxx_xx_history) | Kayıt değişiklik geçmişi (dönem bazında) * | 12 |
-| [`LG_XXX_CHANGELOG`](#lg_xxx_changelog) | Kayıt değişiklik logları * | 11 |
+| [`LG_XXX_HISTORY`](#lg_xxx_history) | Kayıt değişiklik geçmişi (firma bazında) | 12 |
+| [`LG_XXX_XX_HISTORY`](#lg_xxx_xx_history) | Kayıt değişiklik geçmişi (dönem bazında) | 12 |
+| [`LG_XXX_CHANGELOG`](#lg_xxx_changelog) | Kayıt değişiklik logları | 11 |
 | [`LG_XXX_XX_DATAEXCHHISTORY`](#lg_xxx_xx_dataexchhistory) | Veri alışverişi geçmişi | 18 |
-| [`LG_XXX_LOGREP`](#lg_xxx_logrep) | İzleme (log) kayıtları | 7 |
+| [`LG_XXX_LOGREP`](#lg_xxx_logrep) | İzleme (log) kayıtları | 9 |
 | [`LG_XXX_XX_PROCESSLOG`](#lg_xxx_xx_processlog) | İşlem logları * | 10 |
 | [`LG_XXX_XX_EXTRAINFO`](#lg_xxx_xx_extrainfo) | Ek bilgi kayıtları * | 34 |
 | [`LG_XXX_DEFNFLDSCARDV`](#lg_xxx_defnfldscardv) | Kartların tanımlı (ek) alan değerleri | 108 |
 | [`LG_XXX_XX_DEFNFLDSTRANV`](#lg_xxx_xx_defnfldstranv) | Fişlerin tanımlı (ek) alan değerleri | 108 |
-| [`L_DEFNFLDSD`](#l_defnfldsd) | Tanımlı (ek) alan tanımları * | 13 |
-| [`L_MANDFLDS`](#l_mandflds) | Zorunlu alan tanımları * | 112 |
+| [`L_DEFNFLDSD`](#l_defnfldsd) | Tanımlı (ek) alan tanımları | 13 |
+| [`L_MANDFLDS`](#l_mandflds) | Zorunlu alan tanımları | 112 |
 | [`LG_XXX_PRINTLIMITS`](#lg_xxx_printlimits) | Yazdırma sınırları * | 4 |
-| [`LG_XXX_MSGTEMPLATE`](#lg_xxx_msgtemplate) | Mesaj şablonları * | 5 |
+| [`LG_XXX_MSGTEMPLATE`](#lg_xxx_msgtemplate) | Mesaj şablonları | 5 |
 | [`LG_XXX_NMMSGTEMPLATE`](#lg_xxx_nmmsgtemplate) | Bildirim mesajı şablonları * | 24 |
 | [`LG_XXX_DISTLIST`](#lg_xxx_distlist) | Dağıtım (e-posta) listeleri * | 5 |
 | [`LG_XXX_RECKEEPING`](#lg_xxx_reckeeping) | Kayıt saklama gereksinimleri (firma bazında) * | 31 |
 | [`LG_XXX_XX_RECKEEPING`](#lg_xxx_xx_reckeeping) | Kayıt saklama gereksinimleri (dönem bazında) * | 31 |
 | [`LG_XXX_DIVAMAIN`](#lg_xxx_divamain) | DİVA aktarım kayıtları (firma bazında) * | 4 |
 | [`LG_XXX_XX_DIVATRANS`](#lg_xxx_xx_divatrans) | DİVA aktarım kayıtları (dönem bazında) * | 4 |
+| [`L_LDOCFOLD`](#l_ldocfold) | Belge klasörleri * | 2 |
+| [`L_LDOCITEM`](#l_ldocitem) | Klasörlerdeki belgeler * | 6 |
 
 ## LG_XXX_XX_FOLDER
 
@@ -108,7 +110,7 @@ Firmalar için ortak dokümanlar *
 
 ## LG_XXX_RELATEDDOCS
 
-Akreditife bağlı belgeler *
+Akreditife bağlı belgeler
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -117,9 +119,9 @@ Akreditife bağlı belgeler *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `DOCCODE` | varchar |  | Belge kodu * |
-| `DOCDEF` | varchar |  | Belge açıklaması * |
-| `CRELETTERREF` | int |  | Akreditif referansı * |
+| `DOCCODE` | varchar |  | Belge kodu |
+| `DOCDEF` | varchar |  | Belge açıklaması |
+| `CRELETTERREF` | int |  | Akreditif referansı |
 | `ORIGINALCNT` | smallint |  | Asıl nüsha sayısı * |
 | `COPYCNT` | smallint |  | Kopya sayısı * |
 
@@ -137,8 +139,8 @@ Fişe bağlı nesneler *
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `FICHEREF` | int |  | Fiş referansı |
 | `FICHETYPE` | smallint |  | Fiş Türü |
-| `OBJECTTYPE` | smallint |  | Nesne türü * |
-| `LDATA` | image |  | İkili veri içeriği * |
+| `OBJECTTYPE` | smallint |  | Nesne türü |
+| `LDATA` | image |  | İkili veri içeriği |
 
 
 ## LG_XXX_XX_DOCPRINT
@@ -157,7 +159,7 @@ Belge yazdırma kayıtları *
 | `STATUS` | smallint |  | Durum |
 | `TERMCODE` | varchar |  | Terminal kodu * |
 | `DESIGNTITLE` | varchar |  | Tasarım başlığı * |
-| `PRINTERCODE` | varchar |  | Yazıcı kodu * |
+| `PRINTERCODE` | varchar |  | Yazıcı kodu |
 | `PRINTCNT` | smallint |  | Yazdırma sayısı |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
@@ -180,7 +182,7 @@ Belge aktarım şemaları *
 | `DOCGROUP` | smallint |  | Belge grubu * |
 | `XMLOPTYPE` | smallint |  | XML işlem türü * |
 | `DOCTYPE` | smallint |  | Belge türü |
-| `DOCTRCODE` | smallint |  | Belge hareket türü * |
+| `DOCTRCODE` | smallint |  | Belge hareket türü |
 | `DOCPLUGID` | smallint |  | Belge eklenti kimliği * |
 | `STRGHDOC` | smallint |  | Düz aktarım: belge * |
 | `STRGHTR` | smallint |  | Düz aktarım: hareket * |
@@ -225,11 +227,11 @@ Kayıt etiketleri *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `LABELNAME` | varchar |  | Etiket adı * |
-| `LABELDEF` | varchar |  | Etiket açıklaması * |
+| `LABELNAME` | varchar |  | Etiket adı |
+| `LABELDEF` | varchar |  | Etiket açıklaması |
 | `LINENR` | smallint |  | Satır numarası |
-| `RECORDTYPE` | smallint |  | Kayıt türü * |
-| `RECORDREF` | int |  | Kayıt referansı * |
+| `RECORDTYPE` | smallint |  | Kayıt türü |
+| `RECORDREF` | int |  | Kayıt referansı |
 | `USERTYPE` | smallint |  | Kullanıcı türü * |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
@@ -263,7 +265,7 @@ Kayıt değişiklik geçmişi (ortak)
 
 ## LG_XXX_HISTORY
 
-Kayıt değişiklik geçmişi (firma bazında) *
+Kayıt değişiklik geçmişi (firma bazında)
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -274,13 +276,13 @@ Kayıt değişiklik geçmişi (firma bazında) *
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `TABLEID` | int |  | Tablo kimliği * |
 | `DATAREF` | int |  | Kaydın referansı * |
-| `MODIFIEDBY` | smallint |  | Değiştiren kullanıcı * |
-| `MODIFIEDDATE` | datetime |  | Değiştirilme tarihi * |
-| `MODIFIEDHOUR` | smallint |  | Değiştirilme saati * |
-| `MODIFIEDMIN` | smallint |  | Değiştirilme dakikası * |
-| `MODIFIEDSEC` | smallint |  | Değiştirilme saniyesi * |
+| `MODIFIEDBY` | smallint |  | Değiştiren kullanıcı |
+| `MODIFIEDDATE` | datetime |  | Değiştirilme tarihi |
+| `MODIFIEDHOUR` | smallint |  | Değiştirilme saati |
+| `MODIFIEDMIN` | smallint |  | Değiştirilme dakikası |
+| `MODIFIEDSEC` | smallint |  | Değiştirilme saniyesi |
 | `USERNAME` | varchar |  | Kullanıcı adı |
-| `MODIFTXT` | varchar |  | Değişiklik içeriği * |
+| `MODIFTXT` | varchar |  | Değişiklik içeriği |
 | `DATAGUID` | varchar |  | Kaydın GUID değeri * |
 | `STATUS` | smallint |  | Durum |
 
@@ -289,7 +291,7 @@ Kayıt değişiklik geçmişi (firma bazında) *
 
 ## LG_XXX_XX_HISTORY
 
-Kayıt değişiklik geçmişi (dönem bazında) *
+Kayıt değişiklik geçmişi (dönem bazında)
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -300,13 +302,13 @@ Kayıt değişiklik geçmişi (dönem bazında) *
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `TABLEID` | int |  | Tablo kimliği * |
 | `DATAREF` | int |  | Kaydın referansı * |
-| `MODIFIEDBY` | smallint |  | Değiştiren kullanıcı * |
-| `MODIFIEDDATE` | datetime |  | Değiştirilme tarihi * |
-| `MODIFIEDHOUR` | smallint |  | Değiştirilme saati * |
-| `MODIFIEDMIN` | smallint |  | Değiştirilme dakikası * |
-| `MODIFIEDSEC` | smallint |  | Değiştirilme saniyesi * |
+| `MODIFIEDBY` | smallint |  | Değiştiren kullanıcı |
+| `MODIFIEDDATE` | datetime |  | Değiştirilme tarihi |
+| `MODIFIEDHOUR` | smallint |  | Değiştirilme saati |
+| `MODIFIEDMIN` | smallint |  | Değiştirilme dakikası |
+| `MODIFIEDSEC` | smallint |  | Değiştirilme saniyesi |
 | `USERNAME` | varchar |  | Kullanıcı adı |
-| `MODIFTXT` | varchar |  | Değişiklik içeriği * |
+| `MODIFTXT` | varchar |  | Değişiklik içeriği |
 | `DATAGUID` | varchar |  | Kaydın GUID değeri * |
 | `STATUS` | smallint |  | Durum |
 
@@ -315,7 +317,7 @@ Kayıt değişiklik geçmişi (dönem bazında) *
 
 ## LG_XXX_CHANGELOG
 
-Kayıt değişiklik logları *
+Kayıt değişiklik logları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -324,16 +326,16 @@ Kayıt değişiklik logları *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `RECORDREF` | int |  | Kayıt referansı * |
+| `RECORDREF` | int |  | Kayıt referansı |
 | `USERNR` | smallint |  | Kullanıcı numarası |
 | `OPERATION` | smallint |  | İşlem * |
-| `FORMID` | smallint |  | Form kimliği * |
+| `FORMID` | smallint |  | Form kimliği |
 | `DESCRIPTION` | varchar |  | Açıklama |
 | `DATE_` | datetime |  | Tarih |
 | `TIME_` | int |  | Zaman |
 | `PERIOD` | smallint |  | Periyot |
-| `MODULETYPE` | smallint |  | Modül türü * |
-| `LDATA` | image |  | İkili veri içeriği * |
+| `MODULETYPE` | smallint |  | Modül türü |
+| `LDATA` | image |  | İkili veri içeriği |
 
 **İndeksler:** `DATE_`; `RECORDREF` + `MODULETYPE`
 
@@ -360,12 +362,12 @@ Veri alışverişi geçmişi
 | `CREATEDTIME` | int |  | Oluşturulma Zamanı |
 | `DESCRIPTION` | varchar |  | Açıklama |
 | `AUTOPACKREF` | int |  | Otomatik paket referansı * |
-| `DOCMODDATE` | datetime |  | Doküman değiştirilme tarihi * |
-| `DOCMODHOUR` | smallint |  | Doküman değiştirilme saati * |
-| `DOCMODMIN` | smallint |  | Doküman değiştirilme dakikası * |
-| `DOCMODSEC` | smallint |  | Doküman değiştirilme saniyesi * |
+| `DOCMODDATE` | datetime |  | Doküman değiştirilme tarihi |
+| `DOCMODHOUR` | smallint |  | Doküman değiştirilme saati |
+| `DOCMODMIN` | smallint |  | Doküman değiştirilme dakikası |
+| `DOCMODSEC` | smallint |  | Doküman değiştirilme saniyesi |
 | `RECVPACKID` | varchar |  | Alınan paket kimliği * |
-| `DOCDATE` | datetime |  | Belge tarihi * |
+| `DOCDATE` | datetime |  | Belge tarihi |
 
 **İndeksler:** `DOCTYPE` + `DOCREF`; `TRANSTYPE` + `DOCREF`
 
@@ -387,6 +389,8 @@ Veri alışverişi geçmişi
 | `LINEEXP` | varchar | 121 | Satır Açıklaması |
 | `MSGNUM1` | int |  | Mesaj Numarası 1 |
 | `MSGNUM2` | int |  | Mesaj Numarası 2 |
+| `SESSIONCODE` | varchar | 61 | Oturum kodu |
+| `LINEEXPLAIN2` | varchar | 201 | Satır açıklaması 2 |
 
 **İndeksler:** `LOGTYPE` + `LINENR`
 
@@ -409,8 +413,8 @@ Veri alışverişi geçmişi
 | `ACTION_` | smallint |  | İşlem * |
 | `MAINDOC` | smallint |  | Ana belge * |
 | `MAINREF` | int |  | Ana kayıt referansı * |
-| `MESSSAGESTR` | varchar |  | Mesaj metni * |
-| `DETAILSTR` | varchar |  | Detay metni * |
+| `MESSSAGESTR` | varchar |  | Mesaj metni |
+| `DETAILSTR` | varchar |  | Detay metni |
 
 
 ## LG_XXX_XX_EXTRAINFO
@@ -438,7 +442,7 @@ Ek bilgi kayıtları *
 | `DAT_STR2` | varchar |  | Tarih değişkeni 2 * |
 | `DAT_STR3` | varchar |  | Tarih değişkeni 3 * |
 | `DAT_STR4` | varchar |  | Tarih değişkeni 4 * |
-| `LDATA` | image |  | İkili veri içeriği * |
+| `LDATA` | image |  | İkili veri içeriği |
 
 
 ## LG_XXX_DEFNFLDSCARDV
@@ -528,7 +532,7 @@ Sistem alanları: `RECSTATUS`, `SITEID`, `ORGLOGICREF`
 
 ## L_DEFNFLDSD
 
-Tanımlı (ek) alan tanımları *
+Tanımlı (ek) alan tanımları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -539,9 +543,9 @@ Tanımlı (ek) alan tanımları *
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `MODULENR` | smallint |  | Modül numarası |
 | `LEVEL_` | smallint |  | Seviye |
-| `NR` | smallint |  | Numara * |
+| `NR` | smallint |  | Numara |
 | `TYP` | smallint |  | Tür |
-| `CAPTION` | varchar |  | Başlık * |
+| `CAPTION` | varchar |  | Başlık |
 | `FIRMSTRG1` … `FIRMSTRG5` | varchar |  | Firma listesi * (5 alan) |
 | `FIRMSTRCAP` | varchar |  | Firma listesi başlığı * |
 | `LINEINFO` | varchar |  | Satır bilgisi * |
@@ -551,7 +555,7 @@ Tanımlı (ek) alan tanımları *
 
 ## L_MANDFLDS
 
-Zorunlu alan tanımları *
+Zorunlu alan tanımları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -562,10 +566,10 @@ Zorunlu alan tanımları *
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `MODULENR` | smallint |  | Modül numarası |
 | `LEVEL_` | smallint |  | Seviye |
-| `NR` | smallint |  | Numara * |
-| `CAPTION` | varchar |  | Başlık * |
+| `NR` | smallint |  | Numara |
+| `CAPTION` | varchar |  | Başlık |
 | `MANDATORY` | smallint |  | Zorunlu * |
-| `DOCTYPE1` … `DOCTYPE25` | smallint |  | Belge türü * (25 alan) |
+| `DOCTYPE1` … `DOCTYPE25` | smallint |  | Belge türü (25 alan) |
 | `TRNTYPE1` … `TRNTYPE25` | smallint |  | Hareket türü * (25 alan) |
 | `FIRMNR` | smallint |  | Firma Numarası |
 | `FRMSTRG1` … `FRMSTRG5` | varchar |  | Firma listesi * (5 alan) |
@@ -574,8 +578,8 @@ Zorunlu alan tanımları *
 | `MANDMINLEN` | smallint |  | Asgari uzunluk * |
 | `MANDMAXLEN` | smallint |  | Azami uzunluk * |
 | `MANDVALUETYPE` | smallint |  | Değer türü * |
-| `EINVOICETYPE1` … `EINVOICETYPE10` | smallint |  | e-Fatura türü * (10 alan) |
-| `EDESPATCHTYPE1` … `EDESPATCHTYPE10` | smallint |  | e-İrsaliye türü * (10 alan) |
+| `EINVOICETYPE1` … `EINVOICETYPE10` | smallint |  | e-Fatura türü (10 alan) |
+| `EDESPATCHTYPE1` … `EDESPATCHTYPE10` | smallint |  | e-İrsaliye türü (10 alan) |
 | `ITEMTYPE1` … `ITEMTYPE25` | smallint |  | Malzeme türü * (25 alan) |
 
 **İndeksler:** `MODULENR`; `MODULENR` + `LEVEL_` + `NR`
@@ -592,14 +596,14 @@ Yazdırma sınırları *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `FORMID` | int |  | Form kimliği * |
-| `PRNLIMIT` | smallint |  | Yazdırma sınırı * |
+| `FORMID` | int |  | Form kimliği |
+| `PRNLIMIT` | smallint |  | Yazdırma sınırı |
 | `TYP` | smallint |  | Tür |
 
 
 ## LG_XXX_MSGTEMPLATE
 
-Mesaj şablonları *
+Mesaj şablonları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -608,10 +612,10 @@ Mesaj şablonları *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `MSGTYPE` | smallint |  | Mesaj türü * |
+| `MSGTYPE` | smallint |  | Mesaj türü |
 | `CODE` | varchar |  | Kod |
 | `NAME` | varchar |  | Ad/açıklama |
-| `MSGTEXT` | varchar |  | Mesaj metni * |
+| `MSGTEXT` | varchar |  | Mesaj metni |
 
 **İndeksler:** `MSGTYPE` + `CODE`
 
@@ -632,11 +636,11 @@ Bildirim mesajı şablonları *
 | `ACTIVE` | smallint |  | Kullanım durumu (0: kullanımda, 1: kullanım dışı) |
 | `SPECODE` | varchar |  | Özel Kod |
 | `CYPHCODE` | varchar |  | Yetki Kodu |
-| `MODULE_` | smallint |  | Modül * |
+| `MODULE_` | smallint |  | Modül |
 | `PROCTYPE` | smallint |  | İşlem türü |
-| `SUBJECT` | varchar |  | Konu * |
+| `SUBJECT` | varchar |  | Konu |
 | `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
-| `LDATA` | image |  | İkili veri içeriği * |
+| `LDATA` | image |  | İkili veri içeriği |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
 
@@ -760,3 +764,35 @@ DİVA aktarım kayıtları (dönem bazında) *
 | `ENTITYTPYE` | smallint |  | Kayıt türü * |
 | `EXPORTDATETIME` | varchar |  | Dışa aktarma zamanı * |
 | `IMPORTDATETIME` | varchar |  | İçe aktarma zamanı * |
+
+
+## L_LDOCFOLD
+
+Belge klasörleri *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası (birincil anahtar) |
+| `FOLDERNAME` | varchar | 101 | Klasör adı |
+
+
+## L_LDOCITEM
+
+Klasörlerdeki belgeler *
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası (birincil anahtar) |
+| `FOLDERID` | int |  | Klasör numarası |
+| `DOCUMENTNAME` | varchar | 101 | Belge adı |
+| `DOCUMENTDESC` | varchar | 101 | Belge açıklaması |
+| `DOCUMENTTYPE` | varchar | 21 | Belge türü |
+| `LDATA` | image |  | İkili veri içeriği |

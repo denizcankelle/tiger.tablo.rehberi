@@ -16,7 +16,7 @@
 <main>
 <nav><a href="../">Logo Tiger Tablo Rehberi</a> / <a href="../tablolar.html#m18">Maliyet ve Genel Gider</a></nav>
 <h1><code>LG_XXX_DISPLINECOST</code> tablosu</h1>
-<p>İş emri maliyetleri *. Logo Tiger veritabanında, Maliyet ve Genel Gider modülünde yer alır.</p>
+<p>İş emri maliyetleri. Logo Tiger veritabanında, Maliyet ve Genel Gider modülünde yer alır.</p>
 <p>Tablo adındaki <code>XXX</code> firma numarasıdır. Örneğin 001 numaralı firmada <code>LG_001_DISPLINECOST</code> olur.</p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -25,20 +25,20 @@
 <tr><td><code>DISPLINEREF</code></td><td>İş emri referansı</td><td>int</td></tr>
 <tr><td><code>PRDREF</code></td><td>Dönem referansı *</td><td>int</td></tr>
 <tr><td><code>COSTTYPE</code></td><td>Maliyet türü *</td><td>smallint</td></tr>
-<tr><td><code>MATERIALCOST</code></td><td>Malzeme maliyeti *</td><td>float</td></tr>
-<tr><td><code>EQUIPTCOST</code></td><td>Ekipman maliyeti *</td><td>float</td></tr>
-<tr><td><code>WSCOST</code></td><td>İş istasyonu maliyeti *</td><td>float</td></tr>
-<tr><td><code>LABORCOST</code></td><td>İşçilik maliyeti *</td><td>float</td></tr>
-<tr><td><code>OVERHCOST</code></td><td>Genel gider maliyeti *</td><td>float</td></tr>
-<tr><td><code>TOTALCOST</code></td><td>Toplam maliyet *</td><td>float</td></tr>
-<tr><td><code>MATERIALRPCOST</code></td><td>Malzeme maliyeti (RD) *</td><td>float</td></tr>
-<tr><td><code>EQUIPTRPCOST</code></td><td>Ekipman maliyeti (RD) *</td><td>float</td></tr>
-<tr><td><code>WSRPCOST</code></td><td>İş istasyonu maliyeti (RD) *</td><td>float</td></tr>
-<tr><td><code>LABORRPCOST</code></td><td>İşçilik maliyeti (RD) *</td><td>float</td></tr>
-<tr><td><code>OVERHRPCOST</code></td><td>Genel gider maliyeti (RD) *</td><td>float</td></tr>
-<tr><td><code>TOTALRPCOST</code></td><td>Toplam maliyet (RD) *</td><td>float</td></tr>
-<tr><td><code>OVERHCOSTG1 … OVERHCOSTG10</code></td><td>Genel gider maliyeti, grup * (10 alan)</td><td>float</td></tr>
-<tr><td><code>OVERHRPCOSTG1 … OVERHRPCOSTG10</code></td><td>Genel gider maliyeti, grup (RD) * (10 alan)</td><td>float</td></tr>
+<tr><td><code>MATERIALCOST</code></td><td>Malzeme maliyeti</td><td>float</td></tr>
+<tr><td><code>EQUIPTCOST</code></td><td>Ekipman maliyeti</td><td>float</td></tr>
+<tr><td><code>WSCOST</code></td><td>İş istasyonu maliyeti</td><td>float</td></tr>
+<tr><td><code>LABORCOST</code></td><td>İşçilik maliyeti</td><td>float</td></tr>
+<tr><td><code>OVERHCOST</code></td><td>Genel gider maliyeti</td><td>float</td></tr>
+<tr><td><code>TOTALCOST</code></td><td>Toplam maliyet</td><td>float</td></tr>
+<tr><td><code>MATERIALRPCOST</code></td><td>Malzeme maliyeti (RD)</td><td>float</td></tr>
+<tr><td><code>EQUIPTRPCOST</code></td><td>Ekipman maliyeti (RD)</td><td>float</td></tr>
+<tr><td><code>WSRPCOST</code></td><td>İş istasyonu maliyeti (RD)</td><td>float</td></tr>
+<tr><td><code>LABORRPCOST</code></td><td>İşçilik maliyeti (RD)</td><td>float</td></tr>
+<tr><td><code>OVERHRPCOST</code></td><td>Genel gider maliyeti (RD)</td><td>float</td></tr>
+<tr><td><code>TOTALRPCOST</code></td><td>Toplam maliyet (RD)</td><td>float</td></tr>
+<tr><td><code>OVERHCOSTG1 … OVERHCOSTG10</code></td><td>Genel gider maliyeti, grup (10 alan)</td><td>float</td></tr>
+<tr><td><code>OVERHRPCOSTG1 … OVERHRPCOSTG10</code></td><td>Genel gider maliyeti, grup (RD) (10 alan)</td><td>float</td></tr>
 </tbody></table>
 <h2>İndeksler</h2>
 <p>DISPLINEREF + PRDREF; DISPLINEREF + PRDREF + COSTTYPE; DISPLINEREF + COSTTYPE; PRODORDREF + DISPLINEREF + PRDREF + COSTTYPE</p>

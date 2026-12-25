@@ -7,7 +7,7 @@
 | [`LG_XXX_XX_COLLATRLCARD`](#lg_xxx_xx_collatrlcard) | Teminat kartları | 82 |
 | [`LG_XXX_XX_COLLATRLROLL`](#lg_xxx_xx_collatrlroll) | Teminat bordroları | 53 |
 | [`LG_XXX_XX_COLLATRLTRAN`](#lg_xxx_xx_collatrltran) | Teminat hareketleri | 21 |
-| [`LG_XXX_XX_COLLCOMMPAYTR`](#lg_xxx_xx_collcommpaytr) | Teminat komisyon ödemeleri * | 37 |
+| [`LG_XXX_XX_COLLCOMMPAYTR`](#lg_xxx_xx_collcommpaytr) | Teminat komisyon ödemeleri | 37 |
 
 ## LG_XXX_XX_COLLATRLCARD
 
@@ -29,15 +29,15 @@ Teminat kartları
 | `SPECODE` | varchar |  | Özel Kod |
 | `CYPHCODE` | varchar |  | Yetki Kodu |
 | `DOCODE` | varchar |  | Belge Numarası |
-| `COLLATRLTYPE` | smallint |  | Teminat türü * |
+| `COLLATRLTYPE` | smallint |  | Teminat türü |
 | `COLLUSETYPE` | smallint |  | Teminat kullanım türü * |
 | `PROJECTREF` | int |  | Proje Referansı |
 | `BANKREF` | int |  | Banka Referansı |
 | `BANKPROCTYPE` | smallint |  | Banka Hareket Türü |
 | `CLCARDREF` | int |  | Cari hesap referansı |
-| `CLBANKNAME` | varchar |  | Cari hesap banka adı * |
-| `CLBANKBRANCH` | varchar |  | Cari hesap banka şubesi * |
-| `CLBANKACCNO` | varchar |  | Cari hesap banka hesap no * |
+| `CLBANKNAME` | varchar |  | Cari hesap banka adı |
+| `CLBANKBRANCH` | varchar |  | Cari hesap banka şubesi |
+| `CLBANKACCNO` | varchar |  | Cari hesap banka hesap no |
 | `LINEEXCTYP` | smallint |  | Döviz Türü (Satır) |
 | `TEXTINC` | smallint |  | Ayrıntılı açıklama var |
 | `AMOUNT` | float |  | Miktar/tutar |
@@ -46,13 +46,13 @@ Teminat kartları
 | `TRNET` | float |  | İşlem dövizi tutarı |
 | `REPORTRATE` | float |  | RD Kuru |
 | `REPORTNET` | float |  | RD Tutarı |
-| `COMMTYPE` | smallint |  | Komisyon türü * |
-| `COMMRATE` | float |  | Komisyon oranı * |
-| `COMMAMOUNT` | float |  | Komisyon tutarı * |
+| `COMMTYPE` | smallint |  | Komisyon türü |
+| `COMMRATE` | float |  | Komisyon oranı |
+| `COMMAMOUNT` | float |  | Komisyon tutarı |
 | `BSMV` | float |  | BSMV * |
-| `STAMPTAX` | float |  | Damga vergisi * |
+| `STAMPTAX` | float |  | Damga vergisi |
 | `CANCELLED` | smallint |  | İptal Edilmiş |
-| `RISKFACTOR` | float |  | Risk katsayısı * |
+| `RISKFACTOR` | float |  | Risk katsayısı |
 | `DEFINITION_` | varchar |  | Açıklama |
 | `OWING` | varchar |  | Borçlu - Çek/Senet |
 | `SERINO` | varchar |  | Seri numarası |
@@ -64,28 +64,28 @@ Teminat kartları
 | `STAMPAMOUNT` | float |  | Damga vergisi tutarı * |
 | `COMPAYOWNER` | smallint |  | Komisyonu ödeyen taraf * |
 | `COMPAYBANKREF` | int |  | Komisyon ödeme bankası referansı * |
-| `MORTGTYPE` | varchar |  | İpotek türü * |
-| `MORTGRANK` | varchar |  | İpotek derecesi * |
-| `MORTGYEVMINO` | varchar |  | İpotek yevmiye numarası * |
-| `MORTGCILTNO` | varchar |  | Cilt numarası * |
-| `MORTGPAGENO` | varchar |  | Sayfa numarası * |
+| `MORTGTYPE` | varchar |  | İpotek türü |
+| `MORTGRANK` | varchar |  | İpotek derecesi |
+| `MORTGYEVMINO` | varchar |  | İpotek yevmiye numarası |
+| `MORTGCILTNO` | varchar |  | Cilt numarası |
+| `MORTGPAGENO` | varchar |  | Sayfa numarası |
 | `MORTGLINENO` | varchar |  | Sıra numarası * |
-| `MORTGDATE` | datetime |  | İpotek tarihi * |
-| `MORTGPAFTANO` | varchar |  | Pafta numarası * |
-| `MORTGADANO` | varchar |  | Ada numarası * |
-| `MORTGPARSELNO` | varchar |  | Parsel numarası * |
-| `MORTGAREA` | varchar |  | Yüzölçümü * |
+| `MORTGDATE` | datetime |  | İpotek tarihi |
+| `MORTGPAFTANO` | varchar |  | Pafta numarası |
+| `MORTGADANO` | varchar |  | Ada numarası |
+| `MORTGPARSELNO` | varchar |  | Parsel numarası |
+| `MORTGAREA` | varchar |  | Yüzölçümü |
 | `MORTGBUILDAMNT` | varchar |  | İpotekli bina sayısı * |
-| `MORTGBLOCKNO` | varchar |  | Blok numarası * |
-| `MORTGLAYERNO` | varchar |  | Kat numarası * |
-| `MORTGINDPARTNO` | varchar |  | Bağımsız bölüm numarası * |
-| `MORTGADDR1` | varchar |  | İpotek adresi 1 * |
-| `MORTGADDR2` | varchar |  | İpotek adresi 2 * |
+| `MORTGBLOCKNO` | varchar |  | Blok numarası |
+| `MORTGLAYERNO` | varchar |  | Kat numarası |
+| `MORTGINDPARTNO` | varchar |  | Bağımsız bölüm numarası |
+| `MORTGADDR1` | varchar |  | İpotek adresi 1 |
+| `MORTGADDR2` | varchar |  | İpotek adresi 2 |
 | `REPAYPLANREF` | int |  | Geri Ödeme Planları Referansı |
 | `DEVIR` | smallint |  | Devir |
 | `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 | `PRINTCNT` | smallint |  | Yazdırma sayısı |
-| `PRINTDATE` | datetime |  | Yazdırma tarihi * |
+| `PRINTDATE` | datetime |  | Yazdırma tarihi |
 | `EXCSTAMPTAX` | smallint |  | Damga vergisinden muaf * |
 | `BSMVTAX` | smallint |  | BSMV uygulanır * |
 
@@ -128,8 +128,8 @@ Teminat bordroları
 | `GENEXP2` | varchar |  | Genel açıklama 2 |
 | `GENEXP3` | varchar |  | Genel açıklama 3 |
 | `GENEXP4` | varchar |  | Genel açıklama 4 |
-| `GENEXP5` | varchar |  | Genel açıklama 5 * |
-| `GENEXP6` | varchar |  | Genel açıklama 6 * |
+| `GENEXP5` | varchar |  | Genel açıklama 5 |
+| `GENEXP6` | varchar |  | Genel açıklama 6 |
 | `ACCFICHEREF` | int |  | Genel Muhasebe Fişi Referansı |
 | `ACCREF` | int |  | Genel Muhasebe Hesabı referansı |
 | `CANCELLED` | smallint |  | İptal Edilmiş |
@@ -141,7 +141,7 @@ Teminat bordroları
 | `WFSTATUS` | int |  | İş akışı durumu |
 | `PROJECTREF` | int |  | Proje Referansı |
 | `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
-| `PRINTDATE` | datetime |  | Yazdırma tarihi * |
+| `PRINTDATE` | datetime |  | Yazdırma tarihi |
 | `APPROVE` | smallint |  | Kilit/onay bilgisi |
 | `APPROVEDATE` | datetime |  | Kilit/onay tarihi |
 
@@ -162,8 +162,8 @@ Teminat hareketleri
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `DATE_` | datetime |  | Tarih |
-| `COLLCARDREF` | int |  | Teminat kartı referansı * |
-| `COLLROLLREF` | int |  | Teminat bordrosu referansı * |
+| `COLLCARDREF` | int |  | Teminat kartı referansı |
+| `COLLROLLREF` | int |  | Teminat bordrosu referansı |
 | `TRCODE` | smallint |  | Hareket türü |
 | `PROCTYPE` | smallint |  | İşlem türü |
 | `ACCOUNTED` | smallint |  | Muhasebeleştirildi |
@@ -186,7 +186,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
 ## LG_XXX_XX_COLLCOMMPAYTR
 
-Teminat komisyon ödemeleri *
+Teminat komisyon ödemeleri
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -195,27 +195,27 @@ Teminat komisyon ödemeleri *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `COLLATCARDREF` | int |  | Teminat kartı referansı * |
-| `COLLATROLLREF` | int |  | Teminat bordrosu referansı * |
-| `COLLATTRNREF` | int |  | Teminat hareketi referansı * |
+| `COLLATCARDREF` | int |  | Teminat kartı referansı |
+| `COLLATROLLREF` | int |  | Teminat bordrosu referansı |
+| `COLLATTRNREF` | int |  | Teminat hareketi referansı |
 | `PERNR` | smallint |  | Dönem numarası * |
 | `TRANSTYPE` | smallint |  | Hareket türü |
 | `PARENTREF` | int |  | Üst kayıt referansı |
 | `DUEDATE` | datetime |  | Vade |
-| `OPRDATE` | datetime |  | İşlem tarihi * |
+| `OPRDATE` | datetime |  | İşlem tarihi |
 | `LINENR` | smallint |  | Satır numarası |
-| `COMMISSIONTOTAL` | float |  | Komisyon toplamı * |
-| `BSMVTOTAL` | float |  | BSMV tutarı * |
-| `STAMPTAXTOTAL` | float |  | Damga vergisi toplamı * |
+| `COMMISSIONTOTAL` | float |  | Komisyon toplamı |
+| `BSMVTOTAL` | float |  | BSMV tutarı |
+| `STAMPTAXTOTAL` | float |  | Damga vergisi toplamı |
 | `BNFCHREF` | int |  | Banka Fişleri Referansı |
 | `MODIFIED` | smallint |  | Değiştirilmiş |
 | `BNACCREF` | int |  | Banka hesabı referansı |
 | `TRRATECR` | float |  | Kredi kuru * |
 | `TRRATEACC` | float |  | Muhasebe kuru * |
 | `EARLYINTRATE` | float |  | Erken ödeme faizi |
-| `EARLYINTTOT` | float |  | Erken ödeme faiz tutarı * |
-| `LATEINTRATE` | float |  | Geç ödeme faiz oranı * |
-| `LATEINTTOT` | float |  | Geç ödeme faiz tutarı * |
+| `EARLYINTTOT` | float |  | Erken ödeme faiz tutarı |
+| `LATEINTRATE` | float |  | Gecikme faizi oranı |
+| `LATEINTTOT` | float |  | Gecikme faizi tutarı |
 | `ORGLOGICALREF` | int |  | Orijinal Kayıt referansı |
 | `WFSTATUS` | int |  | İş akışı durumu |
 | `DEVIR` | smallint |  | Devir |

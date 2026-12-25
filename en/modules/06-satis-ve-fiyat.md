@@ -5,7 +5,7 @@
 | Table | Description |
 |---|---|
 | [`LG_XXX_PRCLIST`](#lg_xxx_prclist) | Purchase and sales prices |
-| [`LG_XXX_PRCLSTDIV`](#lg_xxx_prclstdiv) | Divisions where the prices are valid * |
+| [`LG_XXX_PRCLSTDIV`](#lg_xxx_prclstdiv) | Divisions where the prices are valid |
 | [`LG_XXX_PRCARDS`](#lg_xxx_prcards) | Purchase/sales promotion cards |
 | [`LG_XXX_DECARDS`](#lg_xxx_decards) | Discount and expense cards |
 | [`LG_XXX_ASCOND`](#lg_xxx_ascond) | Purchase/sales conditions |
@@ -18,11 +18,11 @@
 | [`LG_XXX_TARGETS`](#lg_xxx_targets) | Salesperson targets |
 | [`LG_XXX_ROUTE`](#lg_xxx_route) | Sales routes |
 | [`LG_XXX_ROUTETRS`](#lg_xxx_routetrs) | Sales route lines |
-| [`LG_XXX_FORECASTHEAD`](#lg_xxx_forecasthead) | Sales forecast headers * |
-| [`LG_XXX_FORECASTLINE`](#lg_xxx_forecastline) | Sales forecast lines * |
+| [`LG_XXX_FORECASTHEAD`](#lg_xxx_forecasthead) | Sales forecast headers |
+| [`LG_XXX_FORECASTLINE`](#lg_xxx_forecastline) | Sales forecast lines |
 | [`LG_XXX_MARKETPLACE`](#lg_xxx_marketplace) | Marketplace definitions * |
 | [`L_TRADGRP`](#l_tradgrp) | Trading groups |
-| [`LG_XXX_TRADGRPAYPLANCON`](#lg_xxx_tradgrpayplancon) | Links between trading groups and payment plans * |
+| [`LG_XXX_TRADGRPAYPLANCON`](#lg_xxx_tradgrpayplancon) | Links between trading groups and payment plans |
 
 ## LG_XXX_PRCLIST
 
@@ -46,25 +46,34 @@ Purchase and sales prices
 | `MTRLTYPE` | smallint |  | Material type |
 | `LEADTIME` | int |  | Lead time |
 | `BEGDATE` | datetime |  | Start date |
-| `ENDDATE` | datetime |  | End date † |
-| `CONDITION` | varchar | 81 | Condition † |
-| `SHIPTYP` | varchar | 5 | Delivery method † |
-| `SPECIALIZED` | smallint |  | Not in use † |
-| `WFSTATUS` | int |  | Not in use † |
-| `UNITCONVERT` | smallint |  | Unit conversion will be applied † |
-| `EXTACCESSFLAGS` | int |  | 1: Accessible in e-business, 2: Accessible at points of sale † |
-| `CYPHCODE` | varchar | 11 | Authorization code † |
-| `ORGLOGOID` | varchar | 25 | Data center † |
-| `TRADINGGRP` | varchar | 17 | Trading group † |
-| `BEGTIME` | int |  | Start time † |
-| `ENDTIME` | int |  | End time † |
-| `DEFINITION_` | varchar | 51 | Description † |
-| `CODE` | varchar | 25 | Code † |
-| `GRPCODE` | varchar | 17 | Group code † |
-| `ORDERNR` | smallint |  | Sort order † |
-| `GENIUSPAYTYPE` | varchar | 3 | POS payment type † |
+| `ENDDATE` | datetime |  | End date |
+| `CONDITION` | varchar | 81 | Condition |
+| `SHIPTYP` | varchar | 5 | Delivery method |
+| `SPECIALIZED` | smallint |  | Not in use |
+| `WFSTATUS` | int |  | Not in use |
+| `UNITCONVERT` | smallint |  | Unit conversion will be applied |
+| `EXTACCESSFLAGS` | int |  | 1: Accessible in e-business, 2: Accessible at points of sale |
+| `CYPHCODE` | varchar | 11 | Authorization code |
+| `ORGLOGOID` | varchar | 25 | Data center |
+| `TRADINGGRP` | varchar | 17 | Trading group |
+| `BEGTIME` | int |  | Start time |
+| `ENDTIME` | int |  | End time |
+| `DEFINITION_` | varchar | 51 | Description |
+| `CODE` | varchar | 25 | Code |
+| `GRPCODE` | varchar | 17 | Group code |
+| `ORDERNR` | smallint |  | Sort order |
+| `GENIUSPAYTYPE` | varchar | 3 | POS payment type |
+| `ACTIVE` | smallint |  | Usage status |
+| `BRANCH` | smallint |  | Division number |
+| `CLTRADINGGRP` | varchar | 17 | Account trading group |
+| `CLCYPHCODE` | varchar | 11 | Customer/vendor account authorization code |
+| `CLSPECODE2 … CLSPECODE5` | varchar | 11 | Account special code (4 fields) |
+| `GLOBALID` | varchar | 51 | Global identifier |
+| `VARIANTCODE` | varchar | 51 | Variant code |
+| `PROJECTREF` | int |  | Project reference |
+| `MARKREF` | int |  | Brand reference |
 
-System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF`
+System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF, GUID`
 
 **Related tables**
 
@@ -77,14 +86,14 @@ System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOU
 
 ## LG_XXX_PRCLSTDIV
 
-Divisions where the prices are valid *
+Divisions where the prices are valid
 
 **Fields**
 
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
-| `PARENTPRCREF` | int |  | Price card reference * |
+| `PARENTPRCREF` | int |  | Price card reference |
 | `DIVCODES` | varchar |  | Division codes * |
 
 ## LG_XXX_PRCARDS
@@ -217,38 +226,49 @@ Purchase/sales promotion cards
 | `FICHETYPES2` | smallint |  | Purchasing slips |
 | `FICHETYPES3` | smallint |  | Sales and distribution slips |
 | `ACTIVE` | smallint |  | 0: In use, 1: Not in use |
-| `PROMLINES1_RECSTATUS` | smallint |  | Record status † |
-| `PROMLINES1_WFSTATUS` | int |  | Not in use † |
-| `PROMLINES2_RECSTATUS` | smallint |  | Record status † |
-| `PROMLINES2_WFSTATUS` | int |  | Not in use † |
-| `PROMLINES3_RECSTATUS` | smallint |  | Record status † |
-| `PROMLINES3_WFSTATUS` | int |  | Not in use † |
-| `PROMLINES4_RECSTATUS` | smallint |  | Record status † |
-| `PROMLINES4_WFSTATUS` | int |  | Not in use † |
-| `PROMLINES5_RECSTATUS` | smallint |  | Record status † |
-| `PROMLINES5_WFSTATUS` | int |  | Not in use † |
-| `PROMLINES6_RECSTATUS` | smallint |  | Record status † |
-| `PROMLINES6_WFSTATUS` | int |  | Not in use † |
-| `PROMLINES7_RECSTATUS` | smallint |  | Record status † |
-| `PROMLINES7_WFSTATUS` | int |  | Not in use † |
-| `PROMLINES8_RECSTATUS` | smallint |  | Record status † |
-| `PROMLINES8_WFSTATUS` | int |  | Not in use † |
-| `PROMLINES9_RECSTATUS` | smallint |  | Record status † |
-| `PROMLINES9_WFSTATUS` | int |  | Not in use † |
-| `PROMLINES10_RECSTATUS` | smallint |  | Record status † |
-| `PROMLINES10_WFSTATUS` | int |  | Not in use † |
-| `PROMLINES11_RECSTATUS` | smallint |  | Record status † |
-| `PROMLINES11_WFSTATUS` | int |  | Not in use † |
-| `PROMLINES12_RECSTATUS` | smallint |  | Record status † |
-| `PROMLINES12_WFSTATUS` | int |  | Not in use † |
-| `PROMLINES13_RECSTATUS` | smallint |  | Record status † |
-| `PROMLINES13_WFSTATUS` | int |  | Not in use † |
-| `PROMLINES14_RECSTATUS` | smallint |  | Record status † |
-| `PROMLINES14_WFSTATUS` | int |  | Not in use † |
-| `PROMLINES15_RECSTATUS` | smallint |  | Record status † |
-| `PROMLINES15_WFSTATUS` | int |  | Not in use † |
-| `WFSTATUS` | int |  | Not in use † |
-| `ORDFCMODUL` | smallint |  | Used in orders (1: Sales order; 2: Purchase order) † |
+| `PROMLINES1_RECSTATUS` | smallint |  | Record status |
+| `PROMLINES1_WFSTATUS` | int |  | Not in use |
+| `PROMLINES2_RECSTATUS` | smallint |  | Record status |
+| `PROMLINES2_WFSTATUS` | int |  | Not in use |
+| `PROMLINES3_RECSTATUS` | smallint |  | Record status |
+| `PROMLINES3_WFSTATUS` | int |  | Not in use |
+| `PROMLINES4_RECSTATUS` | smallint |  | Record status |
+| `PROMLINES4_WFSTATUS` | int |  | Not in use |
+| `PROMLINES5_RECSTATUS` | smallint |  | Record status |
+| `PROMLINES5_WFSTATUS` | int |  | Not in use |
+| `PROMLINES6_RECSTATUS` | smallint |  | Record status |
+| `PROMLINES6_WFSTATUS` | int |  | Not in use |
+| `PROMLINES7_RECSTATUS` | smallint |  | Record status |
+| `PROMLINES7_WFSTATUS` | int |  | Not in use |
+| `PROMLINES8_RECSTATUS` | smallint |  | Record status |
+| `PROMLINES8_WFSTATUS` | int |  | Not in use |
+| `PROMLINES9_RECSTATUS` | smallint |  | Record status |
+| `PROMLINES9_WFSTATUS` | int |  | Not in use |
+| `PROMLINES10_RECSTATUS` | smallint |  | Record status |
+| `PROMLINES10_WFSTATUS` | int |  | Not in use |
+| `PROMLINES11_RECSTATUS` | smallint |  | Record status |
+| `PROMLINES11_WFSTATUS` | int |  | Not in use |
+| `PROMLINES12_RECSTATUS` | smallint |  | Record status |
+| `PROMLINES12_WFSTATUS` | int |  | Not in use |
+| `PROMLINES13_RECSTATUS` | smallint |  | Record status |
+| `PROMLINES13_WFSTATUS` | int |  | Not in use |
+| `PROMLINES14_RECSTATUS` | smallint |  | Record status |
+| `PROMLINES14_WFSTATUS` | int |  | Not in use |
+| `PROMLINES15_RECSTATUS` | smallint |  | Record status |
+| `PROMLINES15_WFSTATUS` | int |  | Not in use |
+| `WFSTATUS` | int |  | Not in use |
+| `ORDFCMODUL` | smallint |  | Used in orders (1: Sales order; 2: Purchase order) |
+| `PROMLINES1_VARIANTREF … PROMLINES30_VARIANTREF` | int |  | Promotion line variant reference (30 fields) |
+| `PROMLINES16_STOCKREF … PROMLINES30_STOCKREF` | int |  | Promotion line item reference (15 fields) |
+| `PROMLINES16_FORMULA … PROMLINES30_FORMULA` | varchar | 81 | Promotion line formula (15 fields) |
+| `PROMLINES16_PRICE … PROMLINES30_PRICE` | float |  | Promotion line price (15 fields) |
+| `PROMLINES16_RNDVAL … PROMLINES30_RNDVAL` | float |  | Promotion line rounding base (15 fields) |
+| `PROMLINES16_UOMREF … PROMLINES30_UOMREF` | int |  | Promotion line unit reference (15 fields) |
+| `PROMLINES16_SITEID … PROMLINES30_SITEID` | smallint |  | Promotion line site where the record was created (distributed data exchange) (15 fields) |
+| `PROMLINES16_RECSTATUS … PROMLINES30_RECSTATUS` | smallint |  | Promotion line record transfer status (distributed data exchange) (15 fields) |
+| `PROMLINES16_ORGLOGICREF … PROMLINES30_ORGLOGICREF` | int |  | Promotion line original record ID at the source site (15 fields) |
+| `PROMLINES16_WFSTATUS … PROMLINES30_WFSTATUS` | int |  | Promotion line workflow status (15 fields) |
+| `VARIANTREF` | int |  | Variant reference |
 
 System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, RECSTATUS`
 
@@ -309,7 +329,9 @@ Discount and expense cards
 | `UNITSTR` | varchar | 5 | Unit |
 | `LPRODSTAT` | smallint |  | Production status |
 | `ACTIVE` | smallint |  | 0: In use, 1: Not in use |
-| `WFSTATUS` | int |  | Not in use † |
+| `WFSTATUS` | int |  | Not in use |
+| `EXTACCESSFLAGS` | int |  | External access options (e-business, point of sale) |
+| `GLOBALCODE` | varchar | 11 | Global code |
 
 System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, RECSTATUS`
 
@@ -332,8 +354,8 @@ Purchase/sales conditions
 | `ENDDATE` | datetime |  | End date |
 | `CICODES` | varchar | 101 | Customer/vendor account code |
 | `PAYCODES` | varchar | 101 | Payment code |
-| `STCODES` | varchar | 101 | Material code † |
-| `ITEMTYPE` | smallint |  | Material card type † |
+| `STCODES` | varchar | 101 | Material code |
+| `ITEMTYPE` | smallint |  | Material card type |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
@@ -381,13 +403,13 @@ Campaign cards
 | `WFSTATUS` | int |  | Not in use |
 | `ORGLOGOID` | varchar |  | Source data center record |
 | `DOCDOCODE` | varchar |  | Document number of the document * |
-| `DOCSPECODE` | varchar |  | Document special code * |
+| `DOCSPECODE` | varchar |  | Document special code |
 | `DOCCYPHCODE` | varchar |  | Document authorization code * |
-| `CLSPECODE2` | varchar |  | Customer/vendor account special code 2 * |
-| `CLSPECODE3` | varchar |  | Customer/vendor account special code 3 * |
-| `CLSPECODE4` | varchar |  | Customer/vendor account special code 4 * |
-| `CLSPECODE5` | varchar |  | Customer/vendor account special code 5 * |
-| `CLCYPHCODE` | varchar |  | Customer/vendor account authorization code * |
+| `CLSPECODE2` | varchar |  | Customer/vendor account special code 2 |
+| `CLSPECODE3` | varchar |  | Customer/vendor account special code 3 |
+| `CLSPECODE4` | varchar |  | Customer/vendor account special code 4 |
+| `CLSPECODE5` | varchar |  | Customer/vendor account special code 5 |
+| `CLCYPHCODE` | varchar |  | Customer/vendor account authorization code |
 | `VARIABLEDEFS21` | varchar |  | Variable definition 21 * |
 | `VARIABLEDEFS22` | varchar |  | Variable definition 22 * |
 | `VARIABLEDEFS23` | varchar |  | Variable definition 23 * |
@@ -506,9 +528,9 @@ Links between salespeople and customer/vendor accounts
 | `SALESMANREF` | int |  | Salesperson reference |
 | `LINENO_` | smallint |  | Line number |
 | `CLIENTREF` | int |  | Customer/vendor account reference |
-| `BEGDATE` | datetime |  | Visit start date † |
-| `VISITDAY` | smallint |  | Visit day † |
-| `VISITPERIOD` | varchar | 51 | Visit interval † |
+| `BEGDATE` | datetime |  | Visit start date |
+| `VISITDAY` | smallint |  | Visit day |
+| `VISITPERIOD` | varchar | 51 | Visit interval |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
@@ -620,7 +642,7 @@ Sales route lines
 
 ## LG_XXX_FORECASTHEAD
 
-Sales forecast headers *
+Sales forecast headers
 
 **Fields**
 
@@ -637,7 +659,7 @@ Sales forecast headers *
 | `ENDDATE` | datetime |  | End date |
 | `ACTIVE` | smallint |  | Usage status (0: In use, 1: Not in use) |
 | `SOURCETYPE` | smallint |  | Source type |
-| `PERIODTYPE` | smallint |  | Period type * |
+| `PERIODTYPE` | smallint |  | Period type |
 | `GROUPTYPE` | smallint |  | Group type * |
 | `AMOUNTTYPE` | smallint |  | Quantity type * |
 | `GRPVARIANT` | smallint |  | Group by variant * |
@@ -647,16 +669,16 @@ Sales forecast headers *
 
 ## LG_XXX_FORECASTLINE
 
-Sales forecast lines *
+Sales forecast lines
 
 **Fields**
 
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
-| `HEADREF` | int |  | Header reference * |
-| `PERIODNO` | smallint |  | Period number * |
-| `PERIODCOUNT` | smallint |  | Number of periods * |
+| `HEADREF` | int |  | Header reference |
+| `PERIODNO` | smallint |  | Period number |
+| `PERIODCOUNT` | smallint |  | Number of periods |
 | `GROUPCODE1` | varchar |  | Group code 1 * |
 | `GROUPCODE2` | varchar |  | Group code 2 * |
 | `STOCKREF` | int |  | Material card reference |
@@ -666,8 +688,8 @@ Sales forecast lines *
 | `PREVAMOUNT` | float |  | Previous quantity * |
 | `AMOUNT` | float |  | Quantity/amount |
 | `CASTAMOUNT` | float |  | Forecast quantity * |
-| `ERRVAL` | float |  | Forecast error value * |
-| `METHODNO` | smallint |  | Method number * |
+| `ERRVAL` | float |  | Forecast error value |
+| `METHODNO` | smallint |  | Method number |
 
 ## LG_XXX_MARKETPLACE
 
@@ -692,10 +714,11 @@ Trading groups
 | `LOGICALREF` | int |  | Record number |
 | `GCODE` | varchar |  | Trading group code |
 | `GDEF` | varchar |  | Trading group description |
+| `ACTIVE` | smallint |  | Usage status |
 
 ## LG_XXX_TRADGRPAYPLANCON
 
-Links between trading groups and payment plans *
+Links between trading groups and payment plans
 
 **Fields**
 

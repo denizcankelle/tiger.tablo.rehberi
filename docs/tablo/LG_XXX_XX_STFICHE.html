@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LG_XXX_XX_STFICHE tablosu: Malzeme fişleri ve irsaliyelerin başlık bilgileri | Logo Tiger</title>
-<meta name="description" content="Logo Tiger LG_XXX_XX_STFICHE tablosu: Malzeme fişleri ve irsaliyelerin başlık bilgileri. 102 alanın Türkçe açıklaması ve tipi: LOGICALREF, GRPCODE, TRCODE, IOCODE, FICHENO, DATE_.">
+<meta name="description" content="Logo Tiger LG_XXX_XX_STFICHE tablosu: Malzeme fişleri ve irsaliyelerin başlık bilgileri. 136 alanın Türkçe açıklaması ve tipi: LOGICALREF, GRPCODE, TRCODE, IOCODE, FICHENO, DATE_.">
 <link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_STFICHE.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_STFICHE.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_STFICHE.html">
@@ -92,38 +92,72 @@
 <tr><td><code>LINEEXCTYP</code></td><td>Döviz Türü (Satır)</td><td>smallint</td></tr>
 <tr><td><code>TRADINGGRP</code></td><td>Ticari İşlem Grubu</td><td>varchar (17)</td></tr>
 <tr><td><code>TEXTINC</code></td><td>Detay açıklama var (1: Evet, 0: Hayır)</td><td>smallint</td></tr>
-<tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil †</td><td>int</td></tr>
-<tr><td><code>SHIPINFOREF</code></td><td>Teslimat Bilgisi referansı †</td><td>int</td></tr>
-<tr><td><code>DISTORDERREF</code></td><td>Dağıtım Emri Referansı †</td><td>int</td></tr>
-<tr><td><code>SENDCNT</code></td><td>Gönderilenlerin Sayısı †</td><td>smallint</td></tr>
-<tr><td><code>DLVCLIENT</code></td><td>Teslimat Adresi Müşteri Tipi †</td><td>smallint</td></tr>
-<tr><td><code>DOCTRACKINGNR</code></td><td>Belge İzleme Numarası †</td><td>varchar (21)</td></tr>
-<tr><td><code>ADDTAXCALC</code></td><td>Hesaplanan Ek Vergi †</td><td>smallint</td></tr>
-<tr><td><code>TOTALADDTAX</code></td><td>Ek Vergi Toplamı †</td><td>float</td></tr>
-<tr><td><code>UGIRTRACKINGNO</code></td><td>Üretimden Giriş Fişi Bağlantılı İzleme Numarası †</td><td>varchar (17)</td></tr>
-<tr><td><code>QPRODFCREF</code></td><td>Malzeme Fişleri Referansı †</td><td>int</td></tr>
-<tr><td><code>VAACCREF</code></td><td>Genel Muhasebe Hesapları Referansı †</td><td>int</td></tr>
-<tr><td><code>VACENTERREF</code></td><td>Masraf Merkezi Referansı †</td><td>int</td></tr>
-<tr><td><code>ORGLOGOID</code></td><td>Veri Merkezi †</td><td>varchar (25)</td></tr>
-<tr><td><code>FROMEXIM</code></td><td>İthalat - İhracat İlişkisi †</td><td>smallint</td></tr>
-<tr><td><code>FRGTYPCOD</code></td><td>Nakliye Türü Kodu (İthalat / İhracat) †</td><td>varchar (13)</td></tr>
-<tr><td><code>TRCURR</code></td><td>İD Türü †</td><td>smallint</td></tr>
-<tr><td><code>TRRATE</code></td><td>İD Kuru †</td><td>float</td></tr>
-<tr><td><code>TRNET</code></td><td>İD Net Tutar †</td><td>float</td></tr>
-<tr><td><code>EXIMWHFCREF</code></td><td>İthalat / İhracat Ambar Fişi Referansı †</td><td>int</td></tr>
-<tr><td><code>EXIMFCTYPE</code></td><td>İthalat / İhracat Fiş Türü †</td><td>smallint</td></tr>
-<tr><td><code>MAINSTFCREF</code></td><td>Ana malzeme fişi referansı †</td><td>int</td></tr>
-<tr><td><code>FROMORDWITHPAY</code></td><td>Ödemeli / Ödemesiz Sipariş? †</td><td>smallint</td></tr>
-<tr><td><code>PROJECTREF</code></td><td>Proje Referansı †</td><td>int</td></tr>
-<tr><td><code>WFLOWCRDREF</code></td><td>İş Akış Kartı Referansı †</td><td>int</td></tr>
-<tr><td><code>STATUS</code></td><td>Durumu †</td><td>smallint</td></tr>
-<tr><td><code>UPDTRCURR</code></td><td>Güncellenen İşlem Dövizi †</td><td>smallint</td></tr>
-<tr><td><code>EDESPATCH</code></td><td>e-İrsaliye (0: hayır, 1: evet) * ‡</td><td>smallint</td></tr>
-<tr><td><code>EDESPSTATUS</code></td><td>e-İrsaliye durumu * ‡</td><td>smallint</td></tr>
-<tr><td><code>PROFILEID</code></td><td>e-Belge senaryosu * ‡</td><td>smallint</td></tr>
-<tr><td><code>DOCTIME</code></td><td>Belge saati ‡</td><td>int</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil</td><td>int</td></tr>
+<tr><td><code>SHIPINFOREF</code></td><td>Teslimat Bilgisi referansı</td><td>int</td></tr>
+<tr><td><code>DISTORDERREF</code></td><td>Dağıtım Emri Referansı</td><td>int</td></tr>
+<tr><td><code>SENDCNT</code></td><td>Gönderilenlerin Sayısı</td><td>smallint</td></tr>
+<tr><td><code>DLVCLIENT</code></td><td>Teslimat Adresi Müşteri Tipi</td><td>smallint</td></tr>
+<tr><td><code>DOCTRACKINGNR</code></td><td>Belge İzleme Numarası</td><td>varchar (21)</td></tr>
+<tr><td><code>ADDTAXCALC</code></td><td>Hesaplanan Ek Vergi</td><td>smallint</td></tr>
+<tr><td><code>TOTALADDTAX</code></td><td>Ek Vergi Toplamı</td><td>float</td></tr>
+<tr><td><code>UGIRTRACKINGNO</code></td><td>Üretimden Giriş Fişi Bağlantılı İzleme Numarası</td><td>varchar (17)</td></tr>
+<tr><td><code>QPRODFCREF</code></td><td>Malzeme Fişleri Referansı</td><td>int</td></tr>
+<tr><td><code>VAACCREF</code></td><td>Genel Muhasebe Hesapları Referansı</td><td>int</td></tr>
+<tr><td><code>VACENTERREF</code></td><td>Masraf Merkezi Referansı</td><td>int</td></tr>
+<tr><td><code>ORGLOGOID</code></td><td>Veri Merkezi</td><td>varchar (25)</td></tr>
+<tr><td><code>FROMEXIM</code></td><td>İthalat - İhracat İlişkisi</td><td>smallint</td></tr>
+<tr><td><code>FRGTYPCOD</code></td><td>Nakliye Türü Kodu (İthalat / İhracat)</td><td>varchar (13)</td></tr>
+<tr><td><code>TRCURR</code></td><td>İD Türü</td><td>smallint</td></tr>
+<tr><td><code>TRRATE</code></td><td>İD Kuru</td><td>float</td></tr>
+<tr><td><code>TRNET</code></td><td>İD Net Tutar</td><td>float</td></tr>
+<tr><td><code>EXIMWHFCREF</code></td><td>İthalat / İhracat Ambar Fişi Referansı</td><td>int</td></tr>
+<tr><td><code>EXIMFCTYPE</code></td><td>İthalat / İhracat Fiş Türü</td><td>smallint</td></tr>
+<tr><td><code>MAINSTFCREF</code></td><td>Ana malzeme fişi referansı</td><td>int</td></tr>
+<tr><td><code>FROMORDWITHPAY</code></td><td>Ödemeli / Ödemesiz Sipariş?</td><td>smallint</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Proje Referansı</td><td>int</td></tr>
+<tr><td><code>WFLOWCRDREF</code></td><td>İş Akış Kartı Referansı</td><td>int</td></tr>
+<tr><td><code>STATUS</code></td><td>Durumu</td><td>smallint</td></tr>
+<tr><td><code>UPDTRCURR</code></td><td>Güncellenen İşlem Dövizi</td><td>smallint</td></tr>
+<tr><td><code>EDESPATCH</code></td><td>e-İrsaliye (0: hayır, 1: evet)</td><td>smallint</td></tr>
+<tr><td><code>EDESPSTATUS</code></td><td>e-İrsaliye durumu</td><td>smallint</td></tr>
+<tr><td><code>PROFILEID</code></td><td>e-Belge senaryosu</td><td>smallint</td></tr>
+<tr><td><code>DOCTIME</code></td><td>Belge saati</td><td>int</td></tr>
+<tr><td><code>GENEXP5</code></td><td>Genel açıklama 5</td><td>varchar (51)</td></tr>
+<tr><td><code>GENEXP6</code></td><td>Genel açıklama 6</td><td>varchar (51)</td></tr>
+<tr><td><code>AFFECTCOLLATRL</code></td><td>Teminat riskini etkiler</td><td>smallint</td></tr>
+<tr><td><code>DEDUCTIONPART1</code></td><td>Tevkifat oranı (pay)</td><td>smallint</td></tr>
+<tr><td><code>DEDUCTIONPART2</code></td><td>Tevkifat oranı (payda)</td><td>smallint</td></tr>
+<tr><td><code>GRPFIRMTRANS</code></td><td>Grup şirketleri arası işlem</td><td>smallint</td></tr>
+<tr><td><code>AFFECTRISK</code></td><td>Riski etkiler</td><td>smallint</td></tr>
+<tr><td><code>APPROVE</code></td><td>Onay durumu</td><td>smallint</td></tr>
+<tr><td><code>APPROVEDATE</code></td><td>Onay tarihi</td><td>datetime</td></tr>
+<tr><td><code>SHIPDATE</code></td><td>Sevk tarihi</td><td>datetime</td></tr>
+<tr><td><code>SHIPTIME</code></td><td>Sevk saati</td><td>int</td></tr>
+<tr><td><code>RELTRANSFCREF</code></td><td>İlişkili fiş referansı</td><td>int</td></tr>
+<tr><td><code>GLOBALID</code></td><td>Global kimlik</td><td>varchar (51)</td></tr>
+<tr><td><code>TOTALSERVICES</code></td><td>Hizmetler toplamı</td><td>float</td></tr>
+<tr><td><code>CAMPAIGNCODE</code></td><td>Kampanya kodu</td><td>varchar (25)</td></tr>
+<tr><td><code>OFFERREF</code></td><td>Teklif referansı</td><td>int</td></tr>
+<tr><td><code>EINVOICETYP</code></td><td>E-Fatura tipi</td><td>smallint</td></tr>
+<tr><td><code>EINVOICE</code></td><td>E-Fatura</td><td>smallint</td></tr>
+<tr><td><code>PRINTDATE</code></td><td>Yazdırılma tarihi</td><td>datetime</td></tr>
+<tr><td><code>DOCDATE</code></td><td>Belge tarihi</td><td>datetime</td></tr>
+<tr><td><code>DELIVERYCODE</code></td><td>Teslimat kodu</td><td>varchar (11)</td></tr>
+<tr><td><code>CANCELEXP</code></td><td>İptal açıklaması</td><td>varchar (251)</td></tr>
+<tr><td><code>CANCELDATE</code></td><td>İptal tarihi</td><td>datetime</td></tr>
+<tr><td><code>VATEXCEPTCODE</code></td><td>KDV istisna kodu</td><td>varchar (11)</td></tr>
+<tr><td><code>VATEXCEPTREASON</code></td><td>KDV istisna sebebi</td><td>varchar (201)</td></tr>
+<tr><td><code>ATAXEXCEPTCODE</code></td><td>Ek vergi istisna kodu</td><td>varchar (11)</td></tr>
+<tr><td><code>ATAXEXCEPTREASON</code></td><td>Ek vergi istisna nedeni</td><td>varchar (201)</td></tr>
+<tr><td><code>MNTORDERFREF</code></td><td>Bakım iş emri referansı</td><td>int</td></tr>
+<tr><td><code>OKCFICHE</code></td><td>ÖKC fişi</td><td>smallint</td></tr>
+<tr><td><code>ESENDDATE</code></td><td>E-Belge gönderim tarihi</td><td>datetime</td></tr>
+<tr><td><code>EPRINTCNT</code></td><td>E-Belge yazdırılma sayısı</td><td>smallint</td></tr>
+<tr><td><code>CLNOTREFLAACCREF</code></td><td>Cari hesaba yansıtılmayan fiş için muhasebe hesabı referansı</td><td>int</td></tr>
+<tr><td><code>CLNOTREFLACNTRREF</code></td><td>Cari hesaba yansıtılmayan fiş için karşı muhasebe hesabı referansı</td><td>int</td></tr>
+<tr><td><code>ESENDTIME</code></td><td>E-Belge gönderim saati</td><td>int</td></tr>
 </tbody></table>
-<p>Sistem alanları: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREATEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, CAPIBLOCK_CREADEDDATE, RECSTATUS</code></p>
+<p>Sistem alanları: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREATEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, CAPIBLOCK_CREADEDDATE, RECSTATUS, GUID</code></p>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>INVOICEREF</code></td><td><a href="LG_XXX_XX_INVOICE.html"><code>LG_XXX_XX_INVOICE</code></a></td><td></td></tr>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LG_XXX_BOMASTER table: Product bills of materials (BOMs) | Logo Tiger</title>
-<meta name="description" content="Logo Tiger table LG_XXX_BOMASTER: Product bills of materials (BOMs). Descriptions and types of its 15 fields: LOGICALREF, CODE, NAME, VALIDREVREF, MAINPRODREF, APPROVED.">
+<meta name="description" content="Logo Tiger table LG_XXX_BOMASTER: Product bills of materials (BOMs). Descriptions and types of its 22 fields: LOGICALREF, CODE, NAME, VALIDREVREF, MAINPRODREF, APPROVED.">
 <link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_BOMASTER.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_BOMASTER.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_BOMASTER.html">
@@ -30,13 +30,20 @@
 <tr><td><code>DEMONTAJ</code></td><td>Is disassembly (0: No, 1: Yes)</td><td>smallint</td></tr>
 <tr><td><code>SPECODE</code></td><td>Special code</td><td>varchar (11)</td></tr>
 <tr><td><code>CYPHCODE</code></td><td>Authorization code</td><td>varchar (11)</td></tr>
-<tr><td><code>TEXTINC</code></td><td>Contains a detailed description †</td><td>smallint</td></tr>
-<tr><td><code>WFSTATUS</code></td><td>Not in use †</td><td>int</td></tr>
-<tr><td><code>ROUTINGREF</code></td><td>Production routing reference †</td><td>int</td></tr>
-<tr><td><code>PRODUCTLINEREF</code></td><td>Production line reference †</td><td>int</td></tr>
-<tr><td><code>PRINTCNT</code></td><td>Number of printed copies †</td><td>smallint</td></tr>
+<tr><td><code>TEXTINC</code></td><td>Contains a detailed description</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Not in use</td><td>int</td></tr>
+<tr><td><code>ROUTINGREF</code></td><td>Production routing reference</td><td>int</td></tr>
+<tr><td><code>PRODUCTLINEREF</code></td><td>Production line reference</td><td>int</td></tr>
+<tr><td><code>PRINTCNT</code></td><td>Number of printed copies</td><td>smallint</td></tr>
+<tr><td><code>VARIABLEDEFS1 … VARIABLEDEFS10</code></td><td>Variable definition (10 fields)</td><td>varchar (251)</td></tr>
+<tr><td><code>BOMTYPE</code></td><td>Bill of materials type</td><td>smallint</td></tr>
+<tr><td><code>CLIENTREF</code></td><td>Customer/vendor account reference</td><td>int</td></tr>
+<tr><td><code>PRINTDATE</code></td><td>Print date</td><td>datetime</td></tr>
+<tr><td><code>SPECODE2</code></td><td>Special code 2</td><td>varchar (11)</td></tr>
+<tr><td><code>IMAGE2INC</code></td><td>Has a second image</td><td>smallint</td></tr>
+<tr><td><code>IMAGEINC</code></td><td>Has an image</td><td>smallint</td></tr>
 </tbody></table>
-<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, RECSTATUS</code></p>
+<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, RECSTATUS, GUID</code></p>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>VALIDREVREF</code></td><td><a href="LG_XXX_BOMREVSN.html"><code>LG_XXX_BOMREVSN</code></a></td><td></td></tr>

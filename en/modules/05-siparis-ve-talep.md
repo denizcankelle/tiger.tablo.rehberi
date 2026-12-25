@@ -11,12 +11,12 @@
 | [`LG_XXX_XX_ORDPEGGING`](#lg_xxx_xx_ordpegging) | Purchase order fulfillment links |
 | [`LG_XXX_XX_ORDCMFINTRANS`](#lg_xxx_xx_ordcmfintrans) | Order commitment financial transactions * |
 | [`LG_XXX_XX_ORDCMPRICE`](#lg_xxx_xx_ordcmprice) | Order commitment prices * |
-| [`LG_XXX_XX_STSHIPPEDAMOUNT`](#lg_xxx_xx_stshippedamount) | Shipped quantities of order lines * |
+| [`LG_XXX_XX_STSHIPPEDAMOUNT`](#lg_xxx_xx_stshippedamount) | Shipped quantities of order lines |
 | [`LG_XXX_XX_DEMANDFICHE`](#lg_xxx_xx_demandfiche) | Demand slips |
 | [`LG_XXX_XX_DEMANDLINE`](#lg_xxx_xx_demandline) | Demand slip lines |
 | [`LG_XXX_XX_DEMANDPEGGING`](#lg_xxx_xx_demandpegging) | Demand fulfillment links |
-| [`LG_XXX_PURCHOFFER`](#lg_xxx_purchoffer) | Purchase quotations and contracts * |
-| [`LG_XXX_PURCHOFFERLN`](#lg_xxx_purchofferln) | Purchase quotation/contract lines * |
+| [`LG_XXX_PURCHOFFER`](#lg_xxx_purchoffer) | Purchase quotations and contracts |
+| [`LG_XXX_PURCHOFFERLN`](#lg_xxx_purchofferln) | Purchase quotation/contract lines |
 | [`LG_XXX_OFFFCEXCH`](#lg_xxx_offfcexch) | Quotation totals in the additional currency * |
 | [`LG_XXX_OFFLINEEXCH`](#lg_xxx_offlineexch) | Quotation line amounts in the additional currency * |
 
@@ -72,32 +72,60 @@ Order slip headers
 | `TEXTINC` | smallint |  | Has a detailed description (1: Yes, 0: No) |
 | `FACTORYNR` | smallint |  | Factory number |
 | `TIME_` | int |  | Time |
-| `SOURCECOSTGRP` | smallint |  | Source warehouse cost group † |
-| `WFSTATUS` | int |  | Not in use † |
-| `SHIPINFOREF` | int |  | Delivery information reference † |
-| `CUSTORDNO` | varchar | 25 | Customer order slip number † |
-| `SENDCNT` | smallint |  | Number sent † |
-| `DLVCLIENT` | smallint |  | Delivery address customer type † |
-| `DOCTRACKINGNR` | varchar | 21 | Document tracking number † |
-| `CANCELLED` | smallint |  | Canceled † |
-| `ORGLOGOID` | varchar | 25 | Data center † |
-| `OFFERREF` | int |  | Quotation logical reference † |
-| `OFFALTREF` | int |  | Quotation alternative logical reference † |
-| `TYP` | smallint |  | Value (0: Order) † |
-| `ALTNR` | smallint |  | Not in use † |
-| `ADVANCEPAYM` | float |  | Not in use † |
-| `TRCURR` | smallint |  | TC type † |
-| `TRRATE` | float |  | Transaction currency exchange rate † |
-| `TRNET` | float |  | Transaction currency amount † |
-| `PAYMENTTYPE` | smallint |  | Payment type † |
-| `ONLYONEPAYLINE` | smallint |  | Single-line payment transaction † |
-| `OPSTAT` | smallint |  | Transaction status † |
-| `WITHPAYTRANS` | smallint |  | With / without payment? † |
-| `PROJECTREF` | int |  | Project reference † |
-| `WFLOWCRDREF` | int |  | Workflow card reference † |
-| `UPDTRCURR` | smallint |  | Updated transaction currency † |
+| `SOURCECOSTGRP` | smallint |  | Source warehouse cost group |
+| `WFSTATUS` | int |  | Not in use |
+| `SHIPINFOREF` | int |  | Delivery information reference |
+| `CUSTORDNO` | varchar | 25 | Customer order slip number |
+| `SENDCNT` | smallint |  | Number sent |
+| `DLVCLIENT` | smallint |  | Delivery address customer type |
+| `DOCTRACKINGNR` | varchar | 21 | Document tracking number |
+| `CANCELLED` | smallint |  | Canceled |
+| `ORGLOGOID` | varchar | 25 | Data center |
+| `OFFERREF` | int |  | Quotation logical reference |
+| `OFFALTREF` | int |  | Quotation alternative logical reference |
+| `TYP` | smallint |  | Value (0: Order) |
+| `ALTNR` | smallint |  | Not in use |
+| `ADVANCEPAYM` | float |  | Not in use |
+| `TRCURR` | smallint |  | TC type |
+| `TRRATE` | float |  | Transaction currency exchange rate |
+| `TRNET` | float |  | Transaction currency amount |
+| `PAYMENTTYPE` | smallint |  | Payment type |
+| `ONLYONEPAYLINE` | smallint |  | Single-line payment transaction |
+| `OPSTAT` | smallint |  | Transaction status |
+| `WITHPAYTRANS` | smallint |  | With / without payment? |
+| `PROJECTREF` | int |  | Project reference |
+| `WFLOWCRDREF` | int |  | Workflow card reference |
+| `UPDTRCURR` | smallint |  | Updated transaction currency |
+| `GENEXP6` | varchar | 51 | General description 6 |
+| `AFFECTCOLLATRL` | smallint |  | Affects collateral risk |
+| `REVISNR` | varchar | 17 | Revision number |
+| `LASTREVISION` | smallint |  | Last revision number |
+| `SLSOPPRREF` | int |  | Sales opportunity reference |
+| `SLSACTREF` | int |  | Sales activity reference |
+| `AFFECTRISK` | smallint |  | Affects risk |
+| `TOTALADDTAX` | float |  | Additional tax total |
+| `APPROVE` | smallint |  | Approval status |
+| `APPROVEDATE` | datetime |  | Approval date |
+| `DEDUCTIONPART1` | smallint |  | Withholding rate (numerator) |
+| `DEDUCTIONPART2` | smallint |  | Withholding rate (denominator) |
+| `GLOBALID` | varchar | 51 | Global identifier |
+| `LEASINGREF` | int |  | Leasing record reference |
+| `CAMPAIGNCODE` | varchar | 25 | Campaign code |
+| `TOTALEXPENSESVAT` | float |  | Total VAT on expenses |
+| `DEVIR` | smallint |  | Carry-forward |
+| `PRINTDATE` | datetime |  | Print date |
+| `DELIVERYCODE` | varchar | 11 | Delivery code |
+| `EINVOICETYP` | smallint |  | E-Invoice type |
+| `EINVOICE` | smallint |  | E-Invoice |
+| `INSTEADOFDESP` | smallint |  | Serves as a delivery note |
+| `VATEXCEPTCODE` | varchar | 11 | VAT exemption code |
+| `VATEXCEPTREASON` | varchar | 201 | VAT exemption reason |
+| `ATAXEXCEPTCODE` | varchar | 11 | Additional tax exemption code |
+| `ATAXEXCEPTREASON` | varchar | 201 | Additional tax exemption reason |
+| `CONTACTREF` | int |  | Contact person reference |
+| `STFICHEREF` | int |  | Material slip reference |
 
-System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREATEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, CAPIBLOCK_CREADEDDATE, RECSTATUS`
+System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREATEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, CAPIBLOCK_CREADEDDATE, RECSTATUS, GUID`
 
 **Related tables**
 
@@ -186,39 +214,87 @@ Order slip lines
 | `DREF` | smallint |  | Line distribution template record reference |
 | `TRGFLAG` | smallint |  | Trigger flag (0: Trigger is used; 1: Trigger is not used) |
 | `FACTORYNR` | smallint |  | Factory number |
-| `TIME_` | int |  | Time † |
-| `WFSTATUS` | int |  | Not in use † |
-| `NETDISCFLAG` | smallint |  | Net discount line and amount flag † |
-| `NETDISCPERC` | float |  | Net discount rate (%) † |
-| `NETDISCAMNT` | float |  | Net discount amount † |
-| `CONDITIONREF` | int |  | Purchase/sales condition reference † |
-| `DISTRESERVED` | float |  | Distribution reserved quantity † |
-| `ONVEHICLE` | float |  | In distribution † |
-| `CAMPAIGNREFS1 … CAMPAIGNREFS5` | int |  | Campaign card reference † (5 fields) |
-| `POINTCAMPREF` | int |  | Campaign points reference † |
-| `CAMPPOINT` | float |  | Campaign points † |
-| `PROMCLASITEMREF` | int |  | Promotion class reference (from the campaign) † |
-| `REASONFORNOTSHP` | smallint |  | Reason it cannot be shipped † |
-| `CMPGLINEREF` | int |  | Campaign line reference † |
-| `PRRATE` | float |  | Pricing currency exchange rate † |
-| `GROSSUINFO1` | float |  | Gross conversion factor 1 † |
-| `GROSSUINFO2` | float |  | Gross conversion factor 2 † |
-| `CANCELLED` | smallint |  | Canceled † |
-| `DEMPEGGEDAMNT` | float |  | Quantity used in demand fulfillment † |
-| `TEXTINC` | smallint |  | Contains a detailed description † |
-| `OFFERREF` | int |  | Quotation reference † |
-| `ORDERPARAM` | smallint |  | Not in use † |
-| `ITEMASGREF` | int |  | Not in use † |
-| `EXIMAMOUNT` | float |  | Import/export quantity † |
-| `OFFTRANSREF` | int |  | Quotation transaction logical reference † |
-| `ORDEREDAMOUNT` | float |  | Ordered quantity † |
-| `ORGLOGOID` | varchar | 25 | Data center † |
-| `TRCURR` | smallint |  | TC type † |
-| `TRRATE` | float |  | Transaction currency exchange rate † |
-| `WITHPAYTRANS` | smallint |  | With / without payment? † |
-| `PROJECTREF` | int |  | Project reference † |
+| `TIME_` | int |  | Time |
+| `WFSTATUS` | int |  | Not in use |
+| `NETDISCFLAG` | smallint |  | Net discount line and amount flag |
+| `NETDISCPERC` | float |  | Net discount rate (%) |
+| `NETDISCAMNT` | float |  | Net discount amount |
+| `CONDITIONREF` | int |  | Purchase/sales condition reference |
+| `DISTRESERVED` | float |  | Distribution reserved quantity |
+| `ONVEHICLE` | float |  | In distribution |
+| `CAMPAIGNREFS1 … CAMPAIGNREFS5` | int |  | Campaign card reference (5 fields) |
+| `POINTCAMPREF` | int |  | Campaign points reference |
+| `CAMPPOINT` | float |  | Campaign points |
+| `PROMCLASITEMREF` | int |  | Promotion class reference (from the campaign) |
+| `REASONFORNOTSHP` | smallint |  | Reason it cannot be shipped |
+| `CMPGLINEREF` | int |  | Campaign line reference |
+| `PRRATE` | float |  | Pricing currency exchange rate |
+| `GROSSUINFO1` | float |  | Gross conversion factor 1 |
+| `GROSSUINFO2` | float |  | Gross conversion factor 2 |
+| `CANCELLED` | smallint |  | Canceled |
+| `DEMPEGGEDAMNT` | float |  | Quantity used in demand fulfillment |
+| `TEXTINC` | smallint |  | Contains a detailed description |
+| `OFFERREF` | int |  | Quotation reference |
+| `ORDERPARAM` | smallint |  | Not in use |
+| `ITEMASGREF` | int |  | Not in use |
+| `EXIMAMOUNT` | float |  | Import/export quantity |
+| `OFFTRANSREF` | int |  | Quotation transaction logical reference |
+| `ORDEREDAMOUNT` | float |  | Ordered quantity |
+| `ORGLOGOID` | varchar | 25 | Data center |
+| `TRCURR` | smallint |  | TC type |
+| `TRRATE` | float |  | Transaction currency exchange rate |
+| `WITHPAYTRANS` | smallint |  | With / without payment? |
+| `PROJECTREF` | int |  | Project reference |
+| `POINTCAMPREFS1 … POINTCAMPREFS4` | int |  | Point campaign reference (4 fields) |
+| `CAMPPOINTS1 … CAMPPOINTS4` | float |  | Campaign points (4 fields) |
+| `CMPGLINEREFS1 … CMPGLINEREFS4` | int |  | Additional campaign line reference (4 fields) |
+| `PRCLISTREF` | int |  | Price card reference |
+| `AFFECTCOLLATRL` | smallint |  | Affects collateral risk |
+| `DEMFICHEREF` | int |  | Demand slip reference |
+| `DEMTRANSREF` | int |  | Demand line reference |
+| `VARIANTREF` | int |  | Variant reference |
+| `PRIORITY` | smallint |  | Priority |
+| `AFFECTRISK` | smallint |  | Affects risk |
+| `BOMREF` | int |  | Bill of materials reference |
+| `BOMREVREF` | int |  | Bill of materials revision reference |
+| `ROUTINGREF` | int |  | Production routing reference |
+| `OPERATIONREF` | int |  | Operation reference |
+| `WSREF` | int |  | Workstation reference |
+| `ADDTAXRATE` | float |  | Additional tax rate |
+| `ADDTAXCONVFACT` | float |  | Additional tax conversion factor |
+| `ADDTAXAMOUNT` | float |  | Additional tax amount |
+| `ADDTAXACCREF` | int |  | Additional tax GL account reference |
+| `ADDTAXCENTERREF` | int |  | Additional tax cost center reference |
+| `ADDTAXAMNTISUPD` | smallint |  | Additional tax amount manually edited |
+| `ADDTAXDISCAMOUNT` | float |  | Additional tax discount amount |
+| `ADDTAXVATMATRAH` | float |  | Additional tax VAT base |
+| `SPECODE2` | varchar | 41 | Special code 2 |
+| `RESERVEDATE` | datetime |  | Reservation date |
+| `CANDEDUCT` | smallint |  | Withholding applicable |
+| `UNDERDEDUCTLIMIT` | smallint |  | Below the VAT withholding limit |
+| `GLOBALID` | varchar | 51 | Global identifier |
+| `DEDUCTIONPART1` | smallint |  | Withholding rate (numerator) |
+| `DEDUCTIONPART2` | smallint |  | Withholding rate (denominator) |
+| `PARENTLNREF` | int |  | Parent line reference |
+| `RESERVEAMOUNT` | float |  | Reserved quantity |
+| `DEDUCTCODE` | varchar | 11 | VAT withholding code |
+| `BOMTYPE` | smallint |  | Bill of materials type |
+| `DEVIR` | smallint |  | Carried-over record |
+| `FAREGREF` | int |  | Fixed asset record reference |
+| `VATEXCEPTCODE` | varchar | 11 | VAT exemption code |
+| `VATEXCEPTREASON` | varchar | 201 | VAT exemption reason |
+| `ATAXEXCEPTCODE` | varchar | 11 | Additional tax exemption code |
+| `ATAXEXCEPTREASON` | varchar | 201 | Additional tax exemption reason |
+| `CPACODE` | varchar | 25 | CPA code |
+| `GTIPCODE` | varchar | 25 | Customs tariff (GTIP) code |
+| `ADDTAXREF` | int |  | Additional tax reference |
+| `ADDTAXEFFECTKDV` | smallint |  | Additional tax affects the VAT base |
+| `ADDTAXINLINENET` | smallint |  | Additional tax included in line net amount |
+| `DRAFTSTOCKNAME` | varchar | 51 | Draft material name |
+| `DRAFTSTOCKNAME2` | varchar | 201 | Draft material name 2 |
+| `DRAFTSTOCKNAME3` | varchar | 201 | Draft material name 3 |
 
-System fields: `SITEID, ORGLOGICREF, RECSTATUS`
+System fields: `SITEID, ORGLOGICREF, RECSTATUS, GUID`
 
 **Related tables**
 
@@ -354,8 +430,8 @@ Purchase order fulfillment links
 | `PREVLINENO` | smallint |  | Parent material class line number |
 | `LINENO_` | smallint |  | Line number |
 | `VARIANTREF` | int |  | Variant reference |
-| `MAINVARIANTREF` | int |  | Main variant reference * |
-| `SALEORDFREF` | int |  | Sales order slip reference * |
+| `MAINVARIANTREF` | int |  | Main variant reference |
+| `SALEORDFREF` | int |  | Sales order slip reference |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
@@ -391,7 +467,7 @@ Order commitment prices *
 
 ## LG_XXX_XX_STSHIPPEDAMOUNT
 
-Shipped quantities of order lines *
+Shipped quantities of order lines
 
 **Fields**
 
@@ -433,7 +509,7 @@ Demand slips
 | `PROJECTREF` | int |  | Project reference |
 | `PERREF` | int |  | Employee reference * |
 | `GUID` | varchar |  | Unique record identifier (GUID) |
-| `PRINTDATE` | datetime |  | Print date * |
+| `PRINTDATE` | datetime |  | Print date |
 | `NOTIFYCRDREF` | int |  | Reference of the customer/vendor account to notify * |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC`
@@ -510,11 +586,11 @@ Demand slip lines
 | `PRCURR` | smallint |  | Pricing currency type |
 | `PRPRICE` | float |  | Price (pricing currency) |
 | `VARIANTREF` | int |  | Variant reference |
-| `MEETWITHSTOCK` | smallint |  | Fulfill from stock * |
+| `MEETWITHSTOCK` | smallint |  | Fulfill from stock |
 | `FICHETYPE` | smallint |  | Slip type |
 | `GUID` | varchar |  | Unique record identifier (GUID) |
 | `PRODORDTYP` | smallint |  | Production order type * |
-| `BOMTYPE` | smallint |  | BOM type * |
+| `BOMTYPE` | smallint |  | BOM type |
 | `PRCLISTREF` | int |  | Purchase/sales price card reference |
 | `FRCLINEREF` | int |  | Forecast line reference * |
 
@@ -534,7 +610,7 @@ Demand fulfillment links
 | `PARENTTYPE` | smallint |  | Demand/source type (0=Manual 1=MPS 2=MRP) |
 | `PARENTREF` | int |  | MRPHEAD (subtype = 1 ==>) |
 | `CHILDTYPE` | smallint |  | Demand fulfillment type (0=Purchase order; 1=Production order; 2=Warehouse transfer slip; 3=Fulfilled from stock) |
-| `CHILDREF` | int |  | Linked child line reference * |
+| `CHILDREF` | int |  | Linked child line reference |
 | `ITEMALTER` | smallint |  | Alternative material supply |
 | `ITEMREF` | int |  | Material reference |
 | `UNITREF` | int |  | Unit set logical reference |
@@ -555,9 +631,9 @@ Demand fulfillment links
 | `PRICE` | float |  | Price |
 | `PROJECTREF` | int |  | Project reference |
 | `VARIANTREF` | int |  | Variant reference |
-| `MAINVARIANTREF` | int |  | Main variant reference * |
+| `MAINVARIANTREF` | int |  | Main variant reference |
 | `FICHETYPE` | smallint |  | Slip type |
-| `BOMTYPE` | smallint |  | BOM type * |
+| `BOMTYPE` | smallint |  | BOM type |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
@@ -572,7 +648,7 @@ System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
 ## LG_XXX_PURCHOFFER
 
-Purchase quotations and contracts *
+Purchase quotations and contracts
 
 **Fields**
 
@@ -608,8 +684,8 @@ Purchase quotations and contracts *
 | `GENEXP2` | varchar |  | General description 2 |
 | `GENEXP3` | varchar |  | General description 3 |
 | `GENEXP4` | varchar |  | General description 4 |
-| `GENEXP5` | varchar |  | General description 5 * |
-| `GENEXP6` | varchar |  | General description 6 * |
+| `GENEXP5` | varchar |  | General description 5 |
+| `GENEXP6` | varchar |  | General description 6 |
 | `EXTENREF` | int |  | File extension reference |
 | `PAYDEFREF` | int |  | Payment plan reference |
 | `PRINTCNT` | smallint |  | Print count |
@@ -653,8 +729,8 @@ Purchase quotations and contracts *
 | `REVISNR` | varchar |  | Quotation revision no. |
 | `LASTREVISION` | smallint |  | Last revision |
 | `CHECKAMOUNT` | smallint |  | Quantity control * |
-| `SLSOPPRREF` | int |  | Sales opportunity reference * |
-| `SLSACTREF` | int |  | Sales activity reference * |
+| `SLSOPPRREF` | int |  | Sales opportunity reference |
+| `SLSACTREF` | int |  | Sales activity reference |
 | `SLSCUSTREF` | int |  | CRM customer reference * |
 | `AFFECTRISK` | smallint |  | Affects risk |
 | `TOTALADDTAX` | float |  | Additional tax total |
@@ -671,22 +747,22 @@ Purchase quotations and contracts *
 | `DEDUCTIONPART2` | smallint |  | Denominator of the VAT withholding rate |
 | `GLOBALID` | varchar |  | Global identifier |
 | `DEFAULTFICHE` | smallint |  | Default slip * |
-| `LEASINGREF` | int |  | Leasing record reference * |
-| `CAMPAIGNCODE` | varchar |  | Campaign code * |
+| `LEASINGREF` | int |  | Leasing record reference |
+| `CAMPAIGNCODE` | varchar |  | Campaign code |
 | `ADDEXPENSESVAT` | float |  | Additional expense VAT * |
-| `TOTALEXPENSESVAT` | float |  | Total expense VAT * |
+| `TOTALEXPENSESVAT` | float |  | Total expense VAT |
 | `DEVIR` | smallint |  | Carry-forward |
-| `PRINTDATE` | datetime |  | Print date * |
-| `DELIVERYCODE` | varchar |  | Delivery code * |
-| `EINVOICETYP` | smallint |  | e-invoice (e-Fatura) type * |
+| `PRINTDATE` | datetime |  | Print date |
+| `DELIVERYCODE` | varchar |  | Delivery code |
+| `EINVOICETYP` | smallint |  | e-invoice (e-Fatura) type |
 | `EINVOICE` | smallint |  | e-invoice (e-Fatura) flag * |
 | `PUBLICBNACCREF` | int |  | Public payment bank account reference * |
 | `ACCEPTEINVPUBLIC` | smallint |  | Public institution registered as an e-invoice (e-Fatura) user * |
-| `INSTEADOFDESP` | smallint |  | Serves as a delivery note * |
-| `VATEXCEPTCODE` | varchar |  | VAT exemption code * |
-| `VATEXCEPTREASON` | varchar |  | VAT exemption reason * |
-| `ATAXEXCEPTCODE` | varchar |  | Additional tax exemption code * |
-| `ATAXEXCEPTREASON` | varchar |  | Additional tax exemption reason * |
+| `INSTEADOFDESP` | smallint |  | Serves as a delivery note |
+| `VATEXCEPTCODE` | varchar |  | VAT exemption code |
+| `VATEXCEPTREASON` | varchar |  | VAT exemption reason |
+| `ATAXEXCEPTCODE` | varchar |  | Additional tax exemption code |
+| `ATAXEXCEPTREASON` | varchar |  | Additional tax exemption reason |
 | `TAXFREECHX` | smallint |  | Tax-free sale flag * |
 | `ORGDATE` | datetime |  | Original date * |
 | `ACTRENTING` | smallint |  | Rental * |
@@ -713,12 +789,13 @@ Purchase quotations and contracts *
 | `CMDEVIRODEMEBAKIYE` | float |  | Contract carried-forward payment balance * |
 | `PAYERMICRO` | smallint |  | Payer micro information * |
 | `CONTACTREF` | int |  | Contact person reference |
+| `STFICHEREF` | int |  | Material slip reference |
 
 System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF`
 
 ## LG_XXX_PURCHOFFERLN
 
-Purchase quotation/contract lines *
+Purchase quotation/contract lines
 
 **Fields**
 
@@ -835,8 +912,8 @@ Purchase quotation/contract lines *
 | `AFFECTCOLLATRL` | smallint |  | Affects collateral risk (0: Does not affect, 1: Affects) |
 | `FCTYP` | smallint |  | Slip type * |
 | `PURCHOFFNR` | smallint |  | Purchase quotation number * |
-| `DEMFICHEREF` | int |  | Demand slip reference * |
-| `DEMTRANSREF` | int |  | Demand line reference * |
+| `DEMFICHEREF` | int |  | Demand slip reference |
+| `DEMTRANSREF` | int |  | Demand line reference |
 | `ALTPROMFLAG` | smallint |  | Alternative promotion applied |
 | `VARIANTREF` | int |  | Variant reference |
 | `REFLVATACCREF` | int |  | Reflected VAT G/L account reference |
@@ -866,7 +943,7 @@ Purchase quotation/contract lines *
 | `ORGAMOUNT` | float |  | Original quantity * |
 | `ORGPRICE` | float |  | Original price * |
 | `SPECODE2` | varchar |  | Special code 2 |
-| `RESERVEDATE` | datetime |  | Reservation date * |
+| `RESERVEDATE` | datetime |  | Reservation date |
 | `CANDEDUCT` | smallint |  | Apply VAT withholding |
 | `UNDERDEDUCTLIMIT` | smallint |  | Below the VAT withholding limit |
 | `GLOBALID` | varchar |  | Global identifier |
@@ -876,26 +953,26 @@ Purchase quotation/contract lines *
 | `GUID` | varchar |  | Unique record identifier (GUID) |
 | `DISTEXPVAT` | float |  | Distributed expense VAT * |
 | `SHIPPEDAMNTSUGG` | float |  | Shipped quantity (suggested) * |
-| `RESERVEAMOUNT` | float |  | Reserved quantity * |
-| `DEDUCTCODE` | varchar |  | VAT withholding code * |
-| `BOMTYPE` | smallint |  | BOM type * |
+| `RESERVEAMOUNT` | float |  | Reserved quantity |
+| `DEDUCTCODE` | varchar |  | VAT withholding code |
+| `BOMTYPE` | smallint |  | BOM type |
 | `DEVIR` | smallint |  | Carry-forward |
 | `FAREGREF` | int |  | Fixed asset record reference |
-| `VATEXCEPTCODE` | varchar |  | VAT exemption code * |
-| `VATEXCEPTREASON` | varchar |  | VAT exemption reason * |
-| `ATAXEXCEPTCODE` | varchar |  | Additional tax exemption code * |
-| `ATAXEXCEPTREASON` | varchar |  | Additional tax exemption reason * |
-| `CPACODE` | varchar |  | CPA code * |
+| `VATEXCEPTCODE` | varchar |  | VAT exemption code |
+| `VATEXCEPTREASON` | varchar |  | VAT exemption reason |
+| `ATAXEXCEPTCODE` | varchar |  | Additional tax exemption code |
+| `ATAXEXCEPTREASON` | varchar |  | Additional tax exemption reason |
+| `CPACODE` | varchar |  | CPA code |
 | `GTIPCODE` | varchar |  | GTIP code (Turkish customs tariff number) |
 | `PUBLICCOUNTRYREF` | int |  | Country reference * |
 | `DISTDISCVAT` | float |  | Distributed discount VAT * |
 | `ITMDISC` | smallint |  | Material discount * |
 | `ADDTAXREF` | int |  | Additional tax reference |
-| `ADDTAXEFFECTKDV` | smallint |  | Additional tax affects the VAT base * |
-| `ADDTAXINLINENET` | smallint |  | Additional tax included in the line net amount * |
-| `DRAFTSTOCKNAME` | varchar |  | Draft material name * |
-| `DRAFTSTOCKNAME2` | varchar |  | Draft material name 2 * |
-| `DRAFTSTOCKNAME3` | varchar |  | Draft material name 3 * |
+| `ADDTAXEFFECTKDV` | smallint |  | Additional tax affects the VAT base |
+| `ADDTAXINLINENET` | smallint |  | Additional tax included in the line net amount |
+| `DRAFTSTOCKNAME` | varchar |  | Draft material name |
+| `DRAFTSTOCKNAME2` | varchar |  | Draft material name 2 |
+| `DRAFTSTOCKNAME3` | varchar |  | Draft material name 3 |
 | `PARENTSTOCKREF` | int |  | Parent material reference * |
 | `PURCHOFFCAPTION` | varchar |  | Purchase quotation title * |
 

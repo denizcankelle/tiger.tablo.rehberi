@@ -2,7 +2,7 @@
 
 # Logo Tiger Tables
 
-A reference to the tables of the Logo Tiger database, grouped by module. Logo Tiger is a Turkish ERP system that runs on SQL Server. 577 tables and 14,136 fields with their types, descriptions, relationships and indexes. 93 more payroll tables are listed by name and purpose.
+A reference to the tables of the Logo Tiger database, grouped by module. Logo Tiger is a Turkish ERP system that runs on SQL Server. 582 tables and 15,327 fields with their types, descriptions, relationships and indexes. 93 more payroll tables are listed by name and purpose.
 
 > **Note:** Some of the descriptions were prepared with the help of AI. This project is not official Logo Yazılım documentation and may contain errors. Tables can change by version; check them in your own database before use.
 
@@ -21,7 +21,7 @@ A reference to the tables of the Logo Tiger database, grouped by module. Logo Ti
 | [Service](modules/07-hizmet.md) | 4 |
 | [Checks and Promissory Notes](modules/08-cek-ve-senet.md) | 4 |
 | [Cash Desk](modules/09-kasa.md) | 5 |
-| [Banking and Loans](modules/10-banka.md) | 11 |
+| [Banking and Loans](modules/10-banka.md) | 12 |
 | [Payments, Collections and Cash Flow](modules/11-odeme-ve-nakit-akisi.md) | 12 |
 | [Collateral](modules/12-teminat.md) | 4 |
 | [General Ledger](modules/13-muhasebe.md) | 26 |
@@ -42,8 +42,8 @@ A reference to the tables of the Logo Tiger database, grouped by module. Logo Ti
 | [Workflow and Approval](modules/28-is-akisi-ve-onay.md) | 13 |
 | [Project](modules/29-proje.md) | 1 |
 | [General Definitions](modules/30-genel-tanimlar.md) | 22 |
-| [Documents, History and Design](modules/31-dokuman-ve-gecmis.md) | 30 |
-| [Reporting](modules/32-raporlama.md) | 11 |
+| [Documents, History and Design](modules/31-dokuman-ve-gecmis.md) | 32 |
+| [Reporting](modules/32-raporlama.md) | 13 |
 | [System and Administration](modules/33-sistem.md) | 68 |
 | [Payroll and Human Resources (Bordro Plus)](modules/34-bordro.md) | 110 |
 
@@ -52,7 +52,7 @@ A reference to the tables of the Logo Tiger database, grouped by module. Logo Ti
 - [List of all tables](https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablolar.html): a separate page for each table
 - [Versions and changes](CHANGELOG.md)
 - [Quick start: most used tables and codes](guide/tables.md)
-- [Ready-made reports](reports/README.md): aging, overdue receivables, stock by warehouse, profitability, VAT, inventory turnover, purchasing performance, VAT check and more
+- [Ready-made reports](reports/README.md): 21 reports; aging, account statement, open orders, trial balance, cash, bank, checks and notes, stock by warehouse, profitability, VAT, inventory turnover, purchasing performance, VAT check and more
 - How to: [Logo Tiger: open orders query](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/logo-tiger-acik-siparisler.html), [Logo Tiger: customer and vendor balance query](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/logo-tiger-cari-bakiye.html), [Logo Tiger: account statement query with running balance](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/logo-tiger-cari-ekstre.html), [Logo Tiger: sales invoice query](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/logo-tiger-satis-faturalari.html), [Logo Tiger: which table holds the stock balance?](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/logo-tiger-stok-bakiyesi.html), [Logo Tiger TRCODE list: invoice and material slip types](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/logo-tiger-trcode-kodlari.html)
 - [Example queries](guide/example-queries.sql)
 - [Table relationships](guide/relations.md)
@@ -116,6 +116,7 @@ This guide was compiled from the open source projects below. The texts were merg
 - [canberkdoger/logo-tiger-araclar](https://github.com/canberkdoger/logo-tiger-araclar), MIT ([license text](../lisanslar/MIT-logo-tiger-araclar.txt))
 - [ugurozpinar/Logo](https://github.com/ugurozpinar/Logo), Apache 2.0 ([license text](../lisanslar/Apache-2.0.txt))
 - [serkansonmez/LogoSQL](https://github.com/serkansonmez/LogoSQL), GPL 3.0: used to check field names and codes in the payroll tables; no text or code was taken
+- [kadirbxs/logo-tiger-docs](https://github.com/kadirbxs/logo-tiger-docs), CC BY 4.0 ([license](https://creativecommons.org/licenses/by/4.0/)): used to check field names against the schema of a Tiger 3 database, and for new fields and their descriptions. The texts were shortened and edited
 
 ## Contributing
 

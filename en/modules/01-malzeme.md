@@ -22,25 +22,25 @@
 | [`LG_XXX_CHARVAL`](#lg_xxx_charval) | Values that material characteristics can take |
 | [`LG_XXX_CHARASGN`](#lg_xxx_charasgn) | Characteristics assigned to the material |
 | [`LG_XXX_SELCHVAL`](#lg_xxx_selchval) | Characteristic values assigned to the material |
-| [`LG_XXX_CHARSET`](#lg_xxx_charset) | Characteristic sets * |
-| [`LG_XXX_CHARSETASGN`](#lg_xxx_charsetasgn) | Characteristics in a characteristic set * |
-| [`LG_XXX_ITEMCATEGORY`](#lg_xxx_itemcategory) | Material categories * |
-| [`LG_XXX_ITEMCATEGORYLINE`](#lg_xxx_itemcategoryline) | Materials linked to a category * |
+| [`LG_XXX_CHARSET`](#lg_xxx_charset) | Characteristic sets |
+| [`LG_XXX_CHARSETASGN`](#lg_xxx_charsetasgn) | Characteristics in a characteristic set |
+| [`LG_XXX_ITEMCATEGORY`](#lg_xxx_itemcategory) | Material categories |
+| [`LG_XXX_ITEMCATEGORYLINE`](#lg_xxx_itemcategoryline) | Materials linked to a category |
 | [`LG_XXX_ITEMOBTAINLIMIT`](#lg_xxx_itemobtainlimit) | Material supply limits * |
-| [`LG_XXX_ITMLVLTMP`](#lg_xxx_itmlvltmp) | Stock level templates * |
-| [`LG_XXX_ITMLVLTMPLN`](#lg_xxx_itmlvltmpln) | Stock level template lines * |
-| [`LG_XXX_MARK`](#lg_xxx_mark) | Brand definitions * |
-| [`LG_XXX_MARKET`](#lg_xxx_market) | Retail store data of the material (scale, aisle, VAT department) * |
+| [`LG_XXX_ITMLVLTMP`](#lg_xxx_itmlvltmp) | Stock level templates |
+| [`LG_XXX_ITMLVLTMPLN`](#lg_xxx_itmlvltmpln) | Stock level template lines |
+| [`LG_XXX_MARK`](#lg_xxx_mark) | Brand definitions |
+| [`LG_XXX_MARKET`](#lg_xxx_market) | Retail store data of the material (scale, aisle, VAT department) |
 | [`LG_XXX_WHLIST`](#lg_xxx_whlist) | Warehouse lists |
 | [`LG_XXX_AUTOCTEMPLATE`](#lg_xxx_autoctemplate) | Automatic code generation templates * |
 | [`LG_XXX_XX_QPRODUCT`](#lg_xxx_xx_qproduct) | Quick production slips |
-| [`LG_XXX_XX_QPRODLINE`](#lg_xxx_xx_qprodline) | Quick production slip lines * |
-| [`LG_XXX_XX_PACKAGEFICHE`](#lg_xxx_xx_packagefiche) | Packing/parcel slips * |
-| [`LG_XXX_XX_PACKAGEFCLN`](#lg_xxx_xx_packagefcln) | Packing slip lines * |
-| [`LG_XXX_XX_PACKAGEASGN`](#lg_xxx_xx_packageasgn) | Matching of packages with slips and transactions * |
-| [`LG_XXX_XX_INVENVAL`](#lg_xxx_xx_invenval) | Inventory valuation slips * |
-| [`LG_XXX_XX_INVENVALLN`](#lg_xxx_xx_invenvalln) | Inventory valuation lines * |
-| [`LG_XXX_XX_STLNIOPEGGING`](#lg_xxx_xx_stlniopegging) | Matching of receipt and issue transactions * |
+| [`LG_XXX_XX_QPRODLINE`](#lg_xxx_xx_qprodline) | Quick production slip lines |
+| [`LG_XXX_XX_PACKAGEFICHE`](#lg_xxx_xx_packagefiche) | Packing/parcel slips |
+| [`LG_XXX_XX_PACKAGEFCLN`](#lg_xxx_xx_packagefcln) | Packing slip lines |
+| [`LG_XXX_XX_PACKAGEASGN`](#lg_xxx_xx_packageasgn) | Matching of packages with slips and transactions |
+| [`LG_XXX_XX_INVENVAL`](#lg_xxx_xx_invenval) | Inventory valuation slips |
+| [`LG_XXX_XX_INVENVALLN`](#lg_xxx_xx_invenvalln) | Inventory valuation lines |
+| [`LG_XXX_XX_STLNIOPEGGING`](#lg_xxx_xx_stlniopegging) | Matching of receipt and issue transactions |
 | [`LG_XXX_XX_STFEXCH`](#lg_xxx_xx_stfexch) | Material slip totals in the additional currency * |
 | [`LG_XXX_XX_STLINEEXCH`](#lg_xxx_xx_stlineexch) | Material transaction amounts in the additional currency * |
 | [`LG_XXX_XX_STFCEXTINF`](#lg_xxx_xx_stfcextinf) | Additional material slip information (Intrastat) * |
@@ -356,38 +356,72 @@ Headers of material slips and delivery notes
 | `LINEEXCTYP` | smallint |  | Currency type (line) |
 | `TRADINGGRP` | varchar | 17 | Trading group |
 | `TEXTINC` | smallint |  | Has a detailed description (1: Yes, 0: No) |
-| `WFSTATUS` | int |  | Not in use † |
-| `SHIPINFOREF` | int |  | Delivery information reference † |
-| `DISTORDERREF` | int |  | Distribution order reference † |
-| `SENDCNT` | smallint |  | Number sent † |
-| `DLVCLIENT` | smallint |  | Delivery address customer type † |
-| `DOCTRACKINGNR` | varchar | 21 | Document tracking number † |
-| `ADDTAXCALC` | smallint |  | Calculated additional tax † |
-| `TOTALADDTAX` | float |  | Additional tax total † |
-| `UGIRTRACKINGNO` | varchar | 17 | Tracking number linked to the receipt from production slip † |
-| `QPRODFCREF` | int |  | Material slip reference † |
-| `VAACCREF` | int |  | G/L account reference † |
-| `VACENTERREF` | int |  | Cost center reference † |
-| `ORGLOGOID` | varchar | 25 | Data center † |
-| `FROMEXIM` | smallint |  | Import/export relation † |
-| `FRGTYPCOD` | varchar | 13 | Freight type code (import/export) † |
-| `TRCURR` | smallint |  | TC type † |
-| `TRRATE` | float |  | TC exchange rate † |
-| `TRNET` | float |  | TC net amount † |
-| `EXIMWHFCREF` | int |  | Import/export warehouse slip reference † |
-| `EXIMFCTYPE` | smallint |  | Import/export slip type † |
-| `MAINSTFCREF` | int |  | Main material slip reference † |
-| `FROMORDWITHPAY` | smallint |  | From an order with payment? † |
-| `PROJECTREF` | int |  | Project reference † |
-| `WFLOWCRDREF` | int |  | Workflow card reference † |
-| `STATUS` | smallint |  | Status † |
-| `UPDTRCURR` | smallint |  | Updated transaction currency † |
-| `EDESPATCH` | smallint |  | e-delivery note ("e-İrsaliye") (0: No, 1: Yes) * ‡ |
-| `EDESPSTATUS` | smallint |  | e-delivery note ("e-İrsaliye") status * ‡ |
-| `PROFILEID` | smallint |  | e-Document scenario * ‡ |
-| `DOCTIME` | int |  | Document time ‡ |
+| `WFSTATUS` | int |  | Not in use |
+| `SHIPINFOREF` | int |  | Delivery information reference |
+| `DISTORDERREF` | int |  | Distribution order reference |
+| `SENDCNT` | smallint |  | Number sent |
+| `DLVCLIENT` | smallint |  | Delivery address customer type |
+| `DOCTRACKINGNR` | varchar | 21 | Document tracking number |
+| `ADDTAXCALC` | smallint |  | Calculated additional tax |
+| `TOTALADDTAX` | float |  | Additional tax total |
+| `UGIRTRACKINGNO` | varchar | 17 | Tracking number linked to the receipt from production slip |
+| `QPRODFCREF` | int |  | Material slip reference |
+| `VAACCREF` | int |  | G/L account reference |
+| `VACENTERREF` | int |  | Cost center reference |
+| `ORGLOGOID` | varchar | 25 | Data center |
+| `FROMEXIM` | smallint |  | Import/export relation |
+| `FRGTYPCOD` | varchar | 13 | Freight type code (import/export) |
+| `TRCURR` | smallint |  | TC type |
+| `TRRATE` | float |  | TC exchange rate |
+| `TRNET` | float |  | TC net amount |
+| `EXIMWHFCREF` | int |  | Import/export warehouse slip reference |
+| `EXIMFCTYPE` | smallint |  | Import/export slip type |
+| `MAINSTFCREF` | int |  | Main material slip reference |
+| `FROMORDWITHPAY` | smallint |  | From an order with payment? |
+| `PROJECTREF` | int |  | Project reference |
+| `WFLOWCRDREF` | int |  | Workflow card reference |
+| `STATUS` | smallint |  | Status |
+| `UPDTRCURR` | smallint |  | Updated transaction currency |
+| `EDESPATCH` | smallint |  | e-delivery note ("e-İrsaliye") (0: No, 1: Yes) |
+| `EDESPSTATUS` | smallint |  | e-delivery note ("e-İrsaliye") status |
+| `PROFILEID` | smallint |  | e-Document scenario |
+| `DOCTIME` | int |  | Document time |
+| `GENEXP5` | varchar | 51 | General description 5 |
+| `GENEXP6` | varchar | 51 | General description 6 |
+| `AFFECTCOLLATRL` | smallint |  | Affects collateral risk |
+| `DEDUCTIONPART1` | smallint |  | Withholding rate (numerator) |
+| `DEDUCTIONPART2` | smallint |  | Withholding rate (denominator) |
+| `GRPFIRMTRANS` | smallint |  | Intercompany (group company) transaction |
+| `AFFECTRISK` | smallint |  | Affects risk |
+| `APPROVE` | smallint |  | Approval status |
+| `APPROVEDATE` | datetime |  | Approval date |
+| `SHIPDATE` | datetime |  | Dispatch date |
+| `SHIPTIME` | int |  | Dispatch time |
+| `RELTRANSFCREF` | int |  | Related slip reference |
+| `GLOBALID` | varchar | 51 | Global identifier |
+| `TOTALSERVICES` | float |  | Total services |
+| `CAMPAIGNCODE` | varchar | 25 | Campaign code |
+| `OFFERREF` | int |  | Quotation reference |
+| `EINVOICETYP` | smallint |  | E-Invoice type |
+| `EINVOICE` | smallint |  | E-Invoice |
+| `PRINTDATE` | datetime |  | Print date |
+| `DOCDATE` | datetime |  | Document date |
+| `DELIVERYCODE` | varchar | 11 | Delivery code |
+| `CANCELEXP` | varchar | 251 | Cancellation explanation |
+| `CANCELDATE` | datetime |  | Cancellation date |
+| `VATEXCEPTCODE` | varchar | 11 | VAT exemption code |
+| `VATEXCEPTREASON` | varchar | 201 | VAT exemption reason |
+| `ATAXEXCEPTCODE` | varchar | 11 | Additional tax exemption code |
+| `ATAXEXCEPTREASON` | varchar | 201 | Additional tax exemption reason |
+| `MNTORDERFREF` | int |  | Maintenance order reference |
+| `OKCFICHE` | smallint |  | Cash register (ÖKC) receipt |
+| `ESENDDATE` | datetime |  | E-Document sending date |
+| `EPRINTCNT` | smallint |  | E-Document print count |
+| `CLNOTREFLAACCREF` | int |  | GL account reference when not reflected to the account |
+| `CLNOTREFLACNTRREF` | int |  | Counter GL account reference when not reflected to the account |
+| `ESENDTIME` | int |  | E-Document sending time |
 
-System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREATEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, CAPIBLOCK_CREADEDDATE, RECSTATUS`
+System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREATEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, CAPIBLOCK_CREADEDDATE, RECSTATUS, GUID`
 
 **Related tables**
 
@@ -535,7 +569,7 @@ Material transactions; lines of invoices, delivery notes and material slips
 | `CONDITIONREF` | int |  | Purchase/sales condition reference |
 | `DISTORDERREF` | int |  | Distribution order reference |
 | `DISTORDLINEREF` | int |  | Distribution order line reference |
-| `CAMPAIGNREFS1 … CAMPAIGNREFS5` | int |  | Campaign card reference † (5 fields) |
+| `CAMPAIGNREFS1 … CAMPAIGNREFS5` | int |  | Campaign card reference (5 fields) |
 | `POINTCAMPREF` | int |  | Campaign points reference |
 | `CAMPPOINT` | float |  | Campaign points |
 | `PROMCLASITEMREF` | int |  | Promotion class reference (from the campaign) |
@@ -667,6 +701,45 @@ Material transactions; lines of invoices, delivery notes and material slips
 | `DEDUCTIONPART1` | smallint |  | Numerator of the VAT withholding rate |
 | `DEDUCTIONPART2` | smallint |  | Denominator of the VAT withholding rate |
 | `GUID` | varchar | 37 | Unique record identifier (GUID) |
+| `SPECODE2` | varchar | 41 | Special code 2 |
+| `OFFERREF` | int |  | Quotation reference |
+| `OFFTRANSREF` | int |  | Quotation line reference |
+| `VATEXCEPTREASON` | varchar | 201 | VAT exemption reason |
+| `DEDUCTCODE` | varchar | 11 | VAT withholding code |
+| `VATEXCEPTCODE` | varchar | 11 | VAT exemption code |
+| `PORDERFICHENO` | varchar | 17 | Production order number |
+| `RELTRANSFCREF` | int |  | Related slip reference |
+| `ATAXEXCEPTREASON` | varchar | 201 | Additional tax exemption reason |
+| `ATAXEXCEPTCODE` | varchar | 11 | Additional tax exemption code |
+| `SUBCONTORDERREF` | int |  | Subcontracting order reference |
+| `FAPROFITACCREF` | int |  | Fixed asset profit account reference |
+| `FAPROFITCENTREF` | int |  | Fixed asset profit cost center reference |
+| `FALOSSACCREF` | int |  | Fixed asset loss account reference |
+| `FALOSSCENTREF` | int |  | Fixed asset loss cost center reference |
+| `CPACODE` | varchar | 25 | CPA code |
+| `GTIPCODE` | varchar | 25 | Customs tariff (GTIP) code |
+| `FUTMONTHCNT` | smallint |  | Number of future months |
+| `FUTMONTHBEGDATE` | int |  | Future months start date |
+| `FUTMONTHENDDATE` | datetime |  | Future months end date |
+| `KKEGACCREF` | int |  | Non-deductible expense GL account reference |
+| `KKEGCENTREF` | int |  | Non-deductible expense cost center reference |
+| `MNTORDERFREF` | int |  | Maintenance order reference |
+| `FAKKEGAMOUNT` | float |  | Fixed asset non-deductible expense amount |
+| `KKEGVATACCREF` | int |  | Non-deductible expense VAT GL account reference |
+| `KKEGVATCENTREF` | int |  | Non-deductible expense VAT cost center reference |
+| `FUTMONTHBEGDATE_` | datetime |  | Future months start date |
+| `ADDTAXVATACCREF` | int |  | Additional tax VAT GL account reference |
+| `ADDTAXVATCENREF` | int |  | Additional tax VAT cost center reference |
+| `ADDTAXREF` | int |  | Additional tax reference |
+| `ADDTAXEFFECTKDV` | smallint |  | Additional tax affects the VAT base |
+| `ADDTAXINLINENET` | smallint |  | Additional tax included in line net amount |
+| `COSCNTREFINFL` | int |  | Cost of sales cost center reference (inflation accounting) |
+| `PURCHACCREFINFL` | int |  | Purchase GL account reference (inflation accounting) |
+| `PURCHCENTREFINFL` | int |  | Purchase cost center reference (inflation accounting) |
+| `COSACCREFINFL` | int |  | Cost of sales GL account reference (inflation accounting) |
+| `DIIBLINECODE` | varchar | 12 | Inward processing permit (DIIB) line code |
+| `SOURCEINVNO` | varchar | 17 | Source invoice number |
+| `SOURCEINVDATE` | datetime |  | Source invoice date |
 
 System fields: `SITEID, ORGLOGICREF, RECSTATUS`
 
@@ -774,8 +847,10 @@ Daily warehouse totals of materials
 | `ACTWHOUSEOUT` | float |  | Actual warehouse issues |
 | `COUNTADD` | float |  | Count surplus |
 | `COUNTDEC` | float |  | Count shortage |
-| `DISTRESERVED` | float |  | Distribution reserved quantity † |
-| `ONVEHICLE` | float |  | In distribution † |
+| `DISTRESERVED` | float |  | Distribution reserved quantity |
+| `ONVEHICLE` | float |  | In distribution |
+| `VARIANTREF` | int |  | Variant reference |
+| `INVENCOSTGRP` | smallint |  | Warehouse cost group |
 
 System fields: `SITEID, ORGLOGICREF`
 
@@ -803,7 +878,13 @@ Monthly purchase/sales totals of materials
 | `PURCHASES_AMOUNT` | float |  | Purchase quantity |
 | `PURCHASES_CASHAMNT` | float |  | Purchase amount |
 | `PURCHASES_CURRAMNT` | float |  | Purchase amount (RC) |
-| `YEAR_` | smallint |  | Year † |
+| `YEAR_` | smallint |  | Year |
+| `SALES_VATAMNT` | float |  | Sales VAT amount |
+| `SALES_DISCAMNT` | float |  | Sales discount amount |
+| `PURCHASES_VATAMNT` | float |  | Purchase VAT amount |
+| `PURCHASES_DISCAMNT` | float |  | Purchase discount amount |
+| `PURCHASES_RETAMNT` | float |  | Purchase return amount |
+| `VARIANTREF` | int |  | Variant reference |
 
 **Related tables**
 
@@ -876,8 +957,10 @@ Serial and lot number definitions
 | `CODE` | varchar | 25 | Lot/serial code |
 | `NAME` | varchar | 51 | Lot/serial description |
 | `STATE` | smallint |  | Status |
-| `WFSTATUS` | int |  | Not in use † |
-| `ORGLOGOID` | varchar | 25 | Data center † |
+| `WFSTATUS` | int |  | Not in use |
+| `ORGLOGOID` | varchar | 25 | Data center |
+| `VARIANTREF` | int |  | Variant reference |
+| `GROUPLOTNO` | varchar | 101 | Group lot number |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC`
 
@@ -929,24 +1012,38 @@ Serial/lot and storage location transactions
 | `LPRODSTAT` | smallint |  | Status (0: Actual, 1: Planned) |
 | `SOURCETYPE` | smallint |  | Source type (0: Warehouse, 1: Workstation) |
 | `SOURCEWSREF` | int |  | Source workstation reference |
-| `WFSTATUS` | int |  | Not in use † |
-| `DISTORDREF` | int |  | Distribution order reference † |
-| `DISTORDLNREF` | int |  | Distribution order line reference † |
-| `INDORDSLTRNREF` | int |  | Lot/serial transaction reference in distribution † |
-| `GROSSUINFO1` | float |  | Gross conversion factor 1 † |
-| `GROSSUINFO2` | float |  | Gross conversion factor 2 † |
-| `ATAXPRCOST` | float |  | Additional tax cost † |
-| `ATAXPRCOSTCURR` | float |  | Additional tax cost (reporting currency) † |
-| `INFIDX` | float |  | Inflation index † |
-| `ORGLOGOID` | varchar | 25 | Data center † |
-| `LINEEXP` | varchar | 31 | Line description † |
-| `EXIMFCTYPE` | smallint |  | Import/export slip type † |
-| `EXIMFILEREF` | int |  | INVEXIMINFO reference † |
-| `EXIMPROCNR` | smallint |  | Import/export transaction order † |
-| `MAINSLLNREF` | int |  | Lot/serial transactions † |
-| `MADEOFSHRED` | smallint |  | Created by splitting (0: No; 1: Yes) † |
+| `WFSTATUS` | int |  | Not in use |
+| `DISTORDREF` | int |  | Distribution order reference |
+| `DISTORDLNREF` | int |  | Distribution order line reference |
+| `INDORDSLTRNREF` | int |  | Lot/serial transaction reference in distribution |
+| `GROSSUINFO1` | float |  | Gross conversion factor 1 |
+| `GROSSUINFO2` | float |  | Gross conversion factor 2 |
+| `ATAXPRCOST` | float |  | Additional tax cost |
+| `ATAXPRCOSTCURR` | float |  | Additional tax cost (reporting currency) |
+| `INFIDX` | float |  | Inflation index |
+| `ORGLOGOID` | varchar | 25 | Data center |
+| `LINEEXP` | varchar | 31 | Line description |
+| `EXIMFCTYPE` | smallint |  | Import/export slip type |
+| `EXIMFILEREF` | int |  | INVEXIMINFO reference |
+| `EXIMPROCNR` | smallint |  | Import/export transaction order |
+| `MAINSLLNREF` | int |  | Lot/serial transactions |
+| `MADEOFSHRED` | smallint |  | Created by splitting (0: No; 1: Yes) |
+| `STATUS` | smallint |  | Status |
+| `VARIANTREF` | int |  | Variant reference |
+| `GRPBEGCODE` | varchar | 101 | Group start code |
+| `GRPENDCODE` | varchar | 101 | Group end code |
+| `OUTCOSTUFRS` | float |  | Issue cost (IFRS) |
+| `OUTCOSTCURRUFRS` | float |  | Outgoing cost (reporting currency, IFRS) |
+| `DIFFPRCOSTUFRS` | float |  | Price difference cost (IFRS) |
+| `DIFFPRCOSTCURRUFRS` | float |  | Price difference cost (reporting currency, IFRS) |
+| `INFIDXUFRS` | float |  | IFRS inflation index |
+| `PRDORDREF` | int |  | Production order reference |
+| `NOTSHIPPED` | smallint |  | Not shipped |
+| `SPECODE` | varchar | 17 | Special code |
+| `SPECODE2` | varchar | 41 | Special code 2 |
+| `TIBBICIHAZURTDATE` | datetime |  | Medical device production date |
 
-System fields: `SITEID, RECSTATUS, ORGLOGICREF`
+System fields: `SITEID, RECSTATUS, ORGLOGICREF, GUID`
 
 **Related tables**
 
@@ -985,7 +1082,8 @@ Warehouse-level parameters of the material (minimum, maximum, safety stock)
 | `MAXLEVELCTRL` | smallint |  | Maximum stock level control (0: None, 1: Warn the user, 2: Stop the transaction) |
 | `SAFELEVELCTRL` | smallint |  | Safety stock level control (0: None, 1: Warn the user, 2: Stop the transaction) |
 | `NEGLEVELCTRL` | smallint |  | Negative stock level control (0: None, 1: Warn the user, 2: Stop the transaction) |
-| `IOCTRL` | smallint |  | Receipt/issue control † |
+| `IOCTRL` | smallint |  | Receipt/issue control |
+| `VARIANTREF` | int |  | Variant reference |
 
 **Related tables**
 
@@ -1006,21 +1104,21 @@ Storage location definitions within a warehouse
 | `INVENNR` | smallint |  | Warehouse number |
 | `CODE` | varchar | 25 | Storage location code |
 | `NAME` | varchar | 51 | Storage location description |
-| `WIDTH` | float |  | Shelf width † |
-| `LENGTH` | float |  | Shelf length † |
-| `HEIGHT` | float |  | Shelf height † |
-| `WIDTHREF` | int |  | Width unit reference † |
-| `LENGTHREF` | int |  | Length unit reference † |
-| `HEIGHTREF` | int |  | Height unit reference † |
-| `MINLEVEL` | float |  | Shelf minimum level † |
-| `MAXLEVEL` | float |  | Maximum level (shelf) † |
-| `SHELFTYPE` | smallint |  | Shelf type classes † |
-| `CONTENTTYPE` | smallint |  | Shelf content (line) type † |
-| `PRIORITY` | smallint |  | Priority for materials of the same type † |
-| `USETREF` | int |  | Unit set reference † |
-| `UOMREF` | int |  | Unit reference † |
-| `ISEUROPALETTE` | smallint |  | Shelf contents EUROPALETTE † |
-| `WFSTATUS` | int |  | Not in use † |
+| `WIDTH` | float |  | Shelf width |
+| `LENGTH` | float |  | Shelf length |
+| `HEIGHT` | float |  | Shelf height |
+| `WIDTHREF` | int |  | Width unit reference |
+| `LENGTHREF` | int |  | Length unit reference |
+| `HEIGHTREF` | int |  | Height unit reference |
+| `MINLEVEL` | float |  | Shelf minimum level |
+| `MAXLEVEL` | float |  | Maximum level (shelf) |
+| `SHELFTYPE` | smallint |  | Shelf type classes |
+| `CONTENTTYPE` | smallint |  | Shelf content (line) type |
+| `PRIORITY` | smallint |  | Priority for materials of the same type |
+| `USETREF` | int |  | Unit set reference |
+| `UOMREF` | int |  | Unit reference |
+| `ISEUROPALETTE` | smallint |  | Shelf contents EUROPALETTE |
+| `WFSTATUS` | int |  | Not in use |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
@@ -1046,7 +1144,7 @@ Storage location/warehouse definitions linked to records *
 | `MODULENR` | smallint |  | Module number |
 | `PARENTREF` | int |  | Parent record reference |
 | `TYP` | smallint |  | Type |
-| `NR` | smallint |  | Number * |
+| `NR` | smallint |  | Number |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
@@ -1069,6 +1167,9 @@ Alternative (substitute) materials
 | `MINQUANTITY` | float |  | Minimum quantity |
 | `BEGDATE` | datetime |  | Start date |
 | `ENDDATE` | datetime |  | End date |
+| `MAINVRNTREF` | int |  | Main variant reference |
+| `SUBVRNTREF` | int |  | Alternative variant reference |
+| `SOURCEINDEX` | smallint |  | Warehouse number |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
@@ -1109,10 +1210,24 @@ Mixed package lines
 | `PERC` | float |  | Percentage |
 | `MAINCREF` | int |  | Mixed package card |
 | `LINENO_` | smallint |  | Line number |
-| `LOSTFACTOR` | float |  | Scrap factor † |
-| `SOURCEINDEX` | smallint |  | Source warehouse number † |
-| `UOMREF` | int |  | Unit set logical reference † |
-| `CARDTYPE` | smallint |  | Card type † |
+| `LOSTFACTOR` | float |  | Scrap factor |
+| `SOURCEINDEX` | smallint |  | Source warehouse number |
+| `UOMREF` | int |  | Unit set logical reference |
+| `CARDTYPE` | smallint |  | Card type |
+| `DEPARTMENT` | smallint |  | Department number |
+| `VRNTREF` | int |  | Variant reference |
+| `CLIENTREF` | int |  | Customer/vendor account reference |
+| `UINFO7` | float |  | Dimension factor |
+| `UINFO6` | float |  | Dimension factor |
+| `UINFO8` | float |  | Dimension factor |
+| `UINFO5` | float |  | Dimension factor |
+| `UINFO4` | float |  | Dimension factor |
+| `UINFO3` | float |  | Dimension factor |
+| `GROSSUINFO2` | float |  | Gross conversion factor 2 |
+| `GROSSUINFO1` | float |  | Gross conversion factor 1 |
+| `UINFO1` | float |  | Conversion factor |
+| `UINFO2` | float |  | Conversion factor |
+| `ALTITEMUSE` | smallint |  | Use of alternative materials |
 
 **Related tables**
 
@@ -1138,9 +1253,9 @@ Material characteristic codes
 | `APPROVED` | smallint |  | Approval status |
 | `ACTIVE` | smallint |  | 0: In use, 1: Not in use |
 | `TEXTINC` | smallint |  | Has a detailed description (1: Yes, 0: No) |
-| `WFSTATUS` | int |  | Not in use † |
+| `WFSTATUS` | int |  | Not in use |
 
-System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, RECSTATUS`
+System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, RECSTATUS, GUID`
 
 ## LG_XXX_CHARVAL
 
@@ -1201,7 +1316,7 @@ Characteristic values assigned to the material
 
 ## LG_XXX_CHARSET
 
-Characteristic sets *
+Characteristic sets
 
 **Fields**
 
@@ -1219,7 +1334,7 @@ System fields: `SITEID, RECSTATUS, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_C
 
 ## LG_XXX_CHARSETASGN
 
-Characteristics in a characteristic set *
+Characteristics in a characteristic set
 
 **Fields**
 
@@ -1234,7 +1349,7 @@ System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
 ## LG_XXX_ITEMCATEGORY
 
-Material categories *
+Material categories
 
 **Fields**
 
@@ -1255,14 +1370,14 @@ System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOU
 
 ## LG_XXX_ITEMCATEGORYLINE
 
-Materials linked to a category *
+Materials linked to a category
 
 **Fields**
 
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
-| `ITEMCATEGORYREF` | int |  | Material category reference * |
+| `ITEMCATEGORYREF` | int |  | Material category reference |
 | `ITEMREF` | int |  | Material card reference |
 | `LINENO_` | smallint |  | Line number |
 
@@ -1282,7 +1397,7 @@ Material supply limits *
 
 ## LG_XXX_ITMLVLTMP
 
-Stock level templates *
+Stock level templates
 
 **Fields**
 
@@ -1296,7 +1411,7 @@ Stock level templates *
 | `BRANCH` | smallint |  | Division |
 | `FACTORY` | smallint |  | Factory |
 | `DEPARTMENT` | smallint |  | Department |
-| `WAREHOUSE` | smallint |  | Warehouse * |
+| `WAREHOUSE` | smallint |  | Warehouse |
 | `TEXTINC` | smallint |  | Has a detailed description |
 | `WFSTATUS` | int |  | Workflow status |
 | `GUID` | varchar |  | Unique record identifier (GUID) |
@@ -1305,25 +1420,25 @@ System fields: `SITEID, RECSTATUS, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_C
 
 ## LG_XXX_ITMLVLTMPLN
 
-Stock level template lines *
+Stock level template lines
 
 **Fields**
 
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
-| `ITMLVLTMPREF` | int |  | Stock level template reference * |
+| `ITMLVLTMPREF` | int |  | Stock level template reference |
 | `LINENO_` | smallint |  | Line number |
-| `WAREHOUSE` | smallint |  | Warehouse * |
+| `WAREHOUSE` | smallint |  | Warehouse |
 | `LINETYPE` | smallint |  | Line type |
 | `CODE` | varchar |  | Code |
 | `NAME` | varchar |  | Name/description |
 | `VCODE` | varchar |  | Variant code * |
 | `VNAME` | varchar |  | Variant name * |
 | `EXCEPTION_` | smallint |  | Exception * |
-| `MINDAYS` | smallint |  | Minimum days * |
-| `MAXDAYS` | smallint |  | Maximum days * |
-| `PROCUREDAYS` | smallint |  | Procurement days * |
+| `MINDAYS` | smallint |  | Minimum days |
+| `MAXDAYS` | smallint |  | Maximum days |
+| `PROCUREDAYS` | smallint |  | Procurement days |
 | `PERIOD` | smallint |  | Period |
 | `ORDERCOEF` | float |  | Order coefficient * |
 | `WFSTATUS` | int |  | Workflow status |
@@ -1332,7 +1447,7 @@ System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
 ## LG_XXX_MARK
 
-Brand definitions *
+Brand definitions
 
 **Fields**
 
@@ -1348,7 +1463,7 @@ System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOU
 
 ## LG_XXX_MARKET
 
-Retail store data of the material (scale, aisle, VAT department) *
+Retail store data of the material (scale, aisle, VAT department)
 
 **Fields**
 
@@ -1359,7 +1474,7 @@ Retail store data of the material (scale, aisle, VAT department) *
 | `SCALES` | smallint |  | Scale * |
 | `SCALENR` | smallint |  | Scale number * |
 | `KDVDEPNR` | smallint |  | VAT department number * |
-| `REYONCODE` | varchar |  | Aisle code * |
+| `REYONCODE` | varchar |  | Aisle code |
 | `ORGLOGICALREF` | int |  | Original record reference |
 | `SUBSGOODCODE` | varchar |  | Substitute good code * |
 
@@ -1379,11 +1494,11 @@ Warehouse lists
 | `WHLIST2` | varchar | 251 | Warehouse list 2 |
 | `WHLIST3` | varchar | 251 | Warehouse list 3 |
 | `WHLIST4` | varchar | 251 | Warehouse list 4 |
-| `WHLIST5` | varchar | 251 | Listed warehouse 5 * |
-| `WHLIST6` | varchar | 251 | Listed warehouse 6 * |
-| `WHLIST7` | varchar | 251 | Listed warehouse 7 * |
-| `WHLIST8` | varchar | 251 | Listed warehouse 8 * |
-| `WHLIST9 … WHLIST40` | varchar |  | Listed warehouse * (32 fields) |
+| `WHLIST5` | varchar | 251 | Listed warehouse 5 |
+| `WHLIST6` | varchar | 251 | Listed warehouse 6 |
+| `WHLIST7` | varchar | 251 | Listed warehouse 7 |
+| `WHLIST8` | varchar | 251 | Listed warehouse 8 |
+| `WHLIST9 … WHLIST40` | varchar |  | Listed warehouse (32 fields) |
 
 ## LG_XXX_AUTOCTEMPLATE
 
@@ -1396,7 +1511,7 @@ Automatic code generation templates *
 | `LOGICALREF` | int |  | Record number |
 | `TYP` | smallint |  | Type |
 | `ITEMREF` | int |  | Material card reference |
-| `INCREMENT_` | smallint |  | Increment * |
+| `INCREMENT_` | smallint |  | Increment |
 | `CHARREF` | int |  | Characteristic reference * |
 | `LENGTH` | smallint |  | Length |
 | `SSTART` | varchar |  | Start position * |
@@ -1444,9 +1559,9 @@ Quick production slips
 | `GENEXP2` | varchar |  | General description 2 |
 | `GENEXP3` | varchar |  | General description 3 |
 | `GENEXP4` | varchar |  | General description 4 |
-| `GENEXP5` | varchar |  | General description 5 * |
-| `GENEXP6` | varchar |  | General description 6 * |
-| `PRINTDATE` | datetime |  | Print date * |
+| `GENEXP5` | varchar |  | General description 5 |
+| `GENEXP6` | varchar |  | General description 6 |
+| `PRINTDATE` | datetime |  | Print date |
 | `STATUS` | smallint |  | Status |
 
 System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF`
@@ -1463,7 +1578,7 @@ System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOU
 
 ## LG_XXX_XX_QPRODLINE
 
-Quick production slip lines *
+Quick production slip lines
 
 **Fields**
 
@@ -1482,7 +1597,7 @@ Quick production slip lines *
 | `CARDTYPE` | smallint |  | Card type |
 | `DEPARTMENT` | smallint |  | Department |
 | `QPROFCREF` | int |  | Quick production slip reference * |
-| `VRNTREF` | int |  | Variant reference * |
+| `VRNTREF` | int |  | Variant reference |
 | `CLIENTREF` | int |  | Customer/vendor account reference |
 | `COMPTYPE` | smallint |  | Component type * |
 | `ALTITEMUSE` | smallint |  | Use of alternative materials |
@@ -1494,7 +1609,7 @@ Quick production slip lines *
 
 ## LG_XXX_XX_PACKAGEFICHE
 
-Packing/parcel slips *
+Packing/parcel slips
 
 **Fields**
 
@@ -1518,13 +1633,13 @@ Packing/parcel slips *
 | `NETWEIGHTREF` | int |  | Unit set logical reference |
 | `COMPINGREDPACK` | smallint |  | Mixed package contents will be packed |
 | `PRINTCNT` | smallint |  | Print count |
-| `PRINTDATE` | datetime |  | Print date * |
+| `PRINTDATE` | datetime |  | Print date |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC`
 
 ## LG_XXX_XX_PACKAGEFCLN
 
-Packing slip lines *
+Packing slip lines
 
 **Fields**
 
@@ -1556,7 +1671,7 @@ Packing slip lines *
 
 ## LG_XXX_XX_PACKAGEASGN
 
-Matching of packages with slips and transactions *
+Matching of packages with slips and transactions
 
 **Fields**
 
@@ -1593,7 +1708,7 @@ Matching of packages with slips and transactions *
 
 ## LG_XXX_XX_INVENVAL
 
-Inventory valuation slips *
+Inventory valuation slips
 
 **Fields**
 
@@ -1601,10 +1716,10 @@ Inventory valuation slips *
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
 | `FICHENO` | varchar |  | Slip number |
-| `CALCDATE` | datetime |  | Calculation date * |
+| `CALCDATE` | datetime |  | Calculation date |
 | `BRANCH` | smallint |  | Division |
 | `DEPARTMENT` | smallint |  | Department |
-| `COSTMETHOD` | smallint |  | Costing method * |
+| `COSTMETHOD` | smallint |  | Costing method |
 | `VALUEDEC` | float |  | Value decrease * |
 | `VALUEINC` | float |  | Value increase * |
 | `DEBITACCREF` | int |  | Debit account reference * |
@@ -1615,7 +1730,7 @@ System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOU
 
 ## LG_XXX_XX_INVENVALLN
 
-Inventory valuation lines *
+Inventory valuation lines
 
 **Fields**
 
@@ -1635,10 +1750,10 @@ Inventory valuation lines *
 | `INVENAMOUNT` | float |  | Inventory quantity * |
 | `INVENPRICE` | float |  | Inventory price * |
 | `INVENTOTAL` | float |  | Inventory amount * |
-| `SALESPRICE` | float |  | Sales price * |
+| `SALESPRICE` | float |  | Sales price |
 | `LASTSPRICE` | float |  | Last sales price * |
-| `FIFOCOST` | float |  | FIFO cost * |
-| `LIFOCOST` | float |  | LIFO cost * |
+| `FIFOCOST` | float |  | FIFO cost |
+| `LIFOCOST` | float |  | LIFO cost |
 | `USERPRICE` | float |  | User price * |
 | `VALUETOTAL` | float |  | Value total * |
 | `VALUEDEC` | float |  | Value decrease * |
@@ -1648,7 +1763,7 @@ Inventory valuation lines *
 
 ## LG_XXX_XX_STLNIOPEGGING
 
-Matching of receipt and issue transactions *
+Matching of receipt and issue transactions
 
 **Fields**
 
@@ -1758,13 +1873,15 @@ Package transfer system (PTS) notifications *
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
-| `DOCNUMBER` | varchar |  | Document number * |
-| `DOCDATE` | datetime |  | Document date * |
-| `GTIN` | varchar |  | GTIN number * |
-| `LOTNUMBER` | varchar |  | Lot number * |
-| `EXPIRATIONDATE` | datetime |  | Expiration date * |
-| `SERIALNUMBER` | varchar |  | Serial number * |
-| `PRODUCTIONDATE` | datetime |  | Production date * |
+| `DOCNUMBER` | varchar |  | Document number |
+| `DOCDATE` | datetime |  | Document date |
+| `GTIN` | varchar |  | GTIN number |
+| `LOTNUMBER` | varchar |  | Lot number |
+| `EXPIRATIONDATE` | datetime |  | Expiration date |
+| `SERIALNUMBER` | varchar |  | Serial number |
+| `PRODUCTIONDATE` | datetime |  | Production date |
+| `STOCKREF` | int |  | Material reference |
+| `READFLAG` | smallint |  | Read |
 
 System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC`
 
