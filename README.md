@@ -2,7 +2,7 @@
 
 # Logo Tiger Tabloları
 
-Logo Tiger veritabanındaki tablolar için modüllere ayrılmış Türkçe başvuru kaynağı. 582 tablo ve 15.327 alan; tipleri, açıklamaları, ilişkileri ve indeksleriyle burada. Ayrıca 93 bordro tablosunun adı ve ne işe yaradığı da listelenir.
+Logo Tiger veritabanındaki tablolar için modüllere ayrılmış Türkçe başvuru kaynağı. 607 tablo ve 15.485 alan; tipleri, açıklamaları, ilişkileri ve indeksleriyle burada. Ayrıca 68 bordro tablosunun adı ve ne işe yaradığı da listelenir.
 
 > **Not:** Açıklamaların bir bölümü yapay zekâ yardımıyla hazırlanmıştır. Bu proje Logo Yazılım'ın resmî dokümanı değildir ve hata içerebilir. Tablolar sürüme göre değişebilir; kullanmadan önce kendi veritabanınızda kontrol edin.
 
@@ -99,6 +99,7 @@ Bu rehber aşağıdaki açık kaynak projelerden derlendi. Metinler birleştiril
 - [canberkdoger/logo-tiger-araclar](https://github.com/canberkdoger/logo-tiger-araclar), MIT ([lisans metni](lisanslar/MIT-logo-tiger-araclar.txt))
 - [ugurozpinar/Logo](https://github.com/ugurozpinar/Logo), Apache 2.0 ([lisans metni](lisanslar/Apache-2.0.txt))
 - [serkansonmez/LogoSQL](https://github.com/serkansonmez/LogoSQL), GPL 3.0: bordro tablolarında alan adlarının ve kodların denetimi; metin ya da kod alınmadı
+- [Veri Aktarım Tabloları (Kasım 2012)](https://www.sdmyazilim.com.tr/var/uploads/1500538501-aktarimlar.pdf), Logo: 25 bordro tablosunun yalnızca alan adları; açıklamalar burada yazıldı
 - [kadirbxs/logo-tiger-docs](https://github.com/kadirbxs/logo-tiger-docs), CC BY 4.0 ([lisans](https://creativecommons.org/licenses/by/4.0/deed.tr)): bir Tiger 3 veritabanının şemasıyla alan adlarının denetimi, yeni alanlar ve açıklamaları. Metinler kısaltıldı ve düzenlendi
 
 ## Katkı

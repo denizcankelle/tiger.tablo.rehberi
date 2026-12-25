@@ -2,7 +2,7 @@
 
 # Logo Tiger Tables
 
-A reference to the tables of the Logo Tiger database, grouped by module. Logo Tiger is a Turkish ERP system that runs on SQL Server. 582 tables and 15,327 fields with their types, descriptions, relationships and indexes. 93 more payroll tables are listed by name and purpose.
+A reference to the tables of the Logo Tiger database, grouped by module. Logo Tiger is a Turkish ERP system that runs on SQL Server. 607 tables and 15,485 fields with their types, descriptions, relationships and indexes. 68 more payroll tables are listed by name and purpose.
 
 > **Note:** Some of the descriptions were prepared with the help of AI. This project is not official Logo Yazılım documentation and may contain errors. Tables can change by version; check them in your own database before use.
 
@@ -116,6 +116,7 @@ This guide was compiled from the open source projects below. The texts were merg
 - [canberkdoger/logo-tiger-araclar](https://github.com/canberkdoger/logo-tiger-araclar), MIT ([license text](../lisanslar/MIT-logo-tiger-araclar.txt))
 - [ugurozpinar/Logo](https://github.com/ugurozpinar/Logo), Apache 2.0 ([license text](../lisanslar/Apache-2.0.txt))
 - [serkansonmez/LogoSQL](https://github.com/serkansonmez/LogoSQL), GPL 3.0: used to check field names and codes in the payroll tables; no text or code was taken
+- [Data transfer tables (November 2012)](https://www.sdmyazilim.com.tr/var/uploads/1500538501-aktarimlar.pdf), Logo: field names of 25 payroll tables only; descriptions were written here
 - [kadirbxs/logo-tiger-docs](https://github.com/kadirbxs/logo-tiger-docs), CC BY 4.0 ([license](https://creativecommons.org/licenses/by/4.0/)): used to check field names against the schema of a Tiger 3 database, and for new fields and their descriptions. The texts were shortened and edited
 
 ## Contributing
