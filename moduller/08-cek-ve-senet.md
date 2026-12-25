@@ -4,9 +4,9 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`LG_XXX_XX_CSCARD`](#lg_xxx_xx_cscard) | Çek ve senet kartları | 67 |
-| [`LG_XXX_XX_CSROLL`](#lg_xxx_xx_csroll) | Çek/senet bordroları | 57 |
-| [`LG_XXX_XX_CSTRANS`](#lg_xxx_xx_cstrans) | Çek/senet hareketleri | 20 |
+| [`LG_XXX_XX_CSCARD`](#lg_xxx_xx_cscard) | Çek ve senet kartları | 87 |
+| [`LG_XXX_XX_CSROLL`](#lg_xxx_xx_csroll) | Çek/senet bordroları | 73 |
+| [`LG_XXX_XX_CSTRANS`](#lg_xxx_xx_cstrans) | Çek/senet hareketleri | 25 |
 | [`LG_XXX_XX_CSPAYMENT`](#lg_xxx_xx_cspayment) | Çek/senet kısmi tahsilat ve ödemeleri * | 17 |
 
 ## LG_XXX_XX_CSCARD
@@ -51,29 +51,47 @@
 | `CANCELLED` | smallint |  | İptal edilmiş (0: Hayır 1: Evet) |
 | `LINEEXCTYP` | smallint |  | Döviz Türü (Satır) |
 | `TEXTINC` | smallint |  | Detay açıklama var (1: Evet, 0: Hayır) |
-| `WFSTATUS` | int |  | Kullanımda Değil † |
-| `BNBRANCHNO` | varchar | 17 | Banka Şubesi Numarası † |
-| `BNACCOUNTNO` | varchar | 17 | Banka Hesabı Numarası † |
-| `DEPTADDR1` | varchar | 51 | Borçlu Adresi 1 † |
-| `DEPTADDR2` | varchar | 51 | Borçlu Adresi 2 † |
-| `DEPTCITY` | varchar | 21 | Borçlu - Şehir Açıklaması † |
-| `DEPTCITYCODE` | varchar | 13 | Borçlu - Şehir Kodu † |
-| `DEPTCOUNTRY` | varchar | 21 | Borçlu - Ülke Açıklaması † |
-| `DEPTCOUNTRYCODE` | varchar | 13 | Borçlu - Ülke Kodu † |
-| `DEPTPOSTCODE` | varchar | 11 | Borçlu - Posta Kodu † |
-| `DEPTTELNRS1` | varchar | 16 | Borçlu - Telefon Numarası 1 † |
-| `DEPTTELNRS2` | varchar | 16 | Borçlu - Telefon Numarası 2 † |
-| `DEPTFAXNR` | varchar | 16 | Borçlu - Faks Numarası † |
-| `DEPTTOWN` | varchar | 51 | Borçlu - İlçe Açıklaması † |
-| `DEPTTOWNCODE` | varchar | 13 | Borçlu - İlçe Kodu † |
-| `DEPTDISTRICT` | varchar | 51 | Borçlu - Semt Açıklaması † |
-| `DEPTDISTRICTCODE` | varchar | 13 | Borçlu - Semt Kodu † |
-| `OPSTAT` | smallint |  | Hareket durumu † |
-| `PRINTCNT` | smallint |  | Basılmış Olanların Sayısı † |
-| `NEWSERINO` | varchar | 31 | Yeni seri num. † |
-| `PROJECTREF` | int |  | Proje Referansı † |
+| `WFSTATUS` | int |  | Kullanımda Değil |
+| `BNBRANCHNO` | varchar | 17 | Banka Şubesi Numarası |
+| `BNACCOUNTNO` | varchar | 17 | Banka Hesabı Numarası |
+| `DEPTADDR1` | varchar | 51 | Borçlu Adresi 1 |
+| `DEPTADDR2` | varchar | 51 | Borçlu Adresi 2 |
+| `DEPTCITY` | varchar | 21 | Borçlu - Şehir Açıklaması |
+| `DEPTCITYCODE` | varchar | 13 | Borçlu - Şehir Kodu |
+| `DEPTCOUNTRY` | varchar | 21 | Borçlu - Ülke Açıklaması |
+| `DEPTCOUNTRYCODE` | varchar | 13 | Borçlu - Ülke Kodu |
+| `DEPTPOSTCODE` | varchar | 11 | Borçlu - Posta Kodu |
+| `DEPTTELNRS1` | varchar | 16 | Borçlu - Telefon Numarası 1 |
+| `DEPTTELNRS2` | varchar | 16 | Borçlu - Telefon Numarası 2 |
+| `DEPTFAXNR` | varchar | 16 | Borçlu - Faks Numarası |
+| `DEPTTOWN` | varchar | 51 | Borçlu - İlçe Açıklaması |
+| `DEPTTOWNCODE` | varchar | 13 | Borçlu - İlçe Kodu |
+| `DEPTDISTRICT` | varchar | 51 | Borçlu - Semt Açıklaması |
+| `DEPTDISTRICTCODE` | varchar | 13 | Borçlu - Semt Kodu |
+| `OPSTAT` | smallint |  | Hareket durumu |
+| `PRINTCNT` | smallint |  | Basılmış Olanların Sayısı |
+| `NEWSERINO` | varchar | 31 | Yeni seri num. |
+| `PROJECTREF` | int |  | Proje Referansı |
+| `TELCODES1` | varchar | 9 | Telefon alan kodu 1 |
+| `TELCODES2` | varchar | 9 | Telefon alan kodu 2 |
+| `FAXCODE` | varchar | 9 | Faks alan kodu |
+| `AFFECTCOLLATRL` | smallint |  | Teminat riskini etkiler |
+| `COLLATROLLREF` | int |  | Teminat bordrosu referansı |
+| `COLLATCARDREF` | int |  | Teminat kartı referansı |
+| `AFFECTRISK` | smallint |  | Riski etkiler |
+| `TAXNR` | varchar | 51 | Vergi numarası |
+| `IBAN` | varchar | 51 | IBAN numarası |
+| `TRADINGGRP` | varchar | 17 | Ticari işlem grubu |
+| `SALESMANREF` | int |  | Satış elemanı referansı |
+| `KEFIL2` | varchar | 31 | Kefil 2 |
+| `OFFERREF` | int |  | Teklif referansı |
+| `PRINTDATE` | datetime |  | Yazdırılma tarihi |
+| `STATUS` | smallint |  | Durum |
+| `CLTRCURR` | smallint |  | Cari hesap işlem dövizi türü |
+| `CLTRRATE` | float |  | Cari hesap işlem dövizi kuru |
+| `CLTRNET` | float |  | Cari hesap işlem dövizi cinsinden net tutar |
 
-Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREATEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `ORGLOGICREF`, `CAPIBLOCK_CREADEDDATE`, `RECSTATUS`
+Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREATEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `ORGLOGICREF`, `CAPIBLOCK_CREADEDDATE`, `RECSTATUS`, `ORGLOGOID`, `GUID`
 
 **İlişkiler**
 
@@ -134,12 +152,26 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREATEDDATE`, `CAPIBLOCK_CRE
 | `GENEXCTYP` | smallint |  | Döviz Türü (Genel) |
 | `LINEEXCTYP` | smallint |  | Döviz Türü (Satır) |
 | `TEXTINC` | smallint |  | Detay açıklama var (1: Evet, 0: Hayır) |
-| `WFSTATUS` | int |  | Kullanımda Değil † |
-| `OPSTAT` | smallint |  | Hareket durumu † |
-| `INFIDX` | float |  | Enflasyon Endeksi † |
-| `PROJECTREF` | int |  | Proje Referansı † |
+| `WFSTATUS` | int |  | Kullanımda Değil |
+| `OPSTAT` | smallint |  | Hareket durumu |
+| `INFIDX` | float |  | Enflasyon Endeksi |
+| `PROJECTREF` | int |  | Proje Referansı |
+| `GENEXP5` | varchar | 51 | Genel açıklama 5 |
+| `GENEXP6` | varchar | 51 | Genel açıklama 6 |
+| `AFFECTCOLLATRL` | smallint |  | Teminat riskini etkiler |
+| `COLLATROLLREF` | int |  | Teminat bordrosu referansı |
+| `GRPFIRMTRANS` | smallint |  | Grup şirketleri arası işlem |
+| `AFFECTRISK` | smallint |  | Riski etkiler |
+| `FROMBANK` | smallint |  | Bankadan |
+| `APPROVE` | smallint |  | Onay durumu |
+| `APPROVEDATE` | datetime |  | Onay tarihi |
+| `SALESMANREF` | int |  | Satış elemanı referansı |
+| `DOCDATE` | datetime |  | Belge tarihi |
+| `PRINTDATE` | datetime |  | Yazdırılma tarihi |
+| `DOCODE` | varchar | 33 | Belge numarası |
+| `STATUS` | smallint |  | Durum |
 
-Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREATEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `ORGLOGICREF`, `CAPIBLOCK_CREADEDDATE`, `RECSTATUS`
+Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREATEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `ORGLOGICREF`, `CAPIBLOCK_CREADEDDATE`, `RECSTATUS`, `ORGLOGOID`, `GUID`
 
 **İlişkiler**
 
@@ -185,7 +217,12 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREATEDDATE`, `CAPIBLOCK_CRE
 | `FROMCASH` | smallint |  | Kasadan |
 | `CANCELLED` | smallint |  | İptal Edilmiş |
 | `LINEEXCTYP` | smallint |  | Döviz Türü (Satır) |
-| `OPSTAT` | smallint |  | Hareket durumu † |
+| `OPSTAT` | smallint |  | Hareket durumu |
+| `AFFECTCOLLATRL` | smallint |  | Teminat riskini etkiler |
+| `AFFECTRISK` | smallint |  | Riski etkiler |
+| `FROMBANK` | smallint |  | Bankadan |
+| `CLACCREF` | int |  | Cari hesap muhasebe hesabı referansı |
+| `CLCOSTREF` | int |  | Cari hesap masraf merkezi referansı |
 
 **İlişkiler**
 
@@ -217,13 +254,13 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREATEDDATE`, `CAPIBLOCK_CRE
 | `PAYTYPE` | smallint |  | Ödeme türü * |
 | `BNACCREF` | int |  | Banka hesabı referansı |
 | `CSHACCREF` | int |  | Kasa referansı * |
-| `CASHTRNSREF` | int |  | Kasa hareketi referansı * |
+| `CASHTRNSREF` | int |  | Kasa hareketi referansı |
 | `BNFCREF` | int |  | Banka fişi referansı * |
-| `CLFCREF` | int |  | Cari hesap fişi referansı * |
+| `CLFCREF` | int |  | Cari hesap fişi referansı |
 | `CSREF` | int |  | Çek / Senet Kartı referansı |
 | `DATE_` | datetime |  | Tarih |
 | `AMOUNT` | float |  | Miktar/tutar |
-| `DUEDIFFAMNT` | float |  | Vade farkı tutarı * |
+| `DUEDIFFAMNT` | float |  | Vade farkı tutarı |
 | `TRCURR` | smallint |  | İD Türü |
 | `TRRATE` | float |  | İşlem dövizi kuru |
 | `TRNET` | float |  | İşlem dövizi tutarı |

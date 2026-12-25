@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LG_XXX_XX_SLTRANS tablosu: Seri/lot ve stok yeri hareketleri | Logo Tiger</title>
-<meta name="description" content="Logo Tiger LG_XXX_XX_SLTRANS tablosu: Seri/lot ve stok yeri hareketleri. 50 alanın Türkçe açıklaması ve tipi: LOGICALREF, STFICHEREF, STTRANSREF, INTRANSREF, INSLTRANSREF, INSLAMOUNT.">
+<meta name="description" content="Logo Tiger LG_XXX_XX_SLTRANS tablosu: Seri/lot ve stok yeri hareketleri. 64 alanın Türkçe açıklaması ve tipi: LOGICALREF, STFICHEREF, STTRANSREF, INTRANSREF, INSLTRANSREF, INSLAMOUNT.">
 <link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_SLTRANS.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_SLTRANS.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_SLTRANS.html">
@@ -54,24 +54,38 @@
 <tr><td><code>LPRODSTAT</code></td><td>Durumu (0: Güncel, 1: Planlanan)</td><td>smallint</td></tr>
 <tr><td><code>SOURCETYPE</code></td><td>Kaynak türü (0: Ambar, 1: İş İstasyonu)</td><td>smallint</td></tr>
 <tr><td><code>SOURCEWSREF</code></td><td>Kaynak İş İstasyonu Referansı</td><td>int</td></tr>
-<tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil †</td><td>int</td></tr>
-<tr><td><code>DISTORDREF</code></td><td>Dağıtım Emri Referansı †</td><td>int</td></tr>
-<tr><td><code>DISTORDLNREF</code></td><td>Dağıtım Emri Satırı referansı †</td><td>int</td></tr>
-<tr><td><code>INDORDSLTRNREF</code></td><td>Dağıtımda Lot / Seri Hareketi referansı †</td><td>int</td></tr>
-<tr><td><code>GROSSUINFO1</code></td><td>Brüt Çevrim Katsayısı 1 †</td><td>float</td></tr>
-<tr><td><code>GROSSUINFO2</code></td><td>Brüt Çevrim Katsayısı 2 †</td><td>float</td></tr>
-<tr><td><code>ATAXPRCOST</code></td><td>Ek Vergi Maliyeti †</td><td>float</td></tr>
-<tr><td><code>ATAXPRCOSTCURR</code></td><td>Ek Vergi Maliyeti (Raporlama Dövizi) †</td><td>float</td></tr>
-<tr><td><code>INFIDX</code></td><td>Enflasyon Endeksi †</td><td>float</td></tr>
-<tr><td><code>ORGLOGOID</code></td><td>Veri Merkezi †</td><td>varchar (25)</td></tr>
-<tr><td><code>LINEEXP</code></td><td>Satır Açıklaması †</td><td>varchar (31)</td></tr>
-<tr><td><code>EXIMFCTYPE</code></td><td>İthalat / İhracat Fiş Türü †</td><td>smallint</td></tr>
-<tr><td><code>EXIMFILEREF</code></td><td>INVEXIMINFO referansı †</td><td>int</td></tr>
-<tr><td><code>EXIMPROCNR</code></td><td>İthalat / İhracat Hareket Emri †</td><td>smallint</td></tr>
-<tr><td><code>MAINSLLNREF</code></td><td>Lot / Seri Hareketleri †</td><td>int</td></tr>
-<tr><td><code>MADEOFSHRED</code></td><td>Parçalama Yoluyla Oluşmuş (0: Hayır; 1: Evet) †</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil</td><td>int</td></tr>
+<tr><td><code>DISTORDREF</code></td><td>Dağıtım Emri Referansı</td><td>int</td></tr>
+<tr><td><code>DISTORDLNREF</code></td><td>Dağıtım Emri Satırı referansı</td><td>int</td></tr>
+<tr><td><code>INDORDSLTRNREF</code></td><td>Dağıtımda Lot / Seri Hareketi referansı</td><td>int</td></tr>
+<tr><td><code>GROSSUINFO1</code></td><td>Brüt Çevrim Katsayısı 1</td><td>float</td></tr>
+<tr><td><code>GROSSUINFO2</code></td><td>Brüt Çevrim Katsayısı 2</td><td>float</td></tr>
+<tr><td><code>ATAXPRCOST</code></td><td>Ek Vergi Maliyeti</td><td>float</td></tr>
+<tr><td><code>ATAXPRCOSTCURR</code></td><td>Ek Vergi Maliyeti (Raporlama Dövizi)</td><td>float</td></tr>
+<tr><td><code>INFIDX</code></td><td>Enflasyon Endeksi</td><td>float</td></tr>
+<tr><td><code>ORGLOGOID</code></td><td>Veri Merkezi</td><td>varchar (25)</td></tr>
+<tr><td><code>LINEEXP</code></td><td>Satır Açıklaması</td><td>varchar (31)</td></tr>
+<tr><td><code>EXIMFCTYPE</code></td><td>İthalat / İhracat Fiş Türü</td><td>smallint</td></tr>
+<tr><td><code>EXIMFILEREF</code></td><td>INVEXIMINFO referansı</td><td>int</td></tr>
+<tr><td><code>EXIMPROCNR</code></td><td>İthalat / İhracat Hareket Emri</td><td>smallint</td></tr>
+<tr><td><code>MAINSLLNREF</code></td><td>Lot / Seri Hareketleri</td><td>int</td></tr>
+<tr><td><code>MADEOFSHRED</code></td><td>Parçalama Yoluyla Oluşmuş (0: Hayır; 1: Evet)</td><td>smallint</td></tr>
+<tr><td><code>STATUS</code></td><td>Durum</td><td>smallint</td></tr>
+<tr><td><code>VARIANTREF</code></td><td>Varyant referansı</td><td>int</td></tr>
+<tr><td><code>GRPBEGCODE</code></td><td>Grup başlangıç kodu</td><td>varchar (101)</td></tr>
+<tr><td><code>GRPENDCODE</code></td><td>Grup bitiş kodu</td><td>varchar (101)</td></tr>
+<tr><td><code>OUTCOSTUFRS</code></td><td>Çıkış maliyeti (UFRS)</td><td>float</td></tr>
+<tr><td><code>OUTCOSTCURRUFRS</code></td><td>Çıkış maliyeti (raporlama dövizi, UFRS)</td><td>float</td></tr>
+<tr><td><code>DIFFPRCOSTUFRS</code></td><td>Fiyat farkı maliyeti (UFRS)</td><td>float</td></tr>
+<tr><td><code>DIFFPRCOSTCURRUFRS</code></td><td>Fiyat farkı maliyeti (raporlama dövizi, UFRS)</td><td>float</td></tr>
+<tr><td><code>INFIDXUFRS</code></td><td>UFRS enflasyon endeksi</td><td>float</td></tr>
+<tr><td><code>PRDORDREF</code></td><td>Üretim emri referansı</td><td>int</td></tr>
+<tr><td><code>NOTSHIPPED</code></td><td>Sevk edilmedi</td><td>smallint</td></tr>
+<tr><td><code>SPECODE</code></td><td>Özel kod</td><td>varchar (17)</td></tr>
+<tr><td><code>SPECODE2</code></td><td>Özel kod 2</td><td>varchar (41)</td></tr>
+<tr><td><code>TIBBICIHAZURTDATE</code></td><td>Tıbbi cihaz üretim tarihi</td><td>datetime</td></tr>
 </tbody></table>
-<p>Sistem alanları: <code>SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<p>Sistem alanları: <code>SITEID, RECSTATUS, ORGLOGICREF, GUID</code></p>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>STFICHEREF</code></td><td><a href="LG_XXX_XX_STFICHE.html"><code>LG_XXX_XX_STFICHE</code></a></td><td></td></tr>

@@ -8,7 +8,7 @@
 | [`LG_XXX_BOMLINE`](#lg_xxx_bomline) | Product BOM lines |
 | [`LG_XXX_BOMREVSN`](#lg_xxx_bomrevsn) | Product BOM revisions |
 | [`LG_XXX_BOMPARAM`](#lg_xxx_bomparam) | BOM parameters |
-| [`LG_XXX_BOMVRNTFORMULA`](#lg_xxx_bomvrntformula) | BOM line variant formulas * |
+| [`LG_XXX_BOMVRNTFORMULA`](#lg_xxx_bomvrntformula) | BOM line variant formulas |
 | [`LG_XXX_COPRDBOM`](#lg_xxx_coprdbom) | By-products/co-products from the BOM |
 | [`LG_XXX_ENGCLINE`](#lg_xxx_engcline) | Engineering change operations |
 | [`LG_XXX_ITMBOMAS`](#lg_xxx_itmbomas) | Links between materials and BOMs |
@@ -66,13 +66,20 @@ Product bills of materials (BOMs)
 | `DEMONTAJ` | smallint |  | Is disassembly (0: No, 1: Yes) |
 | `SPECODE` | varchar | 11 | Special code |
 | `CYPHCODE` | varchar | 11 | Authorization code |
-| `TEXTINC` | smallint |  | Contains a detailed description † |
-| `WFSTATUS` | int |  | Not in use † |
-| `ROUTINGREF` | int |  | Production routing reference † |
-| `PRODUCTLINEREF` | int |  | Production line reference † |
-| `PRINTCNT` | smallint |  | Number of printed copies † |
+| `TEXTINC` | smallint |  | Contains a detailed description |
+| `WFSTATUS` | int |  | Not in use |
+| `ROUTINGREF` | int |  | Production routing reference |
+| `PRODUCTLINEREF` | int |  | Production line reference |
+| `PRINTCNT` | smallint |  | Number of printed copies |
+| `VARIABLEDEFS1 … VARIABLEDEFS10` | varchar | 251 | Variable definition (10 fields) |
+| `BOMTYPE` | smallint |  | Bill of materials type |
+| `CLIENTREF` | int |  | Customer/vendor account reference |
+| `PRINTDATE` | datetime |  | Print date |
+| `SPECODE2` | varchar | 11 | Special code 2 |
+| `IMAGE2INC` | smallint |  | Has a second image |
+| `IMAGEINC` | smallint |  | Has an image |
 
-System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, RECSTATUS`
+System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, RECSTATUS, GUID`
 
 **Related tables**
 
@@ -116,22 +123,28 @@ Product BOM lines
 | `PRODUCTION` | smallint |  | Production |
 | `COST` | smallint |  | Cost |
 | `COSTRATE` | float |  | Cost rate |
-| `FORMULA` | varchar | 121 | Formula † |
-| `WFSTATUS` | int |  | Not in use † |
-| `BOMMASTERREF` | int |  | Product BOM reference † |
-| `LINECLSTYPE` | smallint |  | Line type (0: Material, 10: Material class) † |
-| `DETLINE` | smallint |  | Detail line † |
-| `PREVLINEREF` | int |  | Parent material line reference † |
-| `ROUTLINEREF` | int |  | Production routing line reference † |
-| `OPERATIONREF` | int |  | Operation reference † |
-| `FORMULAITEMREF` | int |  | Formula material reference † |
-| `NEXTLEVREVREF` | int |  | BOM revision reference of the next level † |
-| `EFFECTOPTIME` | smallint |  | Affects operation time † |
-| `DREF` | int |  | Distribution template reference † |
-| `BYDEFAULTEXISTS` | smallint |  | Exists by default * † |
-| `GROSSUINFO1` | float |  | Gross conversion factor 1 † |
-| `GROSSUINFO2` | float |  | Gross conversion factor 2 † |
-| `USESTDCOST` | smallint |  | Standard cost usage † |
+| `FORMULA` | varchar | 121 | Formula |
+| `WFSTATUS` | int |  | Not in use |
+| `BOMMASTERREF` | int |  | Product BOM reference |
+| `LINECLSTYPE` | smallint |  | Line type (0: Material, 10: Material class) |
+| `DETLINE` | smallint |  | Detail line |
+| `PREVLINEREF` | int |  | Parent material line reference |
+| `ROUTLINEREF` | int |  | Production routing line reference |
+| `OPERATIONREF` | int |  | Operation reference |
+| `FORMULAITEMREF` | int |  | Formula material reference |
+| `NEXTLEVREVREF` | int |  | BOM revision reference of the next level |
+| `EFFECTOPTIME` | smallint |  | Affects operation time |
+| `DREF` | int |  | Distribution template reference |
+| `BYDEFAULTEXISTS` | smallint |  | Exists by default * |
+| `GROSSUINFO1` | float |  | Gross conversion factor 1 |
+| `GROSSUINFO2` | float |  | Gross conversion factor 2 |
+| `USESTDCOST` | smallint |  | Standard cost usage |
+| `OVERLAPTYPE` | smallint |  | Overlap type |
+| `OVERLAPVALUE` | float |  | Overlapping value |
+| `OVERLAPUNIT` | smallint |  | Overlapping unit |
+| `BOMTYPE` | smallint |  | Bill of materials type |
+| `VARIANTREF` | int |  | Variant reference |
+| `OPTIONAL` | smallint |  | Optional |
 
 System fields: `SITEID, ORGLOGICREF, RECSTATUS`
 
@@ -169,18 +182,26 @@ Product BOM revisions
 | `ROUTINGREF` | int |  | Production routing reference |
 | `ENGCHGREF` | int |  | Engineering change transaction reference |
 | `REVDATE` | datetime |  | Validity date |
-| `WFSTATUS` | int |  | Not in use † |
-| `QTYDEPTTIME` | int |  | Not in use † |
-| `QTYUNDEPTTIME` | int |  | Not in use † |
-| `STDOVHDFORMULA` | varchar | 121 | Standard overhead cost formula † |
-| `STDOVHDRPFORMULA` | varchar | 121 | Standard overhead cost formula (RC) † |
-| `QTYDEPDURATION` | float |  | Time-dependent quantity (hours) † |
-| `QTYINDEPDURATION` | float |  | Time-independent quantity (hours) † |
-| `OVERLAPTYPE` | smallint |  | Overlap type † |
-| `OVERLAPAMNT` | float |  | Overlap quantity † |
-| `OVERLAPPERC` | float |  | Overlap rate † |
+| `WFSTATUS` | int |  | Not in use |
+| `QTYDEPTTIME` | int |  | Not in use |
+| `QTYUNDEPTTIME` | int |  | Not in use |
+| `STDOVHDFORMULA` | varchar | 121 | Standard overhead cost formula |
+| `STDOVHDRPFORMULA` | varchar | 121 | Standard overhead cost formula (RC) |
+| `QTYDEPDURATION` | float |  | Time-dependent quantity (hours) |
+| `QTYINDEPDURATION` | float |  | Time-independent quantity (hours) |
+| `OVERLAPTYPE` | smallint |  | Overlap type |
+| `OVERLAPAMNT` | float |  | Overlap quantity |
+| `OVERLAPPERC` | float |  | Overlap rate |
+| `STDOVHDFORMULA2 … STDOVHDFORMULA10` | varchar | 121 | Standard overhead cost formula (9 fields) |
+| `STDOVHDRPFORMULA2 … STDOVHDRPFORMULA10` | varchar | 121 | Standard overhead cost formula (reporting currency) (9 fields) |
+| `BOMTYPE` | smallint |  | Bill of materials type |
+| `CLIENTREF` | int |  | Customer/vendor account reference |
+| `WSREF` | int |  | Workstation reference |
+| `OPREQREF` | int |  | Operation requirement reference |
+| `PRINTCNT` | smallint |  | Print count |
+| `PRINTDATE` | datetime |  | Print date |
 
-System fields: `SITEID, ORGLOGICREF, RECSTATUS`
+System fields: `SITEID, ORGLOGICREF, RECSTATUS, GUID`
 
 **Related tables**
 
@@ -213,7 +234,7 @@ BOM parameters
 
 ## LG_XXX_BOMVRNTFORMULA
 
-BOM line variant formulas *
+BOM line variant formulas
 
 **Fields**
 
@@ -225,7 +246,7 @@ BOM line variant formulas *
 | `LINENR` | smallint |  | Line number |
 | `MAINITEMREF` | int |  | Main material reference |
 | `MAINCHARREF` | int |  | Main characteristic reference * |
-| `OPERATOR` | smallint |  | Operator * |
+| `OPERATOR` | smallint |  | Operator |
 | `ASGTYP` | smallint |  | Assignment type * |
 | `CARDREF` | int |  | Card reference |
 | `LOGICOP` | smallint |  | Logical operator * |
@@ -246,7 +267,8 @@ By-products/co-products from the BOM
 | `BOMMASTERREF` | int |  | Product BOM reference |
 | `BOMREVREF` | int |  | Product BOM revision reference |
 | `COPRODREF` | int |  | Co-product reference |
-| `WFSTATUS` | int |  | Not in use † |
+| `WFSTATUS` | int |  | Not in use |
+| `COPRODVRNTREF` | int |  | Co-product variant reference |
 
 System fields: `SITEID, ORGLOGICREF, RECSTATUS`
 
@@ -285,8 +307,9 @@ Engineering change operations
 | `VALIDSTATUS` | smallint |  | Validity status |
 | `APPROVED` | smallint |  | Approval status |
 | `ACTIVE` | smallint |  | 0: In use, 1: Not in use |
+| `CLIENTREF` | int |  | Customer/vendor account reference |
 
-System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC`
+System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF, GUID`
 
 **Related tables**
 
@@ -316,8 +339,11 @@ Links between materials and BOMs
 | `MAXQUANTITY` | float |  | Maximum quantity |
 | `MINQUANTITY` | float |  | Minimum quantity |
 | `BEGDATE` | datetime |  | Start date |
-| `STDCOSTFLAG` | smallint |  | This BOM is used for the standard material cost † |
-| `FORMRP` | smallint |  | To be used for MRP † |
+| `STDCOSTFLAG` | smallint |  | This BOM is used for the standard material cost |
+| `FORMRP` | smallint |  | To be used for MRP |
+| `ENDDATE` | datetime |  | End date |
+| `REVREF` | int |  | Bill of materials revision reference |
+| `BOMTYPE` | smallint |  | Bill of materials type |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
@@ -363,16 +389,17 @@ Factory-level production and planning parameters of the material
 | `AUTOLOTOUTMTD` | smallint |  | Lot/serial selection method for consumption and scrap (0: FIFO, 1: LIFO) |
 | `LOTPARTY` | smallint |  | Receipt from production lot size |
 | `OUTLOTSIZE` | float |  | Issue lot size |
-| `COUNTFORMPS` | smallint |  | Included in MPS † |
-| `LOTSIZINGMTD2` | smallint |  | Lot sizing method 2 † |
-| `FIXEDLOTSIZE2` | float |  | Fixed lot size 2 † |
-| `YIELD2` | float |  | Yield 2 † |
-| `MINORDERQTY2` | float |  | Minimum order quantity 2 † |
-| `MAXORDERQTY2` | float |  | Maximum order quantity 2 † |
-| `MULTORDERQTY2` | float |  | Order multiple 2 † |
-| `CHECKALLINVENS` | smallint |  | Check all warehouses † |
-| `PRODUCTIONFACT` | smallint |  | Production factory † |
-| `PROCUREINVEN` | smallint |  | Supply warehouse † |
+| `COUNTFORMPS` | smallint |  | Included in MPS |
+| `LOTSIZINGMTD2` | smallint |  | Lot sizing method 2 |
+| `FIXEDLOTSIZE2` | float |  | Fixed lot size 2 |
+| `YIELD2` | float |  | Yield 2 |
+| `MINORDERQTY2` | float |  | Minimum order quantity 2 |
+| `MAXORDERQTY2` | float |  | Maximum order quantity 2 |
+| `MULTORDERQTY2` | float |  | Order multiple 2 |
+| `CHECKALLINVENS` | smallint |  | Check all warehouses |
+| `PRODUCTIONFACT` | smallint |  | Production factory |
+| `PROCUREINVEN` | smallint |  | Supply warehouse |
+| `VARIANTREF` | int |  | Variant reference |
 
 **Related tables**
 
@@ -420,11 +447,12 @@ Production routings
 | `CYPHCODE` | varchar | 11 | Authorization code |
 | `APPROVED` | smallint |  | Approval status. The source says 0: approved, 1: not approved; this may be reversed, please verify |
 | `ACTIVE` | smallint |  | 0: In use, 1: Not in use |
-| `TEXTINC` | smallint |  | Contains a detailed description † |
-| `WFSTATUS` | int |  | Not in use † |
-| `PRINTCNT` | smallint |  | Number of printed copies † |
+| `TEXTINC` | smallint |  | Contains a detailed description |
+| `WFSTATUS` | int |  | Not in use |
+| `PRINTCNT` | smallint |  | Number of printed copies |
+| `PRINTDATE` | datetime |  | Print date |
 
-System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, RECSTATUS`
+System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, RECSTATUS, GUID`
 
 ## LG_XXX_RTNGLINE
 
@@ -443,7 +471,7 @@ Production routing lines
 | `PLANRELATED` | smallint |  | Will be planned (0: No, 1: Yes) |
 | `OUTITEMREF` | int |  | Condition material (class) reference |
 | `LINEEXP` | varchar | 51 | Line description |
-| `WFSTATUS` | int |  | Not in use † |
+| `WFSTATUS` | int |  | Not in use |
 
 System fields: `SITEID, ORGLOGICREF, RECSTATUS`
 
@@ -472,10 +500,12 @@ Operation definitions
 | `ACTIVE` | smallint |  | 0: In use, 1: Not in use |
 | `QCCSETREF` | int |  | Quality control set reference |
 | `TEXTINC` | smallint |  | Has a detailed description (1: Yes, 0: No) |
-| `WFSTATUS` | int |  | Not in use † |
-| `PRINTCNT` | smallint |  | Number of printed copies † |
+| `WFSTATUS` | int |  | Not in use |
+| `PRINTCNT` | smallint |  | Number of printed copies |
+| `DISTTYPE` | smallint |  | Distribution type |
+| `PRINTDATE` | datetime |  | Print date |
 
-System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF`
+System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF, GUID`
 
 **Related tables**
 
@@ -511,6 +541,7 @@ Workstation and time requirements of operations
 | `PRIORITY` | smallint |  | Priority |
 | `MINAMOUNT` | float |  | Minimum quantity |
 | `MAXAMOUNT` | float |  | Maximum quantity |
+| `CONDITION` | varchar | 251 | Condition |
 
 **Related tables**
 
@@ -576,6 +607,8 @@ Links to previous operations in routings
 | `LINEOPREF` | int |  | Line operation reference |
 | `PREVOPREF` | int |  | Previous operation reference |
 | `OVERLAPPER` | float |  | Overlap rate |
+| `OVERLAPTYPE` | smallint |  | Overlap type |
+| `OVERLAPAMNT` | float |  | Overlap quantity |
 
 **Related tables**
 
@@ -602,7 +635,7 @@ Mapping of BOM lines and operations
 | `ITEMREF` | int |  | Material card reference |
 | `UOMREF` | int |  | Unit reference |
 | `AMOUNT` | float |  | Quantity |
-| `WFSTATUS` | int |  | Not in use † |
+| `WFSTATUS` | int |  | Not in use |
 
 System fields: `SITEID, ORGLOGICREF, RECSTATUS`
 
@@ -653,6 +686,8 @@ Tool requirements of operations
 | `TOOLREF` | int |  | Tool reference |
 | `AMOUNT` | float |  | Quantity |
 | `UOMREF` | int |  | Unit reference |
+| `OPERATIONREF` | int |  | Operation reference |
+| `REVREF` | int |  | Bill of materials revision reference |
 
 **Related tables**
 
@@ -672,7 +707,7 @@ Mold requirements of workstations *
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
 | `WSREF` | int |  | Workstation reference |
-| `MOLDREF` | int |  | Mold reference * |
+| `MOLDREF` | int |  | Mold reference |
 
 ## LG_XXX_WORKSTAT
 
@@ -698,18 +733,18 @@ Workstations
 | `CENTERREF` | int |  | Cost center reference |
 | `ACTIVE` | smallint |  | Usage status (0: In use, 1: Not in use) |
 | `TEXTINC` | smallint |  | Has a detailed description (0: No, 1: Yes) |
-| `IMAGEINC` | smallint |  | Contains an image † |
-| `WFSTATUS` | int |  | Not in use † |
-| `ININVENNR` | smallint |  | Finished/semi-finished goods warehouse number † |
-| `OUTINVENNR` | smallint |  | Raw material warehouse number † |
-| `SHFTGRPREF` | int |  | Reference of the workstation group used by the shift † |
-| `HOURDIFFACCREF` | int |  | Time variance G/L account reference † |
-| `HOURDIFFCENTER` | int |  | Time variance cost center reference † |
-| `PAYDIFFACCREF` | int |  | Payment variance account reference † |
-| `PAYDIFFCENTER` | int |  | Payment variance cost center reference † |
-| `PROJECTREF` | int |  | Project reference † |
+| `IMAGEINC` | smallint |  | Contains an image |
+| `WFSTATUS` | int |  | Not in use |
+| `ININVENNR` | smallint |  | Finished/semi-finished goods warehouse number |
+| `OUTINVENNR` | smallint |  | Raw material warehouse number |
+| `SHFTGRPREF` | int |  | Reference of the workstation group used by the shift |
+| `HOURDIFFACCREF` | int |  | Time variance G/L account reference |
+| `HOURDIFFCENTER` | int |  | Time variance cost center reference |
+| `PAYDIFFACCREF` | int |  | Payment variance account reference |
+| `PAYDIFFCENTER` | int |  | Payment variance cost center reference |
+| `PROJECTREF` | int |  | Project reference |
 
-System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, RECSTATUS`
+System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, RECSTATUS, GUID`
 
 **Related tables**
 
@@ -764,15 +799,15 @@ Workstation groups
 | `CENTERREF` | int |  | Cost center reference |
 | `ACTIVE` | smallint |  | Usage status (0: In use, 1: Not in use) |
 | `TEXTINC` | smallint |  | Has a detailed description (0: No, 1: Yes) |
-| `FACTORYNR` | smallint |  | Factory number † |
-| `IMAGEINC` | smallint |  | Contains an image † |
-| `WFSTATUS` | int |  | Not in use † |
-| `HOURDIFFACCREF` | int |  | EMUHACC LOGICALREF † |
-| `HOURDIFFCENTER` | int |  | Time variance cost center † |
-| `PAYDIFFACCREF` | int |  | EMUHACC LOGICALREF † |
-| `PAYDIFFCENTER` | int |  | Wage variance (cost center) † |
+| `FACTORYNR` | smallint |  | Factory number |
+| `IMAGEINC` | smallint |  | Contains an image |
+| `WFSTATUS` | int |  | Not in use |
+| `HOURDIFFACCREF` | int |  | EMUHACC LOGICALREF |
+| `HOURDIFFCENTER` | int |  | Time variance cost center |
+| `PAYDIFFACCREF` | int |  | EMUHACC LOGICALREF |
+| `PAYDIFFCENTER` | int |  | Wage variance (cost center) |
 
-System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF`
+System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF, GUID`
 
 **Related tables**
 
@@ -793,7 +828,7 @@ Links between workstations and groups
 | `WSGRPREF` | int |  | Workstation group reference |
 | `PRIORITY` | smallint |  | Priority |
 | `WSREF` | int |  | Workstation reference |
-| `DOMINSHFTGRP` | smallint |  | Shift to be used † |
+| `DOMINSHFTGRP` | smallint |  | Shift to be used |
 
 **Related tables**
 
@@ -818,9 +853,9 @@ Workstation characteristics
 | `APPROVED` | smallint |  | Approval status. The source says 0: approved, 1: not approved; this may be reversed, please verify |
 | `ACTIVE` | smallint |  | Usage status (0: In use, 1: Not in use) |
 | `TEXTINC` | smallint |  | Has a detailed description (0: No, 1: Yes) |
-| `WFSTATUS` | int |  | Not in use † |
+| `WFSTATUS` | int |  | Not in use |
 
-System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, RECSTATUS`
+System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, RECSTATUS, GUID`
 
 ## LG_XXX_WSCHVAL
 
@@ -929,11 +964,31 @@ Employees
 | `CENTERREF` | int |  | Cost center reference |
 | `ACTIVE` | smallint |  | 0: In use, 1: Not in use |
 | `TEXTINC` | smallint |  | Has a detailed description (1: Yes, 0: No) |
-| `IMAGEINC` | smallint |  | Contains an image † |
-| `WFSTATUS` | int |  | Not in use † |
-| `SHFTGRPREF` | int |  | Reference of the employee group used by the shift † |
+| `IMAGEINC` | smallint |  | Contains an image |
+| `WFSTATUS` | int |  | Not in use |
+| `SHFTGRPREF` | int |  | Reference of the employee group used by the shift |
+| `EMPNAME` | varchar | 51 | Employee first name |
+| `EMPSURNAME` | varchar | 51 | Employee surname |
+| `TCKNO` | varchar | 16 | Turkish national ID number |
+| `BIRTHDATE` | datetime |  | Date of birth |
+| `BLOODGRP` | varchar | 9 | Blood group |
+| `REGISTERCODE` | varchar | 17 | Employee number |
+| `SOCIALSECNO` | varchar | 21 | Social security number |
+| `ADDR1` | varchar | 51 | Address line 1 |
+| `ADDR2` | varchar | 51 | Address line 2 |
+| `DISTRICT` | varchar | 51 | Neighborhood |
+| `DISTRICTCODE` | varchar | 13 | District code |
+| `TOWN` | varchar | 51 | District |
+| `TOWNCODE` | varchar | 13 | District code |
+| `CITY` | varchar | 21 | City |
+| `CITYCODE` | varchar | 13 | City code |
+| `COUNTRY` | varchar | 41 | Country |
+| `COUNTRYCODE` | varchar | 13 | Country code |
+| `TELNRS1` | varchar | 16 | Phone number 1 |
+| `TELNRS2` | varchar | 16 | Phone number 2 |
+| `EMAILADDR` | varchar | 251 | E-mail address |
 
-System fields: `SITEID, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, RECSTATUS`
+System fields: `SITEID, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, RECSTATUS, GUID`
 
 **Related tables**
 
@@ -965,10 +1020,10 @@ Employee groups
 | `CENTERREF` | int |  | Cost center reference |
 | `ACTIVE` | smallint |  | 0: In use, 1: Not in use |
 | `TEXTINC` | smallint |  | Has a detailed description (1: Yes, 0: No) |
-| `IMAGEINC` | smallint |  | Contains an image † |
-| `WFSTATUS` | int |  | Not in use † |
+| `IMAGEINC` | smallint |  | Contains an image |
+| `WFSTATUS` | int |  | Not in use |
 
-System fields: `SITEID, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, RECSTATUS`
+System fields: `SITEID, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, RECSTATUS, GUID`
 
 **Related tables**
 
@@ -989,7 +1044,7 @@ Links between employees and groups
 | `EMPGRPREF` | int |  | Employee group reference |
 | `PRIORITY` | smallint |  | Priority |
 | `EMPREF` | int |  | Employee reference |
-| `DOMINSHFTGRP` | smallint |  | Shift to be used † |
+| `DOMINSHFTGRP` | smallint |  | Shift to be used |
 
 **Related tables**
 
@@ -1201,7 +1256,7 @@ Distribution templates
 | `BEGDATE` | datetime |  | Start date |
 | `ENDDATE` | datetime |  | End date |
 
-System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC`
+System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF`
 
 **Related tables**
 
@@ -1223,6 +1278,7 @@ Distribution template lines
 | `ITEMREF` | int |  | Material card reference |
 | `DISTFACT` | float |  | Distribution factor |
 | `LINENO_` | smallint |  | Line number |
+| `VARIANTREF` | int |  | Variant reference |
 
 **Related tables**
 

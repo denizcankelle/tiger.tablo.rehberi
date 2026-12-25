@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LG_XXX_PRCLIST table: Purchase and sales prices | Logo Tiger</title>
-<meta name="description" content="Logo Tiger table LG_XXX_PRCLIST: Purchase and sales prices. Descriptions and types of its 31 fields: LOGICALREF, CARDREF, CLIENTCODE, CLSPECODE, PAYPLANREF, PRICE.">
+<meta name="description" content="Logo Tiger table LG_XXX_PRCLIST: Purchase and sales prices. Descriptions and types of its 40 fields: LOGICALREF, CARDREF, CLIENTCODE, CLSPECODE, PAYPLANREF, PRICE.">
 <link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_PRCLIST.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_PRCLIST.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_PRCLIST.html">
@@ -34,25 +34,34 @@
 <tr><td><code>MTRLTYPE</code></td><td>Material type</td><td>smallint</td></tr>
 <tr><td><code>LEADTIME</code></td><td>Lead time</td><td>int</td></tr>
 <tr><td><code>BEGDATE</code></td><td>Start date</td><td>datetime</td></tr>
-<tr><td><code>ENDDATE</code></td><td>End date †</td><td>datetime</td></tr>
-<tr><td><code>CONDITION</code></td><td>Condition †</td><td>varchar (81)</td></tr>
-<tr><td><code>SHIPTYP</code></td><td>Delivery method †</td><td>varchar (5)</td></tr>
-<tr><td><code>SPECIALIZED</code></td><td>Not in use †</td><td>smallint</td></tr>
-<tr><td><code>WFSTATUS</code></td><td>Not in use †</td><td>int</td></tr>
-<tr><td><code>UNITCONVERT</code></td><td>Unit conversion will be applied †</td><td>smallint</td></tr>
-<tr><td><code>EXTACCESSFLAGS</code></td><td>1: Accessible in e-business, 2: Accessible at points of sale †</td><td>int</td></tr>
-<tr><td><code>CYPHCODE</code></td><td>Authorization code †</td><td>varchar (11)</td></tr>
-<tr><td><code>ORGLOGOID</code></td><td>Data center †</td><td>varchar (25)</td></tr>
-<tr><td><code>TRADINGGRP</code></td><td>Trading group †</td><td>varchar (17)</td></tr>
-<tr><td><code>BEGTIME</code></td><td>Start time †</td><td>int</td></tr>
-<tr><td><code>ENDTIME</code></td><td>End time †</td><td>int</td></tr>
-<tr><td><code>DEFINITION_</code></td><td>Description †</td><td>varchar (51)</td></tr>
-<tr><td><code>CODE</code></td><td>Code †</td><td>varchar (25)</td></tr>
-<tr><td><code>GRPCODE</code></td><td>Group code †</td><td>varchar (17)</td></tr>
-<tr><td><code>ORDERNR</code></td><td>Sort order †</td><td>smallint</td></tr>
-<tr><td><code>GENIUSPAYTYPE</code></td><td>POS payment type †</td><td>varchar (3)</td></tr>
+<tr><td><code>ENDDATE</code></td><td>End date</td><td>datetime</td></tr>
+<tr><td><code>CONDITION</code></td><td>Condition</td><td>varchar (81)</td></tr>
+<tr><td><code>SHIPTYP</code></td><td>Delivery method</td><td>varchar (5)</td></tr>
+<tr><td><code>SPECIALIZED</code></td><td>Not in use</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Not in use</td><td>int</td></tr>
+<tr><td><code>UNITCONVERT</code></td><td>Unit conversion will be applied</td><td>smallint</td></tr>
+<tr><td><code>EXTACCESSFLAGS</code></td><td>1: Accessible in e-business, 2: Accessible at points of sale</td><td>int</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Authorization code</td><td>varchar (11)</td></tr>
+<tr><td><code>ORGLOGOID</code></td><td>Data center</td><td>varchar (25)</td></tr>
+<tr><td><code>TRADINGGRP</code></td><td>Trading group</td><td>varchar (17)</td></tr>
+<tr><td><code>BEGTIME</code></td><td>Start time</td><td>int</td></tr>
+<tr><td><code>ENDTIME</code></td><td>End time</td><td>int</td></tr>
+<tr><td><code>DEFINITION_</code></td><td>Description</td><td>varchar (51)</td></tr>
+<tr><td><code>CODE</code></td><td>Code</td><td>varchar (25)</td></tr>
+<tr><td><code>GRPCODE</code></td><td>Group code</td><td>varchar (17)</td></tr>
+<tr><td><code>ORDERNR</code></td><td>Sort order</td><td>smallint</td></tr>
+<tr><td><code>GENIUSPAYTYPE</code></td><td>POS payment type</td><td>varchar (3)</td></tr>
+<tr><td><code>ACTIVE</code></td><td>Usage status</td><td>smallint</td></tr>
+<tr><td><code>BRANCH</code></td><td>Division number</td><td>smallint</td></tr>
+<tr><td><code>CLTRADINGGRP</code></td><td>Account trading group</td><td>varchar (17)</td></tr>
+<tr><td><code>CLCYPHCODE</code></td><td>Customer/vendor account authorization code</td><td>varchar (11)</td></tr>
+<tr><td><code>CLSPECODE2 … CLSPECODE5</code></td><td>Account special code (4 fields)</td><td>varchar (11)</td></tr>
+<tr><td><code>GLOBALID</code></td><td>Global identifier</td><td>varchar (51)</td></tr>
+<tr><td><code>VARIANTCODE</code></td><td>Variant code</td><td>varchar (51)</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Project reference</td><td>int</td></tr>
+<tr><td><code>MARKREF</code></td><td>Brand reference</td><td>int</td></tr>
 </tbody></table>
-<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF, GUID</code></p>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>CARDREF</code></td><td><a href="LG_XXX_ITEMS.html"><code>LG_XXX_ITEMS</code></a></td><td>MTRLTYPE = 2, 3</td></tr>

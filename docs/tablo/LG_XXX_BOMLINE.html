@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LG_XXX_BOMLINE tablosu: Ürün reçetesi satırları | Logo Tiger</title>
-<meta name="description" content="Logo Tiger LG_XXX_BOMLINE tablosu: Ürün reçetesi satırları. 41 alanın Türkçe açıklaması ve tipi: LOGICALREF, BOMREVREF, LINETYPE, LINENO_, OUTITEMREF, ITEMREF.">
+<meta name="description" content="Logo Tiger LG_XXX_BOMLINE tablosu: Ürün reçetesi satırları. 47 alanın Türkçe açıklaması ve tipi: LOGICALREF, BOMREVREF, LINETYPE, LINENO_, OUTITEMREF, ITEMREF.">
 <link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_BOMLINE.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_BOMLINE.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_BOMLINE.html">
@@ -45,22 +45,28 @@
 <tr><td><code>PRODUCTION</code></td><td>Üretim</td><td>smallint</td></tr>
 <tr><td><code>COST</code></td><td>Maliyet</td><td>smallint</td></tr>
 <tr><td><code>COSTRATE</code></td><td>Maliyet Oranı</td><td>float</td></tr>
-<tr><td><code>FORMULA</code></td><td>Formül †</td><td>varchar (121)</td></tr>
-<tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil †</td><td>int</td></tr>
-<tr><td><code>BOMMASTERREF</code></td><td>Ürün Reçetesi Referansı †</td><td>int</td></tr>
-<tr><td><code>LINECLSTYPE</code></td><td>Satır Tipi (0: Malzeme, 10: Malzeme Sınıfı) †</td><td>smallint</td></tr>
-<tr><td><code>DETLINE</code></td><td>Detay Satırı †</td><td>smallint</td></tr>
-<tr><td><code>PREVLINEREF</code></td><td>Üst malzeme satır referansı †</td><td>int</td></tr>
-<tr><td><code>ROUTLINEREF</code></td><td>Üretim rota satırı referansı †</td><td>int</td></tr>
-<tr><td><code>OPERATIONREF</code></td><td>İşlem referansı †</td><td>int</td></tr>
-<tr><td><code>FORMULAITEMREF</code></td><td>Malzeme Formül referansı †</td><td>int</td></tr>
-<tr><td><code>NEXTLEVREVREF</code></td><td>Reçete Revizyon referansı Sonraki Seviye †</td><td>int</td></tr>
-<tr><td><code>EFFECTOPTIME</code></td><td>Operasyon Süresini Etkiler †</td><td>smallint</td></tr>
-<tr><td><code>DREF</code></td><td>Dağıtım Şablonu referansı †</td><td>int</td></tr>
-<tr><td><code>BYDEFAULTEXISTS</code></td><td>Öndeğer olarak bulunur * †</td><td>smallint</td></tr>
-<tr><td><code>GROSSUINFO1</code></td><td>Brüt Çevrim Katsayısı 1 †</td><td>float</td></tr>
-<tr><td><code>GROSSUINFO2</code></td><td>Brüt Çevrim Katsayısı 2 †</td><td>float</td></tr>
-<tr><td><code>USESTDCOST</code></td><td>Standart maliyet kullanımı †</td><td>smallint</td></tr>
+<tr><td><code>FORMULA</code></td><td>Formül</td><td>varchar (121)</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil</td><td>int</td></tr>
+<tr><td><code>BOMMASTERREF</code></td><td>Ürün Reçetesi Referansı</td><td>int</td></tr>
+<tr><td><code>LINECLSTYPE</code></td><td>Satır Tipi (0: Malzeme, 10: Malzeme Sınıfı)</td><td>smallint</td></tr>
+<tr><td><code>DETLINE</code></td><td>Detay Satırı</td><td>smallint</td></tr>
+<tr><td><code>PREVLINEREF</code></td><td>Üst malzeme satır referansı</td><td>int</td></tr>
+<tr><td><code>ROUTLINEREF</code></td><td>Üretim rota satırı referansı</td><td>int</td></tr>
+<tr><td><code>OPERATIONREF</code></td><td>İşlem referansı</td><td>int</td></tr>
+<tr><td><code>FORMULAITEMREF</code></td><td>Malzeme Formül referansı</td><td>int</td></tr>
+<tr><td><code>NEXTLEVREVREF</code></td><td>Reçete Revizyon referansı Sonraki Seviye</td><td>int</td></tr>
+<tr><td><code>EFFECTOPTIME</code></td><td>Operasyon Süresini Etkiler</td><td>smallint</td></tr>
+<tr><td><code>DREF</code></td><td>Dağıtım Şablonu referansı</td><td>int</td></tr>
+<tr><td><code>BYDEFAULTEXISTS</code></td><td>Öndeğer olarak bulunur *</td><td>smallint</td></tr>
+<tr><td><code>GROSSUINFO1</code></td><td>Brüt Çevrim Katsayısı 1</td><td>float</td></tr>
+<tr><td><code>GROSSUINFO2</code></td><td>Brüt Çevrim Katsayısı 2</td><td>float</td></tr>
+<tr><td><code>USESTDCOST</code></td><td>Standart maliyet kullanımı</td><td>smallint</td></tr>
+<tr><td><code>OVERLAPTYPE</code></td><td>Örtüşme tipi</td><td>smallint</td></tr>
+<tr><td><code>OVERLAPVALUE</code></td><td>Örtüşme değeri</td><td>float</td></tr>
+<tr><td><code>OVERLAPUNIT</code></td><td>Örtüşme birimi</td><td>smallint</td></tr>
+<tr><td><code>BOMTYPE</code></td><td>Ürün reçetesi türü</td><td>smallint</td></tr>
+<tr><td><code>VARIANTREF</code></td><td>Varyant referansı</td><td>int</td></tr>
+<tr><td><code>OPTIONAL</code></td><td>Opsiyonel</td><td>smallint</td></tr>
 </tbody></table>
 <p>Sistem alanları: <code>SITEID, ORGLOGICREF, RECSTATUS</code></p>
 <h2>Bağlandığı tablolar</h2>

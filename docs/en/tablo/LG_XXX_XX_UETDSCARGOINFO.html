@@ -16,40 +16,40 @@
 <main>
 <nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m21">Distribution and Shipping</a></nav>
 <h1><code>LG_XXX_XX_UETDSCARGOINFO</code> table</h1>
-<p>U-ETDS (Turkish electronic transport monitoring system) load information *. Part of the Distribution and Shipping module in the Logo Tiger database.</p>
+<p>U-ETDS (Turkish electronic transport monitoring system) load information. Part of the Distribution and Shipping module in the Logo Tiger database.</p>
 <p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LG_001_01_UETDSCARGOINFO</code>.</p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
-<tr><td><code>VOYAGEREF</code></td><td>Trip reference *</td><td>int</td></tr>
+<tr><td><code>VOYAGEREF</code></td><td>Trip reference</td><td>int</td></tr>
 <tr><td><code>TRANSPORTTYPE</code></td><td>Transport type *</td><td>smallint</td></tr>
-<tr><td><code>LOADCNTRYCODE</code></td><td>Loading country code *</td><td>varchar</td></tr>
-<tr><td><code>LOADCNTRYDEF</code></td><td>Loading country *</td><td>varchar</td></tr>
-<tr><td><code>LOADCITYCODE</code></td><td>Loading province code *</td><td>varchar</td></tr>
-<tr><td><code>LOADCITYDEF</code></td><td>Loading province *</td><td>varchar</td></tr>
-<tr><td><code>LOADDSTRCTCODE</code></td><td>Loading district code *</td><td>varchar</td></tr>
-<tr><td><code>LOADDSTRCTDEF</code></td><td>Loading district *</td><td>varchar</td></tr>
-<tr><td><code>UNLOADCNTRYCODE</code></td><td>Unloading country code *</td><td>varchar</td></tr>
-<tr><td><code>UNLOADCNTRYDEF</code></td><td>Unloading country *</td><td>varchar</td></tr>
-<tr><td><code>UNLOADCITYCODE</code></td><td>Unloading province code *</td><td>varchar</td></tr>
-<tr><td><code>UNLOADCITYDEF</code></td><td>Unloading province *</td><td>varchar</td></tr>
-<tr><td><code>UNLOADDSTRCTCODE</code></td><td>Unloading district code *</td><td>varchar</td></tr>
-<tr><td><code>UNLOADDSTRCTDEF</code></td><td>Unloading district *</td><td>varchar</td></tr>
-<tr><td><code>LOADDATE</code></td><td>Loading date *</td><td>datetime</td></tr>
-<tr><td><code>LOADTIME</code></td><td>Loading time *</td><td>int</td></tr>
-<tr><td><code>UNLOADDATE</code></td><td>Unloading date *</td><td>datetime</td></tr>
-<tr><td><code>UNLOADTIME</code></td><td>Unloading time *</td><td>int</td></tr>
-<tr><td><code>LOADTYPE</code></td><td>Load type *</td><td>varchar</td></tr>
-<tr><td><code>LOADTYPEDEF</code></td><td>Load type description *</td><td>varchar</td></tr>
-<tr><td><code>LOADAMOUNT</code></td><td>Load quantity *</td><td>float</td></tr>
-<tr><td><code>LOADUNIT</code></td><td>Load unit *</td><td>varchar</td></tr>
+<tr><td><code>LOADCNTRYCODE</code></td><td>Loading country code</td><td>varchar</td></tr>
+<tr><td><code>LOADCNTRYDEF</code></td><td>Loading country</td><td>varchar</td></tr>
+<tr><td><code>LOADCITYCODE</code></td><td>Loading province code</td><td>varchar</td></tr>
+<tr><td><code>LOADCITYDEF</code></td><td>Loading province</td><td>varchar</td></tr>
+<tr><td><code>LOADDSTRCTCODE</code></td><td>Loading district code</td><td>varchar</td></tr>
+<tr><td><code>LOADDSTRCTDEF</code></td><td>Loading district</td><td>varchar</td></tr>
+<tr><td><code>UNLOADCNTRYCODE</code></td><td>Unloading country code</td><td>varchar</td></tr>
+<tr><td><code>UNLOADCNTRYDEF</code></td><td>Unloading country</td><td>varchar</td></tr>
+<tr><td><code>UNLOADCITYCODE</code></td><td>Unloading province code</td><td>varchar</td></tr>
+<tr><td><code>UNLOADCITYDEF</code></td><td>Unloading province</td><td>varchar</td></tr>
+<tr><td><code>UNLOADDSTRCTCODE</code></td><td>Unloading district code</td><td>varchar</td></tr>
+<tr><td><code>UNLOADDSTRCTDEF</code></td><td>Unloading district</td><td>varchar</td></tr>
+<tr><td><code>LOADDATE</code></td><td>Loading date</td><td>datetime</td></tr>
+<tr><td><code>LOADTIME</code></td><td>Loading time</td><td>int</td></tr>
+<tr><td><code>UNLOADDATE</code></td><td>Unloading date</td><td>datetime</td></tr>
+<tr><td><code>UNLOADTIME</code></td><td>Unloading time</td><td>int</td></tr>
+<tr><td><code>LOADTYPE</code></td><td>Load type</td><td>varchar</td></tr>
+<tr><td><code>LOADTYPEDEF</code></td><td>Load type description</td><td>varchar</td></tr>
+<tr><td><code>LOADAMOUNT</code></td><td>Load quantity</td><td>float</td></tr>
+<tr><td><code>LOADUNIT</code></td><td>Load unit</td><td>varchar</td></tr>
 <tr><td><code>TRANSPORTMODE</code></td><td>Transport mode *</td><td>smallint</td></tr>
-<tr><td><code>UNCODE</code></td><td>UN (dangerous goods) code *</td><td>varchar</td></tr>
-<tr><td><code>UNDEF</code></td><td>UN code description *</td><td>varchar</td></tr>
-<tr><td><code>SENDERTITLE</code></td><td>Sender title *</td><td>varchar</td></tr>
-<tr><td><code>SENDERTAXNO</code></td><td>Sender tax number *</td><td>varchar</td></tr>
-<tr><td><code>BUYERTITLE</code></td><td>Receiver title *</td><td>varchar</td></tr>
-<tr><td><code>BUYERTAXNO</code></td><td>Receiver tax number *</td><td>varchar</td></tr>
+<tr><td><code>UNCODE</code></td><td>UN (dangerous goods) code</td><td>varchar</td></tr>
+<tr><td><code>UNDEF</code></td><td>UN code description</td><td>varchar</td></tr>
+<tr><td><code>SENDERTITLE</code></td><td>Sender title</td><td>varchar</td></tr>
+<tr><td><code>SENDERTAXNO</code></td><td>Sender tax number</td><td>varchar</td></tr>
+<tr><td><code>BUYERTITLE</code></td><td>Receiver title</td><td>varchar</td></tr>
+<tr><td><code>BUYERTAXNO</code></td><td>Receiver tax number</td><td>varchar</td></tr>
 <tr><td><code>FIRMCARGONO</code></td><td>Company load number *</td><td>varchar</td></tr>
 <tr><td><code>LINEEXP</code></td><td>Line description</td><td>varchar</td></tr>
 <tr><td><code>CARGOID</code></td><td>Load ID *</td><td>varchar</td></tr>

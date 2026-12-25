@@ -16,22 +16,22 @@
 <main>
 <nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m14">Fixed Assets and Leasing</a></nav>
 <h1><code>LG_XXX_LEASINGPAYMENTS</code> table</h1>
-<p>Leasing payment plans *. Part of the Fixed Assets and Leasing module in the Logo Tiger database.</p>
+<p>Leasing payment plans. Part of the Fixed Assets and Leasing module in the Logo Tiger database.</p>
 <p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_LEASINGPAYMENTS</code>.</p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
 <tr><td><code>FICHEREF</code></td><td>Slip reference</td><td>int</td></tr>
-<tr><td><code>PAYMENTSTARTDATE</code></td><td>Payment start date *</td><td>datetime</td></tr>
+<tr><td><code>PAYMENTSTARTDATE</code></td><td>Payment start date</td><td>datetime</td></tr>
 <tr><td><code>INTRATE</code></td><td>Interest rate</td><td>float</td></tr>
-<tr><td><code>PAYMENTCOUNT</code></td><td>Number of payments *</td><td>smallint</td></tr>
-<tr><td><code>PAYMENTPERIOD</code></td><td>Payment interval *</td><td>smallint</td></tr>
+<tr><td><code>PAYMENTCOUNT</code></td><td>Number of payments</td><td>smallint</td></tr>
+<tr><td><code>PAYMENTPERIOD</code></td><td>Payment interval</td><td>smallint</td></tr>
 <tr><td><code>VATRATE</code></td><td>VAT rate</td><td>float</td></tr>
 <tr><td><code>CASHAMOUNT</code></td><td>Cash (discounted)</td><td>float</td></tr>
-<tr><td><code>INTERESTTYPE</code></td><td>Interest type *</td><td>smallint</td></tr>
+<tr><td><code>INTERESTTYPE</code></td><td>Interest type</td><td>smallint</td></tr>
 <tr><td><code>WFSTATUS</code></td><td>Workflow status</td><td>int</td></tr>
-<tr><td><code>LEASINGREF</code></td><td>Leasing record reference *</td><td>int</td></tr>
-<tr><td><code>PAYMENTENDDATE</code></td><td>Payment end date *</td><td>datetime</td></tr>
+<tr><td><code>LEASINGREF</code></td><td>Leasing record reference</td><td>int</td></tr>
+<tr><td><code>PAYMENTENDDATE</code></td><td>Payment end date</td><td>datetime</td></tr>
 </tbody></table>
 <p>System fields: <code>SITEID, RECSTATUS, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC</code></p>
 <p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/en/modules/15-sabit-kiymet.md#lg_xxx_leasingpayments">Open on GitHub</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>

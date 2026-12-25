@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LG_XXX_XX_BNFLINE table: Bank transactions | Logo Tiger</title>
-<meta name="description" content="Logo Tiger table LG_XXX_XX_BNFLINE: Bank transactions. Descriptions and types of its 73 fields: LOGICALREF, BANKREF, BNACCREF, CLIENTREF, ACCOUNTREF, CENTERREF.">
+<meta name="description" content="Logo Tiger table LG_XXX_XX_BNFLINE: Bank transactions. Descriptions and types of its 124 fields: LOGICALREF, BANKREF, BNACCREF, CLIENTREF, ACCOUNTREF, CENTERREF.">
 <link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_BNFLINE.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_BNFLINE.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_BNFLINE.html">
@@ -60,41 +60,92 @@
 <tr><td><code>TRNSTATE</code></td><td>Transaction status</td><td>varchar</td></tr>
 <tr><td><code>TRADINGGRP</code></td><td>Trading group</td><td>varchar (17)</td></tr>
 <tr><td><code>LINEEXCTYP</code></td><td>Currency type (line)</td><td>smallint</td></tr>
-<tr><td><code>DISCFLAG</code></td><td>Discount line (yes / no) †</td><td>smallint</td></tr>
-<tr><td><code>DISCRATE</code></td><td>Discount rate †</td><td>float</td></tr>
-<tr><td><code>VATRATE</code></td><td>VAT rate †</td><td>float</td></tr>
-<tr><td><code>ARCLOSEAMOUNT</code></td><td>Unclear †</td><td>float</td></tr>
-<tr><td><code>DISCACCREF</code></td><td>Discount G/L account reference †</td><td>int</td></tr>
-<tr><td><code>DISCCENREF</code></td><td>Discount cost center reference †</td><td>int</td></tr>
-<tr><td><code>VATRACCREF</code></td><td>VAT G/L account reference †</td><td>int</td></tr>
-<tr><td><code>VATRCENREF</code></td><td>VAT cost center reference †</td><td>int</td></tr>
-<tr><td><code>PAYMENTREF</code></td><td>Payment plan reference †</td><td>int</td></tr>
-<tr><td><code>BANKPROCTYPE</code></td><td>Bank transaction type †</td><td>smallint</td></tr>
-<tr><td><code>BANKPROCCODE</code></td><td>Bank transaction code †</td><td>smallint</td></tr>
-<tr><td><code>TRANSDUEDATE</code></td><td>Transaction date †</td><td>datetime</td></tr>
-<tr><td><code>OPSTAT</code></td><td>Transaction status †</td><td>smallint</td></tr>
-<tr><td><code>INFIDX</code></td><td>Inflation index †</td><td>float</td></tr>
-<tr><td><code>EXIMFICHENO</code></td><td>Import/export slip no. †</td><td>varchar (31)</td></tr>
-<tr><td><code>BNTRANVATINC</code></td><td>VAT included / excluded †</td><td>smallint</td></tr>
-<tr><td><code>BNTRANVATRAT</code></td><td>VAT rate †</td><td>float</td></tr>
-<tr><td><code>BNTRANVATACCREF</code></td><td>VAT G/L account reference †</td><td>int</td></tr>
-<tr><td><code>BNTRANVATCENREF</code></td><td>VAT cost center reference †</td><td>int</td></tr>
-<tr><td><code>BNTRANVATTOT</code></td><td>VAT amount †</td><td>float</td></tr>
-<tr><td><code>CHEQINFO</code></td><td>Check information †</td><td>varchar (121)</td></tr>
-<tr><td><code>EXIMINFOREF</code></td><td>INVEXIMINFO reference †</td><td>int</td></tr>
-<tr><td><code>EXIMINFOPAR</code></td><td>Eximbank loan parity †</td><td>float</td></tr>
-<tr><td><code>EXCREREF</code></td><td>Export loan reference †</td><td>int</td></tr>
-<tr><td><code>CRCARDWZD</code></td><td>Created with the credit card wizard * †</td><td>smallint</td></tr>
-<tr><td><code>COMSTYPE</code></td><td>Commission type (1: Points commission; 2: Service commission) †</td><td>smallint</td></tr>
-<tr><td><code>PROVISIONREF</code></td><td>Provision reference * †</td><td>int</td></tr>
-<tr><td><code>TRANGRPLINENO</code></td><td>Transaction group number (slip line) †</td><td>smallint</td></tr>
-<tr><td><code>PROJECTREF</code></td><td>Project reference †</td><td>int</td></tr>
-<tr><td><code>TRANGRPDATE</code></td><td>Transaction group date †</td><td>datetime</td></tr>
-<tr><td><code>TRANGRPNO</code></td><td>Transaction group number (default) †</td><td>varchar (10)</td></tr>
-<tr><td><code>BANKREFNR</code></td><td>Bank reference number †</td><td>varchar (25)</td></tr>
-<tr><td><code>CUSTOMDOCNR</code></td><td>Customs document number * †</td><td>varchar (17)</td></tr>
+<tr><td><code>DISCFLAG</code></td><td>Discount line (yes / no)</td><td>smallint</td></tr>
+<tr><td><code>DISCRATE</code></td><td>Discount rate</td><td>float</td></tr>
+<tr><td><code>VATRATE</code></td><td>VAT rate</td><td>float</td></tr>
+<tr><td><code>ARCLOSEAMOUNT</code></td><td>Unclear</td><td>float</td></tr>
+<tr><td><code>DISCACCREF</code></td><td>Discount G/L account reference</td><td>int</td></tr>
+<tr><td><code>DISCCENREF</code></td><td>Discount cost center reference</td><td>int</td></tr>
+<tr><td><code>VATRACCREF</code></td><td>VAT G/L account reference</td><td>int</td></tr>
+<tr><td><code>VATRCENREF</code></td><td>VAT cost center reference</td><td>int</td></tr>
+<tr><td><code>PAYMENTREF</code></td><td>Payment plan reference</td><td>int</td></tr>
+<tr><td><code>BANKPROCTYPE</code></td><td>Bank transaction type</td><td>smallint</td></tr>
+<tr><td><code>BANKPROCCODE</code></td><td>Bank transaction code</td><td>smallint</td></tr>
+<tr><td><code>TRANSDUEDATE</code></td><td>Transaction date</td><td>datetime</td></tr>
+<tr><td><code>OPSTAT</code></td><td>Transaction status</td><td>smallint</td></tr>
+<tr><td><code>INFIDX</code></td><td>Inflation index</td><td>float</td></tr>
+<tr><td><code>EXIMFICHENO</code></td><td>Import/export slip no.</td><td>varchar (31)</td></tr>
+<tr><td><code>BNTRANVATINC</code></td><td>VAT included / excluded</td><td>smallint</td></tr>
+<tr><td><code>BNTRANVATRAT</code></td><td>VAT rate</td><td>float</td></tr>
+<tr><td><code>BNTRANVATACCREF</code></td><td>VAT G/L account reference</td><td>int</td></tr>
+<tr><td><code>BNTRANVATCENREF</code></td><td>VAT cost center reference</td><td>int</td></tr>
+<tr><td><code>BNTRANVATTOT</code></td><td>VAT amount</td><td>float</td></tr>
+<tr><td><code>CHEQINFO</code></td><td>Check information</td><td>varchar (121)</td></tr>
+<tr><td><code>EXIMINFOREF</code></td><td>INVEXIMINFO reference</td><td>int</td></tr>
+<tr><td><code>EXIMINFOPAR</code></td><td>Eximbank loan parity</td><td>float</td></tr>
+<tr><td><code>EXCREREF</code></td><td>Export loan reference</td><td>int</td></tr>
+<tr><td><code>CRCARDWZD</code></td><td>Created with the credit card wizard *</td><td>smallint</td></tr>
+<tr><td><code>COMSTYPE</code></td><td>Commission type (1: Points commission; 2: Service commission)</td><td>smallint</td></tr>
+<tr><td><code>PROVISIONREF</code></td><td>Provision reference *</td><td>int</td></tr>
+<tr><td><code>TRANGRPLINENO</code></td><td>Transaction group number (slip line)</td><td>smallint</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Project reference</td><td>int</td></tr>
+<tr><td><code>TRANGRPDATE</code></td><td>Transaction group date</td><td>datetime</td></tr>
+<tr><td><code>TRANGRPNO</code></td><td>Transaction group number (default)</td><td>varchar (10)</td></tr>
+<tr><td><code>BANKREFNR</code></td><td>Bank reference number</td><td>varchar (25)</td></tr>
+<tr><td><code>CUSTOMDOCNR</code></td><td>Customs document number *</td><td>varchar (17)</td></tr>
+<tr><td><code>AFFECTCOLLATRL</code></td><td>Affects collateral risk</td><td>smallint</td></tr>
+<tr><td><code>COLLATROLLREF</code></td><td>Collateral slip reference</td><td>int</td></tr>
+<tr><td><code>COLLATTRNREF</code></td><td>Collateral transaction reference</td><td>int</td></tr>
+<tr><td><code>COLLATCARDREF</code></td><td>Collateral card reference</td><td>int</td></tr>
+<tr><td><code>GRPFIRMTRANS</code></td><td>Intercompany (group company) transaction</td><td>smallint</td></tr>
+<tr><td><code>AFFECTRISK</code></td><td>Affects risk</td><td>smallint</td></tr>
+<tr><td><code>BNCRREF</code></td><td>Bank loan reference</td><td>int</td></tr>
+<tr><td><code>CSTRANSREF</code></td><td>Cheque/promissory note transaction reference</td><td>int</td></tr>
+<tr><td><code>REFLECTED</code></td><td>Reflected</td><td>smallint</td></tr>
+<tr><td><code>REFLACCFICHEREF</code></td><td>Reflection accounting voucher reference</td><td>int</td></tr>
+<tr><td><code>IBAN</code></td><td>IBAN</td><td>varchar (51)</td></tr>
+<tr><td><code>BANKBRANCHS</code></td><td>Bank branch</td><td>varchar (25)</td></tr>
+<tr><td><code>BANKACCOUNTS</code></td><td>Bank account number</td><td>varchar (51)</td></tr>
+<tr><td><code>COSTACCOUNT</code></td><td>Expense GL account code</td><td>varchar (25)</td></tr>
+<tr><td><code>COSTACCREF</code></td><td>Expense GL account reference</td><td>int</td></tr>
+<tr><td><code>COSTTOT</code></td><td>Expense total</td><td>float</td></tr>
+<tr><td><code>BSMVTOT</code></td><td>BSMV (banking and insurance transactions tax) amount</td><td>float</td></tr>
+<tr><td><code>BNBSMVACCREF</code></td><td>BSMV GL account reference</td><td>int</td></tr>
+<tr><td><code>BNBSMVCENREF</code></td><td>BSMV cost center reference</td><td>int</td></tr>
+<tr><td><code>REPCOSTTOT</code></td><td>Expense total (reporting currency)</td><td>float</td></tr>
+<tr><td><code>REPBSMVTOT</code></td><td>BSMV total (reporting currency)</td><td>float</td></tr>
+<tr><td><code>TRCOSTTOT</code></td><td>Total expenses in transaction currency</td><td>float</td></tr>
+<tr><td><code>TRBSMVTOT</code></td><td>Total BSMV (banking and insurance transaction tax) in transaction currency</td><td>float</td></tr>
+<tr><td><code>CLTRCURR</code></td><td>Account transaction currency</td><td>smallint</td></tr>
+<tr><td><code>CLTRRATE</code></td><td>Account transaction currency rate</td><td>float</td></tr>
+<tr><td><code>CLTRNET</code></td><td>Net amount in account transaction currency</td><td>float</td></tr>
+<tr><td><code>SALESMANREF</code></td><td>Salesperson reference</td><td>int</td></tr>
+<tr><td><code>BNINTACCREF</code></td><td>Interest GL account reference</td><td>int</td></tr>
+<tr><td><code>BNINTCENREF</code></td><td>Interest cost center reference</td><td>int</td></tr>
+<tr><td><code>BNKKDFACCREF</code></td><td>KKDF GL account reference</td><td>int</td></tr>
+<tr><td><code>BNKKDFCENREF</code></td><td>KKDF cost center reference</td><td>int</td></tr>
+<tr><td><code>CLFLINEREF</code></td><td>Account transaction reference</td><td>int</td></tr>
+<tr><td><code>CLFICHEREF</code></td><td>Customer/vendor account slip reference</td><td>int</td></tr>
+<tr><td><code>CRELETTERREF</code></td><td>Letter of credit reference</td><td>int</td></tr>
+<tr><td><code>OFFERREF</code></td><td>Quotation reference</td><td>int</td></tr>
+<tr><td><code>EMFLINEREF</code></td><td>Accounting voucher line reference</td><td>int</td></tr>
+<tr><td><code>DOCDATE</code></td><td>Document date</td><td>datetime</td></tr>
+<tr><td><code>PRINTDATE</code></td><td>Print date</td><td>datetime</td></tr>
+<tr><td><code>CUSTTITLE</code></td><td>Title (counterparty name)</td><td>varchar (201)</td></tr>
+<tr><td><code>BNGPADDR</code></td><td>Expense voucher address</td><td>varchar (201)</td></tr>
+<tr><td><code>BNGPPLATE</code></td><td>Expense voucher plate number</td><td>varchar (17)</td></tr>
+<tr><td><code>BNGPTAXACCREF</code></td><td>Expense voucher withholding tax GL account reference</td><td>int</td></tr>
+<tr><td><code>BNGPTAXCENREF</code></td><td>Expense voucher withholding tax cost center reference</td><td>int</td></tr>
+<tr><td><code>BNGPFUNDACCREF</code></td><td>Expense voucher fund share GL account reference</td><td>int</td></tr>
+<tr><td><code>BNGPFUNDCENREF</code></td><td>Expense voucher fund share cost center reference</td><td>int</td></tr>
+<tr><td><code>BNGPOPTYPE</code></td><td>Expense voucher item/service type</td><td>smallint</td></tr>
+<tr><td><code>BNGPINCOMETAXRAT</code></td><td>Expense voucher withholding tax rate</td><td>float</td></tr>
+<tr><td><code>BNGPFUNDSHARERAT</code></td><td>Expense voucher fund share rate</td><td>float</td></tr>
+<tr><td><code>STATUS</code></td><td>Status</td><td>smallint</td></tr>
+<tr><td><code>TIME_</code></td><td>Time</td><td>int</td></tr>
+<tr><td><code>SPECODE2</code></td><td>Special code 2</td><td>varchar (41)</td></tr>
 </tbody></table>
-<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF, ORGLOGOID, GUID</code></p>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BANKREF</code></td><td><a href="LG_XXX_BNCARD.html"><code>LG_XXX_BNCARD</code></a></td><td></td></tr>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LG_XXX_XX_PAYTRANS tablosu: Ödeme/tahsilat hareketleri ve borç kapama bilgileri | Logo Tiger</title>
-<meta name="description" content="Logo Tiger LG_XXX_XX_PAYTRANS tablosu: Ödeme/tahsilat hareketleri ve borç kapama bilgileri. 55 alanın Türkçe açıklaması ve tipi: LOGICALREF, CARDREF, DATE_, MODULENR, SIGN, FICHEREF.">
+<meta name="description" content="Logo Tiger LG_XXX_XX_PAYTRANS tablosu: Ödeme/tahsilat hareketleri ve borç kapama bilgileri. 65 alanın Türkçe açıklaması ve tipi: LOGICALREF, CARDREF, DATE_, MODULENR, SIGN, FICHEREF.">
 <link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_PAYTRANS.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_PAYTRANS.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_PAYTRANS.html">
@@ -39,44 +39,54 @@
 <tr><td><code>TRCURR</code></td><td>İD Türü</td><td>smallint</td></tr>
 <tr><td><code>TRRATE</code></td><td>İşlem dövizi kuru</td><td>float</td></tr>
 <tr><td><code>REPORTRATE</code></td><td>RD Kuru</td><td>float</td></tr>
-<tr><td><code>MODIFIED</code></td><td>Değiştirilmiş (Evet / Hayır) †</td><td>smallint</td></tr>
-<tr><td><code>REMINDLEV</code></td><td>İhtar seviyesi †</td><td>smallint</td></tr>
-<tr><td><code>REMINDSENT</code></td><td>İhtar gönderme (evet/hayır) †</td><td>smallint</td></tr>
-<tr><td><code>CROSSCURR</code></td><td>Kapanmış İşlem Döviz Türü †</td><td>smallint</td></tr>
-<tr><td><code>CROSSTOTAL</code></td><td>Kapanmış İşlem Toplamı †</td><td>float</td></tr>
-<tr><td><code>DISCFLAG</code></td><td>İndirim Satırı (Evet / Hayır) †</td><td>smallint</td></tr>
-<tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil †</td><td>int</td></tr>
-<tr><td><code>CLOSINGRATE</code></td><td>Borç Takip Döviz Türü †</td><td>float</td></tr>
-<tr><td><code>DISCDUEDATE</code></td><td>Kullanımda Değil †</td><td>datetime</td></tr>
-<tr><td><code>OPSTAT</code></td><td>Hareket durumu †</td><td>smallint</td></tr>
-<tr><td><code>INFIDX</code></td><td>Enflasyon Endeksi †</td><td>float</td></tr>
-<tr><td><code>PAYNO</code></td><td>Ödeme num. †</td><td>smallint</td></tr>
-<tr><td><code>DELAYTOTAL</code></td><td>Gecikme Tutarı †</td><td>float</td></tr>
-<tr><td><code>LASTSENDREMLEV</code></td><td>Gönderim seviyesi †</td><td>int</td></tr>
-<tr><td><code>POINTTRANS</code></td><td>Puan hareketi * †</td><td>smallint</td></tr>
-<tr><td><code>BANKPAYDATE</code></td><td>Geri Ödeme Tarihi (Banka) †</td><td>datetime</td></tr>
-<tr><td><code>POSCOMSN</code></td><td>Hizmet †</td><td>float</td></tr>
-<tr><td><code>POINTCOMSN</code></td><td>Komisyon †</td><td>float</td></tr>
-<tr><td><code>BANKACCREF</code></td><td>Banka Hesabı referansı †</td><td>int</td></tr>
-<tr><td><code>PAYMENTTYPE</code></td><td>Ödeme türü (0. İşlem yapılmayacak; 1. Nakit; 2. Çek; 3. Senet; 4. Kredi kartı; 5. Mağaza kartı) †</td><td>smallint</td></tr>
-<tr><td><code>CASHACCREF</code></td><td>Kasa referansı †</td><td>int</td></tr>
-<tr><td><code>TRNET</code></td><td>Malzeme Fişleri Referansı †</td><td>float</td></tr>
-<tr><td><code>REPAYPLANREF</code></td><td>Geri Ödeme Planları Referansı †</td><td>int</td></tr>
-<tr><td><code>DUEDIFFCOMSN</code></td><td>Vade Farkı †</td><td>float</td></tr>
-<tr><td><code>CALCTYPE</code></td><td>Tutar Hesabı †</td><td>smallint</td></tr>
-<tr><td><code>NETTOTAL</code></td><td>Net Toplam †</td><td>float</td></tr>
-<tr><td><code>REPYPLNAPPLIED</code></td><td>Geri Ödeme Planı Uygulansın? †</td><td>smallint</td></tr>
-<tr><td><code>PAYTRCURR</code></td><td>Karşı Hareket Ödemesi Döviz Bilgisi †</td><td>smallint</td></tr>
-<tr><td><code>PAYTRRATE</code></td><td>Karşı Hareket Ödemesi Döviz Kuru †</td><td>float</td></tr>
-<tr><td><code>PAYTRNET</code></td><td>Karşı Hareket Ödeme Tutarı †</td><td>float</td></tr>
-<tr><td><code>BNTRCREATED</code></td><td>Kredi kartı açık tutarı için kk sihirbazı tarafından işlem gördü mü? †</td><td>smallint</td></tr>
-<tr><td><code>BNFCHREF</code></td><td>Banka Fişleri Referansı †</td><td>int</td></tr>
-<tr><td><code>BNFLNREF</code></td><td>Banka Hareket Referansı †</td><td>int</td></tr>
-<tr><td><code>INSTALTYPE</code></td><td>Taksit Türü (1: Taksit Ödemesi; 2: Tahsilat) †</td><td>smallint</td></tr>
-<tr><td><code>INSTALREF</code></td><td>Taksit referansı †</td><td>int</td></tr>
-<tr><td><code>MAININSTALREF</code></td><td>Taksit referansı †</td><td>int</td></tr>
+<tr><td><code>MODIFIED</code></td><td>Değiştirilmiş (Evet / Hayır)</td><td>smallint</td></tr>
+<tr><td><code>REMINDLEV</code></td><td>İhtar seviyesi</td><td>smallint</td></tr>
+<tr><td><code>REMINDSENT</code></td><td>İhtar gönderme (evet/hayır)</td><td>smallint</td></tr>
+<tr><td><code>CROSSCURR</code></td><td>Kapanmış İşlem Döviz Türü</td><td>smallint</td></tr>
+<tr><td><code>CROSSTOTAL</code></td><td>Kapanmış İşlem Toplamı</td><td>float</td></tr>
+<tr><td><code>DISCFLAG</code></td><td>İndirim Satırı (Evet / Hayır)</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil</td><td>int</td></tr>
+<tr><td><code>CLOSINGRATE</code></td><td>Borç Takip Döviz Türü</td><td>float</td></tr>
+<tr><td><code>DISCDUEDATE</code></td><td>Kullanımda Değil</td><td>datetime</td></tr>
+<tr><td><code>OPSTAT</code></td><td>Hareket durumu</td><td>smallint</td></tr>
+<tr><td><code>INFIDX</code></td><td>Enflasyon Endeksi</td><td>float</td></tr>
+<tr><td><code>PAYNO</code></td><td>Ödeme num.</td><td>smallint</td></tr>
+<tr><td><code>DELAYTOTAL</code></td><td>Gecikme Tutarı</td><td>float</td></tr>
+<tr><td><code>LASTSENDREMLEV</code></td><td>Gönderim seviyesi</td><td>int</td></tr>
+<tr><td><code>POINTTRANS</code></td><td>Puan hareketi *</td><td>smallint</td></tr>
+<tr><td><code>BANKPAYDATE</code></td><td>Geri Ödeme Tarihi (Banka)</td><td>datetime</td></tr>
+<tr><td><code>POSCOMSN</code></td><td>Hizmet</td><td>float</td></tr>
+<tr><td><code>POINTCOMSN</code></td><td>Komisyon</td><td>float</td></tr>
+<tr><td><code>BANKACCREF</code></td><td>Banka Hesabı referansı</td><td>int</td></tr>
+<tr><td><code>PAYMENTTYPE</code></td><td>Ödeme türü (0. İşlem yapılmayacak; 1. Nakit; 2. Çek; 3. Senet; 4. Kredi kartı; 5. Mağaza kartı)</td><td>smallint</td></tr>
+<tr><td><code>CASHACCREF</code></td><td>Kasa referansı</td><td>int</td></tr>
+<tr><td><code>TRNET</code></td><td>Malzeme Fişleri Referansı</td><td>float</td></tr>
+<tr><td><code>REPAYPLANREF</code></td><td>Geri Ödeme Planları Referansı</td><td>int</td></tr>
+<tr><td><code>DUEDIFFCOMSN</code></td><td>Vade Farkı</td><td>float</td></tr>
+<tr><td><code>CALCTYPE</code></td><td>Tutar Hesabı</td><td>smallint</td></tr>
+<tr><td><code>NETTOTAL</code></td><td>Net Toplam</td><td>float</td></tr>
+<tr><td><code>REPYPLNAPPLIED</code></td><td>Geri Ödeme Planı Uygulansın?</td><td>smallint</td></tr>
+<tr><td><code>PAYTRCURR</code></td><td>Karşı Hareket Ödemesi Döviz Bilgisi</td><td>smallint</td></tr>
+<tr><td><code>PAYTRRATE</code></td><td>Karşı Hareket Ödemesi Döviz Kuru</td><td>float</td></tr>
+<tr><td><code>PAYTRNET</code></td><td>Karşı Hareket Ödeme Tutarı</td><td>float</td></tr>
+<tr><td><code>BNTRCREATED</code></td><td>Kredi kartı açık tutarı için kk sihirbazı tarafından işlem gördü mü?</td><td>smallint</td></tr>
+<tr><td><code>BNFCHREF</code></td><td>Banka Fişleri Referansı</td><td>int</td></tr>
+<tr><td><code>BNFLNREF</code></td><td>Banka Hareket Referansı</td><td>int</td></tr>
+<tr><td><code>INSTALTYPE</code></td><td>Taksit Türü (1: Taksit Ödemesi; 2: Tahsilat)</td><td>smallint</td></tr>
+<tr><td><code>INSTALREF</code></td><td>Taksit referansı</td><td>int</td></tr>
+<tr><td><code>MAININSTALREF</code></td><td>Taksit referansı</td><td>int</td></tr>
+<tr><td><code>SPECODE</code></td><td>Özel kod</td><td>varchar (11)</td></tr>
+<tr><td><code>CREDITCARDNUM</code></td><td>Kredi kartı numarası</td><td>varchar (17)</td></tr>
+<tr><td><code>DOCODE</code></td><td>Belge numarası</td><td>varchar (33)</td></tr>
+<tr><td><code>APPROVENUM</code></td><td>Onay numarası</td><td>varchar (17)</td></tr>
+<tr><td><code>POSTERMINALNUM</code></td><td>POS terminal numarası</td><td>varchar (31)</td></tr>
+<tr><td><code>LINEEXP</code></td><td>Satır açıklaması</td><td>varchar (201)</td></tr>
+<tr><td><code>DEVIR</code></td><td>Devir</td><td>smallint</td></tr>
+<tr><td><code>GLOBALCODE</code></td><td>Global kod</td><td>varchar (11)</td></tr>
+<tr><td><code>CLBNACCOUNTNO</code></td><td>Cari hesap banka hesap numarası</td><td>varchar (17)</td></tr>
+<tr><td><code>MATCHDATE</code></td><td>Kapatma tarihi</td><td>datetime</td></tr>
 </tbody></table>
-<p>Sistem alanları: <code>SITEID, ORGLOGICREF, RECSTATUS</code></p>
+<p>Sistem alanları: <code>SITEID, ORGLOGICREF, RECSTATUS, ORGLOGOID</code></p>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>CARDREF</code></td><td><a href="LG_XXX_CLCARD.html"><code>LG_XXX_CLCARD</code></a></td><td></td></tr>

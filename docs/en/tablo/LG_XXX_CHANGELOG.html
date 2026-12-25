@@ -16,21 +16,21 @@
 <main>
 <nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m30">Documents, History and Design</a></nav>
 <h1><code>LG_XXX_CHANGELOG</code> table</h1>
-<p>Record change logs *. Part of the Documents, History and Design module in the Logo Tiger database.</p>
+<p>Record change logs. Part of the Documents, History and Design module in the Logo Tiger database.</p>
 <p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_CHANGELOG</code>.</p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
-<tr><td><code>RECORDREF</code></td><td>Record reference *</td><td>int</td></tr>
+<tr><td><code>RECORDREF</code></td><td>Record reference</td><td>int</td></tr>
 <tr><td><code>USERNR</code></td><td>User number</td><td>smallint</td></tr>
 <tr><td><code>OPERATION</code></td><td>Operation *</td><td>smallint</td></tr>
-<tr><td><code>FORMID</code></td><td>Form ID *</td><td>smallint</td></tr>
+<tr><td><code>FORMID</code></td><td>Form ID</td><td>smallint</td></tr>
 <tr><td><code>DESCRIPTION</code></td><td>Description</td><td>varchar</td></tr>
 <tr><td><code>DATE_</code></td><td>Date</td><td>datetime</td></tr>
 <tr><td><code>TIME_</code></td><td>Time</td><td>int</td></tr>
 <tr><td><code>PERIOD</code></td><td>Period</td><td>smallint</td></tr>
-<tr><td><code>MODULETYPE</code></td><td>Module type *</td><td>smallint</td></tr>
-<tr><td><code>LDATA</code></td><td>Binary data content *</td><td>image</td></tr>
+<tr><td><code>MODULETYPE</code></td><td>Module type</td><td>smallint</td></tr>
+<tr><td><code>LDATA</code></td><td>Binary data content</td><td>image</td></tr>
 </tbody></table>
 <h2>Indexes</h2>
 <p>DATE_; RECORDREF + MODULETYPE</p>

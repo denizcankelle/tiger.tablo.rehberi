@@ -2,6 +2,12 @@
 
 [← Home](README.md) · [Türkçe](../DEGISIKLIKLER.md)
 
+## 1.8.0 (2026-12-25)
+
+- Field names were compared with an openly licensed Tiger 3 schema: the `*` mark was removed from 1,443 fields and 138 tables, and `†` from 736 fields
+- 1,228 new fields and 5 new tables
+- 10 new reports: open orders, trial balance, cash, bank, checks and notes, minimum stock, best sellers, salespeople, dispatch notes not invoiced, account statement; 21 in total
+
 ## 1.7.0 (2026-12-23)
 
 - Payroll: fields of `LH_XXX_ACTPLNLN` and `LH_XXX_ACTIVITY` (leave records) and 4 more fields on the employee card

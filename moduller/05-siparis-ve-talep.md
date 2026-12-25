@@ -4,19 +4,19 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`LG_XXX_XX_ORFICHE`](#lg_xxx_xx_orfiche) | Sipariş fişlerinin başlık bilgileri | 82 |
-| [`LG_XXX_XX_ORFLINE`](#lg_xxx_xx_orfline) | Sipariş fişi satırları | 107 |
+| [`LG_XXX_XX_ORFICHE`](#lg_xxx_xx_orfiche) | Sipariş fişlerinin başlık bilgileri | 111 |
+| [`LG_XXX_XX_ORFLINE`](#lg_xxx_xx_orfline) | Sipariş fişi satırları | 165 |
 | [`LG_XXX_XX_ORDFEXCH`](#lg_xxx_xx_ordfexch) | Sipariş toplamlarının ek döviz karşılıkları * | 29 |
 | [`LG_XXX_XX_ORDLINEEXCH`](#lg_xxx_xx_ordlineexch) | Sipariş satırı tutarlarının ek döviz karşılıkları * | 22 |
 | [`LG_XXX_XX_ORDPEGGING`](#lg_xxx_xx_ordpegging) | Satınalma siparişi karşılama bağlantıları | 25 |
 | [`LG_XXX_XX_ORDCMFINTRANS`](#lg_xxx_xx_ordcmfintrans) | Sipariş taahhüt finans hareketleri * | 6 |
 | [`LG_XXX_XX_ORDCMPRICE`](#lg_xxx_xx_ordcmprice) | Sipariş taahhüt fiyatları * | 6 |
-| [`LG_XXX_XX_STSHIPPEDAMOUNT`](#lg_xxx_xx_stshippedamount) | Sipariş satırlarının sevk edilen miktarları * | 5 |
+| [`LG_XXX_XX_STSHIPPEDAMOUNT`](#lg_xxx_xx_stshippedamount) | Sipariş satırlarının sevk edilen miktarları | 5 |
 | [`LG_XXX_XX_DEMANDFICHE`](#lg_xxx_xx_demandfiche) | Talep fişleri | 37 |
 | [`LG_XXX_XX_DEMANDLINE`](#lg_xxx_xx_demandline) | Talep fişi satırları | 74 |
 | [`LG_XXX_XX_DEMANDPEGGING`](#lg_xxx_xx_demandpegging) | Talep karşılama bağlantıları | 33 |
-| [`LG_XXX_PURCHOFFER`](#lg_xxx_purchoffer) | Satınalma teklifleri ve sözleşmeleri * | 148 |
-| [`LG_XXX_PURCHOFFERLN`](#lg_xxx_purchofferln) | Satınalma teklif/sözleşme satırları * | 186 |
+| [`LG_XXX_PURCHOFFER`](#lg_xxx_purchoffer) | Satınalma teklifleri ve sözleşmeleri | 149 |
+| [`LG_XXX_PURCHOFFERLN`](#lg_xxx_purchofferln) | Satınalma teklif/sözleşme satırları | 186 |
 | [`LG_XXX_OFFFCEXCH`](#lg_xxx_offfcexch) | Teklif toplamlarının ek döviz karşılıkları * | 29 |
 | [`LG_XXX_OFFLINEEXCH`](#lg_xxx_offlineexch) | Teklif satırı tutarlarının ek döviz karşılıkları * | 22 |
 
@@ -74,32 +74,60 @@ Sipariş fişlerinin başlık bilgileri
 | `TEXTINC` | smallint |  | Detay açıklama var (1: Evet, 0: Hayır) |
 | `FACTORYNR` | smallint |  | Fabrika Numarası |
 | `TIME_` | int |  | Zaman |
-| `SOURCECOSTGRP` | smallint |  | Kaynak Ambar Maliyet Grubu † |
-| `WFSTATUS` | int |  | Kullanımda Değil † |
-| `SHIPINFOREF` | int |  | Teslimat Bilgisi referansı † |
-| `CUSTORDNO` | varchar | 25 | Müşteri Sipariş Fişi Numarası † |
-| `SENDCNT` | smallint |  | Gönderilenlerin Sayısı † |
-| `DLVCLIENT` | smallint |  | Teslimat Adresi Müşteri Tipi † |
-| `DOCTRACKINGNR` | varchar | 21 | Belge İzleme Numarası † |
-| `CANCELLED` | smallint |  | İptal Edilmiş † |
-| `ORGLOGOID` | varchar | 25 | Veri Merkezi † |
-| `OFFERREF` | int |  | Teklifler log. referansı † |
-| `OFFALTREF` | int |  | Teklif Alternatif log. referansı † |
-| `TYP` | smallint |  | Değer (0:Sipariş) † |
-| `ALTNR` | smallint |  | Kullanımda Değil † |
-| `ADVANCEPAYM` | float |  | Kullanımda Değil † |
-| `TRCURR` | smallint |  | İD Türü † |
-| `TRRATE` | float |  | İşlem dövizi kuru † |
-| `TRNET` | float |  | İşlem dövizi tutarı † |
-| `PAYMENTTYPE` | smallint |  | Ödeme türü † |
-| `ONLYONEPAYLINE` | smallint |  | Tek satırlı ödeme hareketi † |
-| `OPSTAT` | smallint |  | Hareket durumu † |
-| `WITHPAYTRANS` | smallint |  | Ödemeli / Ödemesiz? † |
-| `PROJECTREF` | int |  | Proje Referansı † |
-| `WFLOWCRDREF` | int |  | İş Akış Kartı Referansı † |
-| `UPDTRCURR` | smallint |  | Güncellenen İşlem Dövizi † |
+| `SOURCECOSTGRP` | smallint |  | Kaynak Ambar Maliyet Grubu |
+| `WFSTATUS` | int |  | Kullanımda Değil |
+| `SHIPINFOREF` | int |  | Teslimat Bilgisi referansı |
+| `CUSTORDNO` | varchar | 25 | Müşteri Sipariş Fişi Numarası |
+| `SENDCNT` | smallint |  | Gönderilenlerin Sayısı |
+| `DLVCLIENT` | smallint |  | Teslimat Adresi Müşteri Tipi |
+| `DOCTRACKINGNR` | varchar | 21 | Belge İzleme Numarası |
+| `CANCELLED` | smallint |  | İptal Edilmiş |
+| `ORGLOGOID` | varchar | 25 | Veri Merkezi |
+| `OFFERREF` | int |  | Teklifler log. referansı |
+| `OFFALTREF` | int |  | Teklif Alternatif log. referansı |
+| `TYP` | smallint |  | Değer (0:Sipariş) |
+| `ALTNR` | smallint |  | Kullanımda Değil |
+| `ADVANCEPAYM` | float |  | Kullanımda Değil |
+| `TRCURR` | smallint |  | İD Türü |
+| `TRRATE` | float |  | İşlem dövizi kuru |
+| `TRNET` | float |  | İşlem dövizi tutarı |
+| `PAYMENTTYPE` | smallint |  | Ödeme türü |
+| `ONLYONEPAYLINE` | smallint |  | Tek satırlı ödeme hareketi |
+| `OPSTAT` | smallint |  | Hareket durumu |
+| `WITHPAYTRANS` | smallint |  | Ödemeli / Ödemesiz? |
+| `PROJECTREF` | int |  | Proje Referansı |
+| `WFLOWCRDREF` | int |  | İş Akış Kartı Referansı |
+| `UPDTRCURR` | smallint |  | Güncellenen İşlem Dövizi |
+| `GENEXP6` | varchar | 51 | Genel açıklama 6 |
+| `AFFECTCOLLATRL` | smallint |  | Teminat riskini etkiler |
+| `REVISNR` | varchar | 17 | Revizyon numarası |
+| `LASTREVISION` | smallint |  | Son revizyon numarası |
+| `SLSOPPRREF` | int |  | Satış fırsatı referansı |
+| `SLSACTREF` | int |  | Satış aktivitesi referansı |
+| `AFFECTRISK` | smallint |  | Riski etkiler |
+| `TOTALADDTAX` | float |  | Ek vergi toplamı |
+| `APPROVE` | smallint |  | Onay durumu |
+| `APPROVEDATE` | datetime |  | Onay tarihi |
+| `DEDUCTIONPART1` | smallint |  | Tevkifat oranı (pay) |
+| `DEDUCTIONPART2` | smallint |  | Tevkifat oranı (payda) |
+| `GLOBALID` | varchar | 51 | Global kimlik |
+| `LEASINGREF` | int |  | Leasing kaydı referansı |
+| `CAMPAIGNCODE` | varchar | 25 | Kampanya kodu |
+| `TOTALEXPENSESVAT` | float |  | Masrafların KDV toplamı |
+| `DEVIR` | smallint |  | Devir |
+| `PRINTDATE` | datetime |  | Yazdırılma tarihi |
+| `DELIVERYCODE` | varchar | 11 | Teslimat kodu |
+| `EINVOICETYP` | smallint |  | E-Fatura tipi |
+| `EINVOICE` | smallint |  | E-Fatura |
+| `INSTEADOFDESP` | smallint |  | İrsaliye yerine geçer |
+| `VATEXCEPTCODE` | varchar | 11 | KDV istisna kodu |
+| `VATEXCEPTREASON` | varchar | 201 | KDV istisna sebebi |
+| `ATAXEXCEPTCODE` | varchar | 11 | Ek vergi istisna kodu |
+| `ATAXEXCEPTREASON` | varchar | 201 | Ek vergi istisna nedeni |
+| `CONTACTREF` | int |  | İlgili kişi referansı |
+| `STFICHEREF` | int |  | Malzeme fişi referansı |
 
-Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREATEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `ORGLOGICREF`, `CAPIBLOCK_CREADEDDATE`, `RECSTATUS`
+Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREATEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `ORGLOGICREF`, `CAPIBLOCK_CREADEDDATE`, `RECSTATUS`, `GUID`
 
 **İlişkiler**
 
@@ -193,39 +221,87 @@ Sipariş fişi satırları
 | `DREF` | smallint |  | Satır Dağıtım Şablonları Kayıt Referansı |
 | `TRGFLAG` | smallint |  | Trigger işareti (0: Trigger kullanılacak; 1: Trigger kullanılmayacak) |
 | `FACTORYNR` | smallint |  | Fabrika Numarası |
-| `TIME_` | int |  | Zaman † |
-| `WFSTATUS` | int |  | Kullanımda Değil † |
-| `NETDISCFLAG` | smallint |  | Net İndirim Satırı ve Tutar İşareti † |
-| `NETDISCPERC` | float |  | Net İndirim Oranı (%) † |
-| `NETDISCAMNT` | float |  | Net İndirim Tutarı † |
-| `CONDITIONREF` | int |  | Satınalma / Satış koşulları referansı † |
-| `DISTRESERVED` | float |  | Dağıtım rezerve miktarı † |
-| `ONVEHICLE` | float |  | Dağıtımda † |
-| `CAMPAIGNREFS1` … `CAMPAIGNREFS5` | int |  | Kampanya Kartı Referansı † (5 alan) |
-| `POINTCAMPREF` | int |  | Kampanya puanı referansı † |
-| `CAMPPOINT` | float |  | Kampanya Puanı † |
-| `PROMCLASITEMREF` | int |  | Promosyon sınıfı referansı (kampanyadan) † |
-| `REASONFORNOTSHP` | smallint |  | Sevk edilememe nedeni † |
-| `CMPGLINEREF` | int |  | Kampanya Satırı Referansı † |
-| `PRRATE` | float |  | Fiyatlandırma dövizi kuru † |
-| `GROSSUINFO1` | float |  | Brüt Çevrim Katsayısı 1 † |
-| `GROSSUINFO2` | float |  | Brüt Çevrim Katsayısı 2 † |
-| `CANCELLED` | smallint |  | İptal Edilmiş † |
-| `DEMPEGGEDAMNT` | float |  | Talep karşılamada kullanılan miktar † |
-| `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir † |
-| `OFFERREF` | int |  | Teklifler referansı † |
-| `ORDERPARAM` | smallint |  | Kullanımda Değil † |
-| `ITEMASGREF` | int |  | Kullanımda Değil † |
-| `EXIMAMOUNT` | float |  | İthalat/İhracat Miktarı † |
-| `OFFTRANSREF` | int |  | Teklif işlemi log. referansı † |
-| `ORDEREDAMOUNT` | float |  | Sipariş miktarı † |
-| `ORGLOGOID` | varchar | 25 | Veri Merkezi † |
-| `TRCURR` | smallint |  | İD Türü † |
-| `TRRATE` | float |  | İşlem dövizi kuru † |
-| `WITHPAYTRANS` | smallint |  | Ödemeli / Ödemesiz? † |
-| `PROJECTREF` | int |  | Proje Referansı † |
+| `TIME_` | int |  | Zaman |
+| `WFSTATUS` | int |  | Kullanımda Değil |
+| `NETDISCFLAG` | smallint |  | Net İndirim Satırı ve Tutar İşareti |
+| `NETDISCPERC` | float |  | Net İndirim Oranı (%) |
+| `NETDISCAMNT` | float |  | Net İndirim Tutarı |
+| `CONDITIONREF` | int |  | Satınalma / Satış koşulları referansı |
+| `DISTRESERVED` | float |  | Dağıtım rezerve miktarı |
+| `ONVEHICLE` | float |  | Dağıtımda |
+| `CAMPAIGNREFS1` … `CAMPAIGNREFS5` | int |  | Kampanya Kartı Referansı (5 alan) |
+| `POINTCAMPREF` | int |  | Kampanya puanı referansı |
+| `CAMPPOINT` | float |  | Kampanya Puanı |
+| `PROMCLASITEMREF` | int |  | Promosyon sınıfı referansı (kampanyadan) |
+| `REASONFORNOTSHP` | smallint |  | Sevk edilememe nedeni |
+| `CMPGLINEREF` | int |  | Kampanya Satırı Referansı |
+| `PRRATE` | float |  | Fiyatlandırma dövizi kuru |
+| `GROSSUINFO1` | float |  | Brüt Çevrim Katsayısı 1 |
+| `GROSSUINFO2` | float |  | Brüt Çevrim Katsayısı 2 |
+| `CANCELLED` | smallint |  | İptal Edilmiş |
+| `DEMPEGGEDAMNT` | float |  | Talep karşılamada kullanılan miktar |
+| `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir |
+| `OFFERREF` | int |  | Teklifler referansı |
+| `ORDERPARAM` | smallint |  | Kullanımda Değil |
+| `ITEMASGREF` | int |  | Kullanımda Değil |
+| `EXIMAMOUNT` | float |  | İthalat/İhracat Miktarı |
+| `OFFTRANSREF` | int |  | Teklif işlemi log. referansı |
+| `ORDEREDAMOUNT` | float |  | Sipariş miktarı |
+| `ORGLOGOID` | varchar | 25 | Veri Merkezi |
+| `TRCURR` | smallint |  | İD Türü |
+| `TRRATE` | float |  | İşlem dövizi kuru |
+| `WITHPAYTRANS` | smallint |  | Ödemeli / Ödemesiz? |
+| `PROJECTREF` | int |  | Proje Referansı |
+| `POINTCAMPREFS1` … `POINTCAMPREFS4` | int |  | Puan kampanyası referansı (4 alan) |
+| `CAMPPOINTS1` … `CAMPPOINTS4` | float |  | Kampanya puanı (4 alan) |
+| `CMPGLINEREFS1` … `CMPGLINEREFS4` | int |  | Ek kampanya satırı referansı (4 alan) |
+| `PRCLISTREF` | int |  | Fiyat kartı referansı |
+| `AFFECTCOLLATRL` | smallint |  | Teminat riskini etkiler |
+| `DEMFICHEREF` | int |  | Talep fişi referansı |
+| `DEMTRANSREF` | int |  | Talep satırı referansı |
+| `VARIANTREF` | int |  | Varyant referansı |
+| `PRIORITY` | smallint |  | Öncelik |
+| `AFFECTRISK` | smallint |  | Riski etkiler |
+| `BOMREF` | int |  | Ürün reçetesi referansı |
+| `BOMREVREF` | int |  | Ürün reçetesi revizyonu referansı |
+| `ROUTINGREF` | int |  | Üretim rotası referansı |
+| `OPERATIONREF` | int |  | Operasyon referansı |
+| `WSREF` | int |  | İş istasyonu referansı |
+| `ADDTAXRATE` | float |  | Ek vergi oranı |
+| `ADDTAXCONVFACT` | float |  | Ek vergi çevrim katsayısı |
+| `ADDTAXAMOUNT` | float |  | Ek vergi tutarı |
+| `ADDTAXACCREF` | int |  | Ek vergi muhasebe hesabı referansı |
+| `ADDTAXCENTERREF` | int |  | Ek vergi masraf merkezi referansı |
+| `ADDTAXAMNTISUPD` | smallint |  | Ek vergi tutarı elle değiştirildi |
+| `ADDTAXDISCAMOUNT` | float |  | Ek vergi indirim tutarı |
+| `ADDTAXVATMATRAH` | float |  | Ek vergi KDV matrahı |
+| `SPECODE2` | varchar | 41 | Özel kod 2 |
+| `RESERVEDATE` | datetime |  | Rezervasyon tarihi |
+| `CANDEDUCT` | smallint |  | Tevkifat uygulanabilir |
+| `UNDERDEDUCTLIMIT` | smallint |  | Tevkifat limitinin altında |
+| `GLOBALID` | varchar | 51 | Global kimlik |
+| `DEDUCTIONPART1` | smallint |  | Tevkifat oranı (pay) |
+| `DEDUCTIONPART2` | smallint |  | Tevkifat oranı (payda) |
+| `PARENTLNREF` | int |  | Üst satır referansı |
+| `RESERVEAMOUNT` | float |  | Rezerve miktarı |
+| `DEDUCTCODE` | varchar | 11 | Tevkifat kodu |
+| `BOMTYPE` | smallint |  | Ürün reçetesi türü |
+| `DEVIR` | smallint |  | Devir kaydı |
+| `FAREGREF` | int |  | Sabit kıymet kaydı referansı |
+| `VATEXCEPTCODE` | varchar | 11 | KDV istisna kodu |
+| `VATEXCEPTREASON` | varchar | 201 | KDV istisna sebebi |
+| `ATAXEXCEPTCODE` | varchar | 11 | Ek vergi istisna kodu |
+| `ATAXEXCEPTREASON` | varchar | 201 | Ek vergi istisna nedeni |
+| `CPACODE` | varchar | 25 | CPA kodu |
+| `GTIPCODE` | varchar | 25 | GTİP kodu |
+| `ADDTAXREF` | int |  | Ek vergi referansı |
+| `ADDTAXEFFECTKDV` | smallint |  | Ek vergi KDV matrahını etkiler |
+| `ADDTAXINLINENET` | smallint |  | Ek vergi satır net tutarına dahil |
+| `DRAFTSTOCKNAME` | varchar | 51 | Taslak malzeme adı |
+| `DRAFTSTOCKNAME2` | varchar | 201 | Taslak malzeme adı 2 |
+| `DRAFTSTOCKNAME3` | varchar | 201 | Taslak malzeme adı 3 |
 
-Sistem alanları: `SITEID`, `ORGLOGICREF`, `RECSTATUS`
+Sistem alanları: `SITEID`, `ORGLOGICREF`, `RECSTATUS`, `GUID`
 
 **İlişkiler**
 
@@ -376,8 +452,8 @@ Satınalma siparişi karşılama bağlantıları
 | `PREVLINENO` | smallint |  | Üst Malzeme Sınıfı Satır Numarası |
 | `LINENO_` | smallint |  | Satır Numarası |
 | `VARIANTREF` | int |  | Varyant referansı |
-| `MAINVARIANTREF` | int |  | Ana varyant referansı * |
-| `SALEORDFREF` | int |  | Satış siparişi fişi referansı * |
+| `MAINVARIANTREF` | int |  | Ana varyant referansı |
+| `SALEORDFREF` | int |  | Satış siparişi fişi referansı |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
@@ -422,7 +498,7 @@ Sipariş taahhüt fiyatları *
 
 ## LG_XXX_XX_STSHIPPEDAMOUNT
 
-Sipariş satırlarının sevk edilen miktarları *
+Sipariş satırlarının sevk edilen miktarları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -471,7 +547,7 @@ Talep fişleri
 | `PROJECTREF` | int |  | Proje Referansı |
 | `PERREF` | int |  | Çalışan referansı * |
 | `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
-| `PRINTDATE` | datetime |  | Yazdırma tarihi * |
+| `PRINTDATE` | datetime |  | Yazdırma tarihi |
 | `NOTIFYCRDREF` | int |  | Bildirim yapılacak cari hesap referansı * |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
@@ -553,11 +629,11 @@ Talep fişi satırları
 | `PRCURR` | smallint |  | Fiyatlandırma dövizi türü |
 | `PRPRICE` | float |  | Fiyat (Fiyatlandırma dövizi) |
 | `VARIANTREF` | int |  | Varyant referansı |
-| `MEETWITHSTOCK` | smallint |  | Stoktan karşıla * |
+| `MEETWITHSTOCK` | smallint |  | Stoktan karşıla |
 | `FICHETYPE` | smallint |  | Fiş Türü |
 | `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 | `PRODORDTYP` | smallint |  | Üretim emri türü * |
-| `BOMTYPE` | smallint |  | Reçete türü * |
+| `BOMTYPE` | smallint |  | Reçete türü |
 | `PRCLISTREF` | int |  | Alış/satış fiyat kartı referansı |
 | `FRCLINEREF` | int |  | Tahmin satırı referansı * |
 
@@ -582,7 +658,7 @@ Talep karşılama bağlantıları
 | `PARENTTYPE` | smallint |  | Talep/Kaynak Türü (0=Manüel 1=MPS 2=MRP) |
 | `PARENTREF` | int |  | MRPHEAD (Alt Tür = 1 ==>) |
 | `CHILDTYPE` | smallint |  | Talep Karşılama Türü (0=Verilen sipariş; 1=Üretim emri; 2=Ambar fişi; 3=Stoktan Karşılanan) |
-| `CHILDREF` | int |  | Bağlı alt satır referansı * |
+| `CHILDREF` | int |  | Bağlı alt satır referansı |
 | `ITEMALTER` | smallint |  | Alternatif Malzeme Temini |
 | `ITEMREF` | int |  | Malzemeler referansı |
 | `UNITREF` | int |  | Birim seti log. referansı |
@@ -603,9 +679,9 @@ Talep karşılama bağlantıları
 | `PRICE` | float |  | Fiyat |
 | `PROJECTREF` | int |  | Proje Referansı |
 | `VARIANTREF` | int |  | Varyant referansı |
-| `MAINVARIANTREF` | int |  | Ana varyant referansı * |
+| `MAINVARIANTREF` | int |  | Ana varyant referansı |
 | `FICHETYPE` | smallint |  | Fiş Türü |
-| `BOMTYPE` | smallint |  | Reçete türü * |
+| `BOMTYPE` | smallint |  | Reçete türü |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
@@ -623,7 +699,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
 ## LG_XXX_PURCHOFFER
 
-Satınalma teklifleri ve sözleşmeleri *
+Satınalma teklifleri ve sözleşmeleri
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -661,8 +737,8 @@ Satınalma teklifleri ve sözleşmeleri *
 | `GENEXP2` | varchar |  | Genel açıklama 2 |
 | `GENEXP3` | varchar |  | Genel açıklama 3 |
 | `GENEXP4` | varchar |  | Genel açıklama 4 |
-| `GENEXP5` | varchar |  | Genel açıklama 5 * |
-| `GENEXP6` | varchar |  | Genel açıklama 6 * |
+| `GENEXP5` | varchar |  | Genel açıklama 5 |
+| `GENEXP6` | varchar |  | Genel açıklama 6 |
 | `EXTENREF` | int |  | Dosya Uzantısı Referansı |
 | `PAYDEFREF` | int |  | Ödeme Planı Referansı |
 | `PRINTCNT` | smallint |  | Yazdırma sayısı |
@@ -706,8 +782,8 @@ Satınalma teklifleri ve sözleşmeleri *
 | `REVISNR` | varchar |  | Teklif revizyon num. |
 | `LASTREVISION` | smallint |  | Son Revizyon |
 | `CHECKAMOUNT` | smallint |  | Miktar kontrolü * |
-| `SLSOPPRREF` | int |  | Satış fırsatı referansı * |
-| `SLSACTREF` | int |  | Satış faaliyeti referansı * |
+| `SLSOPPRREF` | int |  | Satış fırsatı referansı |
+| `SLSACTREF` | int |  | Satış faaliyeti referansı |
 | `SLSCUSTREF` | int |  | CRM müşterisi referansı * |
 | `AFFECTRISK` | smallint |  | Riski etkiler |
 | `TOTALADDTAX` | float |  | Ek Vergi Toplamı |
@@ -724,22 +800,22 @@ Satınalma teklifleri ve sözleşmeleri *
 | `DEDUCTIONPART2` | smallint |  | Tevkifat oranının paydası |
 | `GLOBALID` | varchar |  | Global kimlik |
 | `DEFAULTFICHE` | smallint |  | Öndeğer fiş * |
-| `LEASINGREF` | int |  | Leasing kaydı referansı * |
-| `CAMPAIGNCODE` | varchar |  | Kampanya kodu * |
+| `LEASINGREF` | int |  | Leasing kaydı referansı |
+| `CAMPAIGNCODE` | varchar |  | Kampanya kodu |
 | `ADDEXPENSESVAT` | float |  | Ek masraf KDV'si * |
-| `TOTALEXPENSESVAT` | float |  | Toplam masraf KDV'si * |
+| `TOTALEXPENSESVAT` | float |  | Toplam masraf KDV'si |
 | `DEVIR` | smallint |  | Devir |
-| `PRINTDATE` | datetime |  | Yazdırma tarihi * |
-| `DELIVERYCODE` | varchar |  | Teslimat kodu * |
-| `EINVOICETYP` | smallint |  | e-Fatura türü * |
+| `PRINTDATE` | datetime |  | Yazdırma tarihi |
+| `DELIVERYCODE` | varchar |  | Teslimat kodu |
+| `EINVOICETYP` | smallint |  | e-Fatura türü |
 | `EINVOICE` | smallint |  | e-Fatura işareti * |
 | `PUBLICBNACCREF` | int |  | Kamu ödemesi banka hesabı referansı * |
 | `ACCEPTEINVPUBLIC` | smallint |  | Kamu kurumu e-Fatura mükellefi * |
-| `INSTEADOFDESP` | smallint |  | İrsaliye yerine geçer * |
-| `VATEXCEPTCODE` | varchar |  | KDV istisna kodu * |
-| `VATEXCEPTREASON` | varchar |  | KDV istisna nedeni * |
-| `ATAXEXCEPTCODE` | varchar |  | Ek vergi istisna kodu * |
-| `ATAXEXCEPTREASON` | varchar |  | Ek vergi istisna nedeni * |
+| `INSTEADOFDESP` | smallint |  | İrsaliye yerine geçer |
+| `VATEXCEPTCODE` | varchar |  | KDV istisna kodu |
+| `VATEXCEPTREASON` | varchar |  | KDV istisna nedeni |
+| `ATAXEXCEPTCODE` | varchar |  | Ek vergi istisna kodu |
+| `ATAXEXCEPTREASON` | varchar |  | Ek vergi istisna nedeni |
 | `TAXFREECHX` | smallint |  | Vergisiz satış (Tax Free) işareti * |
 | `ORGDATE` | datetime |  | İlk tarih * |
 | `ACTRENTING` | smallint |  | Kiralama * |
@@ -766,6 +842,7 @@ Satınalma teklifleri ve sözleşmeleri *
 | `CMDEVIRODEMEBAKIYE` | float |  | Sözleşme devir ödeme bakiyesi * |
 | `PAYERMICRO` | smallint |  | Ödeyici mikro bilgisi * |
 | `CONTACTREF` | int |  | İlgili Kişi referansı |
+| `STFICHEREF` | int |  | Malzeme fişi referansı |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
@@ -774,7 +851,7 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 
 ## LG_XXX_PURCHOFFERLN
 
-Satınalma teklif/sözleşme satırları *
+Satınalma teklif/sözleşme satırları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -893,8 +970,8 @@ Satınalma teklif/sözleşme satırları *
 | `AFFECTCOLLATRL` | smallint |  | Teminat riskini etkiler (0: etkilemez, 1: etkiler) |
 | `FCTYP` | smallint |  | Fiş türü * |
 | `PURCHOFFNR` | smallint |  | Satınalma teklif numarası * |
-| `DEMFICHEREF` | int |  | Talep fişi referansı * |
-| `DEMTRANSREF` | int |  | Talep satırı referansı * |
+| `DEMFICHEREF` | int |  | Talep fişi referansı |
+| `DEMTRANSREF` | int |  | Talep satırı referansı |
 | `ALTPROMFLAG` | smallint |  | Alternatif promosyon uygulandı |
 | `VARIANTREF` | int |  | Varyant referansı |
 | `REFLVATACCREF` | int |  | Yansıtılan KDV muhasebe hesabı referansı |
@@ -924,7 +1001,7 @@ Satınalma teklif/sözleşme satırları *
 | `ORGAMOUNT` | float |  | İlk miktar * |
 | `ORGPRICE` | float |  | İlk fiyat * |
 | `SPECODE2` | varchar |  | Özel kod 2 |
-| `RESERVEDATE` | datetime |  | Rezerve tarihi * |
+| `RESERVEDATE` | datetime |  | Rezerve tarihi |
 | `CANDEDUCT` | smallint |  | Tevkifat uygula |
 | `UNDERDEDUCTLIMIT` | smallint |  | Tevkifat limitinin altında |
 | `GLOBALID` | varchar |  | Global kimlik |
@@ -934,26 +1011,26 @@ Satınalma teklif/sözleşme satırları *
 | `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 | `DISTEXPVAT` | float |  | Dağıtılan masraf KDV'si * |
 | `SHIPPEDAMNTSUGG` | float |  | Sevk edilen miktar (öneri) * |
-| `RESERVEAMOUNT` | float |  | Rezerve miktarı * |
-| `DEDUCTCODE` | varchar |  | Tevkifat kodu * |
-| `BOMTYPE` | smallint |  | Reçete türü * |
+| `RESERVEAMOUNT` | float |  | Rezerve miktarı |
+| `DEDUCTCODE` | varchar |  | Tevkifat kodu |
+| `BOMTYPE` | smallint |  | Reçete türü |
 | `DEVIR` | smallint |  | Devir |
 | `FAREGREF` | int |  | Sabit Kıymet Kaydı referansı |
-| `VATEXCEPTCODE` | varchar |  | KDV istisna kodu * |
-| `VATEXCEPTREASON` | varchar |  | KDV istisna nedeni * |
-| `ATAXEXCEPTCODE` | varchar |  | Ek vergi istisna kodu * |
-| `ATAXEXCEPTREASON` | varchar |  | Ek vergi istisna nedeni * |
-| `CPACODE` | varchar |  | CPA kodu * |
+| `VATEXCEPTCODE` | varchar |  | KDV istisna kodu |
+| `VATEXCEPTREASON` | varchar |  | KDV istisna nedeni |
+| `ATAXEXCEPTCODE` | varchar |  | Ek vergi istisna kodu |
+| `ATAXEXCEPTREASON` | varchar |  | Ek vergi istisna nedeni |
+| `CPACODE` | varchar |  | CPA kodu |
 | `GTIPCODE` | varchar |  | GTIP Kodu |
 | `PUBLICCOUNTRYREF` | int |  | Ülke referansı * |
 | `DISTDISCVAT` | float |  | Dağıtılan indirim KDV'si * |
 | `ITMDISC` | smallint |  | Malzeme indirimi * |
 | `ADDTAXREF` | int |  | Ek Vergi Referansı |
-| `ADDTAXEFFECTKDV` | smallint |  | Ek vergi KDV matrahını etkiler * |
-| `ADDTAXINLINENET` | smallint |  | Ek vergi satır netine dahil * |
-| `DRAFTSTOCKNAME` | varchar |  | Taslak malzeme adı * |
-| `DRAFTSTOCKNAME2` | varchar |  | Taslak malzeme adı 2 * |
-| `DRAFTSTOCKNAME3` | varchar |  | Taslak malzeme adı 3 * |
+| `ADDTAXEFFECTKDV` | smallint |  | Ek vergi KDV matrahını etkiler |
+| `ADDTAXINLINENET` | smallint |  | Ek vergi satır netine dahil |
+| `DRAFTSTOCKNAME` | varchar |  | Taslak malzeme adı |
+| `DRAFTSTOCKNAME2` | varchar |  | Taslak malzeme adı 2 |
+| `DRAFTSTOCKNAME3` | varchar |  | Taslak malzeme adı 3 |
 | `PARENTSTOCKREF` | int |  | Üst malzeme referansı * |
 | `PURCHOFFCAPTION` | varchar |  | Satınalma teklif başlığı * |
 

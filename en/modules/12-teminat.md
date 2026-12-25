@@ -7,7 +7,7 @@
 | [`LG_XXX_XX_COLLATRLCARD`](#lg_xxx_xx_collatrlcard) | Collateral cards |
 | [`LG_XXX_XX_COLLATRLROLL`](#lg_xxx_xx_collatrlroll) | Collateral slips |
 | [`LG_XXX_XX_COLLATRLTRAN`](#lg_xxx_xx_collatrltran) | Collateral transactions |
-| [`LG_XXX_XX_COLLCOMMPAYTR`](#lg_xxx_xx_collcommpaytr) | Collateral commission payments * |
+| [`LG_XXX_XX_COLLCOMMPAYTR`](#lg_xxx_xx_collcommpaytr) | Collateral commission payments |
 
 ## LG_XXX_XX_COLLATRLCARD
 
@@ -27,15 +27,15 @@ Collateral cards
 | `SPECODE` | varchar |  | Special code |
 | `CYPHCODE` | varchar |  | Authorization code |
 | `DOCODE` | varchar |  | Document number |
-| `COLLATRLTYPE` | smallint |  | Collateral type * |
+| `COLLATRLTYPE` | smallint |  | Collateral type |
 | `COLLUSETYPE` | smallint |  | Collateral usage type * |
 | `PROJECTREF` | int |  | Project reference |
 | `BANKREF` | int |  | Bank reference |
 | `BANKPROCTYPE` | smallint |  | Bank transaction type |
 | `CLCARDREF` | int |  | Customer/vendor account reference |
-| `CLBANKNAME` | varchar |  | Customer/vendor account bank name * |
-| `CLBANKBRANCH` | varchar |  | Customer/vendor account bank branch * |
-| `CLBANKACCNO` | varchar |  | Customer/vendor account bank account no. * |
+| `CLBANKNAME` | varchar |  | Customer/vendor account bank name |
+| `CLBANKBRANCH` | varchar |  | Customer/vendor account bank branch |
+| `CLBANKACCNO` | varchar |  | Customer/vendor account bank account no. |
 | `LINEEXCTYP` | smallint |  | Currency type (line) |
 | `TEXTINC` | smallint |  | Has a detailed description |
 | `AMOUNT` | float |  | Quantity/amount |
@@ -44,13 +44,13 @@ Collateral cards
 | `TRNET` | float |  | Transaction currency amount |
 | `REPORTRATE` | float |  | RC exchange rate |
 | `REPORTNET` | float |  | RC amount |
-| `COMMTYPE` | smallint |  | Commission type * |
-| `COMMRATE` | float |  | Commission rate * |
-| `COMMAMOUNT` | float |  | Commission amount * |
+| `COMMTYPE` | smallint |  | Commission type |
+| `COMMRATE` | float |  | Commission rate |
+| `COMMAMOUNT` | float |  | Commission amount |
 | `BSMV` | float |  | BSMV * |
-| `STAMPTAX` | float |  | Stamp tax * |
+| `STAMPTAX` | float |  | Stamp tax |
 | `CANCELLED` | smallint |  | Canceled |
-| `RISKFACTOR` | float |  | Risk coefficient * |
+| `RISKFACTOR` | float |  | Risk coefficient |
 | `DEFINITION_` | varchar |  | Description |
 | `OWING` | varchar |  | Debtor - check/note |
 | `SERINO` | varchar |  | Serial number |
@@ -62,28 +62,28 @@ Collateral cards
 | `STAMPAMOUNT` | float |  | Stamp tax amount * |
 | `COMPAYOWNER` | smallint |  | Party paying the commission * |
 | `COMPAYBANKREF` | int |  | Commission payment bank reference * |
-| `MORTGTYPE` | varchar |  | Mortgage type * |
-| `MORTGRANK` | varchar |  | Mortgage degree * |
-| `MORTGYEVMINO` | varchar |  | Mortgage journal number * |
-| `MORTGCILTNO` | varchar |  | Volume number * |
-| `MORTGPAGENO` | varchar |  | Page number * |
+| `MORTGTYPE` | varchar |  | Mortgage type |
+| `MORTGRANK` | varchar |  | Mortgage degree |
+| `MORTGYEVMINO` | varchar |  | Mortgage journal number |
+| `MORTGCILTNO` | varchar |  | Volume number |
+| `MORTGPAGENO` | varchar |  | Page number |
 | `MORTGLINENO` | varchar |  | Sequence number * |
-| `MORTGDATE` | datetime |  | Mortgage date * |
-| `MORTGPAFTANO` | varchar |  | Map sheet number * |
-| `MORTGADANO` | varchar |  | Block (ada) number * |
-| `MORTGPARSELNO` | varchar |  | Parcel number * |
-| `MORTGAREA` | varchar |  | Surface area * |
+| `MORTGDATE` | datetime |  | Mortgage date |
+| `MORTGPAFTANO` | varchar |  | Map sheet number |
+| `MORTGADANO` | varchar |  | Block (ada) number |
+| `MORTGPARSELNO` | varchar |  | Parcel number |
+| `MORTGAREA` | varchar |  | Surface area |
 | `MORTGBUILDAMNT` | varchar |  | Number of mortgaged buildings * |
-| `MORTGBLOCKNO` | varchar |  | Building block number * |
-| `MORTGLAYERNO` | varchar |  | Floor number * |
-| `MORTGINDPARTNO` | varchar |  | Independent unit number * |
-| `MORTGADDR1` | varchar |  | Mortgage address 1 * |
-| `MORTGADDR2` | varchar |  | Mortgage address 2 * |
+| `MORTGBLOCKNO` | varchar |  | Building block number |
+| `MORTGLAYERNO` | varchar |  | Floor number |
+| `MORTGINDPARTNO` | varchar |  | Independent unit number |
+| `MORTGADDR1` | varchar |  | Mortgage address 1 |
+| `MORTGADDR2` | varchar |  | Mortgage address 2 |
 | `REPAYPLANREF` | int |  | Repayment plan reference |
 | `DEVIR` | smallint |  | Carry-forward |
 | `GUID` | varchar |  | Unique record identifier (GUID) |
 | `PRINTCNT` | smallint |  | Print count |
-| `PRINTDATE` | datetime |  | Print date * |
+| `PRINTDATE` | datetime |  | Print date |
 | `EXCSTAMPTAX` | smallint |  | Exempt from stamp tax * |
 | `BSMVTAX` | smallint |  | BSMV (banking and insurance transactions tax) applies * |
 
@@ -121,8 +121,8 @@ Collateral slips
 | `GENEXP2` | varchar |  | General description 2 |
 | `GENEXP3` | varchar |  | General description 3 |
 | `GENEXP4` | varchar |  | General description 4 |
-| `GENEXP5` | varchar |  | General description 5 * |
-| `GENEXP6` | varchar |  | General description 6 * |
+| `GENEXP5` | varchar |  | General description 5 |
+| `GENEXP6` | varchar |  | General description 6 |
 | `ACCFICHEREF` | int |  | G/L slip reference |
 | `ACCREF` | int |  | G/L account reference |
 | `CANCELLED` | smallint |  | Canceled |
@@ -134,7 +134,7 @@ Collateral slips
 | `WFSTATUS` | int |  | Workflow status |
 | `PROJECTREF` | int |  | Project reference |
 | `GUID` | varchar |  | Unique record identifier (GUID) |
-| `PRINTDATE` | datetime |  | Print date * |
+| `PRINTDATE` | datetime |  | Print date |
 | `APPROVE` | smallint |  | Lock/approval status |
 | `APPROVEDATE` | datetime |  | Lock/approval date |
 
@@ -150,8 +150,8 @@ Collateral transactions
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
 | `DATE_` | datetime |  | Date |
-| `COLLCARDREF` | int |  | Collateral card reference * |
-| `COLLROLLREF` | int |  | Collateral slip reference * |
+| `COLLCARDREF` | int |  | Collateral card reference |
+| `COLLROLLREF` | int |  | Collateral slip reference |
 | `TRCODE` | smallint |  | Transaction type |
 | `PROCTYPE` | smallint |  | Transaction type |
 | `ACCOUNTED` | smallint |  | Posted to G/L |
@@ -171,34 +171,34 @@ System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
 ## LG_XXX_XX_COLLCOMMPAYTR
 
-Collateral commission payments *
+Collateral commission payments
 
 **Fields**
 
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
-| `COLLATCARDREF` | int |  | Collateral card reference * |
-| `COLLATROLLREF` | int |  | Collateral slip reference * |
-| `COLLATTRNREF` | int |  | Collateral transaction reference * |
+| `COLLATCARDREF` | int |  | Collateral card reference |
+| `COLLATROLLREF` | int |  | Collateral slip reference |
+| `COLLATTRNREF` | int |  | Collateral transaction reference |
 | `PERNR` | smallint |  | Period number * |
 | `TRANSTYPE` | smallint |  | Transaction type |
 | `PARENTREF` | int |  | Parent record reference |
 | `DUEDATE` | datetime |  | Due date |
-| `OPRDATE` | datetime |  | Operation date * |
+| `OPRDATE` | datetime |  | Operation date |
 | `LINENR` | smallint |  | Line number |
-| `COMMISSIONTOTAL` | float |  | Commission total * |
-| `BSMVTOTAL` | float |  | BSMV (banking and insurance transactions tax) amount * |
-| `STAMPTAXTOTAL` | float |  | Stamp tax total * |
+| `COMMISSIONTOTAL` | float |  | Commission total |
+| `BSMVTOTAL` | float |  | BSMV (banking and insurance transactions tax) amount |
+| `STAMPTAXTOTAL` | float |  | Stamp tax total |
 | `BNFCHREF` | int |  | Bank slip reference |
 | `MODIFIED` | smallint |  | Modified |
 | `BNACCREF` | int |  | Bank account reference |
 | `TRRATECR` | float |  | Loan exchange rate * |
 | `TRRATEACC` | float |  | G/L exchange rate * |
 | `EARLYINTRATE` | float |  | Early payment interest |
-| `EARLYINTTOT` | float |  | Early payment interest amount * |
-| `LATEINTRATE` | float |  | Late payment interest rate * |
-| `LATEINTTOT` | float |  | Late payment interest amount * |
+| `EARLYINTTOT` | float |  | Early payment interest amount |
+| `LATEINTRATE` | float |  | Late interest rate |
+| `LATEINTTOT` | float |  | Late interest amount |
 | `ORGLOGICALREF` | int |  | Original record reference |
 | `WFSTATUS` | int |  | Workflow status |
 | `DEVIR` | smallint |  | Carry-forward |

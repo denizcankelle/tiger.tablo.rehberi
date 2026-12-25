@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LG_XXX_TRGPAR table: Customer risk parameters | Logo Tiger</title>
-<meta name="description" content="Logo Tiger table LG_XXX_TRGPAR: Customer risk parameters. Descriptions and types of its 8 fields: LOGICALREF, RISKTYPE, RISKOVER, ORDRISKOVER, DESPRISKOVER, USEREPRISK.">
+<meta name="description" content="Logo Tiger table LG_XXX_TRGPAR: Customer risk parameters. Descriptions and types of its 12 fields: LOGICALREF, RISKTYPE, RISKOVER, ORDRISKOVER, DESPRISKOVER, USEREPRISK.">
 <link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_TRGPAR.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_TRGPAR.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_TRGPAR.html">
@@ -25,9 +25,13 @@
 <tr><td><code>RISKOVER</code></td><td>Warn when the customer&#x27;s general risk limit is exceeded</td><td>smallint</td></tr>
 <tr><td><code>ORDRISKOVER</code></td><td>Warn when the customer&#x27;s order risk limit is exceeded</td><td>smallint</td></tr>
 <tr><td><code>DESPRISKOVER</code></td><td>Warn when the customer&#x27;s delivery note risk limit is exceeded</td><td>smallint</td></tr>
-<tr><td><code>USEREPRISK</code></td><td>Risk tracking (local currency or RC) †</td><td>smallint</td></tr>
-<tr><td><code>PRETURNEFFECTORDER</code></td><td>Return transaction affects the order (purchasing) †</td><td>smallint</td></tr>
-<tr><td><code>SRETURNEFFECTORDER</code></td><td>Return transaction affects the order (sales) †</td><td>smallint</td></tr>
+<tr><td><code>USEREPRISK</code></td><td>Risk tracking (local currency or RC)</td><td>smallint</td></tr>
+<tr><td><code>PRETURNEFFECTORDER</code></td><td>Return transaction affects the order (purchasing)</td><td>smallint</td></tr>
+<tr><td><code>SRETURNEFFECTORDER</code></td><td>Return transaction affects the order (sales)</td><td>smallint</td></tr>
+<tr><td><code>FIRMREPCURR</code></td><td>Company reporting currency</td><td>smallint</td></tr>
+<tr><td><code>ACCRISKOVER</code></td><td>Action when account risk limit is exceeded</td><td>smallint</td></tr>
+<tr><td><code>MYCSRISKOVER</code></td><td>Action when own cheques/notes risk limit is exceeded</td><td>smallint</td></tr>
+<tr><td><code>ORDRISKOVERSUGG</code></td><td>Action when suggested orders risk limit is exceeded</td><td>smallint</td></tr>
 </tbody></table>
 <p><a href="https://github.com/denizcankelle/tiger.tablo.rehberi/blob/main/en/modules/03-cari.md#lg_xxx_trgpar">Open on GitHub</a>, <a href="https://github.com/denizcankelle/tiger.tablo.rehberi/issues/new?template=fix-description.yml">report a wrong description</a></p>
 <footer>

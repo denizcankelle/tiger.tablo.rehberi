@@ -13,13 +13,13 @@
 | [`L_POSTCODE`](#l_postcode) | Postal codes |
 | [`L_CTYCODES`](#l_ctycodes) | City codes * |
 | [`L_CURRENCYLIST`](#l_currencylist) | Currency types |
-| [`L_CURRENCYPARS`](#l_currencypars) | Currency parameters * |
+| [`L_CURRENCYPARS`](#l_currencypars) | Currency parameters |
 | [`L_DAILYEXCHANGES`](#l_dailyexchanges) | Daily exchange rates |
 | [`LG_EXCHANGE`](#lg_exchange) | Company exchange rates * |
-| [`L_PAYTYPES`](#l_paytypes) | Payment types * |
-| [`L_PRICEINDEX`](#l_priceindex) | Price index values * |
-| [`L_PRICEINDEXTYP`](#l_priceindextyp) | Price index types * |
-| [`L_REDISCINTRATES`](#l_rediscintrates) | Rediscount interest rates * |
+| [`L_PAYTYPES`](#l_paytypes) | Payment types |
+| [`L_PRICEINDEX`](#l_priceindex) | Price index values |
+| [`L_PRICEINDEXTYP`](#l_priceindextyp) | Price index types |
+| [`L_REDISCINTRATES`](#l_rediscintrates) | Rediscount interest rates |
 | [`L_SCHOOL`](#l_school) | Schools * |
 | [`L_FACULTY`](#l_faculty) | Faculties * |
 | [`L_LDOCNUM`](#l_ldocnum) | Document numbering templates |
@@ -42,6 +42,9 @@ Special codes and authorization codes
 | `DEFINITION_` | varchar | 41 | Description |
 | `COLOR` | smallint |  | Color |
 | `WINCOLOR` | int |  | Window color |
+| `GLOBALID` | varchar | 51 | Global identifier |
+| `DEFINITION2` | varchar | 41 | Description 2 |
+| `DEFINITION3` | varchar | 41 | Description 3 |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
@@ -59,6 +62,7 @@ Record descriptions in other languages
 | `FIELDID` | int |  | Field type (1: Material description, 2: Customer/vendor account title, 3: Bank name, 4: G/L account description) |
 | `LANGID` | smallint |  | Selected language |
 | `FIELDCONT` | varchar |  | Description |
+| `FIELDCONTUNI` | nvarchar | 256 | Translated field content (unicode) |
 
 ## L_COUNTRY
 
@@ -73,6 +77,7 @@ Countries
 | `NAME` | varchar |  | Name of the country |
 | `COUNTRYNR` | int |  | Country number |
 | `STATESTR` | varchar |  | Field reserved for the state |
+| `EDICODE` | varchar | 25 | EDI code |
 
 ## L_CITY
 
@@ -85,6 +90,7 @@ Cities
 | `LOGICALREF` | int |  | Record number |
 | `COUNTRY` | int |  | Country |
 | `NAME` | varchar |  | Name of the city |
+| `CODE` | varchar | 13 | Code |
 
 ## L_TOWN
 
@@ -95,8 +101,8 @@ Districts
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
-| `CTYREF` | int |  | City reference * |
-| `CNTRNR` | int |  | Country number * |
+| `CTYREF` | int |  | City reference |
+| `CNTRNR` | int |  | Country number |
 | `CODE` | varchar |  | Code |
 | `NAME` | varchar |  | Name/description |
 | `NAME2` | varchar |  | Description 2 |
@@ -113,7 +119,7 @@ Neighborhoods
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
-| `TOWNNR` | int |  | District number * |
+| `TOWNNR` | int |  | District number |
 | `CODE` | varchar |  | Code |
 | `NAME` | varchar |  | Name/description |
 | `NAME2` | varchar |  | Description 2 |
@@ -157,25 +163,25 @@ Currency types
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
 | `FIRMNR` | smallint |  | Company number |
-| `CURTYPE` | smallint |  | Currency type number * |
-| `CURCODE` | varchar |  | Currency code * |
-| `CURNAME` | varchar |  | Currency name * |
+| `CURTYPE` | smallint |  | Currency type number |
+| `CURCODE` | varchar |  | Currency code |
+| `CURNAME` | varchar |  | Currency name |
 | `COEF` | smallint |  | Coefficient * |
-| `SUBDIGITS` | smallint |  | Number of decimal places * |
-| `SUBNAME` | varchar |  | Fractional unit name * |
+| `SUBDIGITS` | smallint |  | Number of sub-unit decimal digits |
+| `SUBNAME` | varchar |  | Fractional unit name |
 | `DIVFLAG` | smallint |  | Convert by dividing * |
-| `EMUCURR` | smallint |  | Eurozone currency * |
-| `EURORATE` | float |  | Euro exchange rate * |
+| `EMUCURR` | smallint |  | Eurozone currency |
+| `EURORATE` | float |  | Euro exchange rate |
 | `SUBLIMIT` | smallint |  | Decimal limit * |
-| `CURSYMBOL` | varchar |  | Currency symbol * |
-| `ROUNDMTD` | smallint |  | Rounding method * |
-| `TRIEXCH` | smallint |  | Cross (triangular) rate * |
-| `CURINUSE` | smallint |  | Currency in use * |
+| `CURSYMBOL` | varchar |  | Currency symbol |
+| `ROUNDMTD` | smallint |  | Rounding method |
+| `TRIEXCH` | smallint |  | Cross (triangular) rate |
+| `CURINUSE` | smallint |  | Currency in use |
 | `GLOBALID` | varchar |  | Global identifier |
 
 ## L_CURRENCYPARS
 
-Currency parameters *
+Currency parameters
 
 **Fields**
 
@@ -183,10 +189,10 @@ Currency parameters *
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
 | `FIRMNR` | smallint |  | Company number |
-| `EXCTYPHEADS1` | varchar |  | Exchange rate type title 1 * |
-| `EXCTYPHEADS2` | varchar |  | Exchange rate type title 2 * |
-| `EXCTYPHEADS3` | varchar |  | Exchange rate type title 3 * |
-| `EXCTYPHEADS4` | varchar |  | Exchange rate type title 4 * |
+| `EXCTYPHEADS1` | varchar |  | Exchange rate type title 1 |
+| `EXCTYPHEADS2` | varchar |  | Exchange rate type title 2 |
+| `EXCTYPHEADS3` | varchar |  | Exchange rate type title 3 |
+| `EXCTYPHEADS4` | varchar |  | Exchange rate type title 4 |
 | `USEEXCTYPE` | smallint |  | Exchange rate type to be used * |
 | `PTOLERPERC` | smallint |  | Positive tolerance percentage * |
 | `NTOLERPERC` | smallint |  | Negative tolerance percentage * |
@@ -224,6 +230,9 @@ Daily exchange rates
 | `RATES2` | float |  | Rate 2 |
 | `RATES3` | float |  | Rate 3 |
 | `RATES4` | float |  | Rate 4 |
+| `GLOBALID` | varchar | 51 | Global identifier |
+| `APPROVEDATE` | int |  | Approval date |
+| `APPROVE` | smallint |  | Approval status |
 
 ## LG_EXCHANGE
 
@@ -247,7 +256,7 @@ Company exchange rates *
 
 ## L_PAYTYPES
 
-Payment types *
+Payment types
 
 **Fields**
 
@@ -260,7 +269,7 @@ Payment types *
 
 ## L_PRICEINDEX
 
-Price index values *
+Price index values
 
 **Fields**
 
@@ -268,24 +277,24 @@ Price index values *
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
 | `IDXTYPREF` | int |  | Index type reference * |
-| `IDXDATE` | datetime |  | Index date * |
-| `PRICEIDX` | float |  | Price index * |
+| `IDXDATE` | datetime |  | Index date |
+| `PRICEIDX` | float |  | Price index |
 
 ## L_PRICEINDEXTYP
 
-Price index types *
+Price index types
 
 **Fields**
 
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
-| `TYPID` | smallint |  | Type ID * |
-| `TYPNAME` | varchar |  | Type name * |
+| `TYPID` | smallint |  | Price index type number |
+| `TYPNAME` | varchar |  | Type name |
 
 ## L_REDISCINTRATES
 
-Rediscount interest rates *
+Rediscount interest rates
 
 **Fields**
 
@@ -293,7 +302,7 @@ Rediscount interest rates *
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
 | `CRTYPE` | smallint |  | Type |
-| `RATEDATE` | datetime |  | Rate date * |
+| `RATEDATE` | datetime |  | Rate date |
 | `RATE` | float |  | Rate |
 
 ## L_SCHOOL
@@ -310,7 +319,7 @@ Schools *
 | `NAME` | varchar |  | Name/description |
 | `ADDR1` | varchar |  | Address line 1 |
 | `ADDR2` | varchar |  | Address line 2 |
-| `CNTRNR` | int |  | Country number * |
+| `CNTRNR` | int |  | Country number |
 
 ## L_FACULTY
 
@@ -324,7 +333,7 @@ Faculties *
 | `TYP` | smallint |  | Type |
 | `CODE` | varchar |  | Code |
 | `NAME` | varchar |  | Name/description |
-| `CNTRNR` | int |  | Country number * |
+| `CNTRNR` | int |  | Country number |
 
 ## L_LDOCNUM
 
@@ -510,6 +519,7 @@ Document numbering templates
 | `SEGMENTS16_TXTLANG` | smallint |  | Language setting |
 | `SEGMENTS16_RESVD1` | int |  | Reserved field 1 |
 | `SEGMENTS16_RESVD2` | int |  | Reserved field 2 |
+| `SPECODE` | varchar | 11 | Special code |
 
 ## L_ORGDEFS
 
@@ -524,7 +534,7 @@ Organization chart definitions *
 | `REVDATE` | datetime |  | Validity/revision date |
 | `ENDDATE` | datetime |  | End date |
 | `CODE` | varchar |  | Code |
-| `EXP` | varchar |  | Description * |
+| `EXP` | varchar |  | Description |
 | `GROUPING` | smallint |  | Grouping * |
 
 ## L_POSDEFS
@@ -540,12 +550,12 @@ Organization chart positions *
 | `WORKID` | int |  | Position ID * |
 | `UPID` | int |  | Parent position ID * |
 | `BEGDATE` | datetime |  | Start date |
-| `DEPTNR` | smallint |  | Department number * |
+| `DEPTNR` | smallint |  | Department number |
 | `CODE` | varchar |  | Code |
-| `EXP` | varchar |  | Description * |
+| `EXP` | varchar |  | Description |
 | `UNITNR` | smallint |  | Unit number |
 | `ASSISTANT` | smallint |  | Assistant position * |
-| `EXPCENTER` | varchar |  | Cost center * |
+| `EXPCENTER` | varchar |  | Cost center |
 
 ## LG_CATEGLISTS
 

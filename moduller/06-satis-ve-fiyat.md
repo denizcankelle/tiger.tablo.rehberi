@@ -4,10 +4,10 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`LG_XXX_PRCLIST`](#lg_xxx_prclist) | Alış ve satış fiyatları | 44 |
-| [`LG_XXX_PRCLSTDIV`](#lg_xxx_prclstdiv) | Fiyatların geçerli olduğu işyerleri * | 3 |
-| [`LG_XXX_PRCARDS`](#lg_xxx_prcards) | Alış/satış promosyon kartları | 167 |
-| [`LG_XXX_DECARDS`](#lg_xxx_decards) | İndirim ve masraf kartları | 27 |
+| [`LG_XXX_PRCLIST`](#lg_xxx_prclist) | Alış ve satış fiyatları | 57 |
+| [`LG_XXX_PRCLSTDIV`](#lg_xxx_prclstdiv) | Fiyatların geçerli olduğu işyerleri | 3 |
+| [`LG_XXX_PRCARDS`](#lg_xxx_prcards) | Alış/satış promosyon kartları | 333 |
+| [`LG_XXX_DECARDS`](#lg_xxx_decards) | İndirim ve masraf kartları | 29 |
 | [`LG_XXX_ASCOND`](#lg_xxx_ascond) | Alış/satış koşulları | 16 |
 | [`LG_XXX_CAMPAIGN`](#lg_xxx_campaign) | Kampanya kartları | 66 |
 | [`LG_XXX_CMPGNLINE`](#lg_xxx_cmpgnline) | Kampanya satırları | 17 |
@@ -18,11 +18,11 @@
 | [`LG_XXX_TARGETS`](#lg_xxx_targets) | Satış elemanı hedefleri | 27 |
 | [`LG_XXX_ROUTE`](#lg_xxx_route) | Satış rotaları | 21 |
 | [`LG_XXX_ROUTETRS`](#lg_xxx_routetrs) | Satış rotası satırları | 4 |
-| [`LG_XXX_FORECASTHEAD`](#lg_xxx_forecasthead) | Satış tahmini başlıkları * | 18 |
-| [`LG_XXX_FORECASTLINE`](#lg_xxx_forecastline) | Satış tahmini satırları * | 15 |
+| [`LG_XXX_FORECASTHEAD`](#lg_xxx_forecasthead) | Satış tahmini başlıkları | 18 |
+| [`LG_XXX_FORECASTLINE`](#lg_xxx_forecastline) | Satış tahmini satırları | 15 |
 | [`LG_XXX_MARKETPLACE`](#lg_xxx_marketplace) | Pazaryeri tanımları * | 3 |
-| [`L_TRADGRP`](#l_tradgrp) | Ticari işlem grupları | 3 |
-| [`LG_XXX_TRADGRPAYPLANCON`](#lg_xxx_tradgrpayplancon) | Ticari işlem grubu ve ödeme planı bağlantıları * | 4 |
+| [`L_TRADGRP`](#l_tradgrp) | Ticari işlem grupları | 4 |
+| [`LG_XXX_TRADGRPAYPLANCON`](#lg_xxx_tradgrpayplancon) | Ticari işlem grubu ve ödeme planı bağlantıları | 4 |
 
 ## LG_XXX_PRCLIST
 
@@ -48,25 +48,34 @@ Alış ve satış fiyatları
 | `MTRLTYPE` | smallint |  | Malzeme Türü |
 | `LEADTIME` | int |  | Temin süresi |
 | `BEGDATE` | datetime |  | Başlangıç tarihi |
-| `ENDDATE` | datetime |  | Bitiş Tarihi † |
-| `CONDITION` | varchar | 81 | Koşul † |
-| `SHIPTYP` | varchar | 5 | Teslimat Şekli † |
-| `SPECIALIZED` | smallint |  | Kullanımda Değil † |
-| `WFSTATUS` | int |  | Kullanımda Değil † |
-| `UNITCONVERT` | smallint |  | Birim çevrimi yapılacak † |
-| `EXTACCESSFLAGS` | int |  | 1. E-iş ortamında erişilebilir 2. Satış noktalarında erişilebilir † |
-| `CYPHCODE` | varchar | 11 | Yetki Kodu † |
-| `ORGLOGOID` | varchar | 25 | Veri Merkezi † |
-| `TRADINGGRP` | varchar | 17 | Ticari İşlem Grubu † |
-| `BEGTIME` | int |  | Başlangıç Zamanı † |
-| `ENDTIME` | int |  | Bitiş Zamanı † |
-| `DEFINITION_` | varchar | 51 | Açıklama † |
-| `CODE` | varchar | 25 | Kod † |
-| `GRPCODE` | varchar | 17 | Grup Kodu † |
-| `ORDERNR` | smallint |  | Sıralama † |
-| `GENIUSPAYTYPE` | varchar | 3 | POS ödeme türü † |
+| `ENDDATE` | datetime |  | Bitiş Tarihi |
+| `CONDITION` | varchar | 81 | Koşul |
+| `SHIPTYP` | varchar | 5 | Teslimat Şekli |
+| `SPECIALIZED` | smallint |  | Kullanımda Değil |
+| `WFSTATUS` | int |  | Kullanımda Değil |
+| `UNITCONVERT` | smallint |  | Birim çevrimi yapılacak |
+| `EXTACCESSFLAGS` | int |  | 1. E-iş ortamında erişilebilir 2. Satış noktalarında erişilebilir |
+| `CYPHCODE` | varchar | 11 | Yetki Kodu |
+| `ORGLOGOID` | varchar | 25 | Veri Merkezi |
+| `TRADINGGRP` | varchar | 17 | Ticari İşlem Grubu |
+| `BEGTIME` | int |  | Başlangıç Zamanı |
+| `ENDTIME` | int |  | Bitiş Zamanı |
+| `DEFINITION_` | varchar | 51 | Açıklama |
+| `CODE` | varchar | 25 | Kod |
+| `GRPCODE` | varchar | 17 | Grup Kodu |
+| `ORDERNR` | smallint |  | Sıralama |
+| `GENIUSPAYTYPE` | varchar | 3 | POS ödeme türü |
+| `ACTIVE` | smallint |  | Kullanım durumu |
+| `BRANCH` | smallint |  | İşyeri numarası |
+| `CLTRADINGGRP` | varchar | 17 | Cari hesap ticari işlem grubu |
+| `CLCYPHCODE` | varchar | 11 | Cari hesap yetki kodu |
+| `CLSPECODE2` … `CLSPECODE5` | varchar | 11 | Cari hesap özel kodu (4 alan) |
+| `GLOBALID` | varchar | 51 | Global kimlik |
+| `VARIANTCODE` | varchar | 51 | Varyant kodu |
+| `PROJECTREF` | int |  | Proje referansı |
+| `MARKREF` | int |  | Marka referansı |
 
-Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
+Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `GUID`
 
 **İlişkiler**
 
@@ -82,7 +91,7 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 
 ## LG_XXX_PRCLSTDIV
 
-Fiyatların geçerli olduğu işyerleri *
+Fiyatların geçerli olduğu işyerleri
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -91,7 +100,7 @@ Fiyatların geçerli olduğu işyerleri *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `PARENTPRCREF` | int |  | Fiyat kartı referansı * |
+| `PARENTPRCREF` | int |  | Fiyat kartı referansı |
 | `DIVCODES` | varchar |  | İşyeri kodları * |
 
 **İndeksler:** `PARENTPRCREF`
@@ -229,38 +238,49 @@ Alış/satış promosyon kartları
 | `FICHETYPES2` | smallint |  | Satınalma fişleri |
 | `FICHETYPES3` | smallint |  | Satış Dağıtım Fişleri |
 | `ACTIVE` | smallint |  | 0: Kullanımda, 1: Kullanım dışı |
-| `PROMLINES1_RECSTATUS` | smallint |  | Kayıt Durumu † |
-| `PROMLINES1_WFSTATUS` | int |  | Kullanımda Değil † |
-| `PROMLINES2_RECSTATUS` | smallint |  | Kayıt Durumu † |
-| `PROMLINES2_WFSTATUS` | int |  | Kullanımda Değil † |
-| `PROMLINES3_RECSTATUS` | smallint |  | Kayıt Durumu † |
-| `PROMLINES3_WFSTATUS` | int |  | Kullanımda Değil † |
-| `PROMLINES4_RECSTATUS` | smallint |  | Kayıt Durumu † |
-| `PROMLINES4_WFSTATUS` | int |  | Kullanımda Değil † |
-| `PROMLINES5_RECSTATUS` | smallint |  | Kayıt Durumu † |
-| `PROMLINES5_WFSTATUS` | int |  | Kullanımda Değil † |
-| `PROMLINES6_RECSTATUS` | smallint |  | Kayıt Durumu † |
-| `PROMLINES6_WFSTATUS` | int |  | Kullanımda Değil † |
-| `PROMLINES7_RECSTATUS` | smallint |  | Kayıt Durumu † |
-| `PROMLINES7_WFSTATUS` | int |  | Kullanımda Değil † |
-| `PROMLINES8_RECSTATUS` | smallint |  | Kayıt Durumu † |
-| `PROMLINES8_WFSTATUS` | int |  | Kullanımda Değil † |
-| `PROMLINES9_RECSTATUS` | smallint |  | Kayıt Durumu † |
-| `PROMLINES9_WFSTATUS` | int |  | Kullanımda Değil † |
-| `PROMLINES10_RECSTATUS` | smallint |  | Kayıt Durumu † |
-| `PROMLINES10_WFSTATUS` | int |  | Kullanımda Değil † |
-| `PROMLINES11_RECSTATUS` | smallint |  | Kayıt Durumu † |
-| `PROMLINES11_WFSTATUS` | int |  | Kullanımda Değil † |
-| `PROMLINES12_RECSTATUS` | smallint |  | Kayıt Durumu † |
-| `PROMLINES12_WFSTATUS` | int |  | Kullanımda Değil † |
-| `PROMLINES13_RECSTATUS` | smallint |  | Kayıt Durumu † |
-| `PROMLINES13_WFSTATUS` | int |  | Kullanımda Değil † |
-| `PROMLINES14_RECSTATUS` | smallint |  | Kayıt Durumu † |
-| `PROMLINES14_WFSTATUS` | int |  | Kullanımda Değil † |
-| `PROMLINES15_RECSTATUS` | smallint |  | Kayıt Durumu † |
-| `PROMLINES15_WFSTATUS` | int |  | Kullanımda Değil † |
-| `WFSTATUS` | int |  | Kullanımda Değil † |
-| `ORDFCMODUL` | smallint |  | Siparişte kullanım yeri (1: Alınan sipariş; 2: Verilen sipariş) † |
+| `PROMLINES1_RECSTATUS` | smallint |  | Kayıt Durumu |
+| `PROMLINES1_WFSTATUS` | int |  | Kullanımda Değil |
+| `PROMLINES2_RECSTATUS` | smallint |  | Kayıt Durumu |
+| `PROMLINES2_WFSTATUS` | int |  | Kullanımda Değil |
+| `PROMLINES3_RECSTATUS` | smallint |  | Kayıt Durumu |
+| `PROMLINES3_WFSTATUS` | int |  | Kullanımda Değil |
+| `PROMLINES4_RECSTATUS` | smallint |  | Kayıt Durumu |
+| `PROMLINES4_WFSTATUS` | int |  | Kullanımda Değil |
+| `PROMLINES5_RECSTATUS` | smallint |  | Kayıt Durumu |
+| `PROMLINES5_WFSTATUS` | int |  | Kullanımda Değil |
+| `PROMLINES6_RECSTATUS` | smallint |  | Kayıt Durumu |
+| `PROMLINES6_WFSTATUS` | int |  | Kullanımda Değil |
+| `PROMLINES7_RECSTATUS` | smallint |  | Kayıt Durumu |
+| `PROMLINES7_WFSTATUS` | int |  | Kullanımda Değil |
+| `PROMLINES8_RECSTATUS` | smallint |  | Kayıt Durumu |
+| `PROMLINES8_WFSTATUS` | int |  | Kullanımda Değil |
+| `PROMLINES9_RECSTATUS` | smallint |  | Kayıt Durumu |
+| `PROMLINES9_WFSTATUS` | int |  | Kullanımda Değil |
+| `PROMLINES10_RECSTATUS` | smallint |  | Kayıt Durumu |
+| `PROMLINES10_WFSTATUS` | int |  | Kullanımda Değil |
+| `PROMLINES11_RECSTATUS` | smallint |  | Kayıt Durumu |
+| `PROMLINES11_WFSTATUS` | int |  | Kullanımda Değil |
+| `PROMLINES12_RECSTATUS` | smallint |  | Kayıt Durumu |
+| `PROMLINES12_WFSTATUS` | int |  | Kullanımda Değil |
+| `PROMLINES13_RECSTATUS` | smallint |  | Kayıt Durumu |
+| `PROMLINES13_WFSTATUS` | int |  | Kullanımda Değil |
+| `PROMLINES14_RECSTATUS` | smallint |  | Kayıt Durumu |
+| `PROMLINES14_WFSTATUS` | int |  | Kullanımda Değil |
+| `PROMLINES15_RECSTATUS` | smallint |  | Kayıt Durumu |
+| `PROMLINES15_WFSTATUS` | int |  | Kullanımda Değil |
+| `WFSTATUS` | int |  | Kullanımda Değil |
+| `ORDFCMODUL` | smallint |  | Siparişte kullanım yeri (1: Alınan sipariş; 2: Verilen sipariş) |
+| `PROMLINES1_VARIANTREF` … `PROMLINES30_VARIANTREF` | int |  | Promosyon satırı varyant referansı (30 alan) |
+| `PROMLINES16_STOCKREF` … `PROMLINES30_STOCKREF` | int |  | Promosyon satırı malzeme referansı (15 alan) |
+| `PROMLINES16_FORMULA` … `PROMLINES30_FORMULA` | varchar | 81 | Promosyon satırı formülü (15 alan) |
+| `PROMLINES16_PRICE` … `PROMLINES30_PRICE` | float |  | Promosyon satırı fiyatı (15 alan) |
+| `PROMLINES16_RNDVAL` … `PROMLINES30_RNDVAL` | float |  | Promosyon satırı yuvarlama tabanı (15 alan) |
+| `PROMLINES16_UOMREF` … `PROMLINES30_UOMREF` | int |  | Promosyon satırı birim referansı (15 alan) |
+| `PROMLINES16_SITEID` … `PROMLINES30_SITEID` | smallint |  | Promosyon satırı kaydın oluşturulduğu site (dağıtık veri aktarımı) (15 alan) |
+| `PROMLINES16_RECSTATUS` … `PROMLINES30_RECSTATUS` | smallint |  | Promosyon satırı kayıt aktarım durumu (dağıtık veri aktarımı) (15 alan) |
+| `PROMLINES16_ORGLOGICREF` … `PROMLINES30_ORGLOGICREF` | int |  | Promosyon satırı kaynak sitedeki orijinal kayıt numarası (15 alan) |
+| `PROMLINES16_WFSTATUS` … `PROMLINES30_WFSTATUS` | int |  | Promosyon satırı iş akışı durumu (15 alan) |
+| `VARIANTREF` | int |  | Varyant referansı |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `ORGLOGICREF`, `RECSTATUS`
 
@@ -326,7 +346,9 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 | `UNITSTR` | varchar | 5 | Birim |
 | `LPRODSTAT` | smallint |  | Üretim durumu |
 | `ACTIVE` | smallint |  | 0: Kullanımda, 1: Kullanım dışı |
-| `WFSTATUS` | int |  | Kullanımda Değil † |
+| `WFSTATUS` | int |  | Kullanımda Değil |
+| `EXTACCESSFLAGS` | int |  | Dış ortam erişim seçenekleri (e-iş, satış noktası) |
+| `GLOBALCODE` | varchar | 11 | Global kod |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `ORGLOGICREF`, `RECSTATUS`
 
@@ -354,8 +376,8 @@ Alış/satış koşulları
 | `ENDDATE` | datetime |  | Bitiş Tarihi |
 | `CICODES` | varchar | 101 | Cari Hesap Kodu |
 | `PAYCODES` | varchar | 101 | Ödeme kodu |
-| `STCODES` | varchar | 101 | Malzeme Kodu † |
-| `ITEMTYPE` | smallint |  | Malzeme Kartı Türü † |
+| `STCODES` | varchar | 101 | Malzeme Kodu |
+| `ITEMTYPE` | smallint |  | Malzeme Kartı Türü |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
@@ -408,13 +430,13 @@ Kampanya kartları
 | `WFSTATUS` | int |  | Kullanımda Değil |
 | `ORGLOGOID` | varchar |  | Kaynak veri merkezi kaydı |
 | `DOCDOCODE` | varchar |  | Belgenin belge numarası * |
-| `DOCSPECODE` | varchar |  | Belge özel kodu * |
+| `DOCSPECODE` | varchar |  | Belge özel kodu |
 | `DOCCYPHCODE` | varchar |  | Belge yetki kodu * |
-| `CLSPECODE2` | varchar |  | Cari hesap özel kodu 2 * |
-| `CLSPECODE3` | varchar |  | Cari hesap özel kodu 3 * |
-| `CLSPECODE4` | varchar |  | Cari hesap özel kodu 4 * |
-| `CLSPECODE5` | varchar |  | Cari hesap özel kodu 5 * |
-| `CLCYPHCODE` | varchar |  | Cari hesap yetki kodu * |
+| `CLSPECODE2` | varchar |  | Cari hesap özel kodu 2 |
+| `CLSPECODE3` | varchar |  | Cari hesap özel kodu 3 |
+| `CLSPECODE4` | varchar |  | Cari hesap özel kodu 4 |
+| `CLSPECODE5` | varchar |  | Cari hesap özel kodu 5 |
+| `CLCYPHCODE` | varchar |  | Cari hesap yetki kodu |
 | `VARIABLEDEFS21` | varchar |  | Değişken tanımı 21 * |
 | `VARIABLEDEFS22` | varchar |  | Değişken tanımı 22 * |
 | `VARIABLEDEFS23` | varchar |  | Değişken tanımı 23 * |
@@ -553,9 +575,9 @@ Satış elemanı ve cari hesap bağlantıları
 | `SALESMANREF` | int |  | Satış Temsilcisi Referansı |
 | `LINENO_` | smallint |  | Satır Numarası |
 | `CLIENTREF` | int |  | Cari Hesap referansı |
-| `BEGDATE` | datetime |  | Ziyaret başlangıç tarihi † |
-| `VISITDAY` | smallint |  | Ziyaret günü † |
-| `VISITPERIOD` | varchar | 51 | Ziyaret periyodu † |
+| `BEGDATE` | datetime |  | Ziyaret başlangıç tarihi |
+| `VISITDAY` | smallint |  | Ziyaret günü |
+| `VISITPERIOD` | varchar | 51 | Ziyaret periyodu |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
@@ -690,7 +712,7 @@ Satış rotası satırları
 
 ## LG_XXX_FORECASTHEAD
 
-Satış tahmini başlıkları *
+Satış tahmini başlıkları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -709,7 +731,7 @@ Satış tahmini başlıkları *
 | `ENDDATE` | datetime |  | Bitiş Tarihi |
 | `ACTIVE` | smallint |  | Kullanım durumu (0: kullanımda, 1: kullanım dışı) |
 | `SOURCETYPE` | smallint |  | Kaynak Tipi |
-| `PERIODTYPE` | smallint |  | Dönem türü * |
+| `PERIODTYPE` | smallint |  | Dönem türü |
 | `GROUPTYPE` | smallint |  | Grup türü * |
 | `AMOUNTTYPE` | smallint |  | Miktar türü * |
 | `GRPVARIANT` | smallint |  | Varyanta göre grupla * |
@@ -722,7 +744,7 @@ Satış tahmini başlıkları *
 
 ## LG_XXX_FORECASTLINE
 
-Satış tahmini satırları *
+Satış tahmini satırları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -731,9 +753,9 @@ Satış tahmini satırları *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `HEADREF` | int |  | Başlık referansı * |
-| `PERIODNO` | smallint |  | Dönem numarası * |
-| `PERIODCOUNT` | smallint |  | Dönem sayısı * |
+| `HEADREF` | int |  | Başlık referansı |
+| `PERIODNO` | smallint |  | Dönem numarası |
+| `PERIODCOUNT` | smallint |  | Dönem sayısı |
 | `GROUPCODE1` | varchar |  | Grup kodu 1 * |
 | `GROUPCODE2` | varchar |  | Grup kodu 2 * |
 | `STOCKREF` | int |  | Malzeme Kartı Referansı |
@@ -743,8 +765,8 @@ Satış tahmini satırları *
 | `PREVAMOUNT` | float |  | Önceki miktar * |
 | `AMOUNT` | float |  | Miktar/tutar |
 | `CASTAMOUNT` | float |  | Tahmin miktarı * |
-| `ERRVAL` | float |  | Tahmin hata değeri * |
-| `METHODNO` | smallint |  | Yöntem numarası * |
+| `ERRVAL` | float |  | Tahmin hata değeri |
+| `METHODNO` | smallint |  | Yöntem numarası |
 
 
 ## LG_XXX_MARKETPLACE
@@ -775,13 +797,14 @@ Ticari işlem grupları
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `GCODE` | varchar |  | Ticari işlem grubu kodu |
 | `GDEF` | varchar |  | Ticari işlem grubu açıklaması |
+| `ACTIVE` | smallint |  | Kullanım durumu |
 
 **İndeksler:** `GCODE`
 
 
 ## LG_XXX_TRADGRPAYPLANCON
 
-Ticari işlem grubu ve ödeme planı bağlantıları *
+Ticari işlem grubu ve ödeme planı bağlantıları
 
 **Birincil anahtar:** `LOGICALREF`
 

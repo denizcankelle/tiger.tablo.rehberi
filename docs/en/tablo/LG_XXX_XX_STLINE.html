@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LG_XXX_XX_STLINE table: Material transactions; lines of invoices, delivery notes and material slips | Logo Tiger</title>
-<meta name="description" content="Logo Tiger table LG_XXX_XX_STLINE: Material transactions; lines of invoices, delivery notes and material slips. Descriptions and types of its 246 fields: LOGICALREF, STOCKREF, LINETYPE, PREVLINEREF, PREVLINENO, DETLINE.">
+<meta name="description" content="Logo Tiger table LG_XXX_XX_STLINE: Material transactions; lines of invoices, delivery notes and material slips. Descriptions and types of its 285 fields: LOGICALREF, STOCKREF, LINETYPE, PREVLINEREF, PREVLINENO, DETLINE.">
 <link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_STLINE.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_STLINE.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_STLINE.html">
@@ -134,7 +134,7 @@
 <tr><td><code>CONDITIONREF</code></td><td>Purchase/sales condition reference</td><td>int</td></tr>
 <tr><td><code>DISTORDERREF</code></td><td>Distribution order reference</td><td>int</td></tr>
 <tr><td><code>DISTORDLINEREF</code></td><td>Distribution order line reference</td><td>int</td></tr>
-<tr><td><code>CAMPAIGNREFS1 … CAMPAIGNREFS5</code></td><td>Campaign card reference † (5 fields)</td><td>int</td></tr>
+<tr><td><code>CAMPAIGNREFS1 … CAMPAIGNREFS5</code></td><td>Campaign card reference (5 fields)</td><td>int</td></tr>
 <tr><td><code>POINTCAMPREF</code></td><td>Campaign points reference</td><td>int</td></tr>
 <tr><td><code>CAMPPOINT</code></td><td>Campaign points</td><td>float</td></tr>
 <tr><td><code>PROMCLASITEMREF</code></td><td>Promotion class reference (from the campaign)</td><td>int</td></tr>
@@ -266,6 +266,45 @@
 <tr><td><code>DEDUCTIONPART1</code></td><td>Numerator of the VAT withholding rate</td><td>smallint</td></tr>
 <tr><td><code>DEDUCTIONPART2</code></td><td>Denominator of the VAT withholding rate</td><td>smallint</td></tr>
 <tr><td><code>GUID</code></td><td>Unique record identifier (GUID)</td><td>varchar (37)</td></tr>
+<tr><td><code>SPECODE2</code></td><td>Special code 2</td><td>varchar (41)</td></tr>
+<tr><td><code>OFFERREF</code></td><td>Quotation reference</td><td>int</td></tr>
+<tr><td><code>OFFTRANSREF</code></td><td>Quotation line reference</td><td>int</td></tr>
+<tr><td><code>VATEXCEPTREASON</code></td><td>VAT exemption reason</td><td>varchar (201)</td></tr>
+<tr><td><code>DEDUCTCODE</code></td><td>VAT withholding code</td><td>varchar (11)</td></tr>
+<tr><td><code>VATEXCEPTCODE</code></td><td>VAT exemption code</td><td>varchar (11)</td></tr>
+<tr><td><code>PORDERFICHENO</code></td><td>Production order number</td><td>varchar (17)</td></tr>
+<tr><td><code>RELTRANSFCREF</code></td><td>Related slip reference</td><td>int</td></tr>
+<tr><td><code>ATAXEXCEPTREASON</code></td><td>Additional tax exemption reason</td><td>varchar (201)</td></tr>
+<tr><td><code>ATAXEXCEPTCODE</code></td><td>Additional tax exemption code</td><td>varchar (11)</td></tr>
+<tr><td><code>SUBCONTORDERREF</code></td><td>Subcontracting order reference</td><td>int</td></tr>
+<tr><td><code>FAPROFITACCREF</code></td><td>Fixed asset profit account reference</td><td>int</td></tr>
+<tr><td><code>FAPROFITCENTREF</code></td><td>Fixed asset profit cost center reference</td><td>int</td></tr>
+<tr><td><code>FALOSSACCREF</code></td><td>Fixed asset loss account reference</td><td>int</td></tr>
+<tr><td><code>FALOSSCENTREF</code></td><td>Fixed asset loss cost center reference</td><td>int</td></tr>
+<tr><td><code>CPACODE</code></td><td>CPA code</td><td>varchar (25)</td></tr>
+<tr><td><code>GTIPCODE</code></td><td>Customs tariff (GTIP) code</td><td>varchar (25)</td></tr>
+<tr><td><code>FUTMONTHCNT</code></td><td>Number of future months</td><td>smallint</td></tr>
+<tr><td><code>FUTMONTHBEGDATE</code></td><td>Future months start date</td><td>int</td></tr>
+<tr><td><code>FUTMONTHENDDATE</code></td><td>Future months end date</td><td>datetime</td></tr>
+<tr><td><code>KKEGACCREF</code></td><td>Non-deductible expense GL account reference</td><td>int</td></tr>
+<tr><td><code>KKEGCENTREF</code></td><td>Non-deductible expense cost center reference</td><td>int</td></tr>
+<tr><td><code>MNTORDERFREF</code></td><td>Maintenance order reference</td><td>int</td></tr>
+<tr><td><code>FAKKEGAMOUNT</code></td><td>Fixed asset non-deductible expense amount</td><td>float</td></tr>
+<tr><td><code>KKEGVATACCREF</code></td><td>Non-deductible expense VAT GL account reference</td><td>int</td></tr>
+<tr><td><code>KKEGVATCENTREF</code></td><td>Non-deductible expense VAT cost center reference</td><td>int</td></tr>
+<tr><td><code>FUTMONTHBEGDATE_</code></td><td>Future months start date</td><td>datetime</td></tr>
+<tr><td><code>ADDTAXVATACCREF</code></td><td>Additional tax VAT GL account reference</td><td>int</td></tr>
+<tr><td><code>ADDTAXVATCENREF</code></td><td>Additional tax VAT cost center reference</td><td>int</td></tr>
+<tr><td><code>ADDTAXREF</code></td><td>Additional tax reference</td><td>int</td></tr>
+<tr><td><code>ADDTAXEFFECTKDV</code></td><td>Additional tax affects the VAT base</td><td>smallint</td></tr>
+<tr><td><code>ADDTAXINLINENET</code></td><td>Additional tax included in line net amount</td><td>smallint</td></tr>
+<tr><td><code>COSCNTREFINFL</code></td><td>Cost of sales cost center reference (inflation accounting)</td><td>int</td></tr>
+<tr><td><code>PURCHACCREFINFL</code></td><td>Purchase GL account reference (inflation accounting)</td><td>int</td></tr>
+<tr><td><code>PURCHCENTREFINFL</code></td><td>Purchase cost center reference (inflation accounting)</td><td>int</td></tr>
+<tr><td><code>COSACCREFINFL</code></td><td>Cost of sales GL account reference (inflation accounting)</td><td>int</td></tr>
+<tr><td><code>DIIBLINECODE</code></td><td>Inward processing permit (DIIB) line code</td><td>varchar (12)</td></tr>
+<tr><td><code>SOURCEINVNO</code></td><td>Source invoice number</td><td>varchar (17)</td></tr>
+<tr><td><code>SOURCEINVDATE</code></td><td>Source invoice date</td><td>datetime</td></tr>
 </tbody></table>
 <p>System fields: <code>SITEID, ORGLOGICREF, RECSTATUS</code></p>
 <h2>Related tables</h2>

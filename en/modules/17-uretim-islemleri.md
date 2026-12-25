@@ -16,7 +16,7 @@
 | [`LG_XXX_DSPLNOPCMPPG`](#lg_xxx_dsplnopcmppg) | Work order operation completion records * |
 | [`LG_XXX_STOPTRANS`](#lg_xxx_stoptrans) | Work order downtime transactions |
 | [`LG_XXX_ITMWSTOT`](#lg_xxx_itmwstot) | Workstation totals of materials |
-| [`LG_XXX_XX_ITMWSTOT`](#lg_xxx_xx_itmwstot) | Workstation totals of materials (by period) * |
+| [`LG_XXX_XX_ITMWSTOT`](#lg_xxx_xx_itmwstot) | Workstation totals of materials (by period) |
 | [`LG_XXX_POACCREF`](#lg_xxx_poaccref) | Production order G/L links |
 
 ## LG_XXX_PRODORD
@@ -87,39 +87,61 @@ Production orders
 | `ACTTOATLCOST` | float |  | Actual total cost |
 | `APPROVED` | smallint |  | Approval status |
 | `ACTIVE` | smallint |  | 0: In use, 1: Not in use |
-| `STDMATERIALRPCOST` | float |  | RC standard material cost † |
-| `STDEQUIPTRPCOST` | float |  | RC standard tool cost † |
-| `STDWSRPCOST` | float |  | RC standard workstation cost † |
-| `STDLABORRPCOST` | float |  | RC standard labor cost † |
-| `STDOVERHRPCOST` | float |  | RC standard overhead share † |
-| `STDTOTALRPCOST` | float |  | RC standard total cost † |
-| `ACTTOTALCOST` | float |  | Actual total cost † |
-| `ACTMATERIALRPCOST` | float |  | Reporting currency actual material cost † |
-| `ACTEQUIPTRPCOST` | float |  | Reporting currency actual tool cost † |
-| `ACTWSRPCOST` | float |  | Reporting currency actual warehouse cost † |
-| `ACTLABORRPCOST` | float |  | Reporting currency actual labor cost † |
-| `ACTOVERHRPCOST` | float |  | Reporting currency actual overhead share † |
-| `ACTTOTALRPCOST` | float |  | Reporting currency actual total cost † |
-| `WFSTATUS` | int |  | Not in use † |
-| `NEEDRELEASE` | smallint |  | Release status required † |
-| `NEEDPROCURE` | smallint |  | Supply status required † |
-| `PROCURED` | smallint |  | Supplied † |
-| `BEGTIME` | int |  | Start time † |
-| `ENDTIME` | int |  | End date † |
-| `PLNBEGTIME` | int |  | Planned start time † |
-| `PLNENDTIME` | int |  | Planned end time † |
-| `ACTBEGTIME` | int |  | Actual starting time † |
-| `ACTENDTIME` | int |  | Actual end time † |
-| `PRINTCNT` | smallint |  | Number of printed copies † |
-| `STDACCOUNTED` | smallint |  | Planned slips (posted to G/L) † |
-| `ACTACCOUNTED` | smallint |  | Calculated actual slips † |
-| `GROSSUINFO1` | float |  | Gross conversion factor 1 † |
-| `GROSSUINFO2` | float |  | Gross conversion factor 2 † |
-| `TEXTINC` | smallint |  | Contains a detailed description † |
-| `CHKRESCAP` | smallint |  | Resource usage is considered / not considered † |
-| `PROJECTREF` | int |  | Project reference † |
+| `STDMATERIALRPCOST` | float |  | RC standard material cost |
+| `STDEQUIPTRPCOST` | float |  | RC standard tool cost |
+| `STDWSRPCOST` | float |  | RC standard workstation cost |
+| `STDLABORRPCOST` | float |  | RC standard labor cost |
+| `STDOVERHRPCOST` | float |  | RC standard overhead share |
+| `STDTOTALRPCOST` | float |  | RC standard total cost |
+| `ACTTOTALCOST` | float |  | Actual total cost |
+| `ACTMATERIALRPCOST` | float |  | Reporting currency actual material cost |
+| `ACTEQUIPTRPCOST` | float |  | Reporting currency actual tool cost |
+| `ACTWSRPCOST` | float |  | Reporting currency actual warehouse cost |
+| `ACTLABORRPCOST` | float |  | Reporting currency actual labor cost |
+| `ACTOVERHRPCOST` | float |  | Reporting currency actual overhead share |
+| `ACTTOTALRPCOST` | float |  | Reporting currency actual total cost |
+| `WFSTATUS` | int |  | Not in use |
+| `NEEDRELEASE` | smallint |  | Release status required |
+| `NEEDPROCURE` | smallint |  | Supply status required |
+| `PROCURED` | smallint |  | Supplied |
+| `BEGTIME` | int |  | Start time |
+| `ENDTIME` | int |  | End date |
+| `PLNBEGTIME` | int |  | Planned start time |
+| `PLNENDTIME` | int |  | Planned end time |
+| `ACTBEGTIME` | int |  | Actual starting time |
+| `ACTENDTIME` | int |  | Actual end time |
+| `PRINTCNT` | smallint |  | Number of printed copies |
+| `STDACCOUNTED` | smallint |  | Planned slips (posted to G/L) |
+| `ACTACCOUNTED` | smallint |  | Calculated actual slips |
+| `GROSSUINFO1` | float |  | Gross conversion factor 1 |
+| `GROSSUINFO2` | float |  | Gross conversion factor 2 |
+| `TEXTINC` | smallint |  | Contains a detailed description |
+| `CHKRESCAP` | smallint |  | Resource usage is considered / not considered |
+| `PROJECTREF` | int |  | Project reference |
+| `GENEXP5` | varchar | 51 | General description 5 |
+| `GENEXP6` | varchar | 51 | General description 6 |
+| `DUETIME` | int |  | Due time |
+| `APPROVE` | smallint |  | Approval status |
+| `APPROVEDATE` | datetime |  | Approval date |
+| `UFRSMATERIALCOST` | float |  | IFRS material cost |
+| `UFRSEQUIPTCOST` | float |  | IFRS tool cost |
+| `UFRSWSCOST` | float |  | IFRS workstation cost |
+| `UFRSLABORCOST` | float |  | IFRS labor cost |
+| `UFRSOVERHCOST` | float |  | IFRS overhead share |
+| `UFRSTOTALCOST` | float |  | IFRS total cost |
+| `UFRSMATERIALRPCOST` | float |  | IFRS material cost in reporting currency |
+| `UFRSEQUIPTRPCOST` | float |  | IFRS tool cost in reporting currency |
+| `UFRSWSRPCOST` | float |  | IFRS workstation cost in reporting currency |
+| `UFRSLABORRPCOST` | float |  | IFRS labor cost in reporting currency |
+| `UFRSOVERHRPCOST` | float |  | IFRS overhead share in reporting currency |
+| `UFRSTOTALRPCOST` | float |  | IFRS total cost in reporting currency |
+| `UFRSACCOUNTED` | smallint |  | Posted to accounting (IFRS) |
+| `STDOVERHCOSTG1 … STDOVERHCOSTG10` | float |  | Standard overhead share (10 fields) |
+| `STDOVERHRPCOSTG1 … STDOVERHRPCOSTG10` | float |  | Standard overhead share (reporting currency) (10 fields) |
+| `ACTCOSTCALCULATED` | smallint |  | Actual cost calculated |
+| `PRINTDATE` | datetime |  | Print date |
 
-System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF`
+System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF, GUID`
 
 **Related tables**
 
@@ -180,45 +202,63 @@ Work orders
 | `ACTLABORCOST` | float |  | Actual employee cost |
 | `ACTOVERHCOST` | float |  | Actual overhead share |
 | `ACTTOTALCOST` | float |  | Actual total cost |
-| `BOMLEVEL` | smallint |  | Product BOM level † |
-| `REVREF` | int |  | Product BOM revision reference † |
-| `QUEUETIME` | int |  | Queue time † |
-| `RUNBATCH` | float |  | Operation batch † |
-| `MOVEBATCH` | float |  | Transfer batch † |
-| `MOVETIME` | int |  | Transfer time † |
-| `INSPTIME` | int |  | Inspection time † |
-| `HEADTIME` | int |  | Waiting time before the operation † |
-| `TAILTIME` | int |  | Waiting time after the operation † |
-| `PLNDURATION` | float |  | Planned duration † |
-| `STDMATERIALRPCOST` | float |  | RC standard material cost † |
-| `STDEQUIPTRPCOST` | float |  | RC standard tool cost † |
-| `STDWSRPCOST` | float |  | RC standard workstation cost † |
-| `STDLABORRPCOST` | float |  | RC standard labor cost † |
-| `STDOVERHRPCOST` | float |  | RC standard overhead share † |
-| `STDTOTALRPCOST` | float |  | RC standard total cost † |
-| `ACTMATERIALRPCOST` | float |  | Reporting currency actual material cost † |
-| `ACTEQUIPTRPCOST` | float |  | Reporting currency actual tool cost † |
-| `ACTWSRPCOST` | float |  | Reporting currency actual warehouse cost † |
-| `ACTLABORRPCOST` | float |  | Reporting currency actual labor cost † |
-| `ACTOVERHRPCOST` | float |  | Reporting currency actual overhead share † |
-| `ACTTOTALRPCOST` | float |  | Reporting currency actual total cost † |
-| `STDOVHDFORMULA` | varchar | 121 | Standard overhead formula † |
-| `STDOVHDRPFORMULA` | varchar | 121 | RC standard overhead formula † |
-| `ACTOVHDFORMULA` | varchar | 121 | Actual overhead formula † |
-| `ACTOVHDRPFORMULA` | varchar | 121 | Reporting currency actual overhead formula † |
-| `ITEMREF` | int |  | Material card reference † |
-| `OPWSBEGDATE` | datetime |  | Workstation start date † |
-| `BOMMASTERREF` | int |  | Product BOM reference † |
-| `STPDURATION` | float |  | Downtime † |
-| `STPCOSTDURATION` | float |  | Downtime † |
-| `DOCODE` | varchar | 25 | Document number † |
-| `SPECODE` | varchar | 11 | Special code † |
-| `CYPHCODE` | varchar | 11 | Authorization code † |
-| `WFSTATUS` | int |  | Not in use † |
-| `PRINTCNT` | smallint |  | Number of times printed † |
-| `PROJECTREF` | int |  | Project reference † |
+| `BOMLEVEL` | smallint |  | Product BOM level |
+| `REVREF` | int |  | Product BOM revision reference |
+| `QUEUETIME` | int |  | Queue time |
+| `RUNBATCH` | float |  | Operation batch |
+| `MOVEBATCH` | float |  | Transfer batch |
+| `MOVETIME` | int |  | Transfer time |
+| `INSPTIME` | int |  | Inspection time |
+| `HEADTIME` | int |  | Waiting time before the operation |
+| `TAILTIME` | int |  | Waiting time after the operation |
+| `PLNDURATION` | float |  | Planned duration |
+| `STDMATERIALRPCOST` | float |  | RC standard material cost |
+| `STDEQUIPTRPCOST` | float |  | RC standard tool cost |
+| `STDWSRPCOST` | float |  | RC standard workstation cost |
+| `STDLABORRPCOST` | float |  | RC standard labor cost |
+| `STDOVERHRPCOST` | float |  | RC standard overhead share |
+| `STDTOTALRPCOST` | float |  | RC standard total cost |
+| `ACTMATERIALRPCOST` | float |  | Reporting currency actual material cost |
+| `ACTEQUIPTRPCOST` | float |  | Reporting currency actual tool cost |
+| `ACTWSRPCOST` | float |  | Reporting currency actual warehouse cost |
+| `ACTLABORRPCOST` | float |  | Reporting currency actual labor cost |
+| `ACTOVERHRPCOST` | float |  | Reporting currency actual overhead share |
+| `ACTTOTALRPCOST` | float |  | Reporting currency actual total cost |
+| `STDOVHDFORMULA` | varchar | 121 | Standard overhead formula |
+| `STDOVHDRPFORMULA` | varchar | 121 | RC standard overhead formula |
+| `ACTOVHDFORMULA` | varchar | 121 | Actual overhead formula |
+| `ACTOVHDRPFORMULA` | varchar | 121 | Reporting currency actual overhead formula |
+| `ITEMREF` | int |  | Material card reference |
+| `OPWSBEGDATE` | datetime |  | Workstation start date |
+| `BOMMASTERREF` | int |  | Product BOM reference |
+| `STPDURATION` | float |  | Downtime |
+| `STPCOSTDURATION` | float |  | Downtime |
+| `DOCODE` | varchar | 25 | Document number |
+| `SPECODE` | varchar | 11 | Special code |
+| `CYPHCODE` | varchar | 11 | Authorization code |
+| `WFSTATUS` | int |  | Not in use |
+| `PRINTCNT` | smallint |  | Number of times printed |
+| `PROJECTREF` | int |  | Project reference |
+| `VARIANTREF` | int |  | Variant reference |
+| `UFRSMATERIALCOST` | float |  | IFRS material cost |
+| `UFRSEQUIPTCOST` | float |  | IFRS tool cost |
+| `UFRSWSCOST` | float |  | IFRS workstation cost |
+| `UFRSLABORCOST` | float |  | IFRS labor cost |
+| `UFRSOVERHCOST` | float |  | IFRS overhead share |
+| `UFRSTOTALCOST` | float |  | IFRS total cost |
+| `UFRSMATERIALRPCOST` | float |  | IFRS material cost in reporting currency |
+| `UFRSEQUIPTRPCOST` | float |  | IFRS tool cost in reporting currency |
+| `UFRSWSRPCOST` | float |  | IFRS workstation cost in reporting currency |
+| `UFRSLABORRPCOST` | float |  | IFRS labor cost in reporting currency |
+| `UFRSOVERHRPCOST` | float |  | IFRS overhead share in reporting currency |
+| `UFRSTOTALRPCOST` | float |  | IFRS total cost in reporting currency |
+| `STDOVERHCOSTG1 … STDOVERHCOSTG10` | float |  | Standard overhead share (10 fields) |
+| `STDOVERHRPCOSTG1 … STDOVERHRPCOSTG10` | float |  | Standard overhead share (reporting currency) (10 fields) |
+| `CLIENTREF` | int |  | Customer/vendor account reference |
+| `REWORK` | smallint |  | Rework possible |
+| `PRINTDATE` | datetime |  | Print date |
 
-System fields: `SITEID, RECSTATUS, ORGLOGICREF`
+System fields: `SITEID, RECSTATUS, ORGLOGICREF, GUID`
 
 **Related tables**
 
@@ -316,7 +356,7 @@ Production order lines
 | `INVUSEPARAM` | smallint |  | 0: All warehouses are checked, 1: Selected warehouses are checked |
 | `FACTORYNR` | smallint |  | Factory number |
 | `PRODORDTYP` | smallint |  | Production order type * |
-| `BOMTYPE` | smallint |  | BOM type * |
+| `BOMTYPE` | smallint |  | BOM type |
 | `NEXTLEVBOMTYPE` | smallint |  | Lower-level BOM type * |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
@@ -381,13 +421,15 @@ Links between production orders and orders
 | `AMOUNT` | float |  | Quantity |
 | `UOMREF` | int |  | Unit reference |
 | `CANCHANGE` | smallint |  | Changeable |
-| `DISPLINEREF` | int |  | Work order reference † |
-| `PRODLINEREF` | int |  | Production order line reference † |
-| `OTHERPEGREF` | int |  | Other price determination reference † |
-| `PERIODNR` | int |  | Period number † |
-| `MRPPROPREF` | int |  | MRP proposal reference † |
-| `PDEMFICHEREF` | int |  | Demand slip reference † |
-| `PDEMLINEREF` | int |  | Demand line reference † |
+| `DISPLINEREF` | int |  | Work order reference |
+| `PRODLINEREF` | int |  | Production order line reference |
+| `OTHERPEGREF` | int |  | Other price determination reference |
+| `PERIODNR` | int |  | Period number |
+| `MRPPROPREF` | int |  | MRP proposal reference |
+| `PDEMFICHEREF` | int |  | Demand slip reference |
+| `PDEMLINEREF` | int |  | Demand line reference |
+| `VARIANTREF` | int |  | Variant reference |
+| `FICHETYPE` | smallint |  | Slip type |
 
 **Related tables**
 
@@ -440,7 +482,7 @@ Material fulfillment records of production
 | `GROSSMAINUINFO2` | float |  | Gross main material unit conversion factor 2 |
 | `CONVERTED` | smallint |  | Data update |
 | `VARIANTREF` | int |  | Variant reference |
-| `MAINVARIANTREF` | int |  | Main variant reference * |
+| `MAINVARIANTREF` | int |  | Main variant reference |
 | `PRODORDTYP` | smallint |  | Production order type * |
 
 **Related tables**
@@ -621,7 +663,7 @@ Workstation totals of materials
 
 ## LG_XXX_XX_ITMWSTOT
 
-Workstation totals of materials (by period) *
+Workstation totals of materials (by period)
 
 **Fields**
 

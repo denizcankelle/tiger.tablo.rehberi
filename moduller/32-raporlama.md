@@ -1,6 +1,6 @@
 # Raporlama Modülü
 
-[← Ana sayfa](../README.md) · 11 tablo
+[← Ana sayfa](../README.md) · 13 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
@@ -15,6 +15,8 @@
 | [`L_DYNREPUSRR`](#l_dynrepusrr) | Dinamik rapor kullanıcı yetkileri * | 7 |
 | [`LG_XXX_GAUGPARAM`](#lg_xxx_gaugparam) | Gösterge (grafik) parametreleri * | 51 |
 | [`LG_XXX_REPQUEUE`](#lg_xxx_repqueue) | Rapor kuyruğu * | 11 |
+| [`L_RPFILTSXXX`](#l_rpfiltsxxx) | Rapor filtre şablonları | 16 |
+| [`L_RPLAYS_XXX`](#l_rplays_xxx) | Rapor tasarımları | 16 |
 
 ## L_RPFILTS
 
@@ -279,7 +281,7 @@ Dinamik raporlar *
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `REPID` | int |  | Rapor kimliği * |
-| `MODULEID` | smallint |  | Modül kimliği * |
+| `MODULEID` | smallint |  | Modül kimliği |
 | `REPORTGRPID` | smallint |  | Rapor grubu kimliği * |
 | `ACTIVE` | smallint |  | Kullanım durumu (0: kullanımda, 1: kullanım dışı) |
 | `REPORTOWNER` | smallint |  | Rapor sahibi * |
@@ -287,9 +289,9 @@ Dinamik raporlar *
 | `GETTFROMFILTER` | smallint |  | Başlığı filtreden al * |
 | `PRNTTALLPAGES` | smallint |  | Başlığı bütün sayfalara yazdır * |
 | `GETSHWDETFILTER` | smallint |  | Detay gösterimini filtreden al * |
-| `ENGINEVER` | int |  | Rapor motoru sürümü * |
+| `ENGINEVER` | int |  | Rapor motoru sürümü |
 | `REPORTVER` | varchar |  | Rapor sürümü * |
-| `DONTPRNTMSTRDETNOTEX` | smallint |  | Detayı olmayan ana satırı yazdırma * |
+| `DONTPRNTMSTRDETNOTEX` | smallint |  | Detayı olmayan ana satırı yazdırma |
 | `NAME` | varchar |  | Ad/açıklama |
 | `NAME_LNGLISTID` | int |  | Rapor adı dil listesi kimliği * |
 | `TITLE` | varchar |  | Unvan/başlık |
@@ -297,7 +299,7 @@ Dinamik raporlar *
 | `DBTYPE` | smallint |  | Veritabanı türü * |
 | `USERCANSORTGRP` | smallint |  | Kullanıcı grupları sıralayabilir * |
 | `FLNAMEFORNAV` | varchar |  | Gezinme için dosya adı * |
-| `LDATA` | image |  | İkili veri içeriği * |
+| `LDATA` | image |  | İkili veri içeriği |
 
 **İndeksler:** `REPID`
 
@@ -340,26 +342,26 @@ Gösterge (grafik) parametreleri *
 | `BRANCH` | smallint |  | İşyeri |
 | `CURRTYPE` | smallint |  | Döviz Türü |
 | `CARDTYPE` | smallint |  | Kart Türü |
-| `ANTIALS` | smallint |  | Kenar yumuşatma * |
-| `SHOWMARGIN` | smallint |  | Kenar boşluğunu göster * |
-| `SHOWCIRCLES` | smallint |  | Daireleri göster * |
-| `SHOWMAINTICKS` | smallint |  | Ana çizgileri göster * |
-| `SHOWSUBTICKS` | smallint |  | Ara çizgileri göster * |
-| `SHOWINDICATORMIN` | smallint |  | Alt bölge göstergesini göster * |
-| `SHOWINDICATORMID` | smallint |  | Orta bölge göstergesini göster * |
-| `SHOWINDICATORMAX` | smallint |  | Üst bölge göstergesini göster * |
-| `SHOWVALUES` | smallint |  | Değerleri göster * |
-| `SHOWCENTER` | smallint |  | Merkezi göster * |
-| `SHOWFRAME` | smallint |  | Çerçeveyi göster * |
-| `SHOW3D` | smallint |  | Üç boyutlu göster * |
-| `SHOWCAPTION` | smallint |  | Başlığı göster * |
+| `ANTIALS` | smallint |  | Kenar yumuşatma |
+| `SHOWMARGIN` | smallint |  | Kenar boşluğunu göster |
+| `SHOWCIRCLES` | smallint |  | Daireleri göster |
+| `SHOWMAINTICKS` | smallint |  | Ana çizgileri göster |
+| `SHOWSUBTICKS` | smallint |  | Ara çizgileri göster |
+| `SHOWINDICATORMIN` | smallint |  | Alt bölge göstergesini göster |
+| `SHOWINDICATORMID` | smallint |  | Orta bölge göstergesini göster |
+| `SHOWINDICATORMAX` | smallint |  | Üst bölge göstergesini göster |
+| `SHOWVALUES` | smallint |  | Değerleri göster |
+| `SHOWCENTER` | smallint |  | Merkezi göster |
+| `SHOWFRAME` | smallint |  | Çerçeveyi göster |
+| `SHOW3D` | smallint |  | Üç boyutlu göster |
+| `SHOWCAPTION` | smallint |  | Başlığı göster |
 | `INDMIN` | int |  | Alt bölge sınırı * |
 | `INDMAX` | int |  | Üst bölge sınırı * |
 | `CENTRADIUS` | int |  | Merkez yarıçapı * |
-| `CIRCRADIUS` | int |  | Daire yarıçapı * |
+| `CIRCRADIUS` | int |  | Daire yarıçapı |
 | `SCALE` | int |  | Ölçek * |
 | `SCALEST` | int |  | Ölçek başlangıcı * |
-| `ANGLE` | int |  | Açı * |
+| `ANGLE` | int |  | Açı |
 | `AWIDTH` | int |  | İbre genişliği * |
 | `NMAINT` | int |  | Ana çizgi sayısı * |
 | `LMAINT` | int |  | Ana çizgi uzunluğu * |
@@ -400,12 +402,52 @@ Rapor kuyruğu *
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `TASKID` | int |  | Görev kimliği * |
-| `QUEUEID` | varchar |  | Kuyruk kimliği * |
+| `QUEUEID` | varchar |  | Kuyruk kimliği |
 | `DEVTYPE` | smallint |  | Çıktı aygıtı türü * |
 | `GRIDTYPE` | smallint |  | Liste türü * |
 | `CUSTDSGREF` | int |  | Özel tasarım referansı * |
 | `FILTERREF` | int |  | Satış etkinlikleri ağacı malzeme filtreleri referansı |
-| `QUEUEDATE` | datetime |  | Kuyruğa alınma tarihi * |
+| `QUEUEDATE` | datetime |  | Kuyruğa alınma tarihi |
 | `QUEUETIME` | int |  | Kuyruk süresi |
 | `STATUS` | smallint |  | Durum |
-| `RESULT` | smallint |  | Sonuç * |
+| `RESULT` | smallint |  | Sonuç |
+
+
+## L_RPFILTSXXX
+
+Rapor filtre şablonları
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası (birincil anahtar) |
+| `DEFAULTFLG` | smallint |  | Varsayılan |
+| `EXPLANATION` | varchar | 81 | Açıklama |
+| `USERNR` | int |  | Kullanıcı numarası |
+| `AUTHCODE` | varchar | 11 | Yetki kodu |
+| `LDATA` | image |  | İkili veri içeriği |
+
+Sistem alanları: `UPDATEINFO_CREATEDBY`, `UPDATEINFO_CREATEDDATE`, `UPDATEINFO_CREATEDHOUR`, `UPDATEINFO_CREATEDMIN`, `UPDATEINFO_CREATEDSEC`, `UPDATEINFO_MODIFIEDBY`, `UPDATEINFO_MODIFIEDDATE`, `UPDATEINFO_MODIFIEDHOUR`, `UPDATEINFO_MODIFIEDMIN`, `UPDATEINFO_MODIFIEDSEC`
+
+
+## L_RPLAYS_XXX
+
+Rapor tasarımları
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası (birincil anahtar) |
+| `DEFAULTFLG` | smallint |  | Varsayılan |
+| `EXPLANATION` | varchar | 81 | Açıklama |
+| `USERNR` | int |  | Kullanıcı numarası |
+| `AUTHCODE` | varchar | 11 | Yetki kodu |
+| `LDATA` | image |  | İkili veri içeriği |
+
+Sistem alanları: `UPDATEINFO_CREATEDBY`, `UPDATEINFO_CREATEDDATE`, `UPDATEINFO_CREATEDHOUR`, `UPDATEINFO_CREATEDMIN`, `UPDATEINFO_CREATEDSEC`, `UPDATEINFO_MODIFIEDBY`, `UPDATEINFO_MODIFIEDDATE`, `UPDATEINFO_MODIFIEDHOUR`, `UPDATEINFO_MODIFIEDMIN`, `UPDATEINFO_MODIFIEDSEC`

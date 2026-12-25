@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LG_XXX_XX_INVOICE table: Invoice headers | Logo Tiger</title>
-<meta name="description" content="Logo Tiger table LG_XXX_XX_INVOICE: Invoice headers. Descriptions and types of its 89 fields: LOGICALREF, GRPCODE, TRCODE, FICHENO, DATE_, DOCODE.">
+<meta name="description" content="Logo Tiger table LG_XXX_XX_INVOICE: Invoice headers. Descriptions and types of its 139 fields: LOGICALREF, GRPCODE, TRCODE, FICHENO, DATE_, DOCODE.">
 <link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_INVOICE.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_INVOICE.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_INVOICE.html">
@@ -83,32 +83,82 @@
 <tr><td><code>TRADINGGRP</code></td><td>Trading group</td><td>varchar (17)</td></tr>
 <tr><td><code>TEXTINC</code></td><td>Has a detailed description (1: Yes, 0: No)</td><td>smallint</td></tr>
 <tr><td><code>FACTORYNR</code></td><td>Factory number</td><td>smallint</td></tr>
-<tr><td><code>TIME_</code></td><td>Time †</td><td>int</td></tr>
-<tr><td><code>SOURCECOSTGRP</code></td><td>Warehouse cost group †</td><td>smallint</td></tr>
-<tr><td><code>WFSTATUS</code></td><td>Not in use †</td><td>int</td></tr>
-<tr><td><code>SHIPINFOREF</code></td><td>Delivery information reference †</td><td>int</td></tr>
-<tr><td><code>DISTORDERREF</code></td><td>Distribution order reference †</td><td>int</td></tr>
-<tr><td><code>SENDCNT</code></td><td>Number sent †</td><td>smallint</td></tr>
-<tr><td><code>DLVCLIENT</code></td><td>Delivery address customer type †</td><td>smallint</td></tr>
-<tr><td><code>COSTOFSALEFCREF</code></td><td>Cost of goods sold, journal slip †</td><td>int</td></tr>
-<tr><td><code>OPSTAT</code></td><td>Transaction status †</td><td>smallint</td></tr>
-<tr><td><code>DOCTRACKINGNR</code></td><td>Document tracking number †</td><td>varchar (21)</td></tr>
-<tr><td><code>TOTALADDTAX</code></td><td>Additional tax total †</td><td>float</td></tr>
-<tr><td><code>PAYMENTTYPE</code></td><td>Payment type †</td><td>smallint</td></tr>
-<tr><td><code>INFIDX</code></td><td>Inflation index †</td><td>float</td></tr>
-<tr><td><code>ACCOUNTEDCNT</code></td><td>G/L posting count †</td><td>smallint</td></tr>
-<tr><td><code>ORGLOGOID</code></td><td>Data center †</td><td>varchar (25)</td></tr>
-<tr><td><code>FROMEXIM</code></td><td>Import/export relation †</td><td>smallint</td></tr>
-<tr><td><code>FRGTYPCOD</code></td><td>Transport type code †</td><td>varchar (13)</td></tr>
-<tr><td><code>EXIMFCTYPE</code></td><td>Import/export slip type †</td><td>smallint</td></tr>
-<tr><td><code>FROMORDWITHPAY</code></td><td>From an order with payment? †</td><td>smallint</td></tr>
-<tr><td><code>PROJECTREF</code></td><td>Project reference †</td><td>int</td></tr>
-<tr><td><code>WFLOWCRDREF</code></td><td>Workflow card reference †</td><td>int</td></tr>
-<tr><td><code>STATUS</code></td><td>Status †</td><td>smallint</td></tr>
-<tr><td><code>GUID</code></td><td>Unique record identifier; used as the ETTN (unique e-document number) in e-documents * ‡</td><td>varchar</td></tr>
-<tr><td><code>EINVOICE</code></td><td>e-Document type (0: Paper, 1: e-invoice (e-Fatura), 2: e-archive invoice (&quot;e-Arşiv&quot;)) * ‡</td><td>smallint</td></tr>
-<tr><td><code>PROFILEID</code></td><td>e-invoice (e-Fatura) scenario (1: Basic, 2: Commercial) * ‡</td><td>smallint</td></tr>
-<tr><td><code>ESTATUS</code></td><td>e-invoice (e-Fatura) status * ‡</td><td>smallint</td></tr>
+<tr><td><code>TIME_</code></td><td>Time</td><td>int</td></tr>
+<tr><td><code>SOURCECOSTGRP</code></td><td>Warehouse cost group</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Not in use</td><td>int</td></tr>
+<tr><td><code>SHIPINFOREF</code></td><td>Delivery information reference</td><td>int</td></tr>
+<tr><td><code>DISTORDERREF</code></td><td>Distribution order reference</td><td>int</td></tr>
+<tr><td><code>SENDCNT</code></td><td>Number sent</td><td>smallint</td></tr>
+<tr><td><code>DLVCLIENT</code></td><td>Delivery address customer type</td><td>smallint</td></tr>
+<tr><td><code>COSTOFSALEFCREF</code></td><td>Cost of goods sold, journal slip</td><td>int</td></tr>
+<tr><td><code>OPSTAT</code></td><td>Transaction status</td><td>smallint</td></tr>
+<tr><td><code>DOCTRACKINGNR</code></td><td>Document tracking number</td><td>varchar (21)</td></tr>
+<tr><td><code>TOTALADDTAX</code></td><td>Additional tax total</td><td>float</td></tr>
+<tr><td><code>PAYMENTTYPE</code></td><td>Payment type</td><td>smallint</td></tr>
+<tr><td><code>INFIDX</code></td><td>Inflation index</td><td>float</td></tr>
+<tr><td><code>ACCOUNTEDCNT</code></td><td>G/L posting count</td><td>smallint</td></tr>
+<tr><td><code>ORGLOGOID</code></td><td>Data center</td><td>varchar (25)</td></tr>
+<tr><td><code>FROMEXIM</code></td><td>Import/export relation</td><td>smallint</td></tr>
+<tr><td><code>FRGTYPCOD</code></td><td>Transport type code</td><td>varchar (13)</td></tr>
+<tr><td><code>EXIMFCTYPE</code></td><td>Import/export slip type</td><td>smallint</td></tr>
+<tr><td><code>FROMORDWITHPAY</code></td><td>From an order with payment?</td><td>smallint</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Project reference</td><td>int</td></tr>
+<tr><td><code>WFLOWCRDREF</code></td><td>Workflow card reference</td><td>int</td></tr>
+<tr><td><code>STATUS</code></td><td>Status</td><td>smallint</td></tr>
+<tr><td><code>GUID</code></td><td>Unique record identifier; used as the ETTN (unique e-document number) in e-documents</td><td>varchar</td></tr>
+<tr><td><code>EINVOICE</code></td><td>e-Document type (0: Paper, 1: e-invoice (e-Fatura), 2: e-archive invoice (&quot;e-Arşiv&quot;)) *</td><td>smallint</td></tr>
+<tr><td><code>PROFILEID</code></td><td>e-invoice (e-Fatura) scenario (1: Basic, 2: Commercial)</td><td>smallint</td></tr>
+<tr><td><code>ESTATUS</code></td><td>e-invoice (e-Fatura) status</td><td>smallint</td></tr>
+<tr><td><code>GENEXP6</code></td><td>General description 6</td><td>varchar (51)</td></tr>
+<tr><td><code>DEDUCTIONPART1</code></td><td>Withholding rate (numerator)</td><td>smallint</td></tr>
+<tr><td><code>DEDUCTIONPART2</code></td><td>Withholding rate (denominator)</td><td>smallint</td></tr>
+<tr><td><code>FROMBANK</code></td><td>From bank</td><td>smallint</td></tr>
+<tr><td><code>BNTRANSREF</code></td><td>Bank transaction reference</td><td>int</td></tr>
+<tr><td><code>AFFECTCOLLATRL</code></td><td>Affects collateral risk</td><td>smallint</td></tr>
+<tr><td><code>GRPFIRMTRANS</code></td><td>Intercompany (group company) transaction</td><td>smallint</td></tr>
+<tr><td><code>AFFECTRISK</code></td><td>Affects risk</td><td>smallint</td></tr>
+<tr><td><code>PASSPORTNO</code></td><td>Passport number</td><td>varchar (51)</td></tr>
+<tr><td><code>CREDITCARDNO</code></td><td>Credit card number</td><td>varchar (17)</td></tr>
+<tr><td><code>REFLECTED</code></td><td>Reflected</td><td>smallint</td></tr>
+<tr><td><code>REFLACCFICHEREF</code></td><td>Reflection accounting voucher reference</td><td>int</td></tr>
+<tr><td><code>CREDITCARDNUM</code></td><td>Credit card number</td><td>varchar (17)</td></tr>
+<tr><td><code>APPROVE</code></td><td>Approval status</td><td>smallint</td></tr>
+<tr><td><code>APPROVEDATE</code></td><td>Approval date</td><td>datetime</td></tr>
+<tr><td><code>DOCDATE</code></td><td>Document date</td><td>datetime</td></tr>
+<tr><td><code>ESTARTDATE</code></td><td>Invoice period start date</td><td>datetime</td></tr>
+<tr><td><code>EENDDATE</code></td><td>Invoice period end date</td><td>datetime</td></tr>
+<tr><td><code>EDESCRIPTION</code></td><td>Invoice period description</td><td>varchar (51)</td></tr>
+<tr><td><code>EDURATION</code></td><td>Invoice period duration</td><td>float</td></tr>
+<tr><td><code>EDURATIONTYPE</code></td><td>Invoice period duration unit</td><td>smallint</td></tr>
+<tr><td><code>DEVIR</code></td><td>Carry-forward</td><td>smallint</td></tr>
+<tr><td><code>COSFCREFUFRS</code></td><td>Cost of sales accounting voucher reference (IFRS)</td><td>int</td></tr>
+<tr><td><code>GLOBALID</code></td><td>Global identifier</td><td>varchar (51)</td></tr>
+<tr><td><code>TOTALSERVICES</code></td><td>Total services</td><td>float</td></tr>
+<tr><td><code>FROMLEASING</code></td><td>Created from leasing</td><td>smallint</td></tr>
+<tr><td><code>CANCELEXP</code></td><td>Cancellation explanation</td><td>varchar (251)</td></tr>
+<tr><td><code>VATEXCEPTREASON</code></td><td>VAT exemption reason</td><td>varchar (201)</td></tr>
+<tr><td><code>CAMPAIGNCODE</code></td><td>Campaign code</td><td>varchar (25)</td></tr>
+<tr><td><code>FROMEXCHDIFF</code></td><td>Created from exchange difference process</td><td>smallint</td></tr>
+<tr><td><code>EINVOICETYP</code></td><td>E-Invoice type</td><td>smallint</td></tr>
+<tr><td><code>VATEXCEPTCODE</code></td><td>VAT exemption code</td><td>varchar (11)</td></tr>
+<tr><td><code>OFFERREF</code></td><td>Quotation reference</td><td>int</td></tr>
+<tr><td><code>ATAXEXCEPTREASON</code></td><td>Additional tax exemption reason</td><td>varchar (201)</td></tr>
+<tr><td><code>ATAXEXCEPTCODE</code></td><td>Additional tax exemption code</td><td>varchar (11)</td></tr>
+<tr><td><code>INSTEADOFDESP</code></td><td>Serves as a delivery note</td><td>smallint</td></tr>
+<tr><td><code>OKCFICHE</code></td><td>Cash register (ÖKC) receipt</td><td>smallint</td></tr>
+<tr><td><code>CANCELDATE</code></td><td>Cancellation date</td><td>datetime</td></tr>
+<tr><td><code>FRGTYPDESC</code></td><td>Transport type description</td><td>varchar (251)</td></tr>
+<tr><td><code>PRINTDATE</code></td><td>Print date</td><td>datetime</td></tr>
+<tr><td><code>DELIVERCODE</code></td><td>Delivery code</td><td>varchar (11)</td></tr>
+<tr><td><code>ESENDDATE</code></td><td>E-Document sending date</td><td>datetime</td></tr>
+<tr><td><code>ELECTDOC</code></td><td>Electronic document</td><td>smallint</td></tr>
+<tr><td><code>EPRINTCNT</code></td><td>E-Document print count</td><td>smallint</td></tr>
+<tr><td><code>CLNOTREFLAACCREF</code></td><td>GL account reference when not reflected to the account</td><td>int</td></tr>
+<tr><td><code>CLNOTREFLACNTRREF</code></td><td>Counter GL account reference when not reflected to the account</td><td>int</td></tr>
+<tr><td><code>ESENDTIME</code></td><td>E-Document sending time</td><td>int</td></tr>
+<tr><td><code>COSFCREFINFL</code></td><td>Cost of sales accounting voucher reference (inflation accounting)</td><td>int</td></tr>
+<tr><td><code>YTBDATE</code></td><td>Investment incentive certificate date</td><td>datetime</td></tr>
+<tr><td><code>YTBNO</code></td><td>Investment incentive certificate number</td><td>varchar (7)</td></tr>
 </tbody></table>
 <p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREATEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, CAPIBLOCK_CREADEDDATE, RECSTATUS</code></p>
 <h2>Related tables</h2>

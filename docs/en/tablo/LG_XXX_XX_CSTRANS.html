@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LG_XXX_XX_CSTRANS table: Check/note transactions | Logo Tiger</title>
-<meta name="description" content="Logo Tiger table LG_XXX_XX_CSTRANS: Check/note transactions. Descriptions and types of its 20 fields: LOGICALREF, DATE_, CSREF, ROLLREF, TRCODE, ACCOUNTED.">
+<meta name="description" content="Logo Tiger table LG_XXX_XX_CSTRANS: Check/note transactions. Descriptions and types of its 25 fields: LOGICALREF, DATE_, CSREF, ROLLREF, TRCODE, ACCOUNTED.">
 <link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_CSTRANS.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_CSTRANS.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_CSTRANS.html">
@@ -39,7 +39,12 @@
 <tr><td><code>FROMCASH</code></td><td>From cash desk</td><td>smallint</td></tr>
 <tr><td><code>CANCELLED</code></td><td>Canceled</td><td>smallint</td></tr>
 <tr><td><code>LINEEXCTYP</code></td><td>Currency type (line)</td><td>smallint</td></tr>
-<tr><td><code>OPSTAT</code></td><td>Transaction status †</td><td>smallint</td></tr>
+<tr><td><code>OPSTAT</code></td><td>Transaction status</td><td>smallint</td></tr>
+<tr><td><code>AFFECTCOLLATRL</code></td><td>Affects collateral risk</td><td>smallint</td></tr>
+<tr><td><code>AFFECTRISK</code></td><td>Affects risk</td><td>smallint</td></tr>
+<tr><td><code>FROMBANK</code></td><td>From bank</td><td>smallint</td></tr>
+<tr><td><code>CLACCREF</code></td><td>Account&#x27;s GL account reference</td><td>int</td></tr>
+<tr><td><code>CLCOSTREF</code></td><td>AR/AP account cost center reference</td><td>int</td></tr>
 </tbody></table>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>

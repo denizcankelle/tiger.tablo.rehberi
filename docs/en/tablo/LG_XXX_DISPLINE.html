@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LG_XXX_DISPLINE table: Work orders | Logo Tiger</title>
-<meta name="description" content="Logo Tiger table LG_XXX_DISPLINE: Work orders. Descriptions and types of its 73 fields: LOGICALREF, PRODORDREF, LINENO_, ROUTLINEREF, OPERATIONREF, QCOPOK.">
+<meta name="description" content="Logo Tiger table LG_XXX_DISPLINE: Work orders. Descriptions and types of its 91 fields: LOGICALREF, PRODORDREF, LINENO_, ROUTLINEREF, OPERATIONREF, QCOPOK.">
 <link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_DISPLINE.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_DISPLINE.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_DISPLINE.html">
@@ -56,45 +56,63 @@
 <tr><td><code>ACTLABORCOST</code></td><td>Actual employee cost</td><td>float</td></tr>
 <tr><td><code>ACTOVERHCOST</code></td><td>Actual overhead share</td><td>float</td></tr>
 <tr><td><code>ACTTOTALCOST</code></td><td>Actual total cost</td><td>float</td></tr>
-<tr><td><code>BOMLEVEL</code></td><td>Product BOM level †</td><td>smallint</td></tr>
-<tr><td><code>REVREF</code></td><td>Product BOM revision reference †</td><td>int</td></tr>
-<tr><td><code>QUEUETIME</code></td><td>Queue time †</td><td>int</td></tr>
-<tr><td><code>RUNBATCH</code></td><td>Operation batch †</td><td>float</td></tr>
-<tr><td><code>MOVEBATCH</code></td><td>Transfer batch †</td><td>float</td></tr>
-<tr><td><code>MOVETIME</code></td><td>Transfer time †</td><td>int</td></tr>
-<tr><td><code>INSPTIME</code></td><td>Inspection time †</td><td>int</td></tr>
-<tr><td><code>HEADTIME</code></td><td>Waiting time before the operation †</td><td>int</td></tr>
-<tr><td><code>TAILTIME</code></td><td>Waiting time after the operation †</td><td>int</td></tr>
-<tr><td><code>PLNDURATION</code></td><td>Planned duration †</td><td>float</td></tr>
-<tr><td><code>STDMATERIALRPCOST</code></td><td>RC standard material cost †</td><td>float</td></tr>
-<tr><td><code>STDEQUIPTRPCOST</code></td><td>RC standard tool cost †</td><td>float</td></tr>
-<tr><td><code>STDWSRPCOST</code></td><td>RC standard workstation cost †</td><td>float</td></tr>
-<tr><td><code>STDLABORRPCOST</code></td><td>RC standard labor cost †</td><td>float</td></tr>
-<tr><td><code>STDOVERHRPCOST</code></td><td>RC standard overhead share †</td><td>float</td></tr>
-<tr><td><code>STDTOTALRPCOST</code></td><td>RC standard total cost †</td><td>float</td></tr>
-<tr><td><code>ACTMATERIALRPCOST</code></td><td>Reporting currency actual material cost †</td><td>float</td></tr>
-<tr><td><code>ACTEQUIPTRPCOST</code></td><td>Reporting currency actual tool cost †</td><td>float</td></tr>
-<tr><td><code>ACTWSRPCOST</code></td><td>Reporting currency actual warehouse cost †</td><td>float</td></tr>
-<tr><td><code>ACTLABORRPCOST</code></td><td>Reporting currency actual labor cost †</td><td>float</td></tr>
-<tr><td><code>ACTOVERHRPCOST</code></td><td>Reporting currency actual overhead share †</td><td>float</td></tr>
-<tr><td><code>ACTTOTALRPCOST</code></td><td>Reporting currency actual total cost †</td><td>float</td></tr>
-<tr><td><code>STDOVHDFORMULA</code></td><td>Standard overhead formula †</td><td>varchar (121)</td></tr>
-<tr><td><code>STDOVHDRPFORMULA</code></td><td>RC standard overhead formula †</td><td>varchar (121)</td></tr>
-<tr><td><code>ACTOVHDFORMULA</code></td><td>Actual overhead formula †</td><td>varchar (121)</td></tr>
-<tr><td><code>ACTOVHDRPFORMULA</code></td><td>Reporting currency actual overhead formula †</td><td>varchar (121)</td></tr>
-<tr><td><code>ITEMREF</code></td><td>Material card reference †</td><td>int</td></tr>
-<tr><td><code>OPWSBEGDATE</code></td><td>Workstation start date †</td><td>datetime</td></tr>
-<tr><td><code>BOMMASTERREF</code></td><td>Product BOM reference †</td><td>int</td></tr>
-<tr><td><code>STPDURATION</code></td><td>Downtime †</td><td>float</td></tr>
-<tr><td><code>STPCOSTDURATION</code></td><td>Downtime †</td><td>float</td></tr>
-<tr><td><code>DOCODE</code></td><td>Document number †</td><td>varchar (25)</td></tr>
-<tr><td><code>SPECODE</code></td><td>Special code †</td><td>varchar (11)</td></tr>
-<tr><td><code>CYPHCODE</code></td><td>Authorization code †</td><td>varchar (11)</td></tr>
-<tr><td><code>WFSTATUS</code></td><td>Not in use †</td><td>int</td></tr>
-<tr><td><code>PRINTCNT</code></td><td>Number of times printed †</td><td>smallint</td></tr>
-<tr><td><code>PROJECTREF</code></td><td>Project reference †</td><td>int</td></tr>
+<tr><td><code>BOMLEVEL</code></td><td>Product BOM level</td><td>smallint</td></tr>
+<tr><td><code>REVREF</code></td><td>Product BOM revision reference</td><td>int</td></tr>
+<tr><td><code>QUEUETIME</code></td><td>Queue time</td><td>int</td></tr>
+<tr><td><code>RUNBATCH</code></td><td>Operation batch</td><td>float</td></tr>
+<tr><td><code>MOVEBATCH</code></td><td>Transfer batch</td><td>float</td></tr>
+<tr><td><code>MOVETIME</code></td><td>Transfer time</td><td>int</td></tr>
+<tr><td><code>INSPTIME</code></td><td>Inspection time</td><td>int</td></tr>
+<tr><td><code>HEADTIME</code></td><td>Waiting time before the operation</td><td>int</td></tr>
+<tr><td><code>TAILTIME</code></td><td>Waiting time after the operation</td><td>int</td></tr>
+<tr><td><code>PLNDURATION</code></td><td>Planned duration</td><td>float</td></tr>
+<tr><td><code>STDMATERIALRPCOST</code></td><td>RC standard material cost</td><td>float</td></tr>
+<tr><td><code>STDEQUIPTRPCOST</code></td><td>RC standard tool cost</td><td>float</td></tr>
+<tr><td><code>STDWSRPCOST</code></td><td>RC standard workstation cost</td><td>float</td></tr>
+<tr><td><code>STDLABORRPCOST</code></td><td>RC standard labor cost</td><td>float</td></tr>
+<tr><td><code>STDOVERHRPCOST</code></td><td>RC standard overhead share</td><td>float</td></tr>
+<tr><td><code>STDTOTALRPCOST</code></td><td>RC standard total cost</td><td>float</td></tr>
+<tr><td><code>ACTMATERIALRPCOST</code></td><td>Reporting currency actual material cost</td><td>float</td></tr>
+<tr><td><code>ACTEQUIPTRPCOST</code></td><td>Reporting currency actual tool cost</td><td>float</td></tr>
+<tr><td><code>ACTWSRPCOST</code></td><td>Reporting currency actual warehouse cost</td><td>float</td></tr>
+<tr><td><code>ACTLABORRPCOST</code></td><td>Reporting currency actual labor cost</td><td>float</td></tr>
+<tr><td><code>ACTOVERHRPCOST</code></td><td>Reporting currency actual overhead share</td><td>float</td></tr>
+<tr><td><code>ACTTOTALRPCOST</code></td><td>Reporting currency actual total cost</td><td>float</td></tr>
+<tr><td><code>STDOVHDFORMULA</code></td><td>Standard overhead formula</td><td>varchar (121)</td></tr>
+<tr><td><code>STDOVHDRPFORMULA</code></td><td>RC standard overhead formula</td><td>varchar (121)</td></tr>
+<tr><td><code>ACTOVHDFORMULA</code></td><td>Actual overhead formula</td><td>varchar (121)</td></tr>
+<tr><td><code>ACTOVHDRPFORMULA</code></td><td>Reporting currency actual overhead formula</td><td>varchar (121)</td></tr>
+<tr><td><code>ITEMREF</code></td><td>Material card reference</td><td>int</td></tr>
+<tr><td><code>OPWSBEGDATE</code></td><td>Workstation start date</td><td>datetime</td></tr>
+<tr><td><code>BOMMASTERREF</code></td><td>Product BOM reference</td><td>int</td></tr>
+<tr><td><code>STPDURATION</code></td><td>Downtime</td><td>float</td></tr>
+<tr><td><code>STPCOSTDURATION</code></td><td>Downtime</td><td>float</td></tr>
+<tr><td><code>DOCODE</code></td><td>Document number</td><td>varchar (25)</td></tr>
+<tr><td><code>SPECODE</code></td><td>Special code</td><td>varchar (11)</td></tr>
+<tr><td><code>CYPHCODE</code></td><td>Authorization code</td><td>varchar (11)</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Not in use</td><td>int</td></tr>
+<tr><td><code>PRINTCNT</code></td><td>Number of times printed</td><td>smallint</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Project reference</td><td>int</td></tr>
+<tr><td><code>VARIANTREF</code></td><td>Variant reference</td><td>int</td></tr>
+<tr><td><code>UFRSMATERIALCOST</code></td><td>IFRS material cost</td><td>float</td></tr>
+<tr><td><code>UFRSEQUIPTCOST</code></td><td>IFRS tool cost</td><td>float</td></tr>
+<tr><td><code>UFRSWSCOST</code></td><td>IFRS workstation cost</td><td>float</td></tr>
+<tr><td><code>UFRSLABORCOST</code></td><td>IFRS labor cost</td><td>float</td></tr>
+<tr><td><code>UFRSOVERHCOST</code></td><td>IFRS overhead share</td><td>float</td></tr>
+<tr><td><code>UFRSTOTALCOST</code></td><td>IFRS total cost</td><td>float</td></tr>
+<tr><td><code>UFRSMATERIALRPCOST</code></td><td>IFRS material cost in reporting currency</td><td>float</td></tr>
+<tr><td><code>UFRSEQUIPTRPCOST</code></td><td>IFRS tool cost in reporting currency</td><td>float</td></tr>
+<tr><td><code>UFRSWSRPCOST</code></td><td>IFRS workstation cost in reporting currency</td><td>float</td></tr>
+<tr><td><code>UFRSLABORRPCOST</code></td><td>IFRS labor cost in reporting currency</td><td>float</td></tr>
+<tr><td><code>UFRSOVERHRPCOST</code></td><td>IFRS overhead share in reporting currency</td><td>float</td></tr>
+<tr><td><code>UFRSTOTALRPCOST</code></td><td>IFRS total cost in reporting currency</td><td>float</td></tr>
+<tr><td><code>STDOVERHCOSTG1 … STDOVERHCOSTG10</code></td><td>Standard overhead share (10 fields)</td><td>float</td></tr>
+<tr><td><code>STDOVERHRPCOSTG1 … STDOVERHRPCOSTG10</code></td><td>Standard overhead share (reporting currency) (10 fields)</td><td>float</td></tr>
+<tr><td><code>CLIENTREF</code></td><td>Customer/vendor account reference</td><td>int</td></tr>
+<tr><td><code>REWORK</code></td><td>Rework possible</td><td>smallint</td></tr>
+<tr><td><code>PRINTDATE</code></td><td>Print date</td><td>datetime</td></tr>
 </tbody></table>
-<p>System fields: <code>SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<p>System fields: <code>SITEID, RECSTATUS, ORGLOGICREF, GUID</code></p>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>PRODORDREF</code></td><td><a href="LG_XXX_PRODORD.html"><code>LG_XXX_PRODORD</code></a></td><td></td></tr>

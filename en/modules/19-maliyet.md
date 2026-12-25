@@ -5,15 +5,15 @@
 | Table | Description |
 |---|---|
 | [`LG_XXX_XX_PRDCOST`](#lg_xxx_xx_prdcost) | Cost period closing records |
-| [`LG_XXX_XX_STLINECOST`](#lg_xxx_xx_stlinecost) | Cost components of material transactions * |
+| [`LG_XXX_XX_STLINECOST`](#lg_xxx_xx_stlinecost) | Cost components of material transactions |
 | [`LG_XXX_STDCOST`](#lg_xxx_stdcost) | Standard costs of resources |
 | [`LG_XXX_STDCOSTPERIOD`](#lg_xxx_stdcostperiod) | Standard cost periods |
 | [`LG_XXX_STDUNITCOST`](#lg_xxx_stdunitcost) | Standard unit costs |
 | [`LG_XXX_STDBOMCOST`](#lg_xxx_stdbomcost) | Standard BOM costs |
-| [`LG_XXX_DISPLINECOST`](#lg_xxx_displinecost) | Work order costs * |
-| [`LG_XXX_XX_COSTDISTFC`](#lg_xxx_xx_costdistfc) | Cost distribution slips * |
-| [`LG_XXX_XX_COSTDISTLN`](#lg_xxx_xx_costdistln) | Cost distribution lines * |
-| [`LG_XXX_XX_COSTDISTPEG`](#lg_xxx_xx_costdistpeg) | Transaction links of distributed costs * |
+| [`LG_XXX_DISPLINECOST`](#lg_xxx_displinecost) | Work order costs |
+| [`LG_XXX_XX_COSTDISTFC`](#lg_xxx_xx_costdistfc) | Cost distribution slips |
+| [`LG_XXX_XX_COSTDISTLN`](#lg_xxx_xx_costdistln) | Cost distribution lines |
+| [`LG_XXX_XX_COSTDISTPEG`](#lg_xxx_xx_costdistpeg) | Transaction links of distributed costs |
 | [`LG_XXX_UCOSTCONTROL`](#lg_xxx_ucostcontrol) | Cost control definitions * |
 | [`LG_XXX_OVERHEADS`](#lg_xxx_overheads) | Overhead cards |
 | [`LG_XXX_OVRHDACCREF`](#lg_xxx_ovrhdaccref) | Links between overheads and G/L accounts |
@@ -29,7 +29,7 @@
 | [`LG_XXX_XX_REFLECTASGN`](#lg_xxx_xx_reflectasgn) | Links between reflections and G/L slips |
 | [`LG_XXX_AVGCURRS`](#lg_xxx_avgcurrs) | Period average exchange rates |
 | [`LG_XXX_FAANNCOST`](#lg_xxx_faanncost) | Annual costs of fixed assets |
-| [`LG_XXX_XX_STLNINFCOEF`](#lg_xxx_xx_stlninfcoef) | Inflation adjustment coefficients of material transactions * |
+| [`LG_XXX_XX_STLNINFCOEF`](#lg_xxx_xx_stlninfcoef) | Inflation adjustment coefficients of material transactions |
 | [`LG_XXX_ROFMMAIN`](#lg_xxx_rofmmain) | Non-real financing cost (ROFM) headers * |
 | [`LG_XXX_ROFMSUB`](#lg_xxx_rofmsub) | Non-real financing cost (ROFM) lines * |
 
@@ -57,10 +57,11 @@ Cost period closing records
 | `TOTDIFFVAL` | float |  | Price difference quantity |
 | `TOTDIFFCURR` | float |  | RC price difference amount |
 | `MAINUNITREF` | int |  | Main unit reference |
-| `TOTATAXVAL` | float |  | Additional tax total † |
-| `TOTATAXCURR` | float |  | Additional tax total (reporting currency) † |
-| `TOTINF` | float |  | Total inflation value † |
-| `TOTDIFFINF` | float |  | Total price difference index value † |
+| `TOTATAXVAL` | float |  | Additional tax total |
+| `TOTATAXCURR` | float |  | Additional tax total (reporting currency) |
+| `TOTINF` | float |  | Total inflation value |
+| `TOTDIFFINF` | float |  | Total price difference index value |
+| `VARIANTREF` | int |  | Variant reference |
 
 **Related tables**
 
@@ -73,7 +74,7 @@ Cost period closing records
 
 ## LG_XXX_XX_STLINECOST
 
-Cost components of material transactions *
+Cost components of material transactions
 
 **Fields**
 
@@ -206,12 +207,12 @@ Standard BOM costs
 | `STDUNITCOSTTRCURR` | float |  | Standard unit cost (TC) |
 | `STDUNITCOSTREPCURR` | float |  | Standard unit cost (RC) |
 | `VARIANTREF` | int |  | Variant reference |
-| `STDOVHDCOSTLOCAL2 … STDOVHDCOSTLOCAL10` | float |  | Standard overhead (local currency) * (9 fields) |
-| `STDOVHDCOSTTRCURR2 … STDOVHDCOSTTRCURR10` | float |  | Standard overhead (transaction currency) * (9 fields) |
-| `STDOVHDCOSTREPCURR2 … STDOVHDCOSTREPCURR10` | float |  | Standard overhead (RC) * (9 fields) |
-| `OVHDCOSTFORMULA2 … OVHDCOSTFORMULA10` | varchar |  | Overhead cost formula * (9 fields) |
-| `OVHDCOSTREPFORMULA2 … OVHDCOSTREPFORMULA10` | varchar |  | Overhead cost formula (RC) * (9 fields) |
-| `BOMTYPE` | smallint |  | BOM type * |
+| `STDOVHDCOSTLOCAL2 … STDOVHDCOSTLOCAL10` | float |  | Standard overhead (local currency) (9 fields) |
+| `STDOVHDCOSTTRCURR2 … STDOVHDCOSTTRCURR10` | float |  | Standard overhead (transaction currency) (9 fields) |
+| `STDOVHDCOSTREPCURR2 … STDOVHDCOSTREPCURR10` | float |  | Standard overhead (RC) (9 fields) |
+| `OVHDCOSTFORMULA2 … OVHDCOSTFORMULA10` | varchar |  | Overhead cost formula (9 fields) |
+| `OVHDCOSTREPFORMULA2 … OVHDCOSTREPFORMULA10` | varchar |  | Overhead cost formula (RC) (9 fields) |
+| `BOMTYPE` | smallint |  | BOM type |
 | `AMOUNT` | float |  | Quantity/amount |
 | `UOMREF` | int |  | Unit reference |
 
@@ -228,7 +229,7 @@ System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
 ## LG_XXX_DISPLINECOST
 
-Work order costs *
+Work order costs
 
 **Fields**
 
@@ -239,24 +240,24 @@ Work order costs *
 | `DISPLINEREF` | int |  | Work order reference |
 | `PRDREF` | int |  | Period reference * |
 | `COSTTYPE` | smallint |  | Cost type * |
-| `MATERIALCOST` | float |  | Material cost * |
-| `EQUIPTCOST` | float |  | Equipment cost * |
-| `WSCOST` | float |  | Workstation cost * |
-| `LABORCOST` | float |  | Labor cost * |
-| `OVERHCOST` | float |  | Overhead cost * |
-| `TOTALCOST` | float |  | Total cost * |
-| `MATERIALRPCOST` | float |  | Material cost (RC) * |
-| `EQUIPTRPCOST` | float |  | Equipment cost (RC) * |
-| `WSRPCOST` | float |  | Workstation cost (RC) * |
-| `LABORRPCOST` | float |  | Labor cost (RC) * |
-| `OVERHRPCOST` | float |  | Overhead cost (RC) * |
-| `TOTALRPCOST` | float |  | Total cost (RC) * |
-| `OVERHCOSTG1 … OVERHCOSTG10` | float |  | Overhead cost, group * (10 fields) |
-| `OVERHRPCOSTG1 … OVERHRPCOSTG10` | float |  | Overhead cost, group (RC) * (10 fields) |
+| `MATERIALCOST` | float |  | Material cost |
+| `EQUIPTCOST` | float |  | Equipment cost |
+| `WSCOST` | float |  | Workstation cost |
+| `LABORCOST` | float |  | Labor cost |
+| `OVERHCOST` | float |  | Overhead cost |
+| `TOTALCOST` | float |  | Total cost |
+| `MATERIALRPCOST` | float |  | Material cost (RC) |
+| `EQUIPTRPCOST` | float |  | Equipment cost (RC) |
+| `WSRPCOST` | float |  | Workstation cost (RC) |
+| `LABORRPCOST` | float |  | Labor cost (RC) |
+| `OVERHRPCOST` | float |  | Overhead cost (RC) |
+| `TOTALRPCOST` | float |  | Total cost (RC) |
+| `OVERHCOSTG1 … OVERHCOSTG10` | float |  | Overhead cost, group (10 fields) |
+| `OVERHRPCOSTG1 … OVERHRPCOSTG10` | float |  | Overhead cost, group (RC) (10 fields) |
 
 ## LG_XXX_XX_COSTDISTFC
 
-Cost distribution slips *
+Cost distribution slips
 
 **Fields**
 
@@ -278,15 +279,15 @@ Cost distribution slips *
 | `APPROVEDATE` | datetime |  | Lock/approval date |
 | `TRCODE` | smallint |  | Transaction type |
 | `GUID` | varchar |  | Unique record identifier (GUID) |
-| `PARENTFCTYPE` | smallint |  | Parent slip type * |
-| `PARENTFCREF` | int |  | Parent slip reference * |
+| `PARENTFCTYPE` | smallint |  | Parent slip type |
+| `PARENTFCREF` | int |  | Parent slip reference |
 | `PROJECTREF` | int |  | Project reference |
 
 System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF`
 
 ## LG_XXX_XX_COSTDISTLN
 
-Cost distribution lines *
+Cost distribution lines
 
 **Fields**
 
@@ -296,7 +297,7 @@ Cost distribution lines *
 | `SRVREF` | int |  | Service card reference |
 | `DATE_` | datetime |  | Date |
 | `FTIME` | int |  | Time |
-| `COSTDISTFCREF` | int |  | Cost distribution slip reference * |
+| `COSTDISTFCREF` | int |  | Cost distribution slip reference |
 | `SRVFICHEREF` | int |  | Service slip reference * |
 | `SRVTRANSREF` | int |  | Material transaction reference |
 | `LINENR` | smallint |  | Line number |
@@ -306,22 +307,22 @@ Cost distribution lines *
 | `SRVCENTERREF` | int |  | Cost center reference |
 | `WFSTATUS` | int |  | Workflow status |
 | `TRCODE` | smallint |  | Transaction type |
-| `DISTTOTALUFRS` | float |  | Total distributed (IFRS) * |
+| `DISTTOTALUFRS` | float |  | Total distributed (IFRS) |
 | `FICHETYPE` | smallint |  | Slip type |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
 ## LG_XXX_XX_COSTDISTPEG
 
-Transaction links of distributed costs *
+Transaction links of distributed costs
 
 **Fields**
 
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
-| `COSTDISTFCREF` | int |  | Cost distribution slip reference * |
-| `COSTDISTLNREF` | int |  | Cost distribution line reference * |
+| `COSTDISTFCREF` | int |  | Cost distribution slip reference |
+| `COSTDISTLNREF` | int |  | Cost distribution line reference |
 | `SRVFICHEREF` | int |  | Service slip reference * |
 | `SRVTRANSREF` | int |  | Material transaction reference |
 | `INVOICEREF` | int |  | Invoice reference |
@@ -346,9 +347,9 @@ Transaction links of distributed costs *
 | `RECVSTTRANSREF` | int |  | Reference of the material transaction receiving the distribution * |
 | `VARIANTREF` | int |  | Variant reference |
 | `TRCODE` | smallint |  | Transaction type |
-| `ADDEXPENSEUFRS` | float |  | Distributed expense (IFRS) * |
-| `ADDRPEXPENSEUFRS` | float |  | Distributed expense (IFRS, RC) * |
-| `DISTTOTALUFRS` | float |  | Total distributed (IFRS) * |
+| `ADDEXPENSEUFRS` | float |  | Distributed expense (IFRS) |
+| `ADDRPEXPENSEUFRS` | float |  | Distributed expense (IFRS, RC) |
+| `DISTTOTALUFRS` | float |  | Total distributed (IFRS) |
 | `PRDCOSTTRREF` | int |  | Production cost transaction reference * |
 | `TRANTYPE` | smallint |  | Type |
 
@@ -370,7 +371,7 @@ Cost control definitions *
 | `SUCCESSTYPE` | smallint |  | Success status * |
 | `ACTIONTYPE` | smallint |  | Transaction |
 | `ACTIVE` | smallint |  | Usage status (0: In use, 1: Not in use) |
-| `LDATA` | image |  | Binary data content * |
+| `LDATA` | image |  | Binary data content |
 
 ## LG_XXX_OVERHEADS
 
@@ -451,8 +452,8 @@ Overhead locations
 | `WFSTATUS` | int |  | Not in use |
 | `PRINTCNT` | smallint |  | Number of printed copies |
 | `GUID` | varchar |  | Unique record identifier (GUID) |
-| `PRINTDATE` | datetime |  | Print date * |
-| `EXPCENTERSPECODE` | varchar |  | Cost center special code * |
+| `PRINTDATE` | datetime |  | Print date |
+| `EXPCENTERSPECODE` | varchar |  | Cost center special code |
 | `EXPBRANCH` | smallint |  | Expense division * |
 
 System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF`
@@ -575,7 +576,7 @@ Actual overhead loads
 | `LOADRATE` | float |  | Load rate |
 | `ACCOUNTED` | smallint |  | Posted to G/L |
 | `TYP` | smallint |  | Type |
-| `EXPCENTERSPECODE` | varchar |  | Cost center special code * |
+| `EXPCENTERSPECODE` | varchar |  | Cost center special code |
 | `EXPBRANCH` | smallint |  | Expense division * |
 
 **Related tables**
@@ -753,7 +754,7 @@ Annual costs of fixed assets
 
 ## LG_XXX_XX_STLNINFCOEF
 
-Inflation adjustment coefficients of material transactions *
+Inflation adjustment coefficients of material transactions
 
 **Fields**
 
@@ -777,7 +778,7 @@ Non-real financing cost (ROFM) headers *
 | `LOGICALREF` | int |  | Record number |
 | `YEAR_` | smallint |  | Year |
 | `MONTH_` | smallint |  | Month |
-| `GENEXP` | varchar |  | General description * |
+| `GENEXP` | varchar |  | General description |
 
 System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC`
 

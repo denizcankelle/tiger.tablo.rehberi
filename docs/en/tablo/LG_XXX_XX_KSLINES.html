@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LG_XXX_XX_KSLINES table: Cash desk transactions | Logo Tiger</title>
-<meta name="description" content="Logo Tiger table LG_XXX_XX_KSLINES: Cash desk transactions. Descriptions and types of its 58 fields: LOGICALREF, CARDREF, VCARDREF, TRANSREF, ACCREF, CENTERREF.">
+<meta name="description" content="Logo Tiger table LG_XXX_XX_KSLINES: Cash desk transactions. Descriptions and types of its 105 fields: LOGICALREF, CARDREF, VCARDREF, TRANSREF, ACCREF, CENTERREF.">
 <link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_KSLINES.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_KSLINES.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_KSLINES.html">
@@ -57,29 +57,76 @@
 <tr><td><code>LINEEXCTYP</code></td><td>Currency type (line)</td><td>smallint</td></tr>
 <tr><td><code>TRADINGGRP</code></td><td>Trading group</td><td>varchar (17)</td></tr>
 <tr><td><code>TEXTINC</code></td><td>Has a detailed description (1: Yes, 0: No)</td><td>smallint</td></tr>
-<tr><td><code>WFSTATUS</code></td><td>Not in use †</td><td>int</td></tr>
-<tr><td><code>GPOPTYPE</code></td><td>Expense voucher service type (0: Material, 1: Service) †</td><td>smallint</td></tr>
-<tr><td><code>GPINCOMETACRAT</code></td><td>Expense voucher withholding tax rate †</td><td>float</td></tr>
-<tr><td><code>GPFUNDSHARERAT</code></td><td>Expense voucher fund share rate †</td><td>float</td></tr>
-<tr><td><code>GPPLATE</code></td><td>Expense voucher †</td><td>varchar (17)</td></tr>
-<tr><td><code>GPTAXACC</code></td><td>Expense voucher withholding tax G/L account reference †</td><td>int</td></tr>
-<tr><td><code>GPFUNDACC</code></td><td>Expense voucher fund share G/L account reference †</td><td>int</td></tr>
-<tr><td><code>GPADDR</code></td><td>Expense voucher address †</td><td>varchar (51)</td></tr>
-<tr><td><code>SMMVATRATE</code></td><td>Self-employment receipt VAT rate †</td><td>float</td></tr>
-<tr><td><code>SMMVATACREF</code></td><td>Self-employment receipt VAT G/L account reference †</td><td>int</td></tr>
-<tr><td><code>SMMVATCENTREF</code></td><td>Self-employment receipt VAT cost center reference †</td><td>int</td></tr>
-<tr><td><code>SMMDOCODE</code></td><td>Self-employment receipt document number †</td><td>varchar (9)</td></tr>
-<tr><td><code>INFIDX</code></td><td>Inflation index †</td><td>float</td></tr>
-<tr><td><code>TRANGRPNO</code></td><td>Transaction group no. †</td><td>varchar (9)</td></tr>
-<tr><td><code>TRANGRPLINENO</code></td><td>Transaction group line no. †</td><td>smallint</td></tr>
-<tr><td><code>ORGLOGOID</code></td><td>Data center †</td><td>varchar (25)</td></tr>
-<tr><td><code>VATINC</code></td><td>VAT included / excluded †</td><td>smallint</td></tr>
-<tr><td><code>VATRAT</code></td><td>VAT rate †</td><td>float</td></tr>
-<tr><td><code>VATACCREF</code></td><td>VAT G/L account reference †</td><td>int</td></tr>
-<tr><td><code>VATTOT</code></td><td>VAT amount †</td><td>float</td></tr>
-<tr><td><code>PROJECTREF</code></td><td>Project reference †</td><td>int</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Not in use</td><td>int</td></tr>
+<tr><td><code>GPOPTYPE</code></td><td>Expense voucher service type (0: Material, 1: Service)</td><td>smallint</td></tr>
+<tr><td><code>GPINCOMETACRAT</code></td><td>Expense voucher withholding tax rate</td><td>float</td></tr>
+<tr><td><code>GPFUNDSHARERAT</code></td><td>Expense voucher fund share rate</td><td>float</td></tr>
+<tr><td><code>GPPLATE</code></td><td>Expense voucher</td><td>varchar (17)</td></tr>
+<tr><td><code>GPTAXACC</code></td><td>Expense voucher withholding tax G/L account reference</td><td>int</td></tr>
+<tr><td><code>GPFUNDACC</code></td><td>Expense voucher fund share G/L account reference</td><td>int</td></tr>
+<tr><td><code>GPADDR</code></td><td>Expense voucher address</td><td>varchar (51)</td></tr>
+<tr><td><code>SMMVATRATE</code></td><td>Self-employment receipt VAT rate</td><td>float</td></tr>
+<tr><td><code>SMMVATACREF</code></td><td>Self-employment receipt VAT G/L account reference</td><td>int</td></tr>
+<tr><td><code>SMMVATCENTREF</code></td><td>Self-employment receipt VAT cost center reference</td><td>int</td></tr>
+<tr><td><code>SMMDOCODE</code></td><td>Self-employment receipt document number</td><td>varchar (9)</td></tr>
+<tr><td><code>INFIDX</code></td><td>Inflation index</td><td>float</td></tr>
+<tr><td><code>TRANGRPNO</code></td><td>Transaction group no.</td><td>varchar (9)</td></tr>
+<tr><td><code>TRANGRPLINENO</code></td><td>Transaction group line no.</td><td>smallint</td></tr>
+<tr><td><code>ORGLOGOID</code></td><td>Data center</td><td>varchar (25)</td></tr>
+<tr><td><code>VATINC</code></td><td>VAT included / excluded</td><td>smallint</td></tr>
+<tr><td><code>VATRAT</code></td><td>VAT rate</td><td>float</td></tr>
+<tr><td><code>VATACCREF</code></td><td>VAT G/L account reference</td><td>int</td></tr>
+<tr><td><code>VATTOT</code></td><td>VAT amount</td><td>float</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Project reference</td><td>int</td></tr>
+<tr><td><code>CSTRANSREF</code></td><td>Cheque/promissory note transaction reference</td><td>int</td></tr>
+<tr><td><code>STATUS</code></td><td>Status</td><td>smallint</td></tr>
+<tr><td><code>WFLOWCRDREF</code></td><td>Workflow card reference</td><td>int</td></tr>
+<tr><td><code>AFFECTCOLLATRL</code></td><td>Affects collateral risk</td><td>smallint</td></tr>
+<tr><td><code>GRPFIRMTRANS</code></td><td>Intercompany (group company) transaction</td><td>smallint</td></tr>
+<tr><td><code>TRANNO</code></td><td>Transaction number</td><td>varchar (17)</td></tr>
+<tr><td><code>DOCODE</code></td><td>Document number</td><td>varchar (33)</td></tr>
+<tr><td><code>AFFECTRISK</code></td><td>Affects risk</td><td>smallint</td></tr>
+<tr><td><code>REFLECTED</code></td><td>Reflected</td><td>smallint</td></tr>
+<tr><td><code>REFLACCFICHEREF</code></td><td>Reflection accounting voucher reference</td><td>int</td></tr>
+<tr><td><code>CANCELLEDREFLACC</code></td><td>Reflection accounting posting cancelled</td><td>smallint</td></tr>
+<tr><td><code>TAXNR</code></td><td>Tax number</td><td>varchar (12)</td></tr>
+<tr><td><code>APPROVE</code></td><td>Approval status</td><td>smallint</td></tr>
+<tr><td><code>APPROVEDATE</code></td><td>Approval date</td><td>datetime</td></tr>
+<tr><td><code>TCKNO</code></td><td>Turkish national ID number</td><td>varchar (12)</td></tr>
+<tr><td><code>ISPERSCOMP</code></td><td>Sole proprietorship</td><td>smallint</td></tr>
+<tr><td><code>EXIMFILEREF</code></td><td>Import/export file reference</td><td>int</td></tr>
+<tr><td><code>SALESMANREF</code></td><td>Salesperson reference</td><td>int</td></tr>
+<tr><td><code>DOCDATE</code></td><td>Document date</td><td>datetime</td></tr>
+<tr><td><code>OFFERREF</code></td><td>Quotation reference</td><td>int</td></tr>
+<tr><td><code>EMFLINEREF</code></td><td>Accounting voucher line reference</td><td>int</td></tr>
+<tr><td><code>CANDEDUCT</code></td><td>Withholding applicable</td><td>smallint</td></tr>
+<tr><td><code>DEDUCTIONPART1</code></td><td>Withholding rate (numerator)</td><td>smallint</td></tr>
+<tr><td><code>DEDUCTIONPART2</code></td><td>Withholding rate (denominator)</td><td>smallint</td></tr>
+<tr><td><code>UNDERDEDUCTLIMIT</code></td><td>Below the VAT withholding limit</td><td>smallint</td></tr>
+<tr><td><code>VATDEDUCTRATE</code></td><td>VAT withholding rate</td><td>float</td></tr>
+<tr><td><code>VATDEDUCTACCREF</code></td><td>Withholding VAT GL account reference</td><td>int</td></tr>
+<tr><td><code>VATDEDUCTCENREF</code></td><td>Withholding VAT cost center reference</td><td>int</td></tr>
+<tr><td><code>CLTRCURR</code></td><td>Account transaction currency</td><td>smallint</td></tr>
+<tr><td><code>CLTRRATE</code></td><td>Account transaction currency rate</td><td>float</td></tr>
+<tr><td><code>CLTRNET</code></td><td>Net amount in account transaction currency</td><td>float</td></tr>
+<tr><td><code>BRUTAMOUNT</code></td><td>Gross amount</td><td>float</td></tr>
+<tr><td><code>NETAMOUNT</code></td><td>Net amount</td><td>float</td></tr>
+<tr><td><code>BRUTAMOUNTTR</code></td><td>Gross amount (transaction currency)</td><td>float</td></tr>
+<tr><td><code>NETAMOUNTTR</code></td><td>Net amount in transaction currency</td><td>float</td></tr>
+<tr><td><code>BRUTAMOUNTREP</code></td><td>Gross amount (reporting currency)</td><td>float</td></tr>
+<tr><td><code>NETAMOUNTREP</code></td><td>Net amount in reporting currency</td><td>float</td></tr>
+<tr><td><code>SMMSERIALCODE</code></td><td>Self-employment receipt serial code</td><td>varchar (17)</td></tr>
+<tr><td><code>CASHACCREF</code></td><td>Cash desk G/L account reference</td><td>int</td></tr>
+<tr><td><code>CASHCENREF</code></td><td>Cash desk cost center reference</td><td>int</td></tr>
+<tr><td><code>PRINTDATE</code></td><td>Print date</td><td>datetime</td></tr>
+<tr><td><code>AFFECTCOST</code></td><td>Affects cost</td><td>smallint</td></tr>
+<tr><td><code>CUSTTITLE2</code></td><td>Title (second line)</td><td>varchar (51)</td></tr>
+<tr><td><code>EINVOICE</code></td><td>E-Invoice</td><td>smallint</td></tr>
+<tr><td><code>DEDUCTCODE</code></td><td>VAT withholding code</td><td>varchar (11)</td></tr>
+<tr><td><code>TIME_</code></td><td>Time</td><td>int</td></tr>
+<tr><td><code>ELECTDOC</code></td><td>Electronic document</td><td>smallint</td></tr>
 </tbody></table>
-<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREATEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, CAPIBLOCK_CREADEDDATE, RECSTATUS</code></p>
+<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREATEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, CAPIBLOCK_CREADEDDATE, RECSTATUS, GUID</code></p>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>CARDREF</code></td><td><a href="LG_XXX_KSCARD.html"><code>LG_XXX_KSCARD</code></a></td><td></td></tr>

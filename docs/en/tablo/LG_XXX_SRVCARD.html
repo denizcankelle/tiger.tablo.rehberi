@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LG_XXX_SRVCARD table: Cards for services received and services provided | Logo Tiger</title>
-<meta name="description" content="Logo Tiger table LG_XXX_SRVCARD: Cards for services received and services provided. Descriptions and types of its 14 fields: LOGICALREF, ACTIVE, CARDTYPE, CODE, DEFINITION_, SPECODE.">
+<meta name="description" content="Logo Tiger table LG_XXX_SRVCARD: Cards for services received and services provided. Descriptions and types of its 33 fields: LOGICALREF, ACTIVE, CARDTYPE, CODE, DEFINITION_, SPECODE.">
 <link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_SRVCARD.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_SRVCARD.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_SRVCARD.html">
@@ -31,9 +31,28 @@
 <tr><td><code>EXTENREF</code></td><td>File extension reference</td><td>int</td></tr>
 <tr><td><code>PAYMENTREF</code></td><td>Payment plan reference PAYPLANS</td><td>int</td></tr>
 <tr><td><code>UNITSETREF</code></td><td>Unit set record reference UNITSETF</td><td>int</td></tr>
-<tr><td><code>WFSTATUS</code></td><td>Not in use †</td><td>int</td></tr>
-<tr><td><code>RETURNVAT</code></td><td>Sales VAT rate †</td><td>float</td></tr>
-<tr><td><code>IMPORTEXPNS</code></td><td>Import expenses †</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Not in use</td><td>int</td></tr>
+<tr><td><code>RETURNVAT</code></td><td>Sales VAT rate</td><td>float</td></tr>
+<tr><td><code>IMPORTEXPNS</code></td><td>Import expenses</td><td>smallint</td></tr>
+<tr><td><code>AFFECTCOST</code></td><td>Affects cost</td><td>smallint</td></tr>
+<tr><td><code>ADDTAXREF</code></td><td>Additional tax reference</td><td>int</td></tr>
+<tr><td><code>DISTTYPE</code></td><td>Distribution type</td><td>smallint</td></tr>
+<tr><td><code>EXTACCESSFLAGS</code></td><td>External access options (e-business, point of sale)</td><td>int</td></tr>
+<tr><td><code>CANDEDUCT</code></td><td>Withholding applicable</td><td>smallint</td></tr>
+<tr><td><code>DEDUCTIONPART1</code></td><td>Withholding rate (numerator)</td><td>smallint</td></tr>
+<tr><td><code>DEDUCTIONPART2</code></td><td>Withholding rate (denominator)</td><td>smallint</td></tr>
+<tr><td><code>EXEMPTFROMTAXDECL</code></td><td>Exempt from tax declaration</td><td>smallint</td></tr>
+<tr><td><code>DEDUCTCODE</code></td><td>VAT withholding code</td><td>varchar (11)</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Project reference</td><td>int</td></tr>
+<tr><td><code>DEFINITION2</code></td><td>Description 2</td><td>varchar (201)</td></tr>
+<tr><td><code>PARENTSRVREF</code></td><td>Parent service card reference</td><td>int</td></tr>
+<tr><td><code>SPECODE2 … SPECODE5</code></td><td>Special code (4 fields)</td><td>varchar (11)</td></tr>
+<tr><td><code>MULTIADDTAX</code></td><td>Multiple additional taxes</td><td>smallint</td></tr>
+<tr><td><code>GTIPCODE</code></td><td>Customs tariff (GTIP) code</td><td>varchar (25)</td></tr>
+<tr><td><code>CPACODE</code></td><td>CPA code</td><td>varchar (25)</td></tr>
+<tr><td><code>OPPOSESRVREF</code></td><td>Opposite service card reference</td><td>int</td></tr>
+<tr><td><code>TEXTINC</code></td><td>Has attached text</td><td>smallint</td></tr>
+<tr><td><code>TEXTINCENG</code></td><td>Has attached english text</td><td>smallint</td></tr>
 </tbody></table>
 <p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF</code></p>
 <h2>Related tables</h2>

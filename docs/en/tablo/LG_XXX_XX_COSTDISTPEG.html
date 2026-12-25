@@ -16,13 +16,13 @@
 <main>
 <nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m18">Costing and Overheads</a></nav>
 <h1><code>LG_XXX_XX_COSTDISTPEG</code> table</h1>
-<p>Transaction links of distributed costs *. Part of the Costing and Overheads module in the Logo Tiger database.</p>
+<p>Transaction links of distributed costs. Part of the Costing and Overheads module in the Logo Tiger database.</p>
 <p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LG_001_01_COSTDISTPEG</code>.</p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
-<tr><td><code>COSTDISTFCREF</code></td><td>Cost distribution slip reference *</td><td>int</td></tr>
-<tr><td><code>COSTDISTLNREF</code></td><td>Cost distribution line reference *</td><td>int</td></tr>
+<tr><td><code>COSTDISTFCREF</code></td><td>Cost distribution slip reference</td><td>int</td></tr>
+<tr><td><code>COSTDISTLNREF</code></td><td>Cost distribution line reference</td><td>int</td></tr>
 <tr><td><code>SRVFICHEREF</code></td><td>Service slip reference *</td><td>int</td></tr>
 <tr><td><code>SRVTRANSREF</code></td><td>Material transaction reference</td><td>int</td></tr>
 <tr><td><code>INVOICEREF</code></td><td>Invoice reference</td><td>int</td></tr>
@@ -47,9 +47,9 @@
 <tr><td><code>RECVSTTRANSREF</code></td><td>Reference of the material transaction receiving the distribution *</td><td>int</td></tr>
 <tr><td><code>VARIANTREF</code></td><td>Variant reference</td><td>int</td></tr>
 <tr><td><code>TRCODE</code></td><td>Transaction type</td><td>smallint</td></tr>
-<tr><td><code>ADDEXPENSEUFRS</code></td><td>Distributed expense (IFRS) *</td><td>float</td></tr>
-<tr><td><code>ADDRPEXPENSEUFRS</code></td><td>Distributed expense (IFRS, RC) *</td><td>float</td></tr>
-<tr><td><code>DISTTOTALUFRS</code></td><td>Total distributed (IFRS) *</td><td>float</td></tr>
+<tr><td><code>ADDEXPENSEUFRS</code></td><td>Distributed expense (IFRS)</td><td>float</td></tr>
+<tr><td><code>ADDRPEXPENSEUFRS</code></td><td>Distributed expense (IFRS, RC)</td><td>float</td></tr>
+<tr><td><code>DISTTOTALUFRS</code></td><td>Total distributed (IFRS)</td><td>float</td></tr>
 <tr><td><code>PRDCOSTTRREF</code></td><td>Production cost transaction reference *</td><td>int</td></tr>
 <tr><td><code>TRANTYPE</code></td><td>Type</td><td>smallint</td></tr>
 </tbody></table>

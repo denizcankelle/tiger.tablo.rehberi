@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LG_XXX_CLCARD table: Customer/vendor account cards | Logo Tiger</title>
-<meta name="description" content="Logo Tiger table LG_XXX_CLCARD: Customer/vendor account cards. Descriptions and types of its 106 fields: LOGICALREF, ACTIVE, CARDTYPE, CODE, DEFINITION_, SPECODE.">
+<meta name="description" content="Logo Tiger table LG_XXX_CLCARD: Customer/vendor account cards. Descriptions and types of its 211 fields: LOGICALREF, ACTIVE, CARDTYPE, CODE, DEFINITION_, SPECODE.">
 <link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_CLCARD.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_CLCARD.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_CLCARD.html">
@@ -57,77 +57,182 @@
 <tr><td><code>TEXTINC</code></td><td>Has a detailed description (0: No, 1: Yes)</td><td>smallint</td></tr>
 <tr><td><code>EDINO</code></td><td>Data transfer no.</td><td>varchar (25)</td></tr>
 <tr><td><code>TRADINGGRP</code></td><td>Trading group</td><td>varchar (17)</td></tr>
-<tr><td><code>PAYMENTPROC</code></td><td>Debt tracking (0: foreign currency (1: mixed)) †</td><td>smallint</td></tr>
-<tr><td><code>CRATEDIFFPROC</code></td><td>Unclear †</td><td>smallint</td></tr>
-<tr><td><code>WFSTATUS</code></td><td>Not in use †</td><td>int</td></tr>
-<tr><td><code>PPGROUPCODE</code></td><td>Payment plan group code †</td><td>varchar (11)</td></tr>
-<tr><td><code>PPGROUPREF</code></td><td>Payment plan group reference †</td><td>int</td></tr>
-<tr><td><code>TAXOFFCODE</code></td><td>Tax office code †</td><td>varchar (17)</td></tr>
-<tr><td><code>TOWNCODE</code></td><td>District code †</td><td>varchar (13)</td></tr>
-<tr><td><code>TOWN</code></td><td>District name †</td><td>varchar (51)</td></tr>
-<tr><td><code>DISTRICTCODE</code></td><td>Neighborhood code †</td><td>varchar (13)</td></tr>
-<tr><td><code>DISTRICT</code></td><td>Neighborhood name †</td><td>varchar (51)</td></tr>
-<tr><td><code>CITYCODE</code></td><td>City code †</td><td>varchar (13)</td></tr>
-<tr><td><code>COUNTRYCODE</code></td><td>Country code †</td><td>varchar (13)</td></tr>
-<tr><td><code>ORDSENDMETHOD</code></td><td>Order form sending method †</td><td>smallint</td></tr>
-<tr><td><code>ORDSENDEMAILADDR</code></td><td>Order form sending (e-mail address) †</td><td>varchar (31)</td></tr>
-<tr><td><code>ORDSENDFAXNR</code></td><td>Order form sending (fax number) †</td><td>varchar (16)</td></tr>
-<tr><td><code>DSPSENDMETHOD</code></td><td>Delivery note form sending method †</td><td>smallint</td></tr>
-<tr><td><code>DSPSENDEMAILADDR</code></td><td>Delivery note form sending (e-mail address) †</td><td>varchar (31)</td></tr>
-<tr><td><code>DSPSENDFAXNR</code></td><td>Delivery note form sending (fax number) †</td><td>varchar (16)</td></tr>
-<tr><td><code>INVSENDMETHOD</code></td><td>Invoice sending method †</td><td>smallint</td></tr>
-<tr><td><code>INVSENDEMAILADDR</code></td><td>Invoice sending (e-mail) †</td><td>varchar (31)</td></tr>
-<tr><td><code>INVSENDFAXNR</code></td><td>Invoice sending (fax) †</td><td>varchar (16)</td></tr>
-<tr><td><code>SUBSCRIBERSTAT</code></td><td>Subscriber status †</td><td>smallint</td></tr>
-<tr><td><code>SUBSCRIBEREXT</code></td><td>Additional subscriber information †</td><td>varchar (17)</td></tr>
-<tr><td><code>AUTOPAIDBANK</code></td><td>Automatic payment bank code †</td><td>varchar (25)</td></tr>
-<tr><td><code>PAYMENTTYPE</code></td><td>Payment type †</td><td>smallint</td></tr>
-<tr><td><code>LASTSENDREMLEV</code></td><td>Reminder level †</td><td>int</td></tr>
-<tr><td><code>EXTACCESSFLAGS</code></td><td>1: Accessible in e-business, 2: Accessible at points of sale †</td><td>int</td></tr>
-<tr><td><code>ORDSENDFORMAT</code></td><td>Order form sending format †</td><td>smallint</td></tr>
-<tr><td><code>DSPSENDFORMAT</code></td><td>Delivery note form sending format †</td><td>smallint</td></tr>
-<tr><td><code>INVSENDFORMAT</code></td><td>Invoice sending format †</td><td>smallint</td></tr>
-<tr><td><code>REMSENDFORMAT</code></td><td>Reminder form sending format †</td><td>smallint</td></tr>
-<tr><td><code>STORECREDITCARDNO</code></td><td>Store credit card no. †</td><td>varchar (17)</td></tr>
-<tr><td><code>CLORDFREQ</code></td><td>Order frequency (days) †</td><td>smallint</td></tr>
-<tr><td><code>ORDDAY</code></td><td>Order days †</td><td>smallint</td></tr>
-<tr><td><code>LOGOID</code></td><td>Logo ID †</td><td>varchar (25)</td></tr>
-<tr><td><code>LIDCONFIRMED</code></td><td>Should the Logo ID be approved? (Yes / No) †</td><td>smallint</td></tr>
-<tr><td><code>EXPREGNO</code></td><td>Export association plate number †</td><td>varchar (25)</td></tr>
-<tr><td><code>EXPDOCNO</code></td><td>Export document number †</td><td>varchar (25)</td></tr>
-<tr><td><code>EXPBUSTYPREF</code></td><td>Export port permit †</td><td>int</td></tr>
-<tr><td><code>INVPRINTCNT</code></td><td>Invoice print count †</td><td>smallint</td></tr>
-<tr><td><code>PIECEORDINFLICT</code></td><td>Partial order delivery †</td><td>smallint</td></tr>
-<tr><td><code>COLLECTINVOICING</code></td><td>Collective invoicing †</td><td>smallint</td></tr>
-<tr><td><code>EBUSDATASENDTYPE</code></td><td>E-business data sending information †</td><td>smallint</td></tr>
-<tr><td><code>INISTATUSFLAGS</code></td><td>Default value for bank slips and sales invoices †</td><td>int</td></tr>
-<tr><td><code>SLSORDERSTATUS</code></td><td>Sets the status given to order transactions received from the customer/vendor through LDX. †</td><td>smallint</td></tr>
-<tr><td><code>SLSORDERPRICE</code></td><td>Sets the status given to order transactions received from the customer/vendor through LDX. †</td><td>smallint</td></tr>
-<tr><td><code>LTRSENDMETHOD</code></td><td>Letter sending method †</td><td>smallint</td></tr>
-<tr><td><code>LTRSENDEMAILADDR</code></td><td>E-mail address †</td><td>varchar (31)</td></tr>
-<tr><td><code>LTRSENDFAXNR</code></td><td>Fax number †</td><td>varchar (16)</td></tr>
-<tr><td><code>LTRSENDFORMAT</code></td><td>Letter sending format †</td><td>smallint</td></tr>
-<tr><td><code>IMAGEINC</code></td><td>Image †</td><td>smallint</td></tr>
-<tr><td><code>CELLPHONE</code></td><td>Mobile phone no. †</td><td>pstring</td></tr>
-<tr><td><code>SAMEITEMCODEUSE</code></td><td>The same material codes will be used †</td><td>smallint</td></tr>
-<tr><td><code>STATECODE</code></td><td>State code †</td><td>varchar (13)</td></tr>
-<tr><td><code>STATENAME</code></td><td>State name †</td><td>varchar (41)</td></tr>
-<tr><td><code>WFLOWCRDREF</code></td><td>Workflow card reference †</td><td>int</td></tr>
-<tr><td><code>SPECODE2</code></td><td>Special code 2 ‡</td><td>varchar</td></tr>
-<tr><td><code>SPECODE3</code></td><td>Special code 3 ‡</td><td>varchar</td></tr>
-<tr><td><code>SPECODE4</code></td><td>Special code 4 ‡</td><td>varchar</td></tr>
-<tr><td><code>SPECODE5</code></td><td>Special code 5 ‡</td><td>varchar</td></tr>
-<tr><td><code>NAME</code></td><td>First name (sole proprietorship) ‡</td><td>varchar</td></tr>
-<tr><td><code>SURNAME</code></td><td>Last name (sole proprietorship) ‡</td><td>varchar</td></tr>
-<tr><td><code>TCKNO</code></td><td>Turkish national ID number ‡</td><td>varchar</td></tr>
-<tr><td><code>ISPERSCOMP</code></td><td>Sole proprietorship (0: No, 1: Yes; if yes, TCKNO is used instead of the tax number) ‡</td><td>smallint</td></tr>
-<tr><td><code>ACCEPTEINV</code></td><td>Registered e-invoice (e-Fatura) user (0: No, 1: Yes) ‡</td><td>smallint</td></tr>
-<tr><td><code>EMAILADDR2</code></td><td>E-mail address 2 ‡</td><td>varchar</td></tr>
-<tr><td><code>EMAILADDR3</code></td><td>E-mail address 3 ‡</td><td>varchar</td></tr>
-<tr><td><code>LONGITUDE</code></td><td>Longitude ‡</td><td>varchar</td></tr>
-<tr><td><code>LATITUTE</code></td><td>Latitude (the field name is spelled this way in the database too) ‡</td><td>varchar</td></tr>
+<tr><td><code>PAYMENTPROC</code></td><td>Debt tracking (0: foreign currency (1: mixed))</td><td>smallint</td></tr>
+<tr><td><code>CRATEDIFFPROC</code></td><td>Unclear</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Not in use</td><td>int</td></tr>
+<tr><td><code>PPGROUPCODE</code></td><td>Payment plan group code</td><td>varchar (11)</td></tr>
+<tr><td><code>PPGROUPREF</code></td><td>Payment plan group reference</td><td>int</td></tr>
+<tr><td><code>TAXOFFCODE</code></td><td>Tax office code</td><td>varchar (17)</td></tr>
+<tr><td><code>TOWNCODE</code></td><td>District code</td><td>varchar (13)</td></tr>
+<tr><td><code>TOWN</code></td><td>District name</td><td>varchar (51)</td></tr>
+<tr><td><code>DISTRICTCODE</code></td><td>Neighborhood code</td><td>varchar (13)</td></tr>
+<tr><td><code>DISTRICT</code></td><td>Neighborhood name</td><td>varchar (51)</td></tr>
+<tr><td><code>CITYCODE</code></td><td>City code</td><td>varchar (13)</td></tr>
+<tr><td><code>COUNTRYCODE</code></td><td>Country code</td><td>varchar (13)</td></tr>
+<tr><td><code>ORDSENDMETHOD</code></td><td>Order form sending method</td><td>smallint</td></tr>
+<tr><td><code>ORDSENDEMAILADDR</code></td><td>Order form sending (e-mail address)</td><td>varchar (31)</td></tr>
+<tr><td><code>ORDSENDFAXNR</code></td><td>Order form sending (fax number)</td><td>varchar (16)</td></tr>
+<tr><td><code>DSPSENDMETHOD</code></td><td>Delivery note form sending method</td><td>smallint</td></tr>
+<tr><td><code>DSPSENDEMAILADDR</code></td><td>Delivery note form sending (e-mail address)</td><td>varchar (31)</td></tr>
+<tr><td><code>DSPSENDFAXNR</code></td><td>Delivery note form sending (fax number)</td><td>varchar (16)</td></tr>
+<tr><td><code>INVSENDMETHOD</code></td><td>Invoice sending method</td><td>smallint</td></tr>
+<tr><td><code>INVSENDEMAILADDR</code></td><td>Invoice sending (e-mail)</td><td>varchar (31)</td></tr>
+<tr><td><code>INVSENDFAXNR</code></td><td>Invoice sending (fax)</td><td>varchar (16)</td></tr>
+<tr><td><code>SUBSCRIBERSTAT</code></td><td>Subscriber status</td><td>smallint</td></tr>
+<tr><td><code>SUBSCRIBEREXT</code></td><td>Additional subscriber information</td><td>varchar (17)</td></tr>
+<tr><td><code>AUTOPAIDBANK</code></td><td>Automatic payment bank code</td><td>varchar (25)</td></tr>
+<tr><td><code>PAYMENTTYPE</code></td><td>Payment type</td><td>smallint</td></tr>
+<tr><td><code>LASTSENDREMLEV</code></td><td>Reminder level</td><td>int</td></tr>
+<tr><td><code>EXTACCESSFLAGS</code></td><td>1: Accessible in e-business, 2: Accessible at points of sale</td><td>int</td></tr>
+<tr><td><code>ORDSENDFORMAT</code></td><td>Order form sending format</td><td>smallint</td></tr>
+<tr><td><code>DSPSENDFORMAT</code></td><td>Delivery note form sending format</td><td>smallint</td></tr>
+<tr><td><code>INVSENDFORMAT</code></td><td>Invoice sending format</td><td>smallint</td></tr>
+<tr><td><code>REMSENDFORMAT</code></td><td>Reminder form sending format</td><td>smallint</td></tr>
+<tr><td><code>STORECREDITCARDNO</code></td><td>Store credit card no.</td><td>varchar (17)</td></tr>
+<tr><td><code>CLORDFREQ</code></td><td>Order frequency (days)</td><td>smallint</td></tr>
+<tr><td><code>ORDDAY</code></td><td>Order days</td><td>smallint</td></tr>
+<tr><td><code>LOGOID</code></td><td>Logo ID</td><td>varchar (25)</td></tr>
+<tr><td><code>LIDCONFIRMED</code></td><td>Should the Logo ID be approved? (Yes / No)</td><td>smallint</td></tr>
+<tr><td><code>EXPREGNO</code></td><td>Export association plate number</td><td>varchar (25)</td></tr>
+<tr><td><code>EXPDOCNO</code></td><td>Export document number</td><td>varchar (25)</td></tr>
+<tr><td><code>EXPBUSTYPREF</code></td><td>Export port permit</td><td>int</td></tr>
+<tr><td><code>INVPRINTCNT</code></td><td>Invoice print count</td><td>smallint</td></tr>
+<tr><td><code>PIECEORDINFLICT</code></td><td>Partial order delivery</td><td>smallint</td></tr>
+<tr><td><code>COLLECTINVOICING</code></td><td>Collective invoicing</td><td>smallint</td></tr>
+<tr><td><code>EBUSDATASENDTYPE</code></td><td>E-business data sending information</td><td>smallint</td></tr>
+<tr><td><code>INISTATUSFLAGS</code></td><td>Default value for bank slips and sales invoices</td><td>int</td></tr>
+<tr><td><code>SLSORDERSTATUS</code></td><td>Sets the status given to order transactions received from the customer/vendor through LDX.</td><td>smallint</td></tr>
+<tr><td><code>SLSORDERPRICE</code></td><td>Sets the status given to order transactions received from the customer/vendor through LDX.</td><td>smallint</td></tr>
+<tr><td><code>LTRSENDMETHOD</code></td><td>Letter sending method</td><td>smallint</td></tr>
+<tr><td><code>LTRSENDEMAILADDR</code></td><td>E-mail address</td><td>varchar (31)</td></tr>
+<tr><td><code>LTRSENDFAXNR</code></td><td>Fax number</td><td>varchar (16)</td></tr>
+<tr><td><code>LTRSENDFORMAT</code></td><td>Letter sending format</td><td>smallint</td></tr>
+<tr><td><code>IMAGEINC</code></td><td>Image</td><td>smallint</td></tr>
+<tr><td><code>CELLPHONE</code></td><td>Mobile phone no.</td><td>pstring</td></tr>
+<tr><td><code>SAMEITEMCODEUSE</code></td><td>The same material codes will be used</td><td>smallint</td></tr>
+<tr><td><code>STATECODE</code></td><td>State code</td><td>varchar (13)</td></tr>
+<tr><td><code>STATENAME</code></td><td>State name</td><td>varchar (41)</td></tr>
+<tr><td><code>WFLOWCRDREF</code></td><td>Workflow card reference</td><td>int</td></tr>
+<tr><td><code>SPECODE2</code></td><td>Special code 2</td><td>varchar</td></tr>
+<tr><td><code>SPECODE3</code></td><td>Special code 3</td><td>varchar</td></tr>
+<tr><td><code>SPECODE4</code></td><td>Special code 4</td><td>varchar</td></tr>
+<tr><td><code>SPECODE5</code></td><td>Special code 5</td><td>varchar</td></tr>
+<tr><td><code>NAME</code></td><td>First name (sole proprietorship)</td><td>varchar</td></tr>
+<tr><td><code>SURNAME</code></td><td>Last name (sole proprietorship)</td><td>varchar</td></tr>
+<tr><td><code>TCKNO</code></td><td>Turkish national ID number</td><td>varchar</td></tr>
+<tr><td><code>ISPERSCOMP</code></td><td>Sole proprietorship (0: No, 1: Yes; if yes, TCKNO is used instead of the tax number)</td><td>smallint</td></tr>
+<tr><td><code>ACCEPTEINV</code></td><td>Registered e-invoice (e-Fatura) user (0: No, 1: Yes)</td><td>smallint</td></tr>
+<tr><td><code>EMAILADDR2</code></td><td>E-mail address 2</td><td>varchar</td></tr>
+<tr><td><code>EMAILADDR3</code></td><td>E-mail address 3</td><td>varchar</td></tr>
+<tr><td><code>LONGITUDE</code></td><td>Longitude</td><td>varchar</td></tr>
+<tr><td><code>LATITUTE</code></td><td>Latitude (the field name is spelled this way in the database too)</td><td>varchar</td></tr>
+<tr><td><code>PARENTCLREF</code></td><td>Parent account reference</td><td>int</td></tr>
+<tr><td><code>TELCODES1</code></td><td>Phone area code 1</td><td>varchar (9)</td></tr>
+<tr><td><code>TELCODES2</code></td><td>Phone area code 2</td><td>varchar (9)</td></tr>
+<tr><td><code>FAXCODE</code></td><td>Fax area code</td><td>varchar (9)</td></tr>
+<tr><td><code>PURCHBRWS</code></td><td>Used in purchasing</td><td>smallint</td></tr>
+<tr><td><code>SALESBRWS</code></td><td>Used in sales and distribution</td><td>smallint</td></tr>
+<tr><td><code>IMPBRWS</code></td><td>Used in import</td><td>smallint</td></tr>
+<tr><td><code>EXPBRWS</code></td><td>Used in export</td><td>smallint</td></tr>
+<tr><td><code>FINBRWS</code></td><td>Used in finance</td><td>smallint</td></tr>
+<tr><td><code>GRPFIRMNR</code></td><td>Group company firm number</td><td>smallint</td></tr>
+<tr><td><code>OFFSENDMETHOD</code></td><td>Offer form sending method</td><td>smallint</td></tr>
+<tr><td><code>OFFSENDEMAILADDR</code></td><td>Offer form sending e-mail address</td><td>varchar (251)</td></tr>
+<tr><td><code>OFFSENDFAXNR</code></td><td>Offer form sending fax number</td><td>varchar (16)</td></tr>
+<tr><td><code>OFFSENDFORMAT</code></td><td>Offer form sending format</td><td>smallint</td></tr>
+<tr><td><code>BANKNAMES1 … BANKNAMES7</code></td><td>Bank name (7 fields)</td><td>varchar (51)</td></tr>
+<tr><td><code>BANKIBANS1 … BANKIBANS7</code></td><td>Bank account IBAN (7 fields)</td><td>varchar (51)</td></tr>
+<tr><td><code>EXTSENDMETHOD</code></td><td>Account statement form sending method</td><td>smallint</td></tr>
+<tr><td><code>EXTSENDEMAILADDR</code></td><td>Account statement form sending e-mail address</td><td>varchar (251)</td></tr>
+<tr><td><code>EXTSENDFAXNR</code></td><td>Account statement form sending fax number</td><td>varchar (16)</td></tr>
+<tr><td><code>EXTSENDFORMAT</code></td><td>Account statement form sending format</td><td>smallint</td></tr>
+<tr><td><code>BANKBICS1 … BANKBICS7</code></td><td>Bank BIC code (7 fields)</td><td>varchar (25)</td></tr>
+<tr><td><code>INCHARGE2</code></td><td>Contact person 2</td><td>varchar (41)</td></tr>
+<tr><td><code>INCHARGE3</code></td><td>Contact person 3</td><td>varchar (41)</td></tr>
+<tr><td><code>PROFILEID</code></td><td>E-Invoice profile</td><td>smallint</td></tr>
+<tr><td><code>BANKBCURRENCY1 … BANKBCURRENCY7</code></td><td>Bank account currency (7 fields)</td><td>varchar (4)</td></tr>
+<tr><td><code>SHIPBEGTIME1</code></td><td>Shipping start time 1</td><td>int</td></tr>
+<tr><td><code>SHIPBEGTIME2</code></td><td>Shipping start time 2</td><td>int</td></tr>
+<tr><td><code>SHIPBEGTIME3</code></td><td>Shipping start time 3</td><td>int</td></tr>
+<tr><td><code>SHIPENDTIME1</code></td><td>Shipping end time 1</td><td>int</td></tr>
+<tr><td><code>SHIPENDTIME2</code></td><td>Shipping end time 2</td><td>int</td></tr>
+<tr><td><code>SHIPENDTIME3</code></td><td>Shipping end time 3</td><td>int</td></tr>
+<tr><td><code>DBSLIMIT1 … DBSLIMIT7</code></td><td>DBS (direct debit) limit (7 fields)</td><td>float</td></tr>
+<tr><td><code>DBSTOTAL1 … DBSTOTAL7</code></td><td>DBS (direct debit) total (7 fields)</td><td>float</td></tr>
+<tr><td><code>DBSBANKNO1 … DBSBANKNO7</code></td><td>DBS (direct debit) bank number (7 fields)</td><td>smallint</td></tr>
+<tr><td><code>DBSRISKCNTRL1 … DBSRISKCNTRL7</code></td><td>DBS (direct debit) risk control (7 fields)</td><td>smallint</td></tr>
+<tr><td><code>DBSBANKCURRENCY1 … DBSBANKCURRENCY7</code></td><td>DBS (direct debit) currency type (7 fields)</td><td>smallint</td></tr>
+<tr><td><code>BANKCORRPACC1 … BANKCORRPACC7</code></td><td>Bank correspondent account (7 fields)</td><td>varchar (51)</td></tr>
+<tr><td><code>BANKVOEN1 … BANKVOEN7</code></td><td>Bank VOEN (tax ID) (7 fields)</td><td>varchar (51)</td></tr>
+<tr><td><code>DEFINITION2</code></td><td>Account title 2</td><td>varchar (201)</td></tr>
+<tr><td><code>TELEXTNUMS1</code></td><td>Phone extension 1</td><td>varchar (9)</td></tr>
+<tr><td><code>TELEXTNUMS2</code></td><td>Phone extension 2</td><td>varchar (9)</td></tr>
+<tr><td><code>FAXEXTNUM</code></td><td>Fax extension number</td><td>varchar (9)</td></tr>
+<tr><td><code>FACEBOOKURL</code></td><td>Facebook URL</td><td>varchar (121)</td></tr>
+<tr><td><code>TWITTERURL</code></td><td>Twitter URL</td><td>varchar (121)</td></tr>
+<tr><td><code>APPLEID</code></td><td>Apple ID</td><td>varchar (121)</td></tr>
+<tr><td><code>SKYPEID</code></td><td>Skype ID</td><td>varchar (121)</td></tr>
+<tr><td><code>GLOBALID</code></td><td>Global identifier</td><td>varchar (51)</td></tr>
+<tr><td><code>POSTLABELCODE</code></td><td>E-Invoice mailbox (post box) label</td><td>varchar (101)</td></tr>
+<tr><td><code>SENDERLABELCODE</code></td><td>E-Invoice sender unit label</td><td>varchar (101)</td></tr>
+<tr><td><code>DEFBNACCREF</code></td><td>Default bank account reference</td><td>int</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Project reference</td><td>int</td></tr>
+<tr><td><code>SENDMOD</code></td><td>Sending method</td><td>smallint</td></tr>
+<tr><td><code>CURRATETYPE</code></td><td>Exchange rate type</td><td>smallint</td></tr>
+<tr><td><code>INSTEADOFDESP</code></td><td>Serves as a delivery note</td><td>smallint</td></tr>
+<tr><td><code>FBSSENDMETHOD</code></td><td>BS form sending method</td><td>smallint</td></tr>
+<tr><td><code>FBSSENDEMAILADDR</code></td><td>BS form sending e-mail address</td><td>varchar (251)</td></tr>
+<tr><td><code>FBSSENDFORMAT</code></td><td>BS form sending format</td><td>smallint</td></tr>
+<tr><td><code>FBSSENDFAXNR</code></td><td>BS form sending fax number</td><td>varchar (16)</td></tr>
+<tr><td><code>FBASENDMETHOD</code></td><td>BA form sending method</td><td>smallint</td></tr>
+<tr><td><code>FBASENDEMAILADDR</code></td><td>BA form sending e-mail address</td><td>varchar (251)</td></tr>
+<tr><td><code>FBASENDFORMAT</code></td><td>BA form sending format</td><td>smallint</td></tr>
+<tr><td><code>FBASENDFAXNR</code></td><td>BA form sending fax number</td><td>varchar (16)</td></tr>
+<tr><td><code>SECTORMAINREF</code></td><td>Main sector reference</td><td>int</td></tr>
+<tr><td><code>SECTORSUBREF</code></td><td>Sub-sector reference</td><td>int</td></tr>
+<tr><td><code>EARCEMAILADDR1</code></td><td>E-Archive e-mail address 1</td><td>varchar (251)</td></tr>
+<tr><td><code>EARCEMAILADDR2</code></td><td>E-Archive e-mail address 2</td><td>varchar (251)</td></tr>
+<tr><td><code>EARCEMAILADDR3</code></td><td>E-Archive e-mail address 3</td><td>varchar (251)</td></tr>
+<tr><td><code>FACTORYDIVNR</code></td><td>Factory division number</td><td>smallint</td></tr>
+<tr><td><code>FACTORYNR</code></td><td>Factory number</td><td>smallint</td></tr>
+<tr><td><code>ACCEPTEDESP</code></td><td>E-Dispatch user</td><td>smallint</td></tr>
+<tr><td><code>PROFILEIDDESP</code></td><td>E-Dispatch profile</td><td>smallint</td></tr>
+<tr><td><code>POSTLABELCODEDESP</code></td><td>E-Dispatch mailbox (post box) label</td><td>varchar (101)</td></tr>
+<tr><td><code>SENDERLABELCODEDESP</code></td><td>E-Dispatch sender unit label</td><td>varchar (101)</td></tr>
+<tr><td><code>EXIMSENDEMAILADDR</code></td><td>Import/export form sending e-mail address</td><td>varchar (251)</td></tr>
+<tr><td><code>EXIMSENDMETHOD</code></td><td>Import/export form sending method</td><td>smallint</td></tr>
+<tr><td><code>EXIMSENDFAXNR</code></td><td>Import/export form sending fax number</td><td>varchar (16)</td></tr>
+<tr><td><code>EXIMSENDFORMAT</code></td><td>Import/export form sending format</td><td>smallint</td></tr>
+<tr><td><code>KVKKANONYDATE</code></td><td>Personal data protection (KVKK) anonymization date</td><td>datetime</td></tr>
+<tr><td><code>KVKKBEGDATE</code></td><td>Personal data protection (KVKK) consent start date</td><td>datetime</td></tr>
+<tr><td><code>KVKKPERMSTATUS</code></td><td>Personal data protection (KVKK) consent status</td><td>smallint</td></tr>
+<tr><td><code>KVKKENDDATE</code></td><td>Personal data protection (KVKK) consent end date</td><td>datetime</td></tr>
+<tr><td><code>KVKKANONYSTATUS</code></td><td>Personal data protection (KVKK) anonymization status</td><td>smallint</td></tr>
+<tr><td><code>KVKKCANCELDATE</code></td><td>Personal data protection (KVKK) consent cancellation date</td><td>datetime</td></tr>
+<tr><td><code>EXIMPAYTYPREF</code></td><td>Foreign trade payment type reference</td><td>int</td></tr>
+<tr><td><code>EXIMCUSTOMREF</code></td><td>Customs office reference</td><td>int</td></tr>
+<tr><td><code>EXIMFRGHTCLREF</code></td><td>Freight forwarder account reference</td><td>int</td></tr>
+<tr><td><code>DISPPRINTCNT</code></td><td>Dispatch note print count</td><td>smallint</td></tr>
+<tr><td><code>ORDPRINTCNT</code></td><td>Order print count</td><td>smallint</td></tr>
+<tr><td><code>EXIMREGTYPREF</code></td><td>Regime type reference</td><td>int</td></tr>
+<tr><td><code>EXIMNTFYCLREF</code></td><td>Notify party account reference</td><td>int</td></tr>
+<tr><td><code>EXIMCNSLTCLREF</code></td><td>Customs consultant account reference</td><td>int</td></tr>
+<tr><td><code>INCHTELCODES2</code></td><td>Contact person 2 phone area code</td><td>varchar (9)</td></tr>
+<tr><td><code>INCHTELCODES3</code></td><td>Contact person 3 phone area code</td><td>varchar (9)</td></tr>
+<tr><td><code>INCHTELCODES1</code></td><td>Contact person 1 phone area code</td><td>varchar (9)</td></tr>
+<tr><td><code>INCHTELNRS1</code></td><td>Contact person 1 phone number</td><td>varchar (51)</td></tr>
+<tr><td><code>INCHTELNRS2</code></td><td>Contact person 2 phone number</td><td>varchar (51)</td></tr>
+<tr><td><code>INCHTELNRS3</code></td><td>Contact person 3 phone number</td><td>varchar (51)</td></tr>
+<tr><td><code>INCHTELEXTNUMS3</code></td><td>Contact person 3 phone extension</td><td>varchar (9)</td></tr>
+<tr><td><code>INCHTELEXTNUMS1</code></td><td>Contact person 1 phone extension</td><td>varchar (9)</td></tr>
+<tr><td><code>INCHTELEXTNUMS2</code></td><td>Contact person 2 phone extension</td><td>varchar (9)</td></tr>
+<tr><td><code>INSTAGRAMURL</code></td><td>Instagram URL</td><td>varchar (121)</td></tr>
+<tr><td><code>LINKEDINURL</code></td><td>LinkedIn URL</td><td>varchar (121)</td></tr>
+<tr><td><code>WHATSAPPID</code></td><td>WhatsApp ID</td><td>varchar (121)</td></tr>
+<tr><td><code>COMMRECORDNO</code></td><td>Trade registry number</td><td>varchar (33)</td></tr>
+<tr><td><code>MERSISNO</code></td><td>MERSIS (central trade registry system) number</td><td>varchar (17)</td></tr>
 </tbody></table>
-<p>System fields: <code>SITEID, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, RECSTATUS</code></p>
+<p>System fields: <code>SITEID, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, RECSTATUS, ORGLOGOID, GUID</code></p>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>PAYMENTREF</code></td><td><a href="LG_XXX_PAYPLANS.html"><code>LG_XXX_PAYPLANS</code></a></td><td></td></tr>

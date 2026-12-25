@@ -8,14 +8,14 @@
 | [`LG_XXX_UNITSETL`](#lg_xxx_unitsetl) | Units in a unit set |
 | [`LG_XXX_UNITSETC`](#lg_xxx_unitsetc) | Conversion factors between unit sets |
 | [`LG_XXX_ITMUNITA`](#lg_xxx_itmunita) | Units, dimensions and usage areas assigned to the material |
-| [`LG_XXX_UNITBARCODE`](#lg_xxx_unitbarcode) | Barcodes of material units * |
-| [`LG_XXX_BARCODETMP`](#lg_xxx_barcodetmp) | Barcode templates * |
+| [`LG_XXX_UNITBARCODE`](#lg_xxx_unitbarcode) | Barcodes of material units |
+| [`LG_XXX_BARCODETMP`](#lg_xxx_barcodetmp) | Barcode templates |
 | [`LG_XXX_VARIANT`](#lg_xxx_variant) | Material variants |
-| [`LG_XXX_VRNTCHARASGN`](#lg_xxx_vrntcharasgn) | Characteristic values assigned to a variant * |
+| [`LG_XXX_VRNTCHARASGN`](#lg_xxx_vrntcharasgn) | Characteristic values assigned to a variant |
 | [`LG_XXX_VRNTGENERICINF`](#lg_xxx_vrntgenericinf) | Additional variant information * |
-| [`LG_XXX_XX_GNTOTVRNT`](#lg_xxx_xx_gntotvrnt) | General totals of variants by warehouse * |
-| [`LG_XXX_XX_VRNTINVENS`](#lg_xxx_xx_vrntinvens) | Monthly purchase/sales totals of variants * |
-| [`LG_XXX_XX_VRNTINVTOT`](#lg_xxx_xx_vrntinvtot) | Daily warehouse totals of variants * |
+| [`LG_XXX_XX_GNTOTVRNT`](#lg_xxx_xx_gntotvrnt) | General totals of variants by warehouse |
+| [`LG_XXX_XX_VRNTINVENS`](#lg_xxx_xx_vrntinvens) | Monthly purchase/sales totals of variants |
+| [`LG_XXX_XX_VRNTINVTOT`](#lg_xxx_xx_vrntinvtot) | Daily warehouse totals of variants |
 
 ## LG_XXX_UNITSETF
 
@@ -32,9 +32,9 @@ Unit sets
 | `SPECITEM` | smallint |  | Specific to the material/service card (0: No, 1: Yes) |
 | `SPECODE` | varchar | 11 | Special code |
 | `CYPHCODE` | varchar | 11 | Authorization code |
-| `WFSTATUS` | int |  | Not in use † |
+| `WFSTATUS` | int |  | Not in use |
 
-System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, RECSTATUS`
+System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, RECSTATUS, GUID`
 
 ## LG_XXX_UNITSETL
 
@@ -65,6 +65,7 @@ Units in a unit set
 | `VOLUMEREF` | int |  | Unit volume reference |
 | `WEIGHTREF` | int |  | Weight unit reference |
 | `DIVUNIT` | smallint |  | Divisible (0: No, 1: Yes) |
+| `GLOBALCODE` | varchar | 11 | Global code |
 
 **Related tables**
 
@@ -118,25 +119,30 @@ Units, dimensions and usage areas assigned to the material
 | `MTRLPRIORITY` | smallint |  | Material management priority |
 | `PURCHPRIORTY` | smallint |  | Purchase priority |
 | `SALESPRIORITY` | smallint |  | Sales and distribution priority |
-| `WIDTH` | float |  | Width † |
-| `LENGTH` | float |  | Length † |
-| `HEIGHT` | float |  | Height † |
-| `AREA` | float |  | Area † |
-| `VOLUME_` | float |  | Volume † |
-| `WEIGHT` | float |  | Weight † |
-| `WIDTHREF` | int |  | Width unit reference † |
-| `LENGTHREF` | int |  | Length unit reference † |
-| `HEIGHTREF` | int |  | Height unit reference † |
-| `AREAREF` | int |  | Area unit reference † |
-| `VOLUMEREF` | int |  | Unit volume reference † |
-| `WEIGHTREF` | int |  | Weight unit reference † |
-| `GROSSVOLUME` | float |  | Gross volume † |
-| `GROSSWEIGHT` | float |  | Gross weight † |
-| `GROSSVOLREF` | int |  | Gross volume unit reference † |
-| `GROSSWGHTREF` | int |  | Gross weight unit reference † |
-| `CONVFACT1` | float |  | Conversion factor † |
-| `CONVFACT2` | float |  | Conversion factor † |
-| `EXTACCESSFLAGS` | int |  | 1: Valid in e-business, 2: Valid at points of sale † |
+| `WIDTH` | float |  | Width |
+| `LENGTH` | float |  | Length |
+| `HEIGHT` | float |  | Height |
+| `AREA` | float |  | Area |
+| `VOLUME_` | float |  | Volume |
+| `WEIGHT` | float |  | Weight |
+| `WIDTHREF` | int |  | Width unit reference |
+| `LENGTHREF` | int |  | Length unit reference |
+| `HEIGHTREF` | int |  | Height unit reference |
+| `AREAREF` | int |  | Area unit reference |
+| `VOLUMEREF` | int |  | Unit volume reference |
+| `WEIGHTREF` | int |  | Weight unit reference |
+| `GROSSVOLUME` | float |  | Gross volume |
+| `GROSSWEIGHT` | float |  | Gross weight |
+| `GROSSVOLREF` | int |  | Gross volume unit reference |
+| `GROSSWGHTREF` | int |  | Gross weight unit reference |
+| `CONVFACT1` | float |  | Conversion factor |
+| `CONVFACT2` | float |  | Conversion factor |
+| `EXTACCESSFLAGS` | int |  | 1: Valid in e-business, 2: Valid at points of sale |
+| `BARCODE2` | varchar | 101 | Barcode 2 |
+| `BARCODE3` | varchar | 101 | Barcode 3 |
+| `VARIANTREF` | int |  | Variant reference |
+| `GLOBALID` | varchar | 51 | Global identifier |
+| `FORMULA` | varchar | 251 | Formula |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
@@ -157,14 +163,14 @@ System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
 ## LG_XXX_UNITBARCODE
 
-Barcodes of material units *
+Barcodes of material units
 
 **Fields**
 
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
-| `ITMUNITAREF` | int |  | Material unit reference * |
+| `ITMUNITAREF` | int |  | Material unit reference |
 | `ITEMREF` | int |  | Material card reference |
 | `VARIANTREF` | int |  | Variant reference |
 | `UNITLINEREF` | int |  | Unit reference (UNITSETL) |
@@ -178,7 +184,7 @@ System fields: `SITEID, RECSTATUS, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_C
 
 ## LG_XXX_BARCODETMP
 
-Barcode templates *
+Barcode templates
 
 **Fields**
 
@@ -189,8 +195,8 @@ Barcode templates *
 | `DEFINITION_` | varchar |  | Description |
 | `SPECODE` | varchar |  | Special code |
 | `CYPHCODE` | varchar |  | Authorization code |
-| `BARCODETYPE` | smallint |  | Barcode type * |
-| `CONTROLDIGIT` | smallint |  | Check digit * |
+| `BARCODETYPE` | smallint |  | Barcode type |
+| `CONTROLDIGIT` | smallint |  | Check digit |
 | `TMPREF` | int |  | Template reference * |
 | `UNITSETLNNR` | int |  | Unit set line number * |
 
@@ -229,14 +235,14 @@ Material variants
 | `IMAGEINC` | smallint |  | Has an image |
 | `GTIPCODE` | varchar |  | GTIP code (Turkish customs tariff number) |
 | `PORDAMNTTOLERANCE` | float |  | Purchase order quantity tolerance * |
-| `SORDAMNTTOLERANCE` | float |  | Sales order quantity tolerance * |
+| `SORDAMNTTOLERANCE` | float |  | Sales order quantity tolerance |
 | `IMAGE2INC` | smallint |  | Has a second image |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC`
 
 ## LG_XXX_VRNTCHARASGN
 
-Characteristic values assigned to a variant *
+Characteristic values assigned to a variant
 
 **Fields**
 
@@ -264,13 +270,13 @@ Additional variant information *
 | `TYP` | smallint |  | Type |
 | `CARDREF` | int |  | Card reference |
 | `ITEMREF` | int |  | Material card reference |
-| `LDATA` | image |  | Binary data content * |
+| `LDATA` | image |  | Binary data content |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
 ## LG_XXX_XX_GNTOTVRNT
 
-General totals of variants by warehouse *
+General totals of variants by warehouse
 
 **Fields**
 
@@ -321,7 +327,7 @@ General totals of variants by warehouse *
 
 ## LG_XXX_XX_VRNTINVENS
 
-Monthly purchase/sales totals of variants *
+Monthly purchase/sales totals of variants
 
 **Fields**
 
@@ -334,14 +340,14 @@ Monthly purchase/sales totals of variants *
 | `SALES_AMOUNT` | float |  | Sales quantity |
 | `SALES_CASHAMNT` | float |  | Sales amount |
 | `SALES_CURRAMNT` | float |  | Sales amount (RC) |
-| `SALES_VATAMNT` | float |  | Sales VAT amount * |
-| `SALES_DISCAMNT` | float |  | Sales discount amount * |
+| `SALES_VATAMNT` | float |  | Sales VAT amount |
+| `SALES_DISCAMNT` | float |  | Sales discount amount |
 | `SALES_RETAMNT` | float |  | Sales return quantity * |
 | `PURCHASES_AMOUNT` | float |  | Purchase quantity |
 | `PURCHASES_CASHAMNT` | float |  | Purchase amount |
 | `PURCHASES_CURRAMNT` | float |  | Purchase amount (RC) |
-| `PURCHASES_VATAMNT` | float |  | Purchase VAT amount * |
-| `PURCHASES_DISCAMNT` | float |  | Purchase discount amount * |
+| `PURCHASES_VATAMNT` | float |  | Purchase VAT amount |
+| `PURCHASES_DISCAMNT` | float |  | Purchase discount amount |
 | `PURCHASES_RETAMNT` | float |  | Purchase return quantity * |
 | `YEAR_` | smallint |  | Year |
 | `VARIANTREF` | int |  | Variant reference |
@@ -350,7 +356,7 @@ Monthly purchase/sales totals of variants *
 
 ## LG_XXX_XX_VRNTINVTOT
 
-Daily warehouse totals of variants *
+Daily warehouse totals of variants
 
 **Fields**
 
@@ -395,7 +401,7 @@ Daily warehouse totals of variants *
 | `DISTRESERVED` | float |  | Distribution reserved quantity |
 | `ONVEHICLE` | float |  | In distribution |
 | `VARIANTREF` | int |  | Variant reference |
-| `INVENCOSTGRP` | smallint |  | Warehouse cost group * |
+| `INVENCOSTGRP` | smallint |  | Warehouse cost group |
 | `MEETPLANIN` | float |  | Fulfill from planned receipts * |
 | `PLNRSRVPRODIN` | float |  | Planned reservation (receipt from production) * |
 | `PLNRSRVPRODOUT` | float |  | Planned reservation (issue to production) * |

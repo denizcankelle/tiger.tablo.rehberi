@@ -16,7 +16,7 @@
 <main>
 <nav><a href="../">Logo Tiger Tablo Rehberi</a> / <a href="../tablolar.html#m13">Bütçe</a></nav>
 <h1><code>LG_XXX_ANBUDGET</code> tablosu</h1>
-<p>Bütçe kartları *. Logo Tiger veritabanında, Bütçe modülünde yer alır.</p>
+<p>Bütçe kartları. Logo Tiger veritabanında, Bütçe modülünde yer alır.</p>
 <p>Tablo adındaki <code>XXX</code> firma numarasıdır. Örneğin 001 numaralı firmada <code>LG_001_ANBUDGET</code> olur.</p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -32,16 +32,16 @@
 <tr><td><code>BDGTTYPE</code></td><td>Bütçe türü *</td><td>smallint</td></tr>
 <tr><td><code>BDGTPRDREF</code></td><td>Bütçe dönemi referansı *</td><td>int</td></tr>
 <tr><td><code>BDGTREVFCREF</code></td><td>Bütçe revizyon fişi referansı *</td><td>int</td></tr>
-<tr><td><code>BDGTREVNO</code></td><td>Bütçe revizyon numarası *</td><td>smallint</td></tr>
-<tr><td><code>PARBDGTREF</code></td><td>Üst bütçe referansı *</td><td>int</td></tr>
+<tr><td><code>BDGTREVNO</code></td><td>Bütçe revizyon numarası</td><td>smallint</td></tr>
+<tr><td><code>PARBDGTREF</code></td><td>Üst bütçe referansı</td><td>int</td></tr>
 <tr><td><code>LOWLEVELCODES1 … LOWLEVELCODES10</code></td><td>Düşük seviye kodu * (10 alan)</td><td>int</td></tr>
-<tr><td><code>TOTALDEBIT</code></td><td>Toplam borç *</td><td>float</td></tr>
-<tr><td><code>TOTALCREDIT</code></td><td>Toplam alacak *</td><td>float</td></tr>
+<tr><td><code>TOTALDEBIT</code></td><td>Toplam borç</td><td>float</td></tr>
+<tr><td><code>TOTALCREDIT</code></td><td>Toplam alacak</td><td>float</td></tr>
 <tr><td><code>ORGLOGOID</code></td><td>Kaynak veri merkezi kaydı</td><td>varchar</td></tr>
 <tr><td><code>TEXTINC</code></td><td>Ayrıntılı açıklama var</td><td>smallint</td></tr>
 <tr><td><code>GUID</code></td><td>Benzersiz kayıt kimliği (GUID)</td><td>varchar</td></tr>
 <tr><td><code>PRINTCNT</code></td><td>Yazdırma sayısı</td><td>smallint</td></tr>
-<tr><td><code>PRINTDATE</code></td><td>Yazdırma tarihi *</td><td>datetime</td></tr>
+<tr><td><code>PRINTDATE</code></td><td>Yazdırma tarihi</td><td>datetime</td></tr>
 </tbody></table>
 <p>Sistem alanları: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF</code></p>
 <h2>İndeksler</h2>

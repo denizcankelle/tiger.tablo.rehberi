@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LG_XXX_ROUTING table: Production routings | Logo Tiger</title>
-<meta name="description" content="Logo Tiger table LG_XXX_ROUTING: Production routings. Descriptions and types of its 10 fields: LOGICALREF, CODE, NAME, SPECODE, CYPHCODE, APPROVED.">
+<meta name="description" content="Logo Tiger table LG_XXX_ROUTING: Production routings. Descriptions and types of its 11 fields: LOGICALREF, CODE, NAME, SPECODE, CYPHCODE, APPROVED.">
 <link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_ROUTING.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_ROUTING.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_ROUTING.html">
@@ -27,11 +27,12 @@
 <tr><td><code>CYPHCODE</code></td><td>Authorization code</td><td>varchar (11)</td></tr>
 <tr><td><code>APPROVED</code></td><td>Approval status. The source says 0: approved, 1: not approved; this may be reversed, please verify</td><td>smallint</td></tr>
 <tr><td><code>ACTIVE</code></td><td>0: In use, 1: Not in use</td><td>smallint</td></tr>
-<tr><td><code>TEXTINC</code></td><td>Contains a detailed description †</td><td>smallint</td></tr>
-<tr><td><code>WFSTATUS</code></td><td>Not in use †</td><td>int</td></tr>
-<tr><td><code>PRINTCNT</code></td><td>Number of printed copies †</td><td>smallint</td></tr>
+<tr><td><code>TEXTINC</code></td><td>Contains a detailed description</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Not in use</td><td>int</td></tr>
+<tr><td><code>PRINTCNT</code></td><td>Number of printed copies</td><td>smallint</td></tr>
+<tr><td><code>PRINTDATE</code></td><td>Print date</td><td>datetime</td></tr>
 </tbody></table>
-<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, RECSTATUS</code></p>
+<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, RECSTATUS, GUID</code></p>
 <h2>Tables that refer to this table</h2>
 <p><a href="LG_XXX_BOMASTER.html"><code>LG_XXX_BOMASTER</code></a>, <a href="LG_XXX_BOMREVSN.html"><code>LG_XXX_BOMREVSN</code></a>, <a href="LG_XXX_RTNGLINE.html"><code>LG_XXX_RTNGLINE</code></a>, <a href="LG_XXX_PRVOPASG.html"><code>LG_XXX_PRVOPASG</code></a>, <a href="LG_XXX_LNOPASGN.html"><code>LG_XXX_LNOPASGN</code></a>, <a href="LG_XXX_PRODORD.html"><code>LG_XXX_PRODORD</code></a></p>
 <h2>Indexes</h2>

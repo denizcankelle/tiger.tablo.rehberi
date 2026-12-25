@@ -4,18 +4,18 @@
 
 | Table | Description |
 |---|---|
-| [`LG_XXX_MNTTEMPLATE`](#lg_xxx_mnttemplate) | Maintenance templates * |
-| [`LG_XXX_MNTTEMPLATELINE`](#lg_xxx_mnttemplateline) | Maintenance template lines * |
-| [`LG_XXX_MNTTEMPLATEASGN`](#lg_xxx_mnttemplateasgn) | Maintenance template assignments * |
-| [`LG_XXX_MNTDEMANDFICHE`](#lg_xxx_mntdemandfiche) | Maintenance request slips * |
-| [`LG_XXX_MNTDEMANDLINE`](#lg_xxx_mntdemandline) | Maintenance request lines * |
-| [`LG_XXX_MNTORDERFICHE`](#lg_xxx_mntorderfiche) | Maintenance orders * |
-| [`LG_XXX_MNTORDERLINE`](#lg_xxx_mntorderline) | Maintenance order lines * |
-| [`LG_XXX_MNTLIFEHIST`](#lg_xxx_mntlifehist) | Maintenance/usage life history * |
+| [`LG_XXX_MNTTEMPLATE`](#lg_xxx_mnttemplate) | Maintenance templates |
+| [`LG_XXX_MNTTEMPLATELINE`](#lg_xxx_mnttemplateline) | Maintenance template lines |
+| [`LG_XXX_MNTTEMPLATEASGN`](#lg_xxx_mnttemplateasgn) | Maintenance template assignments |
+| [`LG_XXX_MNTDEMANDFICHE`](#lg_xxx_mntdemandfiche) | Maintenance request slips |
+| [`LG_XXX_MNTDEMANDLINE`](#lg_xxx_mntdemandline) | Maintenance request lines |
+| [`LG_XXX_MNTORDERFICHE`](#lg_xxx_mntorderfiche) | Maintenance orders |
+| [`LG_XXX_MNTORDERLINE`](#lg_xxx_mntorderline) | Maintenance order lines |
+| [`LG_XXX_MNTLIFEHIST`](#lg_xxx_mntlifehist) | Maintenance/usage life history |
 
 ## LG_XXX_MNTTEMPLATE
 
-Maintenance templates *
+Maintenance templates
 
 **Fields**
 
@@ -37,14 +37,14 @@ System fields: `SITEID, RECSTATUS, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_C
 
 ## LG_XXX_MNTTEMPLATELINE
 
-Maintenance template lines *
+Maintenance template lines
 
 **Fields**
 
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
-| `TEMPLATEREF` | int |  | Template reference * |
+| `TEMPLATEREF` | int |  | Template reference |
 | `TMPLGROUPNR` | smallint |  | Template group number * |
 | `TMPLCODE` | varchar |  | Template line code * |
 | `TMPLNAME` | varchar |  | Template line name * |
@@ -66,7 +66,7 @@ System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
 ## LG_XXX_MNTTEMPLATEASGN
 
-Maintenance template assignments *
+Maintenance template assignments
 
 **Fields**
 
@@ -75,12 +75,12 @@ Maintenance template assignments *
 | `LOGICALREF` | int |  | Record number |
 | `ITEMREF` | int |  | Material card reference |
 | `FAREGREF` | int |  | Fixed asset record reference |
-| `TEMPLATEREF` | int |  | Template reference * |
+| `TEMPLATEREF` | int |  | Template reference |
 | `BEGDATE` | datetime |  | Start date |
 | `ENDDATE` | datetime |  | End date |
-| `MNTPREVENTIVE` | smallint |  | Preventive maintenance * |
-| `MNTINCIDENTAL` | smallint |  | Breakdown maintenance * |
-| `MNTPERIODICAL` | smallint |  | Periodic maintenance * |
+| `MNTPREVENTIVE` | smallint |  | Preventive maintenance |
+| `MNTINCIDENTAL` | smallint |  | Breakdown maintenance |
+| `MNTPERIODICAL` | smallint |  | Periodic maintenance |
 | `FACTORYNR` | smallint |  | Factory number |
 | `PRIORITY` | smallint |  | Priority |
 | `LINENR` | smallint |  | Line number |
@@ -90,7 +90,7 @@ System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
 ## LG_XXX_MNTDEMANDFICHE
 
-Maintenance request slips *
+Maintenance request slips
 
 **Fields**
 
@@ -115,14 +115,14 @@ Maintenance request slips *
 | `PROJECTREF` | int |  | Project reference |
 | `PERREF` | int |  | Employee reference * |
 | `GUID` | varchar |  | Unique record identifier (GUID) |
-| `PRINTDATE` | datetime |  | Print date * |
+| `PRINTDATE` | datetime |  | Print date |
 | `FROMWHERE` | smallint |  | Source |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC`
 
 ## LG_XXX_MNTDEMANDLINE
 
-Maintenance request lines *
+Maintenance request lines
 
 **Fields**
 
@@ -133,7 +133,7 @@ Maintenance request lines *
 | `ITEMREF` | int |  | Material card reference |
 | `FAREGREF` | int |  | Fixed asset record reference |
 | `WSREF` | int |  | Workstation reference |
-| `MAINTTYPE` | smallint |  | Maintenance type * |
+| `MAINTTYPE` | smallint |  | Maintenance type |
 | `LINETYPE` | smallint |  | Line type |
 | `BRANCH` | smallint |  | Division |
 | `DEPARTMENT` | smallint |  | Department |
@@ -153,7 +153,7 @@ System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
 ## LG_XXX_MNTORDERFICHE
 
-Maintenance orders *
+Maintenance orders
 
 **Fields**
 
@@ -173,13 +173,13 @@ Maintenance orders *
 | `SOURCEINDEX` | smallint |  | Warehouse number |
 | `GENEXP1` | varchar |  | General description 1 |
 | `DEMANDLREF` | int |  | Demand line reference * |
-| `MAINTITEMREF` | int |  | Maintained material reference * |
-| `MAINTFAREGREF` | int |  | Maintained fixed asset reference * |
-| `MAINTWSREF` | int |  | Maintained workstation reference * |
-| `MAINTTYPE` | smallint |  | Maintenance type * |
+| `MAINTITEMREF` | int |  | Maintained material reference |
+| `MAINTFAREGREF` | int |  | Maintained fixed asset reference |
+| `MAINTWSREF` | int |  | Maintained workstation reference |
+| `MAINTTYPE` | smallint |  | Maintenance type |
 | `MAINTITEMTYPE` | smallint |  | Maintained material type * |
-| `MAINTTMPLREF` | int |  | Maintenance template reference * |
-| `MAINTDURATION` | float |  | Maintenance duration * |
+| `MAINTTMPLREF` | int |  | Maintenance template reference |
+| `MAINTDURATION` | float |  | Maintenance duration |
 | `MAINTDURATIONTYPE` | smallint |  | Maintenance duration unit * |
 | `PLNBEGDATE` | datetime |  | Planned start date |
 | `PLNBEGTIME` | int |  | Planned start time |
@@ -190,9 +190,9 @@ Maintenance orders *
 | `ACTENDDATE` | datetime |  | Actual end date |
 | `ACTENDTIME` | int |  | Actual end time |
 | `ISEXPENSE` | smallint |  | Is an expense * |
-| `ACTMTRLCOST` | float |  | Actual material cost * |
-| `ACTSRVCOST` | float |  | Actual service cost * |
-| `ACTEMPCOST` | float |  | Actual employee cost * |
+| `ACTMTRLCOST` | float |  | Actual material cost |
+| `ACTSRVCOST` | float |  | Actual service cost |
+| `ACTEMPCOST` | float |  | Actual employee cost |
 | `WFSTATUS` | int |  | Workflow status |
 | `PRINTCNT` | smallint |  | Print count |
 | `TEXTINC` | smallint |  | Has a detailed description |
@@ -200,26 +200,26 @@ Maintenance orders *
 | `PROJECTREF` | int |  | Project reference |
 | `PERREF` | int |  | Employee reference * |
 | `GUID` | varchar |  | Unique record identifier (GUID) |
-| `PRINTDATE` | datetime |  | Print date * |
+| `PRINTDATE` | datetime |  | Print date |
 | `APPROVE` | smallint |  | Lock/approval status |
 | `APPROVEDATE` | datetime |  | Lock/approval date |
 | `CANCELLED` | smallint |  | Canceled |
-| `ACTMTRLRPCOST` | float |  | Actual material cost (RC) * |
-| `ACTSRVRPCOST` | float |  | Actual service cost (RC) * |
-| `ACTEMPRPCOST` | float |  | Actual employee cost (RC) * |
+| `ACTMTRLRPCOST` | float |  | Actual material cost (RC) |
+| `ACTSRVRPCOST` | float |  | Actual service cost (RC) |
+| `ACTEMPRPCOST` | float |  | Actual employee cost (RC) |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC`
 
 ## LG_XXX_MNTORDERLINE
 
-Maintenance order lines *
+Maintenance order lines
 
 **Fields**
 
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
-| `ORDERFICHEREF` | int |  | Order slip reference * |
+| `ORDERFICHEREF` | int |  | Maintenance order reference |
 | `TMPLGROUPNR` | smallint |  | Template group number * |
 | `TMPLCODE` | varchar |  | Template line code * |
 | `TMPLNAME` | varchar |  | Template line name * |
@@ -254,7 +254,7 @@ System fields: `SITEID, RECSTATUS, ORGLOGICREF`
 
 ## LG_XXX_MNTLIFEHIST
 
-Maintenance/usage life history *
+Maintenance/usage life history
 
 **Fields**
 
@@ -264,13 +264,13 @@ Maintenance/usage life history *
 | `ITEMREF` | int |  | Material card reference |
 | `FAREGREF` | int |  | Fixed asset record reference |
 | `WSREF` | int |  | Workstation reference |
-| `ORDERFICHEREF` | int |  | Order slip reference * |
+| `ORDERFICHEREF` | int |  | Maintenance order reference |
 | `DATE_` | datetime |  | Date |
 | `LIFETRACKTYPE` | smallint |  | Life tracking type * |
 | `LIFETYPE` | smallint |  | Life type * |
 | `LIFEVALUE` | float |  | Life value * |
-| `OLDUSAGELIFE` | float |  | Old usage life * |
-| `NEWUSAGELIFE` | float |  | New usage life * |
+| `OLDUSAGELIFE` | float |  | Old usage life |
+| `NEWUSAGELIFE` | float |  | New usage life |
 | `GUID` | varchar |  | Unique record identifier (GUID) |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF`

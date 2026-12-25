@@ -4,19 +4,19 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`LG_XXX_PRODORD`](#lg_xxx_prodord) | Üretim emirleri | 109 |
-| [`LG_XXX_DISPLINE`](#lg_xxx_displine) | İş emirleri | 76 |
+| [`LG_XXX_PRODORD`](#lg_xxx_prodord) | Üretim emirleri | 150 |
+| [`LG_XXX_DISPLINE`](#lg_xxx_displine) | İş emirleri | 113 |
 | [`LG_XXX_PREVDISPLINE`](#lg_xxx_prevdispline) | İş emirleri arasındaki öncelik bağlantıları | 9 |
 | [`LG_XXX_POLINE`](#lg_xxx_poline) | Üretim emri satırları | 69 |
 | [`LG_XXX_PARAMASGN`](#lg_xxx_paramasgn) | Üretim emri parametreleri | 4 |
-| [`LG_XXX_PEGGING`](#lg_xxx_pegging) | Üretim emri ve sipariş bağlantıları | 19 |
+| [`LG_XXX_PEGGING`](#lg_xxx_pegging) | Üretim emri ve sipariş bağlantıları | 21 |
 | [`LG_XXX_XX_PROCUREMENT`](#lg_xxx_xx_procurement) | Üretimin malzeme karşılama kayıtları | 43 |
 | [`LG_XXX_OCCUPATION`](#lg_xxx_occupation) | İş emirlerinin kaynak kullanımları | 27 |
 | [`LG_XXX_OCCUPATN`](#lg_xxx_occupatn) | İş emirlerine atanan çalışan ve araçlar | 20 |
 | [`LG_XXX_DSPLNOPCMPPG`](#lg_xxx_dsplnopcmppg) | İş emri operasyon tamamlama kayıtları * | 10 |
 | [`LG_XXX_STOPTRANS`](#lg_xxx_stoptrans) | İş emri durma hareketleri | 17 |
 | [`LG_XXX_ITMWSTOT`](#lg_xxx_itmwstot) | Malzemelerin iş istasyonu toplamları | 19 |
-| [`LG_XXX_XX_ITMWSTOT`](#lg_xxx_xx_itmwstot) | Malzemelerin iş istasyonu toplamları (dönem bazında) * | 21 |
+| [`LG_XXX_XX_ITMWSTOT`](#lg_xxx_xx_itmwstot) | Malzemelerin iş istasyonu toplamları (dönem bazında) | 21 |
 | [`LG_XXX_POACCREF`](#lg_xxx_poaccref) | Üretim emri muhasebe bağlantıları | 9 |
 
 ## LG_XXX_PRODORD
@@ -89,39 +89,61 @@
 | `ACTTOATLCOST` | float |  | Gerçekleşen toplam maliyet |
 | `APPROVED` | smallint |  | Onay Bilgisi |
 | `ACTIVE` | smallint |  | 0: Kullanımda, 1: Kullanım dışı |
-| `STDMATERIALRPCOST` | float |  | RD standart malzeme maliyeti † |
-| `STDEQUIPTRPCOST` | float |  | RD standart araç maliyeti † |
-| `STDWSRPCOST` | float |  | RD standart iş istasyonu maliyeti † |
-| `STDLABORRPCOST` | float |  | RD standart işgücü maliyeti † |
-| `STDOVERHRPCOST` | float |  | RD standart genel gider payı † |
-| `STDTOTALRPCOST` | float |  | RD standart toplam maliyet † |
-| `ACTTOTALCOST` | float |  | Gerçekleşen Toplam Maliyet † |
-| `ACTMATERIALRPCOST` | float |  | Raporlama dövizi gerçekleşen malzeme maliyeti † |
-| `ACTEQUIPTRPCOST` | float |  | Raporlama dövizi gerçekleşen araç maliyeti † |
-| `ACTWSRPCOST` | float |  | Raporlama dövizi gerçekleşen ambar maliyeti † |
-| `ACTLABORRPCOST` | float |  | Raporlama dövizi gerçekleşen işgücü maliyeti † |
-| `ACTOVERHRPCOST` | float |  | Raporlama dövizi gerçekleşen genel gider payı † |
-| `ACTTOTALRPCOST` | float |  | Raporlama dövizi gerçekleşen toplam maliyet † |
-| `WFSTATUS` | int |  | Kullanımda Değil † |
-| `NEEDRELEASE` | smallint |  | Serbest Bırakma Durumu Gerekli † |
-| `NEEDPROCURE` | smallint |  | Tedarik Durumu Gerekli † |
-| `PROCURED` | smallint |  | Temin edilen † |
-| `BEGTIME` | int |  | Başlangıç Zamanı † |
-| `ENDTIME` | int |  | Bitiş Tarihi † |
-| `PLNBEGTIME` | int |  | Planlanan başlangıç zamanı † |
-| `PLNENDTIME` | int |  | Planlanan bitiş zamanı † |
-| `ACTBEGTIME` | int |  | Gerçekleşen Başlama Zamanı † |
-| `ACTENDTIME` | int |  | Gerçekleşen Bitiş Zamanı † |
-| `PRINTCNT` | smallint |  | Basılmış Olanların Sayısı † |
-| `STDACCOUNTED` | smallint |  | Planlanan fişler (muhasebeleşen) † |
-| `ACTACCOUNTED` | smallint |  | Hesaplanan Güncel Fişler † |
-| `GROSSUINFO1` | float |  | Brüt Çevrim Katsayısı 1 † |
-| `GROSSUINFO2` | float |  | Brüt Çevrim Katsayısı 2 † |
-| `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir † |
-| `CHKRESCAP` | smallint |  | Kaynak kullanımı dikkate alınacak / Kaynak kullanımı dikkate alınmayacak † |
-| `PROJECTREF` | int |  | Proje Referansı † |
+| `STDMATERIALRPCOST` | float |  | RD standart malzeme maliyeti |
+| `STDEQUIPTRPCOST` | float |  | RD standart araç maliyeti |
+| `STDWSRPCOST` | float |  | RD standart iş istasyonu maliyeti |
+| `STDLABORRPCOST` | float |  | RD standart işgücü maliyeti |
+| `STDOVERHRPCOST` | float |  | RD standart genel gider payı |
+| `STDTOTALRPCOST` | float |  | RD standart toplam maliyet |
+| `ACTTOTALCOST` | float |  | Gerçekleşen Toplam Maliyet |
+| `ACTMATERIALRPCOST` | float |  | Raporlama dövizi gerçekleşen malzeme maliyeti |
+| `ACTEQUIPTRPCOST` | float |  | Raporlama dövizi gerçekleşen araç maliyeti |
+| `ACTWSRPCOST` | float |  | Raporlama dövizi gerçekleşen ambar maliyeti |
+| `ACTLABORRPCOST` | float |  | Raporlama dövizi gerçekleşen işgücü maliyeti |
+| `ACTOVERHRPCOST` | float |  | Raporlama dövizi gerçekleşen genel gider payı |
+| `ACTTOTALRPCOST` | float |  | Raporlama dövizi gerçekleşen toplam maliyet |
+| `WFSTATUS` | int |  | Kullanımda Değil |
+| `NEEDRELEASE` | smallint |  | Serbest Bırakma Durumu Gerekli |
+| `NEEDPROCURE` | smallint |  | Tedarik Durumu Gerekli |
+| `PROCURED` | smallint |  | Temin edilen |
+| `BEGTIME` | int |  | Başlangıç Zamanı |
+| `ENDTIME` | int |  | Bitiş Tarihi |
+| `PLNBEGTIME` | int |  | Planlanan başlangıç zamanı |
+| `PLNENDTIME` | int |  | Planlanan bitiş zamanı |
+| `ACTBEGTIME` | int |  | Gerçekleşen Başlama Zamanı |
+| `ACTENDTIME` | int |  | Gerçekleşen Bitiş Zamanı |
+| `PRINTCNT` | smallint |  | Basılmış Olanların Sayısı |
+| `STDACCOUNTED` | smallint |  | Planlanan fişler (muhasebeleşen) |
+| `ACTACCOUNTED` | smallint |  | Hesaplanan Güncel Fişler |
+| `GROSSUINFO1` | float |  | Brüt Çevrim Katsayısı 1 |
+| `GROSSUINFO2` | float |  | Brüt Çevrim Katsayısı 2 |
+| `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir |
+| `CHKRESCAP` | smallint |  | Kaynak kullanımı dikkate alınacak / Kaynak kullanımı dikkate alınmayacak |
+| `PROJECTREF` | int |  | Proje Referansı |
+| `GENEXP5` | varchar | 51 | Genel açıklama 5 |
+| `GENEXP6` | varchar | 51 | Genel açıklama 6 |
+| `DUETIME` | int |  | Vade saati |
+| `APPROVE` | smallint |  | Onay durumu |
+| `APPROVEDATE` | datetime |  | Onay tarihi |
+| `UFRSMATERIALCOST` | float |  | UFRS malzeme maliyeti |
+| `UFRSEQUIPTCOST` | float |  | UFRS araç maliyeti |
+| `UFRSWSCOST` | float |  | UFRS iş istasyonu maliyeti |
+| `UFRSLABORCOST` | float |  | UFRS işgücü maliyeti |
+| `UFRSOVERHCOST` | float |  | UFRS genel gider payı |
+| `UFRSTOTALCOST` | float |  | UFRS toplam maliyet |
+| `UFRSMATERIALRPCOST` | float |  | Raporlama dövizi cinsinden UFRS malzeme maliyeti |
+| `UFRSEQUIPTRPCOST` | float |  | Raporlama dövizi cinsinden UFRS araç maliyeti |
+| `UFRSWSRPCOST` | float |  | Raporlama dövizi cinsinden UFRS iş istasyonu maliyeti |
+| `UFRSLABORRPCOST` | float |  | Raporlama dövizi cinsinden UFRS işgücü maliyeti |
+| `UFRSOVERHRPCOST` | float |  | Raporlama dövizi cinsinden UFRS genel gider payı |
+| `UFRSTOTALRPCOST` | float |  | Raporlama dövizi cinsinden UFRS toplam maliyet |
+| `UFRSACCOUNTED` | smallint |  | UFRS muhasebeleştirildi |
+| `STDOVERHCOSTG1` … `STDOVERHCOSTG10` | float |  | Standart genel gider payı (10 alan) |
+| `STDOVERHRPCOSTG1` … `STDOVERHRPCOSTG10` | float |  | Standart genel gider payı (raporlama dövizi) (10 alan) |
+| `ACTCOSTCALCULATED` | smallint |  | Gerçekleşen maliyet hesaplandı |
+| `PRINTDATE` | datetime |  | Yazdırılma tarihi |
 
-Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
+Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `GUID`
 
 **İlişkiler**
 
@@ -187,45 +209,63 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 | `ACTLABORCOST` | float |  | Gerçekleşen Çalışan Maliyeti |
 | `ACTOVERHCOST` | float |  | Gerçekleşen Genel Gider Payı |
 | `ACTTOTALCOST` | float |  | Gerçekleşen Toplam Maliyet |
-| `BOMLEVEL` | smallint |  | Ürün Reçetesi Seviyesi † |
-| `REVREF` | int |  | Ürün Reçetesi Revizyonu Referansı † |
-| `QUEUETIME` | int |  | Kuyruk süresi † |
-| `RUNBATCH` | float |  | İşlem partisi † |
-| `MOVEBATCH` | float |  | Taşıma partisi † |
-| `MOVETIME` | int |  | Taşıma süresi † |
-| `INSPTIME` | int |  | Kontrol Zamanı † |
-| `HEADTIME` | int |  | Operasyon öncesi bekleme süresi † |
-| `TAILTIME` | int |  | Operasyon sonrası bekleme süresi † |
-| `PLNDURATION` | float |  | Planlanan süre † |
-| `STDMATERIALRPCOST` | float |  | RD standart malzeme maliyeti † |
-| `STDEQUIPTRPCOST` | float |  | RD standart araç maliyeti † |
-| `STDWSRPCOST` | float |  | RD standart iş istasyonu maliyeti † |
-| `STDLABORRPCOST` | float |  | RD standart işgücü maliyeti † |
-| `STDOVERHRPCOST` | float |  | RD standart genel gider payı † |
-| `STDTOTALRPCOST` | float |  | RD standart toplam maliyet † |
-| `ACTMATERIALRPCOST` | float |  | Raporlama dövizi gerçekleşen malzeme maliyeti † |
-| `ACTEQUIPTRPCOST` | float |  | Raporlama dövizi gerçekleşen araç maliyeti † |
-| `ACTWSRPCOST` | float |  | Raporlama dövizi gerçekleşen ambar maliyeti † |
-| `ACTLABORRPCOST` | float |  | Raporlama dövizi gerçekleşen işgücü maliyeti † |
-| `ACTOVERHRPCOST` | float |  | Raporlama dövizi gerçekleşen genel gider payı † |
-| `ACTTOTALRPCOST` | float |  | Raporlama dövizi gerçekleşen toplam maliyet † |
-| `STDOVHDFORMULA` | varchar | 121 | Standart genel gider formülü † |
-| `STDOVHDRPFORMULA` | varchar | 121 | RD standart genel gider formülü † |
-| `ACTOVHDFORMULA` | varchar | 121 | Gerçekleşen Genel Gider Formülü † |
-| `ACTOVHDRPFORMULA` | varchar | 121 | Raporlama dövizi gerçekleşen genel gider formülü † |
-| `ITEMREF` | int |  | Malzeme Kartı Referansı † |
-| `OPWSBEGDATE` | datetime |  | İş İstasyonu Başlangıç Tarihi † |
-| `BOMMASTERREF` | int |  | Ürün Reçetesi Referansı † |
-| `STPDURATION` | float |  | Durma süresi † |
-| `STPCOSTDURATION` | float |  | Durma süresi † |
-| `DOCODE` | varchar | 25 | Belge Numarası † |
-| `SPECODE` | varchar | 11 | Özel Kod † |
-| `CYPHCODE` | varchar | 11 | Yetki Kodu † |
-| `WFSTATUS` | int |  | Kullanımda Değil † |
-| `PRINTCNT` | smallint |  | Basılmış Toplam Hesap † |
-| `PROJECTREF` | int |  | Proje Referansı † |
+| `BOMLEVEL` | smallint |  | Ürün Reçetesi Seviyesi |
+| `REVREF` | int |  | Ürün Reçetesi Revizyonu Referansı |
+| `QUEUETIME` | int |  | Kuyruk süresi |
+| `RUNBATCH` | float |  | İşlem partisi |
+| `MOVEBATCH` | float |  | Taşıma partisi |
+| `MOVETIME` | int |  | Taşıma süresi |
+| `INSPTIME` | int |  | Kontrol Zamanı |
+| `HEADTIME` | int |  | Operasyon öncesi bekleme süresi |
+| `TAILTIME` | int |  | Operasyon sonrası bekleme süresi |
+| `PLNDURATION` | float |  | Planlanan süre |
+| `STDMATERIALRPCOST` | float |  | RD standart malzeme maliyeti |
+| `STDEQUIPTRPCOST` | float |  | RD standart araç maliyeti |
+| `STDWSRPCOST` | float |  | RD standart iş istasyonu maliyeti |
+| `STDLABORRPCOST` | float |  | RD standart işgücü maliyeti |
+| `STDOVERHRPCOST` | float |  | RD standart genel gider payı |
+| `STDTOTALRPCOST` | float |  | RD standart toplam maliyet |
+| `ACTMATERIALRPCOST` | float |  | Raporlama dövizi gerçekleşen malzeme maliyeti |
+| `ACTEQUIPTRPCOST` | float |  | Raporlama dövizi gerçekleşen araç maliyeti |
+| `ACTWSRPCOST` | float |  | Raporlama dövizi gerçekleşen ambar maliyeti |
+| `ACTLABORRPCOST` | float |  | Raporlama dövizi gerçekleşen işgücü maliyeti |
+| `ACTOVERHRPCOST` | float |  | Raporlama dövizi gerçekleşen genel gider payı |
+| `ACTTOTALRPCOST` | float |  | Raporlama dövizi gerçekleşen toplam maliyet |
+| `STDOVHDFORMULA` | varchar | 121 | Standart genel gider formülü |
+| `STDOVHDRPFORMULA` | varchar | 121 | RD standart genel gider formülü |
+| `ACTOVHDFORMULA` | varchar | 121 | Gerçekleşen Genel Gider Formülü |
+| `ACTOVHDRPFORMULA` | varchar | 121 | Raporlama dövizi gerçekleşen genel gider formülü |
+| `ITEMREF` | int |  | Malzeme Kartı Referansı |
+| `OPWSBEGDATE` | datetime |  | İş İstasyonu Başlangıç Tarihi |
+| `BOMMASTERREF` | int |  | Ürün Reçetesi Referansı |
+| `STPDURATION` | float |  | Durma süresi |
+| `STPCOSTDURATION` | float |  | Durma süresi |
+| `DOCODE` | varchar | 25 | Belge Numarası |
+| `SPECODE` | varchar | 11 | Özel Kod |
+| `CYPHCODE` | varchar | 11 | Yetki Kodu |
+| `WFSTATUS` | int |  | Kullanımda Değil |
+| `PRINTCNT` | smallint |  | Basılmış Toplam Hesap |
+| `PROJECTREF` | int |  | Proje Referansı |
+| `VARIANTREF` | int |  | Varyant referansı |
+| `UFRSMATERIALCOST` | float |  | UFRS malzeme maliyeti |
+| `UFRSEQUIPTCOST` | float |  | UFRS araç maliyeti |
+| `UFRSWSCOST` | float |  | UFRS iş istasyonu maliyeti |
+| `UFRSLABORCOST` | float |  | UFRS işgücü maliyeti |
+| `UFRSOVERHCOST` | float |  | UFRS genel gider payı |
+| `UFRSTOTALCOST` | float |  | UFRS toplam maliyet |
+| `UFRSMATERIALRPCOST` | float |  | Raporlama dövizi cinsinden UFRS malzeme maliyeti |
+| `UFRSEQUIPTRPCOST` | float |  | Raporlama dövizi cinsinden UFRS araç maliyeti |
+| `UFRSWSRPCOST` | float |  | Raporlama dövizi cinsinden UFRS iş istasyonu maliyeti |
+| `UFRSLABORRPCOST` | float |  | Raporlama dövizi cinsinden UFRS işgücü maliyeti |
+| `UFRSOVERHRPCOST` | float |  | Raporlama dövizi cinsinden UFRS genel gider payı |
+| `UFRSTOTALRPCOST` | float |  | Raporlama dövizi cinsinden UFRS toplam maliyet |
+| `STDOVERHCOSTG1` … `STDOVERHCOSTG10` | float |  | Standart genel gider payı (10 alan) |
+| `STDOVERHRPCOSTG1` … `STDOVERHRPCOSTG10` | float |  | Standart genel gider payı (raporlama dövizi) (10 alan) |
+| `CLIENTREF` | int |  | Cari hesap referansı |
+| `REWORK` | smallint |  | Yeniden çalışılabilir |
+| `PRINTDATE` | datetime |  | Yazdırılma tarihi |
 
-Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
+Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `GUID`
 
 **İlişkiler**
 
@@ -333,7 +373,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 | `INVUSEPARAM` | smallint |  | 0: Tüm Ambarlar Kontrol Edilecek 1: Seçilen Ambarlar Kontrol Edilecek |
 | `FACTORYNR` | smallint |  | Fabrika Numarası |
 | `PRODORDTYP` | smallint |  | Üretim emri türü * |
-| `BOMTYPE` | smallint |  | Reçete türü * |
+| `BOMTYPE` | smallint |  | Reçete türü |
 | `NEXTLEVBOMTYPE` | smallint |  | Alt seviye reçete türü * |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
@@ -408,13 +448,15 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 | `AMOUNT` | float |  | Miktar |
 | `UOMREF` | int |  | Birim referansı |
 | `CANCHANGE` | smallint |  | Değişebilir |
-| `DISPLINEREF` | int |  | İş emri referansı † |
-| `PRODLINEREF` | int |  | Üretim Emri Satır referansı † |
-| `OTHERPEGREF` | int |  | Diğer fiyat tespit referansı † |
-| `PERIODNR` | int |  | Periyot numarası † |
-| `MRPPROPREF` | int |  | MRP Önerisi referansı † |
-| `PDEMFICHEREF` | int |  | Talep Fişi referansı † |
-| `PDEMLINEREF` | int |  | Talep Satırı referansı † |
+| `DISPLINEREF` | int |  | İş emri referansı |
+| `PRODLINEREF` | int |  | Üretim Emri Satır referansı |
+| `OTHERPEGREF` | int |  | Diğer fiyat tespit referansı |
+| `PERIODNR` | int |  | Periyot numarası |
+| `MRPPROPREF` | int |  | MRP Önerisi referansı |
+| `PDEMFICHEREF` | int |  | Talep Fişi referansı |
+| `PDEMLINEREF` | int |  | Talep Satırı referansı |
+| `VARIANTREF` | int |  | Varyant referansı |
+| `FICHETYPE` | smallint |  | Fiş türü |
 
 **İlişkiler**
 
@@ -472,7 +514,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 | `GROSSMAINUINFO2` | float |  | Brüt Ana Malzeme Birimi Çevrim Katsayısı 2 |
 | `CONVERTED` | smallint |  | Veri Güncelleme |
 | `VARIANTREF` | int |  | Varyant referansı |
-| `MAINVARIANTREF` | int |  | Ana varyant referansı * |
+| `MAINVARIANTREF` | int |  | Ana varyant referansı |
 | `PRODORDTYP` | smallint |  | Üretim emri türü * |
 
 **İlişkiler**
@@ -681,7 +723,7 @@ Malzemelerin iş istasyonu toplamları
 
 ## LG_XXX_XX_ITMWSTOT
 
-Malzemelerin iş istasyonu toplamları (dönem bazında) *
+Malzemelerin iş istasyonu toplamları (dönem bazında)
 
 **Birincil anahtar:** `LOGICALREF`
 

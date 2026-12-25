@@ -4,38 +4,38 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`LG_XXX_BOMASTER`](#lg_xxx_bomaster) | Ürün reçeteleri | 28 |
-| [`LG_XXX_BOMLINE`](#lg_xxx_bomline) | Ürün reçetesi satırları | 49 |
-| [`LG_XXX_BOMREVSN`](#lg_xxx_bomrevsn) | Ürün reçetesi revizyonları | 21 |
+| [`LG_XXX_BOMASTER`](#lg_xxx_bomaster) | Ürün reçeteleri | 45 |
+| [`LG_XXX_BOMLINE`](#lg_xxx_bomline) | Ürün reçetesi satırları | 55 |
+| [`LG_XXX_BOMREVSN`](#lg_xxx_bomrevsn) | Ürün reçetesi revizyonları | 46 |
 | [`LG_XXX_BOMPARAM`](#lg_xxx_bomparam) | Reçete parametreleri | 5 |
-| [`LG_XXX_BOMVRNTFORMULA`](#lg_xxx_bomvrntformula) | Reçete satırı varyant formülleri * | 15 |
-| [`LG_XXX_COPRDBOM`](#lg_xxx_coprdbom) | Reçeteden çıkan yan/ek ürünler | 8 |
-| [`LG_XXX_ENGCLINE`](#lg_xxx_engcline) | Mühendislik değişikliği işlemleri | 29 |
-| [`LG_XXX_ITMBOMAS`](#lg_xxx_itmbomas) | Malzeme ve reçete bağlantıları | 15 |
-| [`LG_XXX_ITMFACTP`](#lg_xxx_itmfactp) | Malzemenin fabrika bazındaki üretim ve planlama parametreleri | 37 |
+| [`LG_XXX_BOMVRNTFORMULA`](#lg_xxx_bomvrntformula) | Reçete satırı varyant formülleri | 15 |
+| [`LG_XXX_COPRDBOM`](#lg_xxx_coprdbom) | Reçeteden çıkan yan/ek ürünler | 9 |
+| [`LG_XXX_ENGCLINE`](#lg_xxx_engcline) | Mühendislik değişikliği işlemleri | 34 |
+| [`LG_XXX_ITMBOMAS`](#lg_xxx_itmbomas) | Malzeme ve reçete bağlantıları | 18 |
+| [`LG_XXX_ITMFACTP`](#lg_xxx_itmfactp) | Malzemenin fabrika bazındaki üretim ve planlama parametreleri | 38 |
 | [`LG_XXX_ITMWSDEF`](#lg_xxx_itmwsdef) | Malzemenin iş istasyonu bazındaki stok seviyeleri | 9 |
-| [`LG_XXX_ROUTING`](#lg_xxx_routing) | Üretim rotaları | 23 |
+| [`LG_XXX_ROUTING`](#lg_xxx_routing) | Üretim rotaları | 25 |
 | [`LG_XXX_RTNGLINE`](#lg_xxx_rtngline) | Üretim rotası satırları | 13 |
-| [`LG_XXX_OPERTION`](#lg_xxx_opertion) | Operasyon tanımları | 24 |
-| [`LG_XXX_OPRTREQ`](#lg_xxx_oprtreq) | Operasyonların iş istasyonu ve süre ihtiyaçları | 20 |
+| [`LG_XXX_OPERTION`](#lg_xxx_opertion) | Operasyon tanımları | 27 |
+| [`LG_XXX_OPRTREQ`](#lg_xxx_oprtreq) | Operasyonların iş istasyonu ve süre ihtiyaçları | 21 |
 | [`LG_XXX_OPREQACTIVITY`](#lg_xxx_opreqactivity) | Operasyon ihtiyacına bağlı aktiviteler | 6 |
 | [`LG_XXX_OPATTASG`](#lg_xxx_opattasg) | Operasyon ihtiyacının istasyon özellikleri | 4 |
-| [`LG_XXX_PRVOPASG`](#lg_xxx_prvopasg) | Rotalardaki önceki operasyon bağlantıları | 6 |
+| [`LG_XXX_PRVOPASG`](#lg_xxx_prvopasg) | Rotalardaki önceki operasyon bağlantıları | 8 |
 | [`LG_XXX_LNOPASGN`](#lg_xxx_lnopasgn) | Reçete satırı ve operasyon eşleşmeleri | 12 |
 | [`LG_XXX_LABORREQ`](#lg_xxx_laborreq) | Operasyonların çalışan ihtiyaçları | 6 |
-| [`LG_XXX_TOOLREQ`](#lg_xxx_toolreq) | Operasyonların araç ihtiyaçları | 6 |
+| [`LG_XXX_TOOLREQ`](#lg_xxx_toolreq) | Operasyonların araç ihtiyaçları | 8 |
 | [`LG_XXX_MOLDREQ`](#lg_xxx_moldreq) | İş istasyonlarının kalıp ihtiyaçları * | 3 |
-| [`LG_XXX_WORKSTAT`](#lg_xxx_workstat) | İş istasyonları | 39 |
+| [`LG_XXX_WORKSTAT`](#lg_xxx_workstat) | İş istasyonları | 40 |
 | [`LG_XXX_WSTATPART`](#lg_xxx_wstatpart) | İş istasyonu bölümleri * | 20 |
-| [`LG_XXX_WSGRPF`](#lg_xxx_wsgrpf) | İş istasyonu grupları | 34 |
+| [`LG_XXX_WSGRPF`](#lg_xxx_wsgrpf) | İş istasyonu grupları | 35 |
 | [`LG_XXX_WSGRPASS`](#lg_xxx_wsgrpass) | İş istasyonu ve grup bağlantıları | 5 |
-| [`LG_XXX_WSCHCODE`](#lg_xxx_wschcode) | İş istasyonu özellikleri | 22 |
+| [`LG_XXX_WSCHCODE`](#lg_xxx_wschcode) | İş istasyonu özellikleri | 23 |
 | [`LG_XXX_WSCHVAL`](#lg_xxx_wschval) | İş istasyonu özellik değerleri | 5 |
 | [`LG_XXX_WSATTASG`](#lg_xxx_wsattasg) | İş istasyonuna atanan özellikler | 3 |
 | [`LG_XXX_WSATTVAS`](#lg_xxx_wsattvas) | İş istasyonuna atanan özellik değerleri | 3 |
 | [`LG_XXX_PRODUCTLINE`](#lg_xxx_productline) | Üretim hatları | 26 |
-| [`LG_XXX_EMPLOYEE`](#lg_xxx_employee) | Çalışanlar | 33 |
-| [`LG_XXX_EMPGROUP`](#lg_xxx_empgroup) | Çalışan grupları | 29 |
+| [`LG_XXX_EMPLOYEE`](#lg_xxx_employee) | Çalışanlar | 54 |
+| [`LG_XXX_EMPGROUP`](#lg_xxx_empgroup) | Çalışan grupları | 30 |
 | [`LG_XXX_EMGRPASS`](#lg_xxx_emgrpass) | Çalışan ve grup bağlantıları | 5 |
 | [`LG_XXX_SHIFT`](#lg_xxx_shift) | Vardiyalar | 24 |
 | [`LG_XXX_SHFTTIME`](#lg_xxx_shfttime) | Vardiya saatleri | 8 |
@@ -45,8 +45,8 @@
 | [`LG_XXX_STOPCAUSE`](#lg_xxx_stopcause) | Durma nedenleri | 21 |
 | [`LG_XXX_STOPASGN`](#lg_xxx_stopasgn) | İş istasyonuna atanan durma nedenleri | 5 |
 | [`LG_XXX_FRMPRDPARAM`](#lg_xxx_frmprdparam) | Firma üretim parametreleri | 20 |
-| [`LG_XXX_DISTTEMP`](#lg_xxx_disttemp) | Dağıtım şablonları | 19 |
-| [`LG_XXX_DISTLINE`](#lg_xxx_distline) | Dağıtım şablonu satırları | 5 |
+| [`LG_XXX_DISTTEMP`](#lg_xxx_disttemp) | Dağıtım şablonları | 22 |
+| [`LG_XXX_DISTLINE`](#lg_xxx_distline) | Dağıtım şablonu satırları | 6 |
 
 ## LG_XXX_BOMASTER
 
@@ -68,13 +68,20 @@
 | `DEMONTAJ` | smallint |  | Demontaj mı (0: Hayır, 1: Evet) |
 | `SPECODE` | varchar | 11 | Özel Kod |
 | `CYPHCODE` | varchar | 11 | Yetki Kodu |
-| `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir † |
-| `WFSTATUS` | int |  | Kullanımda Değil † |
-| `ROUTINGREF` | int |  | Üretim rotası referansı † |
-| `PRODUCTLINEREF` | int |  | Üretim satırı referansı † |
-| `PRINTCNT` | smallint |  | Basılmış Olanların Sayısı † |
+| `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir |
+| `WFSTATUS` | int |  | Kullanımda Değil |
+| `ROUTINGREF` | int |  | Üretim rotası referansı |
+| `PRODUCTLINEREF` | int |  | Üretim satırı referansı |
+| `PRINTCNT` | smallint |  | Basılmış Olanların Sayısı |
+| `VARIABLEDEFS1` … `VARIABLEDEFS10` | varchar | 251 | Değişken tanımı (10 alan) |
+| `BOMTYPE` | smallint |  | Ürün reçetesi türü |
+| `CLIENTREF` | int |  | Cari hesap referansı |
+| `PRINTDATE` | datetime |  | Yazdırılma tarihi |
+| `SPECODE2` | varchar | 11 | Özel kod 2 |
+| `IMAGE2INC` | smallint |  | İkinci resim var |
+| `IMAGEINC` | smallint |  | Resim var |
 
-Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `ORGLOGICREF`, `RECSTATUS`
+Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `ORGLOGICREF`, `RECSTATUS`, `GUID`
 
 **İlişkiler**
 
@@ -123,22 +130,28 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 | `PRODUCTION` | smallint |  | Üretim |
 | `COST` | smallint |  | Maliyet |
 | `COSTRATE` | float |  | Maliyet Oranı |
-| `FORMULA` | varchar | 121 | Formül † |
-| `WFSTATUS` | int |  | Kullanımda Değil † |
-| `BOMMASTERREF` | int |  | Ürün Reçetesi Referansı † |
-| `LINECLSTYPE` | smallint |  | Satır Tipi (0: Malzeme, 10: Malzeme Sınıfı) † |
-| `DETLINE` | smallint |  | Detay Satırı † |
-| `PREVLINEREF` | int |  | Üst malzeme satır referansı † |
-| `ROUTLINEREF` | int |  | Üretim rota satırı referansı † |
-| `OPERATIONREF` | int |  | İşlem referansı † |
-| `FORMULAITEMREF` | int |  | Malzeme Formül referansı † |
-| `NEXTLEVREVREF` | int |  | Reçete Revizyon referansı Sonraki Seviye † |
-| `EFFECTOPTIME` | smallint |  | Operasyon Süresini Etkiler † |
-| `DREF` | int |  | Dağıtım Şablonu referansı † |
-| `BYDEFAULTEXISTS` | smallint |  | Öndeğer olarak bulunur * † |
-| `GROSSUINFO1` | float |  | Brüt Çevrim Katsayısı 1 † |
-| `GROSSUINFO2` | float |  | Brüt Çevrim Katsayısı 2 † |
-| `USESTDCOST` | smallint |  | Standart maliyet kullanımı † |
+| `FORMULA` | varchar | 121 | Formül |
+| `WFSTATUS` | int |  | Kullanımda Değil |
+| `BOMMASTERREF` | int |  | Ürün Reçetesi Referansı |
+| `LINECLSTYPE` | smallint |  | Satır Tipi (0: Malzeme, 10: Malzeme Sınıfı) |
+| `DETLINE` | smallint |  | Detay Satırı |
+| `PREVLINEREF` | int |  | Üst malzeme satır referansı |
+| `ROUTLINEREF` | int |  | Üretim rota satırı referansı |
+| `OPERATIONREF` | int |  | İşlem referansı |
+| `FORMULAITEMREF` | int |  | Malzeme Formül referansı |
+| `NEXTLEVREVREF` | int |  | Reçete Revizyon referansı Sonraki Seviye |
+| `EFFECTOPTIME` | smallint |  | Operasyon Süresini Etkiler |
+| `DREF` | int |  | Dağıtım Şablonu referansı |
+| `BYDEFAULTEXISTS` | smallint |  | Öndeğer olarak bulunur * |
+| `GROSSUINFO1` | float |  | Brüt Çevrim Katsayısı 1 |
+| `GROSSUINFO2` | float |  | Brüt Çevrim Katsayısı 2 |
+| `USESTDCOST` | smallint |  | Standart maliyet kullanımı |
+| `OVERLAPTYPE` | smallint |  | Örtüşme tipi |
+| `OVERLAPVALUE` | float |  | Örtüşme değeri |
+| `OVERLAPUNIT` | smallint |  | Örtüşme birimi |
+| `BOMTYPE` | smallint |  | Ürün reçetesi türü |
+| `VARIANTREF` | int |  | Varyant referansı |
+| `OPTIONAL` | smallint |  | Opsiyonel |
 
 Sistem alanları: `SITEID`, `ORGLOGICREF`, `RECSTATUS`
 
@@ -181,18 +194,26 @@ Sistem alanları: `SITEID`, `ORGLOGICREF`, `RECSTATUS`
 | `ROUTINGREF` | int |  | Üretim rotası referansı |
 | `ENGCHGREF` | int |  | Mühendislik Değişikliği Hareketleri referansı |
 | `REVDATE` | datetime |  | Geçerlilik tarihi |
-| `WFSTATUS` | int |  | Kullanımda Değil † |
-| `QTYDEPTTIME` | int |  | Kullanımda Değil † |
-| `QTYUNDEPTTIME` | int |  | Kullanımda Değil † |
-| `STDOVHDFORMULA` | varchar | 121 | Standart genel gider maliyet formülü † |
-| `STDOVHDRPFORMULA` | varchar | 121 | Standart genel gider maliyet formülü (RD) † |
-| `QTYDEPDURATION` | float |  | Zamana bağımlı miktar (saat) † |
-| `QTYINDEPDURATION` | float |  | Zaman bağımsız miktar (saat) † |
-| `OVERLAPTYPE` | smallint |  | Örtüşme tipi † |
-| `OVERLAPAMNT` | float |  | Örtüşme miktarı † |
-| `OVERLAPPERC` | float |  | Örtüşme oranı † |
+| `WFSTATUS` | int |  | Kullanımda Değil |
+| `QTYDEPTTIME` | int |  | Kullanımda Değil |
+| `QTYUNDEPTTIME` | int |  | Kullanımda Değil |
+| `STDOVHDFORMULA` | varchar | 121 | Standart genel gider maliyet formülü |
+| `STDOVHDRPFORMULA` | varchar | 121 | Standart genel gider maliyet formülü (RD) |
+| `QTYDEPDURATION` | float |  | Zamana bağımlı miktar (saat) |
+| `QTYINDEPDURATION` | float |  | Zaman bağımsız miktar (saat) |
+| `OVERLAPTYPE` | smallint |  | Örtüşme tipi |
+| `OVERLAPAMNT` | float |  | Örtüşme miktarı |
+| `OVERLAPPERC` | float |  | Örtüşme oranı |
+| `STDOVHDFORMULA2` … `STDOVHDFORMULA10` | varchar | 121 | Standart genel gider maliyet formülü (9 alan) |
+| `STDOVHDRPFORMULA2` … `STDOVHDRPFORMULA10` | varchar | 121 | Standart genel gider maliyet formülü (raporlama dövizi) (9 alan) |
+| `BOMTYPE` | smallint |  | Ürün reçetesi türü |
+| `CLIENTREF` | int |  | Cari hesap referansı |
+| `WSREF` | int |  | İş istasyonu referansı |
+| `OPREQREF` | int |  | Operasyon ihtiyacı referansı |
+| `PRINTCNT` | smallint |  | Yazdırılma sayısı |
+| `PRINTDATE` | datetime |  | Yazdırılma tarihi |
 
-Sistem alanları: `SITEID`, `ORGLOGICREF`, `RECSTATUS`
+Sistem alanları: `SITEID`, `ORGLOGICREF`, `RECSTATUS`, `GUID`
 
 **İlişkiler**
 
@@ -233,7 +254,7 @@ Reçete parametreleri
 
 ## LG_XXX_BOMVRNTFORMULA
 
-Reçete satırı varyant formülleri *
+Reçete satırı varyant formülleri
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -247,7 +268,7 @@ Reçete satırı varyant formülleri *
 | `LINENR` | smallint |  | Satır numarası |
 | `MAINITEMREF` | int |  | Ana Malzeme referansı |
 | `MAINCHARREF` | int |  | Ana özellik referansı * |
-| `OPERATOR` | smallint |  | İşleç * |
+| `OPERATOR` | smallint |  | İşleç |
 | `ASGTYP` | smallint |  | Atama türü * |
 | `CARDREF` | int |  | Kart Referansı |
 | `LOGICOP` | smallint |  | Mantıksal işleç * |
@@ -273,7 +294,8 @@ Reçeteden çıkan yan/ek ürünler
 | `BOMMASTERREF` | int |  | Ürün Reçetesi Referansı |
 | `BOMREVREF` | int |  | Ürün Reçetesi Revizyonu Referansı |
 | `COPRODREF` | int |  | Ek Ürün referansı |
-| `WFSTATUS` | int |  | Kullanımda Değil † |
+| `WFSTATUS` | int |  | Kullanımda Değil |
+| `COPRODVRNTREF` | int |  | Ek ürün varyant referansı |
 
 Sistem alanları: `SITEID`, `ORGLOGICREF`, `RECSTATUS`
 
@@ -317,8 +339,9 @@ Mühendislik değişikliği işlemleri
 | `VALIDSTATUS` | smallint |  | Geçerlilik durumu |
 | `APPROVED` | smallint |  | Onay Bilgisi |
 | `ACTIVE` | smallint |  | 0: Kullanımda, 1: Kullanım dışı |
+| `CLIENTREF` | int |  | Cari hesap referansı |
 
-Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
+Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `GUID`
 
 **İlişkiler**
 
@@ -353,8 +376,11 @@ Malzeme ve reçete bağlantıları
 | `MAXQUANTITY` | float |  | Azami Miktar |
 | `MINQUANTITY` | float |  | Asgari Miktar |
 | `BEGDATE` | datetime |  | Başlangıç tarihi |
-| `STDCOSTFLAG` | smallint |  | Bu reçete standart malzeme maliyetinde kullanılacak † |
-| `FORMRP` | smallint |  | MRP için kullanılacak † |
+| `STDCOSTFLAG` | smallint |  | Bu reçete standart malzeme maliyetinde kullanılacak |
+| `FORMRP` | smallint |  | MRP için kullanılacak |
+| `ENDDATE` | datetime |  | Bitiş tarihi |
+| `REVREF` | int |  | Ürün reçetesi revizyonu referansı |
+| `BOMTYPE` | smallint |  | Ürün reçetesi türü |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
@@ -405,16 +431,17 @@ Malzemenin fabrika bazındaki üretim ve planlama parametreleri
 | `AUTOLOTOUTMTD` | smallint |  | Sarf ve firelerde lot/seri belirleme yöntemi (0: FIFO, 1: LIFO) |
 | `LOTPARTY` | smallint |  | Üretimden Giriş Lot Büyüklüğü |
 | `OUTLOTSIZE` | float |  | Çıkışlar Lot Büyüklüğü |
-| `COUNTFORMPS` | smallint |  | MPS ye Giriş † |
-| `LOTSIZINGMTD2` | smallint |  | Lot belirleme yöntemi 2 † |
-| `FIXEDLOTSIZE2` | float |  | Sabit Lot Büyüklüğü 2 † |
-| `YIELD2` | float |  | Verimlilik 2 † |
-| `MINORDERQTY2` | float |  | Asgari Sipariş Miktarı 2 † |
-| `MAXORDERQTY2` | float |  | Azami Sipariş Miktarı 2 † |
-| `MULTORDERQTY2` | float |  | Tam Katları 2 † |
-| `CHECKALLINVENS` | smallint |  | Tüm Ambarlara Bakılacak † |
-| `PRODUCTIONFACT` | smallint |  | Üretim fabrikası † |
-| `PROCUREINVEN` | smallint |  | Temin ambarı † |
+| `COUNTFORMPS` | smallint |  | MPS ye Giriş |
+| `LOTSIZINGMTD2` | smallint |  | Lot belirleme yöntemi 2 |
+| `FIXEDLOTSIZE2` | float |  | Sabit Lot Büyüklüğü 2 |
+| `YIELD2` | float |  | Verimlilik 2 |
+| `MINORDERQTY2` | float |  | Asgari Sipariş Miktarı 2 |
+| `MAXORDERQTY2` | float |  | Azami Sipariş Miktarı 2 |
+| `MULTORDERQTY2` | float |  | Tam Katları 2 |
+| `CHECKALLINVENS` | smallint |  | Tüm Ambarlara Bakılacak |
+| `PRODUCTIONFACT` | smallint |  | Üretim fabrikası |
+| `PROCUREINVEN` | smallint |  | Temin ambarı |
+| `VARIANTREF` | int |  | Varyant referansı |
 
 **İlişkiler**
 
@@ -472,11 +499,12 @@ Malzemenin iş istasyonu bazındaki stok seviyeleri
 | `CYPHCODE` | varchar | 11 | Yetki Kodu |
 | `APPROVED` | smallint |  | Onay durumu. Kaynakta 0: onaylı, 1: onaysız yazıyor; ters olabilir, doğrulayın |
 | `ACTIVE` | smallint |  | 0: Kullanımda, 1: Kullanım dışı |
-| `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir † |
-| `WFSTATUS` | int |  | Kullanımda Değil † |
-| `PRINTCNT` | smallint |  | Basılmış Olanların Sayısı † |
+| `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir |
+| `WFSTATUS` | int |  | Kullanımda Değil |
+| `PRINTCNT` | smallint |  | Basılmış Olanların Sayısı |
+| `PRINTDATE` | datetime |  | Yazdırılma tarihi |
 
-Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `ORGLOGICREF`, `RECSTATUS`
+Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `ORGLOGICREF`, `RECSTATUS`, `GUID`
 
 **İndeksler:** `CODE`; `NAME` + `LOGICALREF`; `SITEID` + `ORGLOGICREF` + `LOGICALREF`
 
@@ -500,7 +528,7 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 | `PLANRELATED` | smallint |  | Planlama yapılacak (0: Hayır 1: Evet) |
 | `OUTITEMREF` | int |  | Koşul Malzeme (Sınıf) referansı |
 | `LINEEXP` | varchar | 51 | Satır Açıklaması |
-| `WFSTATUS` | int |  | Kullanımda Değil † |
+| `WFSTATUS` | int |  | Kullanımda Değil |
 
 Sistem alanları: `SITEID`, `ORGLOGICREF`, `RECSTATUS`
 
@@ -534,10 +562,12 @@ Operasyon tanımları
 | `ACTIVE` | smallint |  | 0: Kullanımda, 1: Kullanım dışı |
 | `QCCSETREF` | int |  | Kalite Kontrol Seti referansı |
 | `TEXTINC` | smallint |  | Detay açıklama var (1: Evet, 0: Hayır) |
-| `WFSTATUS` | int |  | Kullanımda Değil † |
-| `PRINTCNT` | smallint |  | Basılmış Olanların Sayısı † |
+| `WFSTATUS` | int |  | Kullanımda Değil |
+| `PRINTCNT` | smallint |  | Basılmış Olanların Sayısı |
+| `DISTTYPE` | smallint |  | Dağıtım türü |
+| `PRINTDATE` | datetime |  | Yazdırılma tarihi |
 
-Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
+Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `GUID`
 
 **İlişkiler**
 
@@ -578,6 +608,7 @@ Operasyonların iş istasyonu ve süre ihtiyaçları
 | `PRIORITY` | smallint |  | Öncelik |
 | `MINAMOUNT` | float |  | Asgari Miktar |
 | `MAXAMOUNT` | float |  | Azami Miktar |
+| `CONDITION` | varchar | 251 | Koşul |
 
 **İlişkiler**
 
@@ -656,6 +687,8 @@ Rotalardaki önceki operasyon bağlantıları
 | `LINEOPREF` | int |  | Satır İşlem referansı |
 | `PREVOPREF` | int |  | Önceki operasyon referansı |
 | `OVERLAPPER` | float |  | Örtüşme oranı |
+| `OVERLAPTYPE` | smallint |  | Örtüşme tipi |
+| `OVERLAPAMNT` | float |  | Örtüşme miktarı |
 
 **İlişkiler**
 
@@ -687,7 +720,7 @@ Reçete satırı ve operasyon eşleşmeleri
 | `ITEMREF` | int |  | Malzeme Kartı Referansı |
 | `UOMREF` | int |  | Birim referansı |
 | `AMOUNT` | float |  | Miktar |
-| `WFSTATUS` | int |  | Kullanımda Değil † |
+| `WFSTATUS` | int |  | Kullanımda Değil |
 
 Sistem alanları: `SITEID`, `ORGLOGICREF`, `RECSTATUS`
 
@@ -748,6 +781,8 @@ Operasyonların araç ihtiyaçları
 | `TOOLREF` | int |  | Araç referansı |
 | `AMOUNT` | float |  | Miktar |
 | `UOMREF` | int |  | Birim referansı |
+| `OPERATIONREF` | int |  | İşlem referansı |
+| `REVREF` | int |  | Ürün reçetesi revizyonu referansı |
 
 **İlişkiler**
 
@@ -772,7 +807,7 @@ Operasyonların araç ihtiyaçları
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `WSREF` | int |  | İş İstasyonu referansı |
-| `MOLDREF` | int |  | Kalıp referansı * |
+| `MOLDREF` | int |  | Kalıp referansı |
 
 **İndeksler:** `WSREF` + `MOLDREF`
 
@@ -803,18 +838,18 @@ Operasyonların araç ihtiyaçları
 | `CENTERREF` | int |  | Masraf Merkezi referansı |
 | `ACTIVE` | smallint |  | Kullanım durumu (0: Kullanımda, 1: Kullanım dışı) |
 | `TEXTINC` | smallint |  | Detay açıklama var (0: Hayır, 1: Evet) |
-| `IMAGEINC` | smallint |  | Resim İçeriyor † |
-| `WFSTATUS` | int |  | Kullanımda Değil † |
-| `ININVENNR` | smallint |  | Mamül/Yarı Mamül Ambar Numarası † |
-| `OUTINVENNR` | smallint |  | Hammadde ambar numarası † |
-| `SHFTGRPREF` | int |  | Vardiya Tarafından Kullanılan İş İstasyonu Grubu referansı † |
-| `HOURDIFFACCREF` | int |  | Zaman farkı muhasebe hesabı referansı † |
-| `HOURDIFFCENTER` | int |  | Zaman farkı masraf merkezi referansı † |
-| `PAYDIFFACCREF` | int |  | Ödeme fark hesabı referansı † |
-| `PAYDIFFCENTER` | int |  | Ödeme farkları masraf merkezi referansı † |
-| `PROJECTREF` | int |  | Proje Referansı † |
+| `IMAGEINC` | smallint |  | Resim İçeriyor |
+| `WFSTATUS` | int |  | Kullanımda Değil |
+| `ININVENNR` | smallint |  | Mamül/Yarı Mamül Ambar Numarası |
+| `OUTINVENNR` | smallint |  | Hammadde ambar numarası |
+| `SHFTGRPREF` | int |  | Vardiya Tarafından Kullanılan İş İstasyonu Grubu referansı |
+| `HOURDIFFACCREF` | int |  | Zaman farkı muhasebe hesabı referansı |
+| `HOURDIFFCENTER` | int |  | Zaman farkı masraf merkezi referansı |
+| `PAYDIFFACCREF` | int |  | Ödeme fark hesabı referansı |
+| `PAYDIFFCENTER` | int |  | Ödeme farkları masraf merkezi referansı |
+| `PROJECTREF` | int |  | Proje Referansı |
 
-Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `ORGLOGICREF`, `RECSTATUS`
+Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `ORGLOGICREF`, `RECSTATUS`, `GUID`
 
 **İlişkiler**
 
@@ -879,15 +914,15 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 | `CENTERREF` | int |  | Masraf Merkezi referansı |
 | `ACTIVE` | smallint |  | Kullanım durumu (0: Kullanımda, 1: Kullanım dışı) |
 | `TEXTINC` | smallint |  | Detay açıklama var (0: Hayır, 1: Evet) |
-| `FACTORYNR` | smallint |  | Fabrika Numarası † |
-| `IMAGEINC` | smallint |  | Resim İçeriyor † |
-| `WFSTATUS` | int |  | Kullanımda Değil † |
-| `HOURDIFFACCREF` | int |  | EMUHACC LOGICALREF † |
-| `HOURDIFFCENTER` | int |  | Zaman farkı masraf merkezi † |
-| `PAYDIFFACCREF` | int |  | EMUHACC LOGICALREF † |
-| `PAYDIFFCENTER` | int |  | Ücret Farkı (Masraf Merkezi) † |
+| `FACTORYNR` | smallint |  | Fabrika Numarası |
+| `IMAGEINC` | smallint |  | Resim İçeriyor |
+| `WFSTATUS` | int |  | Kullanımda Değil |
+| `HOURDIFFACCREF` | int |  | EMUHACC LOGICALREF |
+| `HOURDIFFCENTER` | int |  | Zaman farkı masraf merkezi |
+| `PAYDIFFACCREF` | int |  | EMUHACC LOGICALREF |
+| `PAYDIFFCENTER` | int |  | Ücret Farkı (Masraf Merkezi) |
 
-Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
+Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `GUID`
 
 **İlişkiler**
 
@@ -913,7 +948,7 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 | `WSGRPREF` | int |  | İş İstasyonu Grubu referansı |
 | `PRIORITY` | smallint |  | Öncelik |
 | `WSREF` | int |  | İş İstasyonu referansı |
-| `DOMINSHFTGRP` | smallint |  | Kullanılacak Vardiya † |
+| `DOMINSHFTGRP` | smallint |  | Kullanılacak Vardiya |
 
 **İlişkiler**
 
@@ -943,9 +978,9 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 | `APPROVED` | smallint |  | Onay durumu. Kaynakta 0: onaylı, 1: onaysız yazıyor; ters olabilir, doğrulayın |
 | `ACTIVE` | smallint |  | Kullanım durumu (0: Kullanımda, 1: Kullanım dışı) |
 | `TEXTINC` | smallint |  | Detay açıklama var (0: Hayır, 1: Evet) |
-| `WFSTATUS` | int |  | Kullanımda Değil † |
+| `WFSTATUS` | int |  | Kullanımda Değil |
 
-Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `ORGLOGICREF`, `RECSTATUS`
+Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `ORGLOGICREF`, `RECSTATUS`, `GUID`
 
 **İndeksler:** `CODE`; `NAME` + `LOGICALREF`; `ACTIVE` + `CODE`; `ACTIVE` + `NAME` + `LOGICALREF`
 
@@ -1079,11 +1114,31 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 | `CENTERREF` | int |  | Masraf Merkezi referansı |
 | `ACTIVE` | smallint |  | 0: Kullanımda, 1: Kullanım dışı |
 | `TEXTINC` | smallint |  | Detay açıklama var (1: Evet, 0: Hayır) |
-| `IMAGEINC` | smallint |  | Resim İçeriyor † |
-| `WFSTATUS` | int |  | Kullanımda Değil † |
-| `SHFTGRPREF` | int |  | Vardiya Tarafından Kullanılan Çalışan Grubu Referansı † |
+| `IMAGEINC` | smallint |  | Resim İçeriyor |
+| `WFSTATUS` | int |  | Kullanımda Değil |
+| `SHFTGRPREF` | int |  | Vardiya Tarafından Kullanılan Çalışan Grubu Referansı |
+| `EMPNAME` | varchar | 51 | Çalışan adı |
+| `EMPSURNAME` | varchar | 51 | Çalışan soyadı |
+| `TCKNO` | varchar | 16 | T.C. kimlik numarası |
+| `BIRTHDATE` | datetime |  | Doğum tarihi |
+| `BLOODGRP` | varchar | 9 | Kan grubu |
+| `REGISTERCODE` | varchar | 17 | Sicil numarası |
+| `SOCIALSECNO` | varchar | 21 | Sosyal güvenlik numarası |
+| `ADDR1` | varchar | 51 | Adres satırı 1 |
+| `ADDR2` | varchar | 51 | Adres satırı 2 |
+| `DISTRICT` | varchar | 51 | Semt |
+| `DISTRICTCODE` | varchar | 13 | Semt kodu |
+| `TOWN` | varchar | 51 | İlçe |
+| `TOWNCODE` | varchar | 13 | İlçe kodu |
+| `CITY` | varchar | 21 | Şehir |
+| `CITYCODE` | varchar | 13 | Şehir kodu |
+| `COUNTRY` | varchar | 41 | Ülke |
+| `COUNTRYCODE` | varchar | 13 | Ülke kodu |
+| `TELNRS1` | varchar | 16 | Telefon numarası 1 |
+| `TELNRS2` | varchar | 16 | Telefon numarası 2 |
+| `EMAILADDR` | varchar | 251 | E-posta adresi |
 
-Sistem alanları: `SITEID`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `RECSTATUS`
+Sistem alanları: `SITEID`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `RECSTATUS`, `GUID`
 
 **İlişkiler**
 
@@ -1120,10 +1175,10 @@ Sistem alanları: `SITEID`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CRE
 | `CENTERREF` | int |  | Masraf Merkezi referansı |
 | `ACTIVE` | smallint |  | 0: Kullanımda, 1: Kullanım dışı |
 | `TEXTINC` | smallint |  | Detay açıklama var (1: Evet, 0: Hayır) |
-| `IMAGEINC` | smallint |  | Resim İçeriyor † |
-| `WFSTATUS` | int |  | Kullanımda Değil † |
+| `IMAGEINC` | smallint |  | Resim İçeriyor |
+| `WFSTATUS` | int |  | Kullanımda Değil |
 
-Sistem alanları: `SITEID`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `RECSTATUS`
+Sistem alanları: `SITEID`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `RECSTATUS`, `GUID`
 
 **İlişkiler**
 
@@ -1149,7 +1204,7 @@ Sistem alanları: `SITEID`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CRE
 | `EMPGRPREF` | int |  | Çalışan Grup referansı |
 | `PRIORITY` | smallint |  | Öncelik |
 | `EMPREF` | int |  | Çalışan referansı |
-| `DOMINSHFTGRP` | smallint |  | Kullanılacak Vardiya † |
+| `DOMINSHFTGRP` | smallint |  | Kullanılacak Vardiya |
 
 **İlişkiler**
 
@@ -1406,7 +1461,7 @@ Dağıtım şablonları
 | `BEGDATE` | datetime |  | Başlangıç tarihi |
 | `ENDDATE` | datetime |  | Bitiş Tarihi |
 
-Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
+Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
 **İlişkiler**
 
@@ -1433,6 +1488,7 @@ Dağıtım şablonu satırları
 | `ITEMREF` | int |  | Malzeme Kartı Referansı |
 | `DISTFACT` | float |  | Dağıtım Katsayısı |
 | `LINENO_` | smallint |  | Satır Numarası |
+| `VARIANTREF` | int |  | Varyant referansı |
 
 **İlişkiler**
 

@@ -4,11 +4,11 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`LG_XXX_QCSET`](#lg_xxx_qcset) | Kalite kontrol kriter setleri | 21 |
+| [`LG_XXX_QCSET`](#lg_xxx_qcset) | Kalite kontrol kriter setleri | 22 |
 | [`LG_XXX_QCSLINE`](#lg_xxx_qcsline) | Kalite kontrol kriterleri | 25 |
 | [`LG_XXX_QCLVAL`](#lg_xxx_qclval) | Kalite kontrol kriter değerleri | 8 |
 | [`LG_XXX_QASGN`](#lg_xxx_qasgn) | Kalite kontrol atamaları | 26 |
-| [`LG_XXX_XX_SLQCASGN`](#lg_xxx_xx_slqcasgn) | Seri/lot kalite kontrol sonuçları | 18 |
+| [`LG_XXX_XX_SLQCASGN`](#lg_xxx_xx_slqcasgn) | Seri/lot kalite kontrol sonuçları | 22 |
 | [`LG_XXX_QCTRANSFERPARAM`](#lg_xxx_qctransferparam) | Kalite kontrol sonrası ambar transfer parametreleri * | 7 |
 
 ## LG_XXX_QCSET
@@ -28,9 +28,9 @@ Kalite kontrol kriter setleri
 | `SPECODE` | varchar | 11 | Özel Kod |
 | `CYPHCODE` | varchar | 11 | Yetki Kodu |
 | `TEXTINC` | smallint |  | Detay açıklama var (1: Evet, 0: Hayır) |
-| `WFSTATUS` | int |  | Kullanımda Değil † |
+| `WFSTATUS` | int |  | Kullanımda Değil |
 
-Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `ORGLOGICREF`, `RECSTATUS`
+Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `ORGLOGICREF`, `RECSTATUS`, `GUID`
 
 **İndeksler:** `CODE`; `NAME` + `LOGICALREF`
 
@@ -190,6 +190,10 @@ Seri/lot kalite kontrol sonuçları
 | `CONFIRMED` | smallint |  | Kalite kontrol değeri uygun (0: Hayır, 1: Evet) |
 | `QDATE` | datetime |  | Kalite Kontrol Değeri Giriş Tarihi |
 | `CANCELLED` | smallint |  | İptal Edilmiş (0: Hayır, 1: Evet) |
+| `LINEEXP` | varchar | 201 | Satır açıklaması |
+| `QTIME` | int |  | Kalite kontrol değeri giriş saati |
+| `NONCONAMOUNT` | float |  | Uygun olmayan miktar |
+| `QCRESULT` | smallint |  | Kalite kontrol sonucu |
 
 **İlişkiler**
 
@@ -220,9 +224,9 @@ Kalite kontrol sonrası ambar transfer parametreleri *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `DIVNR` | smallint |  | İşyeri numarası * |
-| `FACTNR` | smallint |  | Fabrika numarası * |
-| `WHNR` | smallint |  | Ambar numarası * |
-| `DESTWHNR` | smallint |  | Hedef ambar numarası * |
+| `DIVNR` | smallint |  | İşyeri numarası |
+| `FACTNR` | smallint |  | Fabrika numarası |
+| `WHNR` | smallint |  | Ambar numarası |
+| `DESTWHNR` | smallint |  | Hedef ambar numarası |
 | `LINENR` | smallint |  | Satır numarası |
 | `QCRESULTTYPE` | smallint |  | Kalite kontrol sonucu türü * |

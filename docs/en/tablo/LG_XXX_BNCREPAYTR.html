@@ -16,39 +16,39 @@
 <main>
 <nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m9">Banking and Loans</a></nav>
 <h1><code>LG_XXX_BNCREPAYTR</code> table</h1>
-<p>Bank loan repayment transactions *. Part of the Banking and Loans module in the Logo Tiger database.</p>
+<p>Bank loan repayment transactions. Part of the Banking and Loans module in the Logo Tiger database.</p>
 <p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_BNCREPAYTR</code>.</p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
-<tr><td><code>CREDITREF</code></td><td>Loan reference *</td><td>int</td></tr>
+<tr><td><code>CREDITREF</code></td><td>Loan reference</td><td>int</td></tr>
 <tr><td><code>PERNR</code></td><td>Period number *</td><td>smallint</td></tr>
 <tr><td><code>TRANSTYPE</code></td><td>Transaction type</td><td>smallint</td></tr>
 <tr><td><code>PARENTREF</code></td><td>Parent record reference</td><td>int</td></tr>
 <tr><td><code>DUEDATE</code></td><td>Due date</td><td>datetime</td></tr>
-<tr><td><code>OPRDATE</code></td><td>Operation date *</td><td>datetime</td></tr>
+<tr><td><code>OPRDATE</code></td><td>Operation date</td><td>datetime</td></tr>
 <tr><td><code>LINENR</code></td><td>Line number</td><td>smallint</td></tr>
 <tr><td><code>TOTAL</code></td><td>Total</td><td>float</td></tr>
 <tr><td><code>INTTOTAL</code></td><td>Interest amount</td><td>float</td></tr>
-<tr><td><code>BSMVTOTAL</code></td><td>BSMV (banking and insurance transactions tax) amount *</td><td>float</td></tr>
-<tr><td><code>KKDFTOTAL</code></td><td>KKDF (Resource Utilization Support Fund levy) amount *</td><td>float</td></tr>
+<tr><td><code>BSMVTOTAL</code></td><td>BSMV (banking and insurance transactions tax) amount</td><td>float</td></tr>
+<tr><td><code>KKDFTOTAL</code></td><td>KKDF (Resource Utilization Support Fund levy) amount</td><td>float</td></tr>
 <tr><td><code>BNFCHREF</code></td><td>Bank slip reference</td><td>int</td></tr>
 <tr><td><code>MODIFIED</code></td><td>Modified</td><td>smallint</td></tr>
 <tr><td><code>BNACCREF</code></td><td>Bank account reference</td><td>int</td></tr>
 <tr><td><code>TRRATECR</code></td><td>Loan exchange rate *</td><td>float</td></tr>
 <tr><td><code>TRRATEACC</code></td><td>G/L exchange rate *</td><td>float</td></tr>
 <tr><td><code>EARLYINTRATE</code></td><td>Early payment interest</td><td>float</td></tr>
-<tr><td><code>EARLYINTTOT</code></td><td>Early payment interest amount *</td><td>float</td></tr>
-<tr><td><code>LATEINTRATE</code></td><td>Late payment interest rate *</td><td>float</td></tr>
-<tr><td><code>LATEINTTOT</code></td><td>Late payment interest amount *</td><td>float</td></tr>
+<tr><td><code>EARLYINTTOT</code></td><td>Early payment interest amount</td><td>float</td></tr>
+<tr><td><code>LATEINTRATE</code></td><td>Late interest rate</td><td>float</td></tr>
+<tr><td><code>LATEINTTOT</code></td><td>Late interest amount</td><td>float</td></tr>
 <tr><td><code>ORGLOGICALREF</code></td><td>Original record reference</td><td>int</td></tr>
 <tr><td><code>WFSTATUS</code></td><td>Workflow status</td><td>int</td></tr>
 <tr><td><code>LINEEXP</code></td><td>Line description</td><td>varchar</td></tr>
 <tr><td><code>INTRATE</code></td><td>Interest rate</td><td>float</td></tr>
-<tr><td><code>BSMVRATE</code></td><td>BSMV (banking and insurance transactions tax) rate *</td><td>float</td></tr>
+<tr><td><code>BSMVRATE</code></td><td>BSMV (banking and insurance transactions tax) rate</td><td>float</td></tr>
 <tr><td><code>FROMCREDITCLOSE</code></td><td>Created from loan closing *</td><td>smallint</td></tr>
-<tr><td><code>TRANLINEEXP</code></td><td>Transaction line description *</td><td>varchar</td></tr>
-<tr><td><code>TRANSPECODE</code></td><td>Transaction special code *</td><td>varchar</td></tr>
+<tr><td><code>TRANLINEEXP</code></td><td>Transaction line description</td><td>varchar</td></tr>
+<tr><td><code>TRANSPECODE</code></td><td>Transaction special code</td><td>varchar</td></tr>
 <tr><td><code>SINTRATE</code></td><td>Standard interest rate *</td><td>float</td></tr>
 <tr><td><code>SBSMVRATE</code></td><td>Standard BSMV rate *</td><td>float</td></tr>
 <tr><td><code>STRUCTED</code></td><td>Restructured *</td><td>smallint</td></tr>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LG_XXX_BOMREVSN table: Product BOM revisions | Logo Tiger</title>
-<meta name="description" content="Logo Tiger table LG_XXX_BOMREVSN: Product BOM revisions. Descriptions and types of its 18 fields: LOGICALREF, CODE, NAME, ACTIVE, BOMMASTERREF, ROUTINGREF.">
+<meta name="description" content="Logo Tiger table LG_XXX_BOMREVSN: Product BOM revisions. Descriptions and types of its 26 fields: LOGICALREF, CODE, NAME, ACTIVE, BOMMASTERREF, ROUTINGREF.">
 <link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_BOMREVSN.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_BOMREVSN.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_BOMREVSN.html">
@@ -28,18 +28,26 @@
 <tr><td><code>ROUTINGREF</code></td><td>Production routing reference</td><td>int</td></tr>
 <tr><td><code>ENGCHGREF</code></td><td>Engineering change transaction reference</td><td>int</td></tr>
 <tr><td><code>REVDATE</code></td><td>Validity date</td><td>datetime</td></tr>
-<tr><td><code>WFSTATUS</code></td><td>Not in use †</td><td>int</td></tr>
-<tr><td><code>QTYDEPTTIME</code></td><td>Not in use †</td><td>int</td></tr>
-<tr><td><code>QTYUNDEPTTIME</code></td><td>Not in use †</td><td>int</td></tr>
-<tr><td><code>STDOVHDFORMULA</code></td><td>Standard overhead cost formula †</td><td>varchar (121)</td></tr>
-<tr><td><code>STDOVHDRPFORMULA</code></td><td>Standard overhead cost formula (RC) †</td><td>varchar (121)</td></tr>
-<tr><td><code>QTYDEPDURATION</code></td><td>Time-dependent quantity (hours) †</td><td>float</td></tr>
-<tr><td><code>QTYINDEPDURATION</code></td><td>Time-independent quantity (hours) †</td><td>float</td></tr>
-<tr><td><code>OVERLAPTYPE</code></td><td>Overlap type †</td><td>smallint</td></tr>
-<tr><td><code>OVERLAPAMNT</code></td><td>Overlap quantity †</td><td>float</td></tr>
-<tr><td><code>OVERLAPPERC</code></td><td>Overlap rate †</td><td>float</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Not in use</td><td>int</td></tr>
+<tr><td><code>QTYDEPTTIME</code></td><td>Not in use</td><td>int</td></tr>
+<tr><td><code>QTYUNDEPTTIME</code></td><td>Not in use</td><td>int</td></tr>
+<tr><td><code>STDOVHDFORMULA</code></td><td>Standard overhead cost formula</td><td>varchar (121)</td></tr>
+<tr><td><code>STDOVHDRPFORMULA</code></td><td>Standard overhead cost formula (RC)</td><td>varchar (121)</td></tr>
+<tr><td><code>QTYDEPDURATION</code></td><td>Time-dependent quantity (hours)</td><td>float</td></tr>
+<tr><td><code>QTYINDEPDURATION</code></td><td>Time-independent quantity (hours)</td><td>float</td></tr>
+<tr><td><code>OVERLAPTYPE</code></td><td>Overlap type</td><td>smallint</td></tr>
+<tr><td><code>OVERLAPAMNT</code></td><td>Overlap quantity</td><td>float</td></tr>
+<tr><td><code>OVERLAPPERC</code></td><td>Overlap rate</td><td>float</td></tr>
+<tr><td><code>STDOVHDFORMULA2 … STDOVHDFORMULA10</code></td><td>Standard overhead cost formula (9 fields)</td><td>varchar (121)</td></tr>
+<tr><td><code>STDOVHDRPFORMULA2 … STDOVHDRPFORMULA10</code></td><td>Standard overhead cost formula (reporting currency) (9 fields)</td><td>varchar (121)</td></tr>
+<tr><td><code>BOMTYPE</code></td><td>Bill of materials type</td><td>smallint</td></tr>
+<tr><td><code>CLIENTREF</code></td><td>Customer/vendor account reference</td><td>int</td></tr>
+<tr><td><code>WSREF</code></td><td>Workstation reference</td><td>int</td></tr>
+<tr><td><code>OPREQREF</code></td><td>Operation requirement reference</td><td>int</td></tr>
+<tr><td><code>PRINTCNT</code></td><td>Print count</td><td>smallint</td></tr>
+<tr><td><code>PRINTDATE</code></td><td>Print date</td><td>datetime</td></tr>
 </tbody></table>
-<p>System fields: <code>SITEID, ORGLOGICREF, RECSTATUS</code></p>
+<p>System fields: <code>SITEID, ORGLOGICREF, RECSTATUS, GUID</code></p>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>BOMMASTERREF</code></td><td><a href="LG_XXX_BOMASTER.html"><code>LG_XXX_BOMASTER</code></a></td><td></td></tr>

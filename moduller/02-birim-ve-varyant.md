@@ -4,18 +4,18 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`LG_XXX_UNITSETF`](#lg_xxx_unitsetf) | Birim setleri | 21 |
-| [`LG_XXX_UNITSETL`](#lg_xxx_unitsetl) | Birim setindeki birimler | 21 |
+| [`LG_XXX_UNITSETF`](#lg_xxx_unitsetf) | Birim setleri | 22 |
+| [`LG_XXX_UNITSETL`](#lg_xxx_unitsetl) | Birim setindeki birimler | 22 |
 | [`LG_XXX_UNITSETC`](#lg_xxx_unitsetc) | Birim setleri arasındaki çevrim katsayıları | 5 |
-| [`LG_XXX_ITMUNITA`](#lg_xxx_itmunita) | Malzemeye atanan birimler, ölçüler ve kullanım yerleri | 33 |
-| [`LG_XXX_UNITBARCODE`](#lg_xxx_unitbarcode) | Malzeme birimlerinin barkodları * | 23 |
-| [`LG_XXX_BARCODETMP`](#lg_xxx_barcodetmp) | Barkod şablonları * | 19 |
+| [`LG_XXX_ITMUNITA`](#lg_xxx_itmunita) | Malzemeye atanan birimler, ölçüler ve kullanım yerleri | 38 |
+| [`LG_XXX_UNITBARCODE`](#lg_xxx_unitbarcode) | Malzeme birimlerinin barkodları | 23 |
+| [`LG_XXX_BARCODETMP`](#lg_xxx_barcodetmp) | Barkod şablonları | 19 |
 | [`LG_XXX_VARIANT`](#lg_xxx_variant) | Malzeme varyantları | 40 |
-| [`LG_XXX_VRNTCHARASGN`](#lg_xxx_vrntcharasgn) | Varyanta atanan özellik değerleri * | 10 |
+| [`LG_XXX_VRNTCHARASGN`](#lg_xxx_vrntcharasgn) | Varyanta atanan özellik değerleri | 10 |
 | [`LG_XXX_VRNTGENERICINF`](#lg_xxx_vrntgenericinf) | Varyant ek bilgileri * | 8 |
-| [`LG_XXX_XX_GNTOTVRNT`](#lg_xxx_xx_gntotvrnt) | Varyantların ambar bazında genel toplamları * | 42 |
-| [`LG_XXX_XX_VRNTINVENS`](#lg_xxx_xx_vrntinvens) | Varyantların aylık alış/satış toplamları * | 20 |
-| [`LG_XXX_XX_VRNTINVTOT`](#lg_xxx_xx_vrntinvtot) | Varyantların günlük ambar toplamları * | 45 |
+| [`LG_XXX_XX_GNTOTVRNT`](#lg_xxx_xx_gntotvrnt) | Varyantların ambar bazında genel toplamları | 42 |
+| [`LG_XXX_XX_VRNTINVENS`](#lg_xxx_xx_vrntinvens) | Varyantların aylık alış/satış toplamları | 20 |
+| [`LG_XXX_XX_VRNTINVTOT`](#lg_xxx_xx_vrntinvtot) | Varyantların günlük ambar toplamları | 45 |
 
 ## LG_XXX_UNITSETF
 
@@ -34,9 +34,9 @@ Birim setleri
 | `SPECITEM` | smallint |  | Malzeme/hizmet kartına özel (0: Hayır, 1: Evet) |
 | `SPECODE` | varchar | 11 | Özel Kod |
 | `CYPHCODE` | varchar | 11 | Yetki Kodu |
-| `WFSTATUS` | int |  | Kullanımda Değil † |
+| `WFSTATUS` | int |  | Kullanımda Değil |
 
-Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `ORGLOGICREF`, `RECSTATUS`
+Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `ORGLOGICREF`, `RECSTATUS`, `GUID`
 
 **İndeksler:** `CODE`; `NAME` + `LOGICALREF`; `CARDTYPE` + `CODE`; `CARDTYPE` + `NAME`; `SITEID` + `ORGLOGICREF` + `LOGICALREF`
 
@@ -72,6 +72,7 @@ Birim setindeki birimler
 | `VOLUMEREF` | int |  | Birim hacim referansı |
 | `WEIGHTREF` | int |  | Ağırlık birim referansı |
 | `DIVUNIT` | smallint |  | Bölünebilir (0: Hayır, 1: Evet) |
+| `GLOBALCODE` | varchar | 11 | Global kod |
 
 **İlişkiler**
 
@@ -135,25 +136,30 @@ Malzemeye atanan birimler, ölçüler ve kullanım yerleri
 | `MTRLPRIORITY` | smallint |  | Malzeme Yönetimi Önceliği |
 | `PURCHPRIORTY` | smallint |  | Alış önceliği |
 | `SALESPRIORITY` | smallint |  | Satış dağıtım önceliği |
-| `WIDTH` | float |  | Genişlik † |
-| `LENGTH` | float |  | Uzunluk † |
-| `HEIGHT` | float |  | Yükseklik † |
-| `AREA` | float |  | Alan † |
-| `VOLUME_` | float |  | Hacim † |
-| `WEIGHT` | float |  | Ağırlık † |
-| `WIDTHREF` | int |  | Genişlik birim referansı † |
-| `LENGTHREF` | int |  | Uzunluk Birim referansı † |
-| `HEIGHTREF` | int |  | Yükseklik Birimi referansı † |
-| `AREAREF` | int |  | Alan Birim Referansı † |
-| `VOLUMEREF` | int |  | Birim hacim referansı † |
-| `WEIGHTREF` | int |  | Ağırlık birim referansı † |
-| `GROSSVOLUME` | float |  | Brüt Hacim † |
-| `GROSSWEIGHT` | float |  | Brüt Ağırlık † |
-| `GROSSVOLREF` | int |  | Brüt Hacim Birim referansı † |
-| `GROSSWGHTREF` | int |  | Brüt Ağırlık Birim referansı † |
-| `CONVFACT1` | float |  | Çevrim Katsayısı † |
-| `CONVFACT2` | float |  | Çevrim Katsayısı † |
-| `EXTACCESSFLAGS` | int |  | 1. E-iş ortamında geçerli 2. Satış noktalarında geçerli † |
+| `WIDTH` | float |  | Genişlik |
+| `LENGTH` | float |  | Uzunluk |
+| `HEIGHT` | float |  | Yükseklik |
+| `AREA` | float |  | Alan |
+| `VOLUME_` | float |  | Hacim |
+| `WEIGHT` | float |  | Ağırlık |
+| `WIDTHREF` | int |  | Genişlik birim referansı |
+| `LENGTHREF` | int |  | Uzunluk Birim referansı |
+| `HEIGHTREF` | int |  | Yükseklik Birimi referansı |
+| `AREAREF` | int |  | Alan Birim Referansı |
+| `VOLUMEREF` | int |  | Birim hacim referansı |
+| `WEIGHTREF` | int |  | Ağırlık birim referansı |
+| `GROSSVOLUME` | float |  | Brüt Hacim |
+| `GROSSWEIGHT` | float |  | Brüt Ağırlık |
+| `GROSSVOLREF` | int |  | Brüt Hacim Birim referansı |
+| `GROSSWGHTREF` | int |  | Brüt Ağırlık Birim referansı |
+| `CONVFACT1` | float |  | Çevrim Katsayısı |
+| `CONVFACT2` | float |  | Çevrim Katsayısı |
+| `EXTACCESSFLAGS` | int |  | 1. E-iş ortamında geçerli 2. Satış noktalarında geçerli |
+| `BARCODE2` | varchar | 101 | Barkod 2 |
+| `BARCODE3` | varchar | 101 | Barkod 3 |
+| `VARIANTREF` | int |  | Varyant referansı |
+| `GLOBALID` | varchar | 51 | Global kimlik |
+| `FORMULA` | varchar | 251 | Formül |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
@@ -177,7 +183,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
 ## LG_XXX_UNITBARCODE
 
-Malzeme birimlerinin barkodları *
+Malzeme birimlerinin barkodları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -186,7 +192,7 @@ Malzeme birimlerinin barkodları *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `ITMUNITAREF` | int |  | Malzeme birimi referansı * |
+| `ITMUNITAREF` | int |  | Malzeme birimi referansı |
 | `ITEMREF` | int |  | Malzeme Kartı Referansı |
 | `VARIANTREF` | int |  | Varyant referansı |
 | `UNITLINEREF` | int |  | Birim referansı(UNITSETL) |
@@ -203,7 +209,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `
 
 ## LG_XXX_BARCODETMP
 
-Barkod şablonları *
+Barkod şablonları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -216,8 +222,8 @@ Barkod şablonları *
 | `DEFINITION_` | varchar |  | Açıklama |
 | `SPECODE` | varchar |  | Özel Kod |
 | `CYPHCODE` | varchar |  | Yetki Kodu |
-| `BARCODETYPE` | smallint |  | Barkod türü * |
-| `CONTROLDIGIT` | smallint |  | Kontrol basamağı * |
+| `BARCODETYPE` | smallint |  | Barkod türü |
+| `CONTROLDIGIT` | smallint |  | Kontrol basamağı |
 | `TMPREF` | int |  | Şablon referansı * |
 | `UNITSETLNNR` | int |  | Birim seti satır numarası * |
 
@@ -261,7 +267,7 @@ Malzeme varyantları
 | `IMAGEINC` | smallint |  | Resim var |
 | `GTIPCODE` | varchar |  | GTIP Kodu |
 | `PORDAMNTTOLERANCE` | float |  | Satınalma siparişi miktar toleransı * |
-| `SORDAMNTTOLERANCE` | float |  | Satış siparişi miktar toleransı * |
+| `SORDAMNTTOLERANCE` | float |  | Satış siparişi miktar toleransı |
 | `IMAGE2INC` | smallint |  | İkinci resim var |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
@@ -271,7 +277,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `
 
 ## LG_XXX_VRNTCHARASGN
 
-Varyanta atanan özellik değerleri *
+Varyanta atanan özellik değerleri
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -306,7 +312,7 @@ Varyant ek bilgileri *
 | `TYP` | smallint |  | Tür |
 | `CARDREF` | int |  | Kart Referansı |
 | `ITEMREF` | int |  | Malzeme Kartı Referansı |
-| `LDATA` | image |  | İkili veri içeriği * |
+| `LDATA` | image |  | İkili veri içeriği |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
@@ -315,7 +321,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
 ## LG_XXX_XX_GNTOTVRNT
 
-Varyantların ambar bazında genel toplamları *
+Varyantların ambar bazında genel toplamları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -371,7 +377,7 @@ Varyantların ambar bazında genel toplamları *
 
 ## LG_XXX_XX_VRNTINVENS
 
-Varyantların aylık alış/satış toplamları *
+Varyantların aylık alış/satış toplamları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -386,14 +392,14 @@ Varyantların aylık alış/satış toplamları *
 | `SALES_AMOUNT` | float |  | Satış Miktarı |
 | `SALES_CASHAMNT` | float |  | Satış Tutarı |
 | `SALES_CURRAMNT` | float |  | Satış Tutarı (RD) |
-| `SALES_VATAMNT` | float |  | Satış KDV tutarı * |
-| `SALES_DISCAMNT` | float |  | Satış indirim tutarı * |
+| `SALES_VATAMNT` | float |  | Satış KDV tutarı |
+| `SALES_DISCAMNT` | float |  | Satış indirim tutarı |
 | `SALES_RETAMNT` | float |  | Satış iade miktarı * |
 | `PURCHASES_AMOUNT` | float |  | Alımlar Miktarı |
 | `PURCHASES_CASHAMNT` | float |  | Alımlar Tutarı |
 | `PURCHASES_CURRAMNT` | float |  | Alış tutarı (RD) |
-| `PURCHASES_VATAMNT` | float |  | Alış KDV tutarı * |
-| `PURCHASES_DISCAMNT` | float |  | Alış indirim tutarı * |
+| `PURCHASES_VATAMNT` | float |  | Alış KDV tutarı |
+| `PURCHASES_DISCAMNT` | float |  | Alış indirim tutarı |
 | `PURCHASES_RETAMNT` | float |  | Alış iade miktarı * |
 | `YEAR_` | smallint |  | Yıl |
 | `VARIANTREF` | int |  | Varyant referansı |
@@ -405,7 +411,7 @@ Varyantların aylık alış/satış toplamları *
 
 ## LG_XXX_XX_VRNTINVTOT
 
-Varyantların günlük ambar toplamları *
+Varyantların günlük ambar toplamları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -452,7 +458,7 @@ Varyantların günlük ambar toplamları *
 | `DISTRESERVED` | float |  | Dağıtım rezerve miktarı |
 | `ONVEHICLE` | float |  | Dağıtımda |
 | `VARIANTREF` | int |  | Varyant referansı |
-| `INVENCOSTGRP` | smallint |  | Ambar maliyet grubu * |
+| `INVENCOSTGRP` | smallint |  | Ambar maliyet grubu |
 | `MEETPLANIN` | float |  | Planlanan girişle karşıla * |
 | `PLNRSRVPRODIN` | float |  | Planlanan rezerve (üretimden giriş) * |
 | `PLNRSRVPRODOUT` | float |  | Planlanan rezerve (üretime çıkış) * |

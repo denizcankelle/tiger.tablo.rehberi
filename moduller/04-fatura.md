@@ -4,14 +4,14 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`LG_XXX_XX_INVOICE`](#lg_xxx_xx_invoice) | Faturaların başlık bilgileri | 103 |
+| [`LG_XXX_XX_INVOICE`](#lg_xxx_xx_invoice) | Faturaların başlık bilgileri | 153 |
 | [`LG_XXX_XX_INVOICEINTEL`](#lg_xxx_xx_invoiceintel) | Fatura ek bilgileri | 15 |
 | [`LG_XXX_XX_INVOICEEXCH`](#lg_xxx_xx_invoiceexch) | Fatura toplamlarının ek döviz karşılıkları * | 29 |
-| [`LG_XXX_XX_PRODUCER`](#lg_xxx_xx_producer) | Müstahsil makbuzu ek bilgileri | 35 |
-| [`LG_XXX_PRODUCERPARAMS`](#lg_xxx_producerparams) | Müstahsil makbuzu kesinti parametreleri * | 18 |
-| [`LG_XXX_XX_OKCINFO`](#lg_xxx_xx_okcinfo) | Ödeme kaydedici cihaz (ÖKC) fiş bilgileri * | 11 |
-| [`LG_XXX_XX_INSTALCARD`](#lg_xxx_xx_instalcard) | Taksit kartları * | 34 |
-| [`LG_XXX_XX_GUARANTOR`](#lg_xxx_xx_guarantor) | Taksitli satış kefilleri * | 24 |
+| [`LG_XXX_XX_PRODUCER`](#lg_xxx_xx_producer) | Müstahsil makbuzu ek bilgileri | 47 |
+| [`LG_XXX_PRODUCERPARAMS`](#lg_xxx_producerparams) | Müstahsil makbuzu kesinti parametreleri | 18 |
+| [`LG_XXX_XX_OKCINFO`](#lg_xxx_xx_okcinfo) | Ödeme kaydedici cihaz (ÖKC) fiş bilgileri | 11 |
+| [`LG_XXX_XX_INSTALCARD`](#lg_xxx_xx_instalcard) | Taksit kartları | 34 |
+| [`LG_XXX_XX_GUARANTOR`](#lg_xxx_xx_guarantor) | Taksitli satış kefilleri | 24 |
 | [`LG_XXX_UTILINVMTCH`](#lg_xxx_utilinvmtch) | Fatura eşleştirme tanımları * | 17 |
 | [`LG_XXX_UTILINVMTCHLN`](#lg_xxx_utilinvmtchln) | Fatura eşleştirme satırları * | 8 |
 
@@ -88,32 +88,82 @@ Faturaların başlık bilgileri
 | `TRADINGGRP` | varchar | 17 | Ticari İşlem Grubu |
 | `TEXTINC` | smallint |  | Detay açıklama var (1: Evet, 0: Hayır) |
 | `FACTORYNR` | smallint |  | Fabrika Numarası |
-| `TIME_` | int |  | Zaman † |
-| `SOURCECOSTGRP` | smallint |  | Ambar maliyet grubu † |
-| `WFSTATUS` | int |  | Kullanımda Değil † |
-| `SHIPINFOREF` | int |  | Teslimat Bilgisi referansı † |
-| `DISTORDERREF` | int |  | Dağıtım Emri Referansı † |
-| `SENDCNT` | smallint |  | Gönderilenlerin Sayısı † |
-| `DLVCLIENT` | smallint |  | Teslimat Adresi Müşteri Tipi † |
-| `COSTOFSALEFCREF` | int |  | Satılan malların maliyeti, yevmiye fişi † |
-| `OPSTAT` | smallint |  | Hareket durumu † |
-| `DOCTRACKINGNR` | varchar | 21 | Belge İzleme Numarası † |
-| `TOTALADDTAX` | float |  | Ek Vergi Toplamı † |
-| `PAYMENTTYPE` | smallint |  | Ödeme türü † |
-| `INFIDX` | float |  | Enflasyon Endeksi † |
-| `ACCOUNTEDCNT` | smallint |  | Muhasebeleştirme sayısı † |
-| `ORGLOGOID` | varchar | 25 | Veri Merkezi † |
-| `FROMEXIM` | smallint |  | İthalat/İhracat İlişkisi † |
-| `FRGTYPCOD` | varchar | 13 | Taşıma türü kodu † |
-| `EXIMFCTYPE` | smallint |  | İthalat / İhracat Fiş Türü † |
-| `FROMORDWITHPAY` | smallint |  | Ödemeli / Ödemesiz Sipariş? † |
-| `PROJECTREF` | int |  | Proje Referansı † |
-| `WFLOWCRDREF` | int |  | İş Akış Kartı Referansı † |
-| `STATUS` | smallint |  | Durumu † |
-| `GUID` | varchar |  | Benzersiz kayıt kimliği; e-belgede ETTN olarak kullanılır * ‡ |
-| `EINVOICE` | smallint |  | e-Belge türü (0: kağıt, 1: e-Fatura, 2: e-Arşiv) * ‡ |
-| `PROFILEID` | smallint |  | e-Fatura senaryosu (1: temel, 2: ticari) * ‡ |
-| `ESTATUS` | smallint |  | e-Fatura durumu * ‡ |
+| `TIME_` | int |  | Zaman |
+| `SOURCECOSTGRP` | smallint |  | Ambar maliyet grubu |
+| `WFSTATUS` | int |  | Kullanımda Değil |
+| `SHIPINFOREF` | int |  | Teslimat Bilgisi referansı |
+| `DISTORDERREF` | int |  | Dağıtım Emri Referansı |
+| `SENDCNT` | smallint |  | Gönderilenlerin Sayısı |
+| `DLVCLIENT` | smallint |  | Teslimat Adresi Müşteri Tipi |
+| `COSTOFSALEFCREF` | int |  | Satılan malların maliyeti, yevmiye fişi |
+| `OPSTAT` | smallint |  | Hareket durumu |
+| `DOCTRACKINGNR` | varchar | 21 | Belge İzleme Numarası |
+| `TOTALADDTAX` | float |  | Ek Vergi Toplamı |
+| `PAYMENTTYPE` | smallint |  | Ödeme türü |
+| `INFIDX` | float |  | Enflasyon Endeksi |
+| `ACCOUNTEDCNT` | smallint |  | Muhasebeleştirme sayısı |
+| `ORGLOGOID` | varchar | 25 | Veri Merkezi |
+| `FROMEXIM` | smallint |  | İthalat/İhracat İlişkisi |
+| `FRGTYPCOD` | varchar | 13 | Taşıma türü kodu |
+| `EXIMFCTYPE` | smallint |  | İthalat / İhracat Fiş Türü |
+| `FROMORDWITHPAY` | smallint |  | Ödemeli / Ödemesiz Sipariş? |
+| `PROJECTREF` | int |  | Proje Referansı |
+| `WFLOWCRDREF` | int |  | İş Akış Kartı Referansı |
+| `STATUS` | smallint |  | Durumu |
+| `GUID` | varchar |  | Benzersiz kayıt kimliği; e-belgede ETTN olarak kullanılır |
+| `EINVOICE` | smallint |  | e-Belge türü (0: kağıt, 1: e-Fatura, 2: e-Arşiv) * |
+| `PROFILEID` | smallint |  | e-Fatura senaryosu (1: temel, 2: ticari) |
+| `ESTATUS` | smallint |  | e-Fatura durumu |
+| `GENEXP6` | varchar | 51 | Genel açıklama 6 |
+| `DEDUCTIONPART1` | smallint |  | Tevkifat oranı (pay) |
+| `DEDUCTIONPART2` | smallint |  | Tevkifat oranı (payda) |
+| `FROMBANK` | smallint |  | Bankadan |
+| `BNTRANSREF` | int |  | Banka hareketi referansı |
+| `AFFECTCOLLATRL` | smallint |  | Teminat riskini etkiler |
+| `GRPFIRMTRANS` | smallint |  | Grup şirketleri arası işlem |
+| `AFFECTRISK` | smallint |  | Riski etkiler |
+| `PASSPORTNO` | varchar | 51 | Pasaport numarası |
+| `CREDITCARDNO` | varchar | 17 | Kredi kartı numarası |
+| `REFLECTED` | smallint |  | Yansıtıldı |
+| `REFLACCFICHEREF` | int |  | Yansıtma muhasebe fişi referansı |
+| `CREDITCARDNUM` | varchar | 17 | Kredi kartı numarası |
+| `APPROVE` | smallint |  | Onay durumu |
+| `APPROVEDATE` | datetime |  | Onay tarihi |
+| `DOCDATE` | datetime |  | Belge tarihi |
+| `ESTARTDATE` | datetime |  | Fatura dönemi başlangıç tarihi |
+| `EENDDATE` | datetime |  | Fatura dönemi bitiş tarihi |
+| `EDESCRIPTION` | varchar | 51 | Fatura dönemi açıklaması |
+| `EDURATION` | float |  | Fatura dönemi süresi |
+| `EDURATIONTYPE` | smallint |  | Fatura dönemi süre birimi |
+| `DEVIR` | smallint |  | Devir |
+| `COSFCREFUFRS` | int |  | Satış maliyeti muhasebe fişi referansı (UFRS) |
+| `GLOBALID` | varchar | 51 | Global kimlik |
+| `TOTALSERVICES` | float |  | Hizmetler toplamı |
+| `FROMLEASING` | smallint |  | Leasing işleminden oluşturuldu |
+| `CANCELEXP` | varchar | 251 | İptal açıklaması |
+| `VATEXCEPTREASON` | varchar | 201 | KDV istisna sebebi |
+| `CAMPAIGNCODE` | varchar | 25 | Kampanya kodu |
+| `FROMEXCHDIFF` | smallint |  | Kur farkı işleminden oluşturuldu |
+| `EINVOICETYP` | smallint |  | E-Fatura tipi |
+| `VATEXCEPTCODE` | varchar | 11 | KDV istisna kodu |
+| `OFFERREF` | int |  | Teklif referansı |
+| `ATAXEXCEPTREASON` | varchar | 201 | Ek vergi istisna nedeni |
+| `ATAXEXCEPTCODE` | varchar | 11 | Ek vergi istisna kodu |
+| `INSTEADOFDESP` | smallint |  | İrsaliye yerine geçer |
+| `OKCFICHE` | smallint |  | ÖKC fişi |
+| `CANCELDATE` | datetime |  | İptal tarihi |
+| `FRGTYPDESC` | varchar | 251 | Taşıma türü açıklaması |
+| `PRINTDATE` | datetime |  | Yazdırılma tarihi |
+| `DELIVERCODE` | varchar | 11 | Teslimat kodu |
+| `ESENDDATE` | datetime |  | E-Belge gönderim tarihi |
+| `ELECTDOC` | smallint |  | Elektronik belge |
+| `EPRINTCNT` | smallint |  | E-Belge yazdırılma sayısı |
+| `CLNOTREFLAACCREF` | int |  | Cari hesaba yansıtılmayan fiş için muhasebe hesabı referansı |
+| `CLNOTREFLACNTRREF` | int |  | Cari hesaba yansıtılmayan fiş için karşı muhasebe hesabı referansı |
+| `ESENDTIME` | int |  | E-Belge gönderim saati |
+| `COSFCREFINFL` | int |  | Satış maliyeti muhasebe fişi referansı (enflasyon muhasebesi) |
+| `YTBDATE` | datetime |  | Yatırım teşvik belgesi tarihi |
+| `YTBNO` | varchar | 7 | Yatırım teşvik belgesi numarası |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREATEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `ORGLOGICREF`, `CAPIBLOCK_CREADEDDATE`, `RECSTATUS`
 
@@ -247,14 +297,26 @@ Müstahsil makbuzu ek bilgileri
 | `KOMKDVCREF` | int |  | Komisyon KDV'si masraf merkezi referansı |
 | `BAGKURCREF` | int |  | Bağkur Masraf Merkezi Referansı |
 | `KOMENTRY` | smallint |  | Komisyon Girişi |
-| `EK1PER` | float |  | Ek 1 Oran (%) † |
-| `EK2PER` | float |  | Ek 2 Oran (%) † |
-| `EK1` | float |  | Ek 1 Tutar † |
-| `EK2` | float |  | Ek 2 Tutar † |
-| `EK1ACCREF` | int |  | Ek 1 Genel Muhasebe Hesap Kodu † |
-| `EK2ACCREF` | int |  | Ek 2 Genel Muhasebe Hesap Kodu † |
-| `EK1CREF` | int |  | Ek 1 Masraf Merkezi Kodu † |
-| `EK2CREF` | int |  | Ek 2 Masraf Merkezi Kodu † |
+| `EK1PER` | float |  | Ek 1 Oran (%) |
+| `EK2PER` | float |  | Ek 2 Oran (%) |
+| `EK1` | float |  | Ek 1 Tutar |
+| `EK2` | float |  | Ek 2 Tutar |
+| `EK1ACCREF` | int |  | Ek 1 Genel Muhasebe Hesap Kodu |
+| `EK2ACCREF` | int |  | Ek 2 Genel Muhasebe Hesap Kodu |
+| `EK1CREF` | int |  | Ek 1 Masraf Merkezi Kodu |
+| `EK2CREF` | int |  | Ek 2 Masraf Merkezi Kodu |
+| `EK3` | float |  | Ek 3 tutarı |
+| `EK4` | float |  | Ek 4 tutarı |
+| `EK5` | float |  | Ek 5 tutarı |
+| `EK3PER` | float |  | Ek 3 oranı (%) |
+| `EK4PER` | float |  | Ek 4 oranı (%) |
+| `EK5PER` | float |  | Ek 5 oranı (%) |
+| `EK3ACCREF` | int |  | Ek 3 muhasebe hesabı referansı |
+| `EK4ACCREF` | int |  | Ek 4 muhasebe hesabı referansı |
+| `EK5ACCREF` | int |  | Ek 5 muhasebe hesabı referansı |
+| `EK3CREF` | int |  | Ek 3 masraf merkezi referansı |
+| `EK4CREF` | int |  | Ek 4 masraf merkezi referansı |
+| `EK5CREF` | int |  | Ek 5 masraf merkezi referansı |
 
 **İlişkiler**
 
@@ -283,7 +345,7 @@ Müstahsil makbuzu ek bilgileri
 
 ## LG_XXX_PRODUCERPARAMS
 
-Müstahsil makbuzu kesinti parametreleri *
+Müstahsil makbuzu kesinti parametreleri
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -293,11 +355,11 @@ Müstahsil makbuzu kesinti parametreleri *
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `LINENR` | smallint |  | Satır numarası |
-| `DIVNR` | smallint |  | İşyeri numarası * |
-| `WHNR` | smallint |  | Ambar numarası * |
-| `STOPAJPER1` | float |  | Stopaj oranı 1 * |
-| `STOPAJPER2` | float |  | Stopaj oranı 2 * |
-| `STOPAJPER3` | float |  | Stopaj oranı 3 * |
+| `DIVNR` | smallint |  | İşyeri numarası |
+| `WHNR` | smallint |  | Ambar numarası |
+| `STOPAJPER1` | float |  | Stopaj oranı 1 |
+| `STOPAJPER2` | float |  | Stopaj oranı 2 |
+| `STOPAJPER3` | float |  | Stopaj oranı 3 |
 | `BORSAPER` | float |  | Borsa (%) |
 | `BAGKURPER` | float |  | Bağkur (%) |
 | `KOMISYONPER` | float |  | Komisyon (%) |
@@ -305,15 +367,15 @@ Müstahsil makbuzu kesinti parametreleri *
 | `SSDFPER` | float |  | SSDF (%) |
 | `EK1PER` | float |  | Ek 1 Oran (%) |
 | `EK2PER` | float |  | Ek 2 Oran (%) |
-| `EK3PER` | float |  | Ek kesinti 3 oranı (%) * |
-| `EK4PER` | float |  | Ek kesinti 4 oranı (%) * |
-| `EK5PER` | float |  | Ek kesinti 5 oranı (%) * |
+| `EK3PER` | float |  | Ek kesinti 3 oranı (%) |
+| `EK4PER` | float |  | Ek kesinti 4 oranı (%) |
+| `EK5PER` | float |  | Ek kesinti 5 oranı (%) |
 | `BORSAMAXVALUE` | float |  | Borsa kesintisi üst sınırı * |
 
 
 ## LG_XXX_XX_OKCINFO
 
-Ödeme kaydedici cihaz (ÖKC) fiş bilgileri *
+Ödeme kaydedici cihaz (ÖKC) fiş bilgileri
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -324,21 +386,21 @@ Müstahsil makbuzu kesinti parametreleri *
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `INVOICEREF` | int |  | Fatura Referansı |
 | `FICHETYPE` | smallint |  | Fiş Türü |
-| `FICHENUMBER` | varchar |  | Fiş numarası * |
+| `FICHENUMBER` | varchar |  | Fiş numarası |
 | `DATE_` | datetime |  | Tarih |
 | `TIME_` | int |  | Zaman |
-| `SERIALNUMBER` | varchar |  | Seri numarası * |
-| `ZNUMBER` | varchar |  | Z raporu numarası * |
+| `SERIALNUMBER` | varchar |  | Seri numarası |
+| `ZNUMBER` | varchar |  | Z raporu numarası |
 | `FIXEDVALUE` | varchar |  | Sabit değer * |
 | `LINENR` | smallint |  | Satır numarası |
-| `STFREF` | int |  | Malzeme fişi referansı * |
+| `STFREF` | int |  | Malzeme fişi referansı |
 
 **İndeksler:** `INVOICEREF`
 
 
 ## LG_XXX_XX_INSTALCARD
 
-Taksit kartları *
+Taksit kartları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -383,7 +445,7 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 
 ## LG_XXX_XX_GUARANTOR
 
-Taksitli satış kefilleri *
+Taksitli satış kefilleri
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -410,8 +472,8 @@ Taksitli satış kefilleri *
 | `TAXNR` | varchar |  | Vergi numarası |
 | `TAXOFFICE` | varchar |  | Vergi dairesi |
 | `TAXOFFCODE` | varchar |  | Vergi dairesi kodu |
-| `BANKBRANCHS` | varchar |  | Banka şubesi * |
-| `BANKACCOUNTS` | varchar |  | Banka hesabı * |
+| `BANKBRANCHS` | varchar |  | Banka şubesi |
+| `BANKACCOUNTS` | varchar |  | Banka hesabı |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
@@ -454,6 +516,6 @@ Fatura eşleştirme satırları *
 | `UIMTCHTBLREF` | int |  | Fatura eşleştirme tanımı referansı * |
 | `SERVICEREF` | int |  | Hizmet kartı referansı * |
 | `SERVICENO` | varchar |  | Hizmet numarası * |
-| `TAXRATE` | float |  | Vergi oranı * |
+| `TAXRATE` | float |  | Vergi oranı |
 | `PROJECTREF` | int |  | Proje Referansı |
 | `BRANCH` | smallint |  | İşyeri |

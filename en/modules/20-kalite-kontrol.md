@@ -26,9 +26,9 @@ Quality control criteria sets
 | `SPECODE` | varchar | 11 | Special code |
 | `CYPHCODE` | varchar | 11 | Authorization code |
 | `TEXTINC` | smallint |  | Has a detailed description (1: Yes, 0: No) |
-| `WFSTATUS` | int |  | Not in use † |
+| `WFSTATUS` | int |  | Not in use |
 
-System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, RECSTATUS`
+System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, RECSTATUS, GUID`
 
 ## LG_XXX_QCSLINE
 
@@ -168,6 +168,10 @@ Serial/lot quality control results
 | `CONFIRMED` | smallint |  | Quality control value is conforming (0: No, 1: Yes) |
 | `QDATE` | datetime |  | Quality control value entry date |
 | `CANCELLED` | smallint |  | Canceled (0: No, 1: Yes) |
+| `LINEEXP` | varchar | 201 | Line description |
+| `QTIME` | int |  | Quality control value entry time |
+| `NONCONAMOUNT` | float |  | Nonconforming quantity |
+| `QCRESULT` | smallint |  | Quality control result |
 
 **Related tables**
 
@@ -193,9 +197,9 @@ Warehouse transfer parameters after quality control *
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
-| `DIVNR` | smallint |  | Division number * |
-| `FACTNR` | smallint |  | Factory number * |
-| `WHNR` | smallint |  | Warehouse number * |
-| `DESTWHNR` | smallint |  | Destination warehouse number * |
+| `DIVNR` | smallint |  | Division number |
+| `FACTNR` | smallint |  | Factory number |
+| `WHNR` | smallint |  | Warehouse number |
+| `DESTWHNR` | smallint |  | Destination warehouse number |
 | `LINENR` | smallint |  | Line number |
 | `QCRESULTTYPE` | smallint |  | Quality control result type * |

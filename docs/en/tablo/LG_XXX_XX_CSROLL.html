@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LG_XXX_XX_CSROLL table: Check/note slips | Logo Tiger</title>
-<meta name="description" content="Logo Tiger table LG_XXX_XX_CSROLL: Check/note slips. Descriptions and types of its 43 fields: LOGICALREF, CARDREF, CENTERREF, ROLLNO, SPECODE, CYPHCODE.">
+<meta name="description" content="Logo Tiger table LG_XXX_XX_CSROLL: Check/note slips. Descriptions and types of its 57 fields: LOGICALREF, CARDREF, CENTERREF, ROLLNO, SPECODE, CYPHCODE.">
 <link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_CSROLL.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_CSROLL.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_CSROLL.html">
@@ -59,12 +59,26 @@
 <tr><td><code>GENEXCTYP</code></td><td>Currency type (general)</td><td>smallint</td></tr>
 <tr><td><code>LINEEXCTYP</code></td><td>Currency type (line)</td><td>smallint</td></tr>
 <tr><td><code>TEXTINC</code></td><td>Has a detailed description (1: Yes, 0: No)</td><td>smallint</td></tr>
-<tr><td><code>WFSTATUS</code></td><td>Not in use †</td><td>int</td></tr>
-<tr><td><code>OPSTAT</code></td><td>Transaction status †</td><td>smallint</td></tr>
-<tr><td><code>INFIDX</code></td><td>Inflation index †</td><td>float</td></tr>
-<tr><td><code>PROJECTREF</code></td><td>Project reference †</td><td>int</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Not in use</td><td>int</td></tr>
+<tr><td><code>OPSTAT</code></td><td>Transaction status</td><td>smallint</td></tr>
+<tr><td><code>INFIDX</code></td><td>Inflation index</td><td>float</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Project reference</td><td>int</td></tr>
+<tr><td><code>GENEXP5</code></td><td>General description 5</td><td>varchar (51)</td></tr>
+<tr><td><code>GENEXP6</code></td><td>General description 6</td><td>varchar (51)</td></tr>
+<tr><td><code>AFFECTCOLLATRL</code></td><td>Affects collateral risk</td><td>smallint</td></tr>
+<tr><td><code>COLLATROLLREF</code></td><td>Collateral slip reference</td><td>int</td></tr>
+<tr><td><code>GRPFIRMTRANS</code></td><td>Intercompany (group company) transaction</td><td>smallint</td></tr>
+<tr><td><code>AFFECTRISK</code></td><td>Affects risk</td><td>smallint</td></tr>
+<tr><td><code>FROMBANK</code></td><td>From bank</td><td>smallint</td></tr>
+<tr><td><code>APPROVE</code></td><td>Approval status</td><td>smallint</td></tr>
+<tr><td><code>APPROVEDATE</code></td><td>Approval date</td><td>datetime</td></tr>
+<tr><td><code>SALESMANREF</code></td><td>Salesperson reference</td><td>int</td></tr>
+<tr><td><code>DOCDATE</code></td><td>Document date</td><td>datetime</td></tr>
+<tr><td><code>PRINTDATE</code></td><td>Print date</td><td>datetime</td></tr>
+<tr><td><code>DOCODE</code></td><td>Document number</td><td>varchar (33)</td></tr>
+<tr><td><code>STATUS</code></td><td>Status</td><td>smallint</td></tr>
 </tbody></table>
-<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREATEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, CAPIBLOCK_CREADEDDATE, RECSTATUS</code></p>
+<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREATEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, CAPIBLOCK_CREADEDDATE, RECSTATUS, ORGLOGOID, GUID</code></p>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>CARDREF</code></td><td><a href="LG_XXX_CLCARD.html"><code>LG_XXX_CLCARD</code></a></td><td>TRCODE=01, 02, 03, 04, 09, 10, 11, 12</td></tr>

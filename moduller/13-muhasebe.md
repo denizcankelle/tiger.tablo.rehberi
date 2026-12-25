@@ -4,14 +4,14 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`LG_XXX_EMUHACC`](#lg_xxx_emuhacc) | Muhasebe hesap planı | 40 |
-| [`LG_XXX_XX_EMFICHE`](#lg_xxx_xx_emfiche) | Muhasebe fişlerinin başlık bilgileri | 48 |
-| [`LG_XXX_XX_EMFLINE`](#lg_xxx_xx_emfline) | Muhasebe fişi satırları | 36 |
-| [`LG_XXX_XX_EMUHTOT`](#lg_xxx_xx_emuhtot) | Muhasebe hesaplarının aylık toplamları | 12 |
-| [`LG_XXX_EMCENTER`](#lg_xxx_emcenter) | Masraf merkezleri | 23 |
-| [`LG_XXX_EMUHACCSUBACCASGN`](#lg_xxx_emuhaccsubaccasgn) | Muhasebe hesabı ve alt hesap eşleşmeleri * | 3 |
+| [`LG_XXX_EMUHACC`](#lg_xxx_emuhacc) | Muhasebe hesap planı | 52 |
+| [`LG_XXX_XX_EMFICHE`](#lg_xxx_xx_emfiche) | Muhasebe fişlerinin başlık bilgileri | 58 |
+| [`LG_XXX_XX_EMFLINE`](#lg_xxx_xx_emfline) | Muhasebe fişi satırları | 58 |
+| [`LG_XXX_XX_EMUHTOT`](#lg_xxx_xx_emuhtot) | Muhasebe hesaplarının aylık toplamları | 15 |
+| [`LG_XXX_EMCENTER`](#lg_xxx_emcenter) | Masraf merkezleri | 27 |
+| [`LG_XXX_EMUHACCSUBACCASGN`](#lg_xxx_emuhaccsubaccasgn) | Muhasebe hesabı ve alt hesap eşleşmeleri | 3 |
 | [`LG_XXX_CRDACREF`](#lg_xxx_crdacref) | Kartlara bağlı muhasebe hesapları | 10 |
-| [`LG_XXX_ACCCODES`](#lg_xxx_acccodes) | Muhasebe entegrasyonu bağlantı kodları | 22 |
+| [`LG_XXX_ACCCODES`](#lg_xxx_acccodes) | Muhasebe entegrasyonu bağlantı kodları | 30 |
 | [`LG_XXX_GLCONNFILT`](#lg_xxx_glconnfilt) | Muhasebe bağlantı kodu filtreleri * | 7 |
 | [`LG_XXX_XX_FCACCREF`](#lg_xxx_xx_fcaccref) | Fişlere bağlı muhasebe hesapları * | 9 |
 | [`LG_XXX_XX_ACCFCASGN`](#lg_xxx_xx_accfcasgn) | Muhasebe fişi ve kaynak fiş eşleşmeleri * | 4 |
@@ -23,13 +23,13 @@
 | [`LG_XXX_XX_PREACCDISTDETLINE`](#lg_xxx_xx_preaccdistdetline) | Muhasebeleştirme öncesi dağıtım detayları * | 22 |
 | [`LG_XXX_GLASSGN`](#lg_xxx_glassgn) | Hareketlerin muhasebe atamaları * | 9 |
 | [`LG_XXX_XX_EMDEMFICHE`](#lg_xxx_xx_emdemfiche) | Muhasebe talep fişleri * | 72 |
-| [`LG_XXX_XX_EMDEMFLINE`](#lg_xxx_xx_emdemfline) | Muhasebe talep fişi satırları * | 82 |
+| [`LG_XXX_XX_EMDEMFLINE`](#lg_xxx_xx_emdemfline) | Muhasebe talep fişi satırları * | 83 |
 | [`LG_XXX_XX_EMDEMDETLN`](#lg_xxx_xx_emdemdetln) | Muhasebe talep fişi dağıtım detayları * | 30 |
-| [`LG_XXX_XX_EMFLNINFCOEF`](#lg_xxx_xx_emflninfcoef) | Muhasebe satırlarının enflasyon düzeltme katsayıları * | 19 |
-| [`LG_XXX_XX_JOURNAL`](#lg_xxx_xx_journal) | Yevmiye numarası takibi * | 4 |
+| [`LG_XXX_XX_EMFLNINFCOEF`](#lg_xxx_xx_emflninfcoef) | Muhasebe satırlarının enflasyon düzeltme katsayıları | 19 |
+| [`LG_XXX_XX_JOURNAL`](#lg_xxx_xx_journal) | Yevmiye numarası takibi | 4 |
 | [`LG_XXX_FINTBLHEADER`](#lg_xxx_fintblheader) | Mali tablo tanımları | 24 |
 | [`LG_XXX_FINTABLEITEM`](#lg_xxx_fintableitem) | Mali tablo satırları | 28 |
-| [`LG_XXX_FINTBLLINEACC`](#lg_xxx_fintbllineacc) | Mali tablo satırlarına bağlı hesaplar * | 5 |
+| [`LG_XXX_FINTBLLINEACC`](#lg_xxx_fintbllineacc) | Mali tablo satırlarına bağlı hesaplar | 5 |
 
 ## LG_XXX_EMUHACC
 
@@ -60,17 +60,25 @@ Muhasebe hesap planı
 | `CENTERCTRL` | smallint |  | Masraf Merkezi Kontrolü |
 | `EXTENREF` | int |  | Dosya Uzantısı Referansı |
 | `ORGLOGICALREF` | int |  | Orijinal Kayıt referansı |
-| `WFSTATUS` | int |  | Kullanımda Değil † |
-| `POSTINGONLY` | smallint |  | Kullanımda Değil † |
-| `CATEGORY` | int |  | Kullanımda Değil † |
-| `FTFLAGS` | varchar | 51 | Kullanımda Değil † |
-| `MONETARY` | smallint |  | Parasal / Parasal Olmayan † |
-| `PROJECTCTRL` | smallint |  | Proje kontrol (0=İşleme devam edilecek; 1= Kullanıcı uyarılacak; 2= İşlem durdurulacak) † |
-| `NOTINFLATED` | smallint |  | Enflasyon Hesaplama İşareti (0=Birleştir; 1=Birleştirme) † |
-| `CURRDIFFDEBTREF` | int |  | EMUHACC LOGICALREF † |
-| `INFDIFFACCREF` | int |  | Enflasyon Fark Hesabı referansı † |
+| `WFSTATUS` | int |  | Kullanımda Değil |
+| `POSTINGONLY` | smallint |  | Kullanımda Değil |
+| `CATEGORY` | int |  | Kullanımda Değil |
+| `FTFLAGS` | varchar | 51 | Kullanımda Değil |
+| `MONETARY` | smallint |  | Parasal / Parasal Olmayan |
+| `PROJECTCTRL` | smallint |  | Proje kontrol (0=İşleme devam edilecek; 1= Kullanıcı uyarılacak; 2= İşlem durdurulacak) |
+| `NOTINFLATED` | smallint |  | Enflasyon Hesaplama İşareti (0=Birleştir; 1=Birleştirme) |
+| `CURRDIFFDEBTREF` | int |  | EMUHACC LOGICALREF |
+| `INFDIFFACCREF` | int |  | Enflasyon Fark Hesabı referansı |
+| `CCURRENCY` | smallint |  | Döviz türü |
+| `CURRATETYPE` | smallint |  | Kur türü |
+| `TAXNR` | varchar | 12 | Vergi numarası |
+| `SPECODE2` … `SPECODE5` | varchar | 11 | Özel kod (4 alan) |
+| `TCKNO` | varchar | 16 | T.C. kimlik numarası |
+| `ISPERSCOMP` | smallint |  | Şahıs şirketi |
+| `TEXTINC` | smallint |  | Ek açıklama (metin) var |
+| `TEXTINCENG` | smallint |  | İngilizce ek açıklama (metin) var |
 
-Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`
+Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `GUID`
 
 **İlişkiler**
 
@@ -107,30 +115,39 @@ Muhasebe fişlerinin başlık bilgileri
 | `EXTENREF` | int |  | Dosya Uzantısı Referansı |
 | `GENEXP1` | varchar | 51 | Genel Açıklama |
 | `GENEXP2` | varchar | 51 | Genel Açıklama |
-| `GENEXP3` | varchar | 51 | Genel Açıklama † |
-| `GENEXP4` | varchar | 51 | Genel Açıklama † |
-| `JOURNALNO` | int |  | Yevmiye Madde Numarası † |
-| `TOTALACTIVE` | float |  | Toplam aktif † |
-| `TOTALPASSIVE` | float |  | Kullanım dışı toplamı † |
-| `CANCELLED` | smallint |  | İptal Edilmiş † |
-| `PRINTCNT` | smallint |  | Basılmış Toplam Hesap † |
-| `MODULENR` | smallint |  | Modül Numarası † |
-| `CANCFREF` | int |  | Kullanımda Değil † |
-| `EMUTOTACTIVE` | float |  | Toplam aktif (EURO) † |
-| `EMUTOTPASSIVE` | float |  | Kullanım dışı toplamı (EURO) † |
-| `GENEXCTYP` | smallint |  | Döviz Türü (Genel) † |
-| `LINEEXCTYP` | smallint |  | Döviz Türü (Satır) † |
-| `ORGLOGICALREF` | int |  | Orijinal Kayıt referansı † |
-| `REPTOTACTIVE` | float |  | Toplam aktif (RD) † |
-| `REPTOTPASSIVE` | float |  | Kullanım dışı toplamı (RD) † |
-| `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir † |
-| `WFSTATUS` | int |  | Kullanımda Değil † |
-| `CROSSFREF` | int |  | Ters Kayıt referansı † |
-| `CROSSFLAG` | smallint |  | Ters işaretleme (0: Orijinal; 1: Ters) † |
-| `DOCTYPE` | smallint |  | Fiş satış maliyeti durumu (0: Normal; 1: Satış maliyeti; 2: Satış maliyeti farkları) † |
-| `ORGLOGOID` | varchar | 25 | Veri Merkezi † |
+| `GENEXP3` | varchar | 51 | Genel Açıklama |
+| `GENEXP4` | varchar | 51 | Genel Açıklama |
+| `JOURNALNO` | int |  | Yevmiye Madde Numarası |
+| `TOTALACTIVE` | float |  | Toplam aktif |
+| `TOTALPASSIVE` | float |  | Kullanım dışı toplamı |
+| `CANCELLED` | smallint |  | İptal Edilmiş |
+| `PRINTCNT` | smallint |  | Basılmış Toplam Hesap |
+| `MODULENR` | smallint |  | Modül Numarası |
+| `CANCFREF` | int |  | Kullanımda Değil |
+| `EMUTOTACTIVE` | float |  | Toplam aktif (EURO) |
+| `EMUTOTPASSIVE` | float |  | Kullanım dışı toplamı (EURO) |
+| `GENEXCTYP` | smallint |  | Döviz Türü (Genel) |
+| `LINEEXCTYP` | smallint |  | Döviz Türü (Satır) |
+| `ORGLOGICALREF` | int |  | Orijinal Kayıt referansı |
+| `REPTOTACTIVE` | float |  | Toplam aktif (RD) |
+| `REPTOTPASSIVE` | float |  | Kullanım dışı toplamı (RD) |
+| `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir |
+| `WFSTATUS` | int |  | Kullanımda Değil |
+| `CROSSFREF` | int |  | Ters Kayıt referansı |
+| `CROSSFLAG` | smallint |  | Ters işaretleme (0: Orijinal; 1: Ters) |
+| `DOCTYPE` | smallint |  | Fiş satış maliyeti durumu (0: Normal; 1: Satış maliyeti; 2: Satış maliyeti farkları) |
+| `ORGLOGOID` | varchar | 25 | Veri Merkezi |
+| `GENEXP5` | varchar | 51 | Genel açıklama 5 |
+| `GENEXP6` | varchar | 51 | Genel açıklama 6 |
+| `STATUS` | smallint |  | Durum |
+| `WFLOWCRDREF` | int |  | İş akışı kartı referansı |
+| `APPROVE` | smallint |  | Onay durumu |
+| `APPROVEDATE` | datetime |  | Onay tarihi |
+| `DOCDATE` | datetime |  | Belge tarihi |
+| `PRINTDATE` | datetime |  | Yazdırılma tarihi |
+| `PROJECTREF` | int |  | Proje referansı |
 
-Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`
+Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `GUID`
 
 **İndeksler:** `TRCODE` + `FICHENO`; `DATE_` + `TRCODE` + `FICHENO`; `MODULENR` + `CANCFREF`; `SITEID` + `ORGLOGICALREF`
 
@@ -172,14 +189,35 @@ Muhasebe fişi satırları
 | `EMUDEBIT` | float |  | Borç (EURO) |
 | `EMUCREDIT` | float |  | Alacak (EURO) |
 | `LINEEXCTYP` | smallint |  | Döviz Türü (Satır) |
-| `CROSSCODE` | varchar | 25 | Karşı hesap kodu † |
-| `INFIDX` | float |  | Enflasyon Endeksi † |
-| `NOTINFLATED` | smallint |  | Enflasyon İşareti (0=Birleştir; 1=Birleştirme) † |
-| `NOTCALCULATED` | smallint |  | Enflasyon Hesaplama İşareti (0=Birleştir; 1=Birleştirme) † |
-| `FROMWHERE` | smallint |  | Nereden † |
-| `OWNERACCREF` | int |  | Genel Muhasebe Hesapları Referansı † |
+| `CROSSCODE` | varchar | 25 | Karşı hesap kodu |
+| `INFIDX` | float |  | Enflasyon Endeksi |
+| `NOTINFLATED` | smallint |  | Enflasyon İşareti (0=Birleştir; 1=Birleştirme) |
+| `NOTCALCULATED` | smallint |  | Enflasyon Hesaplama İşareti (0=Birleştir; 1=Birleştirme) |
+| `FROMWHERE` | smallint |  | Nereden |
+| `OWNERACCREF` | int |  | Genel Muhasebe Hesapları Referansı |
+| `DEPARTMENT` | smallint |  | Bölüm numarası |
+| `STATUS` | smallint |  | Durum |
+| `PARENTLNREF` | int |  | Üst satır referansı |
+| `MONTH_` | smallint |  | Ay |
+| `YEAR_` | smallint |  | Yıl |
+| `GRPFIRMTRANS` | smallint |  | Grup şirketleri arası işlem |
+| `INVOICENO` | varchar | 17 | Fatura numarası |
+| `CLDEF` | varchar | 201 | Cari hesap unvanı |
+| `TAXNR` | varchar | 12 | Vergi numarası |
+| `DOCDATE` | datetime |  | Belge tarihi |
+| `LINETYPE` | smallint |  | Satır türü |
+| `SPECODE2` | varchar | 41 | Özel kod 2 |
+| `SOURCEFREF` | int |  | Kaynak fiş referansı |
+| `CLCODE` | varchar | 17 | Cari hesap kodu |
+| `SOURCEFLNREF` | int |  | Kaynak fiş satırı referansı |
+| `DISTTEMPREF` | int |  | Dağıtım şablonu referansı |
+| `PROJECTREF` | int |  | Proje referansı |
+| `TCKNO` | varchar | 16 | T.C. kimlik numarası |
+| `ELECTDOC` | smallint |  | Elektronik belge |
+| `FAYEARLNREF` | int |  | Sabit kıymet yıllık kaydı referansı |
+| `TRADINGGRP` | varchar | 17 | Ticari işlem grubu |
 
-Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
+Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `GUID`
 
 **İlişkiler**
 
@@ -211,9 +249,12 @@ Muhasebe hesaplarının aylık toplamları
 | `CREDIT` | float |  | Alacak |
 | `DEBITREM` | float |  | Bakiye borç |
 | `CREDITREM` | float |  | Bakiye alacak |
-| `DEBITINFL` | float |  | Enflasyon Borç Toplamı † |
-| `CREDITINFL` | float |  | Enflasyon Alacak Toplamı † |
-| `YEAR_` | smallint |  | Yıl † |
+| `DEBITINFL` | float |  | Enflasyon Borç Toplamı |
+| `CREDITINFL` | float |  | Enflasyon Alacak Toplamı |
+| `YEAR_` | smallint |  | Yıl |
+| `BRANCH` | smallint |  | İşyeri numarası |
+| `DEPARTMENT` | smallint |  | Bölüm numarası |
+| `CURRTYP` | smallint |  | Döviz türü |
 
 **İlişkiler**
 
@@ -244,7 +285,11 @@ Masraf merkezleri
 | `EXTENREF` | int |  | Dosya Uzantısı Referansı |
 | `ACTIVE` | smallint |  | 0: Kullanımda, 1: Kullanım dışı |
 | `ORGLOGICALREF` | int |  | Orijinal Kayıt referansı |
-| `WFSTATUS` | int |  | Kullanımda Değil † |
+| `WFSTATUS` | int |  | Kullanımda Değil |
+| `SPECODE4` | varchar | 11 | Özel kod 4 |
+| `SPECODE5` | varchar | 11 | Özel kod 5 |
+| `SPECODE2` | varchar | 11 | Özel kod 2 |
+| `SPECODE3` | varchar | 11 | Özel kod 3 |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`
 
@@ -253,7 +298,7 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 
 ## LG_XXX_EMUHACCSUBACCASGN
 
-Muhasebe hesabı ve alt hesap eşleşmeleri *
+Muhasebe hesabı ve alt hesap eşleşmeleri
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -263,7 +308,7 @@ Muhasebe hesabı ve alt hesap eşleşmeleri *
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `ACCOUNTREF` | int |  | Genel Muhasebe Hesabı referansı |
-| `SUBACCOUNTREF` | int |  | Alt hesap referansı * |
+| `SUBACCOUNTREF` | int |  | Alt hesap referansı |
 
 **İndeksler:** `ACCOUNTREF`; `ACCOUNTREF` + `SUBACCOUNTREF`
 
@@ -284,7 +329,7 @@ Kartlara bağlı muhasebe hesapları
 | `TYP` | smallint |  | İşlem Tipi (trCode=1 İçin: 1: Alım, 2: diğer giriş, 3: satış, 4: diğer çıkış, 5: sarf, 6: fire, 7: diğer giriş, 8: kullanıcı tanımlı giriş, 9: kullanıcı tanımlı çıkış, 10: alım iade, 11: satış iade, 12: alım indirim, 13: satış indirim, 14: alım masraf, 15: satış masraf, 16: alınan promosyon, 17: verilen promosyon, 18: prom KDV, 19: satışta kar/zarar, 20: amortisman tükenme payları, 21: yeniden değerlendirmeler, 22: sonraki yıl indirilecek, 23: birikmiş amortismanlar, 24: sabit kıymet giderleri) (trcode=3 için: 1: hizmetler, 2: hizmet indirimleri, 3: hizmet masraflar, 4: hizmet promosyonlar, 5: hizmet iadeleri) |
 | `ACCOUNTREF` | int |  | Genel Muhasebe Hesabı referansı |
 | `CENTERREF` | int |  | Masraf Merkezi referansı |
-| `PROJECTREF` | int |  | Proje Referansı † |
+| `PROJECTREF` | int |  | Proje Referansı |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
@@ -325,10 +370,15 @@ Muhasebe entegrasyonu bağlantı kodları
 | `CALCFORMULA` | varchar | 64 | Hesaplanan Formül |
 | `INDEXCODE` | varchar | 25 | İndeks Kodu |
 | `PREVALUE` | smallint |  | Öndeğer olarak kullanılacak |
-| `PRDIFF` | smallint |  | Fiyatlar † |
-| `PROJECTREF` | int |  | Proje Referansı † |
+| `PRDIFF` | smallint |  | Fiyatlar |
+| `PROJECTREF` | int |  | Proje Referansı |
+| `BRANCHNR` | smallint |  | İşyeri numarası |
+| `SPECODE` | varchar | 25 | Özel kod |
+| `PRIORITY` | smallint |  | Öncelik |
+| `MONTH_` | smallint |  | Ay |
+| `YEAR_` | smallint |  | Yıl |
 
-Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
+Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
 **İlişkiler**
 
@@ -408,7 +458,7 @@ Muhasebe fişi ve kaynak fiş eşleşmeleri *
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `ACCFCREF` | int |  | Muhasebe fişi referansı * |
-| `FCREF` | int |  | Fiş referansı * |
+| `FCREF` | int |  | Fiş referansı |
 | `TYP` | smallint |  | Tür |
 
 **İndeksler:** `ACCFCREF` + `FCREF`; `FCREF` + `ACCFCREF`
@@ -477,8 +527,8 @@ Muhasebe dağıtım şablonları
 | `DEPARTMENT` | smallint |  | Bölüm |
 | `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir (1: Evet, 0: Hayır) |
 | `WFSTATUS` | int |  | Kullanımda Değil |
-| `BEGACCCODE` | varchar |  | Başlangıç hesap kodu * |
-| `ENDACCCODE` | varchar |  | Bitiş hesap kodu * |
+| `BEGACCCODE` | varchar |  | Başlangıç hesap kodu |
+| `ENDACCCODE` | varchar |  | Bitiş hesap kodu |
 | `ACTIVE` | smallint |  | Kullanım durumu (0: kullanımda, 1: kullanım dışı) |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
@@ -568,13 +618,13 @@ Muhasebeleştirme öncesi dağıtım detayları *
 | `LINEEXCTYP` | smallint |  | Döviz Türü (Satır) |
 | `DATE_` | datetime |  | Tarih |
 | `TSIGN` | smallint |  | Borç/Alacak İşareti |
-| `CANCELED` | smallint |  | İptal edilmiş * |
+| `CANCELED` | smallint |  | İptal edilmiş |
 | `WFSTATUS` | int |  | İş akışı durumu |
 | `STATUS` | smallint |  | Durum |
 | `MONTH_` | smallint |  | Ay |
 | `YEAR_` | smallint |  | Yıl |
 | `PREVLINETYPE` | smallint |  | Önceki satır türü * |
-| `MODULNR` | smallint |  | Modül numarası * |
+| `MODULNR` | smallint |  | Modül numarası |
 | `DISTTEMPREF` | int |  | Dağıtım Şablonu referansı |
 | `MADDTAXLNREF` | int |  | Çoklu ek vergi satırı referansı * |
 
@@ -642,8 +692,8 @@ Muhasebe talep fişleri *
 | `GENEXP2` | varchar |  | Genel açıklama 2 |
 | `GENEXP3` | varchar |  | Genel açıklama 3 |
 | `GENEXP4` | varchar |  | Genel açıklama 4 |
-| `GENEXP5` | varchar |  | Genel açıklama 5 * |
-| `GENEXP6` | varchar |  | Genel açıklama 6 * |
+| `GENEXP5` | varchar |  | Genel açıklama 5 |
+| `GENEXP6` | varchar |  | Genel açıklama 6 |
 | `JOURNALNO` | int |  | Yevmiye Madde Numarası |
 | `TOTALACTIVE` | float |  | Toplam aktif |
 | `TOTALPASSIVE` | float |  | Kullanım dışı toplamı |
@@ -673,12 +723,12 @@ Muhasebe talep fişleri *
 | `VIAAUTOGL` | smallint |  | Otomatik muhasebeleştirmeyle oluştu * |
 | `APPROVE` | smallint |  | Kilit/onay bilgisi |
 | `APPROVEDATE` | datetime |  | Kilit/onay tarihi |
-| `DOCDATE` | datetime |  | Belge tarihi * |
+| `DOCDATE` | datetime |  | Belge tarihi |
 | `BATCHTYPE` | smallint |  | Toplu işlem türü * |
 | `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 | `LINEBASEDDOCDET` | smallint |  | Satır bazında belge detayı * |
 | `ISIMPDISTFC` | smallint |  | İthalat dağıtım fişi mi * |
-| `PRINTDATE` | datetime |  | Yazdırma tarihi * |
+| `PRINTDATE` | datetime |  | Yazdırma tarihi |
 | `PROJECTREF` | int |  | Proje Referansı |
 | `PERSBEGDATE` | datetime |  | Dönemsel başlangıç tarihi * |
 | `PERSENDDATE` | datetime |  | Dönemsel bitiş tarihi * |
@@ -753,12 +803,12 @@ Muhasebe talep fişi satırları *
 | `CREATEBDGTLN` | smallint |  | Bütçe satırı oluştur * |
 | `MONTH_` | smallint |  | Ay |
 | `YEAR_` | smallint |  | Yıl |
-| `GRPFIRMTRANS` | smallint |  | Grup firması hareketi * |
-| `INVOICENO` | varchar |  | Fatura numarası * |
-| `CLDEF` | varchar |  | Cari hesap unvanı * |
+| `GRPFIRMTRANS` | smallint |  | Grup firması hareketi |
+| `INVOICENO` | varchar |  | Fatura numarası |
+| `CLDEF` | varchar |  | Cari hesap unvanı |
 | `TAXNR` | varchar |  | Vergi numarası |
 | `FORTAXDECL` | smallint |  | Beyanname için * |
-| `DOCDATE` | datetime |  | Belge tarihi * |
+| `DOCDATE` | datetime |  | Belge tarihi |
 | `UFRSLNREF` | int |  | UFRS satırı referansı * |
 | `UFRSNETAMNT` | float |  | UFRS net tutarı * |
 | `GLOBLINENO` | int |  | Müteselsil satır numarası * |
@@ -767,20 +817,21 @@ Muhasebe talep fişi satırları *
 | `SPECODE2` | varchar |  | Özel kod 2 |
 | `SOURCEFREF` | int |  | Tanımlanmış modülde fiş referansı |
 | `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
-| `CLCODE` | varchar |  | Cari hesap kodu * |
-| `SOURCEFLNREF` | int |  | Kaynak fiş satırı referansı * |
+| `CLCODE` | varchar |  | Cari hesap kodu |
+| `SOURCEFLNREF` | int |  | Kaynak fiş satırı referansı |
 | `DISTTEMPREF` | int |  | Dağıtım Şablonu referansı |
 | `PROJECTREF` | int |  | Proje Referansı |
-| `TCKNO` | varchar |  | T.C. kimlik numarası * |
+| `TCKNO` | varchar |  | T.C. kimlik numarası |
 | `CASHLINE` | smallint |  | Kasa satırı * |
 | `MNTHLINE` | smallint |  | Aylık dağıtım satırı * |
 | `MNTHSOURCEREF` | int |  | Aylık dağıtım kaynak satırı referansı * |
 | `MNTHCOUNT` | smallint |  | Dağıtılan ay sayısı * |
-| `ELECTDOC` | smallint |  | Elektronik belge * |
+| `ELECTDOC` | smallint |  | Elektronik belge |
 | `INFLATIONDIFF` | smallint |  | Enflasyon farkı * |
-| `FAYEARLNREF` | int |  | Sabit kıymet yıl satırı referansı * |
+| `FAYEARLNREF` | int |  | Sabit kıymet yıl satırı referansı |
 | `PREVPERDATE` | datetime |  | Önceki dönem tarihi * |
 | `INFDIFFACCTYP` | smallint |  | Enflasyon farkı hesap türü * |
+| `TRADINGGRP` | varchar | 17 | Ticari işlem grubu |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
@@ -832,7 +883,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
 ## LG_XXX_XX_EMFLNINFCOEF
 
-Muhasebe satırlarının enflasyon düzeltme katsayıları *
+Muhasebe satırlarının enflasyon düzeltme katsayıları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -852,7 +903,7 @@ Muhasebe satırlarının enflasyon düzeltme katsayıları *
 
 ## LG_XXX_XX_JOURNAL
 
-Yevmiye numarası takibi *
+Yevmiye numarası takibi
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -861,9 +912,9 @@ Yevmiye numarası takibi *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `BRANCHNR` | smallint |  | İşyeri numarası * |
-| `LSTJNDATE` | datetime |  | Son yevmiye tarihi * |
-| `LSTJNUMBER` | int |  | Son yevmiye numarası * |
+| `BRANCHNR` | smallint |  | İşyeri numarası |
+| `LSTJNDATE` | datetime |  | Son yevmiye tarihi |
+| `LSTJNUMBER` | int |  | Son yevmiye numarası |
 
 **İndeksler:** `BRANCHNR` + `LSTJNDATE` + `LSTJNUMBER`
 
@@ -929,15 +980,15 @@ Mali tablo satırları
 | `RATES3` | varchar | 25 | Kur 3 |
 | `RATES4` | varchar | 25 | Kur 4 |
 | `TABLEREF` | int |  | Finans Tablosu referansı |
-| `TAXDECLLNREF` | int |  | Beyanname satırı referansı * |
-| `FIELDNR` | smallint |  | Alan numarası * |
+| `TAXDECLLNREF` | int |  | Beyanname satırı referansı |
+| `FIELDNR` | smallint |  | Alan numarası |
 | `TAXDECLTYP` | smallint |  | Beyanname türü * |
 | `KDV1TXT` | varchar |  | KDV metni 1 * |
 
 
 ## LG_XXX_FINTBLLINEACC
 
-Mali tablo satırlarına bağlı hesaplar *
+Mali tablo satırlarına bağlı hesaplar
 
 **Birincil anahtar:** `LOGICALREF`
 

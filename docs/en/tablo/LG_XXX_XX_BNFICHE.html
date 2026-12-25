@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LG_XXX_XX_BNFICHE table: Bank slip headers | Logo Tiger</title>
-<meta name="description" content="Logo Tiger table LG_XXX_XX_BNFICHE: Bank slip headers. Descriptions and types of its 32 fields: LOGICALREF, DATE_, FICHENO, SPECODE, CYPHCODE, BRANCH.">
+<meta name="description" content="Logo Tiger table LG_XXX_XX_BNFICHE: Bank slip headers. Descriptions and types of its 49 fields: LOGICALREF, DATE_, FICHENO, SPECODE, CYPHCODE, BRANCH.">
 <link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_BNFICHE.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_XX_BNFICHE.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_XX_BNFICHE.html">
@@ -46,14 +46,31 @@
 <tr><td><code>REPDEBIT</code></td><td>Debit (RC)</td><td>float</td></tr>
 <tr><td><code>REPCREDIT</code></td><td>Credit (RC)</td><td>float</td></tr>
 <tr><td><code>TEXTINC</code></td><td>Contains a detailed description (1: Yes, 0: No)</td><td>smallint</td></tr>
-<tr><td><code>CANCELLEDACC</code></td><td>G/L posting has been canceled †</td><td>smallint</td></tr>
-<tr><td><code>WFSTATUS</code></td><td>Not in use †</td><td>int</td></tr>
-<tr><td><code>CRCARDWZD</code></td><td>Created with the credit card wizard * †</td><td>smallint</td></tr>
-<tr><td><code>BNACCOUNTREF</code></td><td>Bank account reference †</td><td>int</td></tr>
-<tr><td><code>TRANGRPNO</code></td><td>Transaction group number (slip) †</td><td>varchar (10)</td></tr>
-<tr><td><code>PROJECTREF</code></td><td>Project reference †</td><td>int</td></tr>
+<tr><td><code>CANCELLEDACC</code></td><td>G/L posting has been canceled</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Not in use</td><td>int</td></tr>
+<tr><td><code>CRCARDWZD</code></td><td>Created with the credit card wizard *</td><td>smallint</td></tr>
+<tr><td><code>BNACCOUNTREF</code></td><td>Bank account reference</td><td>int</td></tr>
+<tr><td><code>TRANGRPNO</code></td><td>Transaction group number (slip)</td><td>varchar (10)</td></tr>
+<tr><td><code>PROJECTREF</code></td><td>Project reference</td><td>int</td></tr>
+<tr><td><code>GENEXP5</code></td><td>General description 5</td><td>varchar (51)</td></tr>
+<tr><td><code>GENEXP6</code></td><td>General description 6</td><td>varchar (51)</td></tr>
+<tr><td><code>COLLATROLLREF</code></td><td>Collateral slip reference</td><td>int</td></tr>
+<tr><td><code>COLLATTRNREF</code></td><td>Collateral transaction reference</td><td>int</td></tr>
+<tr><td><code>BNCRREF</code></td><td>Bank loan reference</td><td>int</td></tr>
+<tr><td><code>REFLECTED</code></td><td>Reflected</td><td>smallint</td></tr>
+<tr><td><code>REFLACCFICHEREF</code></td><td>Reflection accounting voucher reference</td><td>int</td></tr>
+<tr><td><code>CANCELLEDREFLACC</code></td><td>Reflection accounting posting cancelled</td><td>smallint</td></tr>
+<tr><td><code>APPROVE</code></td><td>Approval status</td><td>smallint</td></tr>
+<tr><td><code>APPROVEDATE</code></td><td>Approval date</td><td>datetime</td></tr>
+<tr><td><code>COLLATCARDREF</code></td><td>Collateral card reference</td><td>int</td></tr>
+<tr><td><code>SALESMANREF</code></td><td>Salesperson reference</td><td>int</td></tr>
+<tr><td><code>LEASINGREF</code></td><td>Leasing record reference</td><td>int</td></tr>
+<tr><td><code>OFFERREF</code></td><td>Quotation reference</td><td>int</td></tr>
+<tr><td><code>PRINTDATE</code></td><td>Print date</td><td>datetime</td></tr>
+<tr><td><code>FTIME</code></td><td>Slip time</td><td>int</td></tr>
+<tr><td><code>STATUS</code></td><td>Status</td><td>smallint</td></tr>
 </tbody></table>
-<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, RECSTATUS</code></p>
+<p>System fields: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, RECSTATUS, ORGLOGOID, GUID</code></p>
 <h2>Related tables</h2>
 <table><thead><tr><th>Field</th><th>Table</th><th>Condition</th></tr></thead><tbody>
 <tr><td><code>ACCFICHEREF</code></td><td><a href="LG_XXX_XX_EMFICHE.html"><code>LG_XXX_XX_EMFICHE</code></a></td><td></td></tr>

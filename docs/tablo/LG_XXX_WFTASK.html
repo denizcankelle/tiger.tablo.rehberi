@@ -16,7 +16,7 @@
 <main>
 <nav><a href="../">Logo Tiger Tablo Rehberi</a> / <a href="../tablolar.html#m27">İş Akışı ve Onay</a></nav>
 <h1><code>LG_XXX_WFTASK</code> tablosu</h1>
-<p>İş akış görevleri *. Logo Tiger veritabanında, İş Akışı ve Onay modülünde yer alır.</p>
+<p>İş akış görevleri. Logo Tiger veritabanında, İş Akışı ve Onay modülünde yer alır.</p>
 <p>Tablo adındaki <code>XXX</code> firma numarasıdır. Örneğin 001 numaralı firmada <code>LG_001_WFTASK</code> olur.</p>
 <h2>Alanlar</h2>
 <table class="al"><thead><tr><th>Alan</th><th>Açıklama</th><th>Tip</th></tr></thead><tbody>
@@ -31,25 +31,25 @@
 <tr><td><code>ENDDATE</code></td><td>Bitiş Tarihi</td><td>datetime</td></tr>
 <tr><td><code>ENDTIME</code></td><td>Bitiş saati</td><td>int</td></tr>
 <tr><td><code>STATUS</code></td><td>Durum</td><td>smallint</td></tr>
-<tr><td><code>COMPLETEDPER</code></td><td>Tamamlanma yüzdesi *</td><td>smallint</td></tr>
+<tr><td><code>COMPLETEDPER</code></td><td>Tamamlanma yüzdesi</td><td>smallint</td></tr>
 <tr><td><code>USERNR</code></td><td>Kullanıcı numarası</td><td>smallint</td></tr>
 <tr><td><code>WFROLEREF</code></td><td>İş Akışı Rolü referansı</td><td>int</td></tr>
 <tr><td><code>TASKTYPE</code></td><td>Görev tipi</td><td>smallint</td></tr>
 <tr><td><code>PROCESSTYPE</code></td><td>Hareket türü</td><td>smallint</td></tr>
 <tr><td><code>PERTASKREF</code></td><td>Periyodik görev referansı</td><td>int</td></tr>
-<tr><td><code>REMINDCOUNT</code></td><td>Hatırlatma sayısı *</td><td>int</td></tr>
-<tr><td><code>REMINDER</code></td><td>Hatırlatma *</td><td>smallint</td></tr>
-<tr><td><code>REMINDDATE</code></td><td>Hatırlatma tarihi *</td><td>datetime</td></tr>
-<tr><td><code>REMINDTIME</code></td><td>Hatırlatma saati *</td><td>int</td></tr>
+<tr><td><code>REMINDCOUNT</code></td><td>Hatırlatma sayısı</td><td>int</td></tr>
+<tr><td><code>REMINDER</code></td><td>Hatırlatma</td><td>smallint</td></tr>
+<tr><td><code>REMINDDATE</code></td><td>Hatırlatma tarihi</td><td>datetime</td></tr>
+<tr><td><code>REMINDTIME</code></td><td>Hatırlatma saati</td><td>int</td></tr>
 <tr><td><code>REMINDDAY</code></td><td>Hatırlatma günü *</td><td>smallint</td></tr>
 <tr><td><code>REMINDMINUTE</code></td><td>Hatırlatma dakikası *</td><td>smallint</td></tr>
 <tr><td><code>DEFINITION_</code></td><td>Açıklama</td><td>varchar</td></tr>
 <tr><td><code>WORKPLACETYPE</code></td><td>İşyeri türü *</td><td>int</td></tr>
-<tr><td><code>RECORDREF</code></td><td>Kayıt referansı *</td><td>int</td></tr>
+<tr><td><code>RECORDREF</code></td><td>Kayıt referansı</td><td>int</td></tr>
 <tr><td><code>RECORDPERIOD</code></td><td>Kayıt dönemi *</td><td>smallint</td></tr>
 <tr><td><code>PARENTTASKREF</code></td><td>Üst görev referansı</td><td>int</td></tr>
 <tr><td><code>RECORDCUROP</code></td><td>Kaydın geçerli işlemi *</td><td>smallint</td></tr>
-<tr><td><code>APPROVESTAT</code></td><td>Onay durumu *</td><td>smallint</td></tr>
+<tr><td><code>APPROVESTAT</code></td><td>Onay durumu</td><td>smallint</td></tr>
 <tr><td><code>WARNED</code></td><td>Uyarıldı *</td><td>smallint</td></tr>
 <tr><td><code>TASKGRPNR</code></td><td>Görev grubu numarası *</td><td>smallint</td></tr>
 <tr><td><code>ACTENDDATE</code></td><td>Gerçekleşen Bitiş Tarihi</td><td>datetime</td></tr>
@@ -64,7 +64,7 @@
 <tr><td><code>ENDMAILGROUP</code></td><td>Bitiş e-posta grubu *</td><td>varchar</td></tr>
 <tr><td><code>BEGINALERT</code></td><td>Başlangıçta uyar *</td><td>smallint</td></tr>
 <tr><td><code>ENDALERT</code></td><td>Bitişte uyar *</td><td>smallint</td></tr>
-<tr><td><code>REPEATTYPE</code></td><td>Tekrar türü *</td><td>smallint</td></tr>
+<tr><td><code>REPEATTYPE</code></td><td>Tekrar türü</td><td>smallint</td></tr>
 <tr><td><code>REPDATE</code></td><td>Tekrar tarihi *</td><td>datetime</td></tr>
 <tr><td><code>REPTIME</code></td><td>Tekrar saati *</td><td>int</td></tr>
 <tr><td><code>REPMONTH</code></td><td>Tekrar ayı *</td><td>smallint</td></tr>
@@ -78,10 +78,10 @@
 <tr><td><code>REPMINSPIN</code></td><td>Tekrar aralığı (dakika) *</td><td>smallint</td></tr>
 <tr><td><code>BEGINREPEATINGTIME</code></td><td>Tekrar başlangıç saati *</td><td>int</td></tr>
 <tr><td><code>BEGINREPEATINGDATE</code></td><td>Tekrar başlangıç tarihi *</td><td>datetime</td></tr>
-<tr><td><code>ENDREPEATINGTYPE</code></td><td>Tekrar bitiş türü *</td><td>smallint</td></tr>
-<tr><td><code>ENDREPEATINGDATE</code></td><td>Tekrar bitiş tarihi *</td><td>datetime</td></tr>
-<tr><td><code>ENDREPEATINGTIME</code></td><td>Tekrar bitiş saati *</td><td>int</td></tr>
-<tr><td><code>ENDREPEATINGCOUNT</code></td><td>Tekrar sayısı *</td><td>smallint</td></tr>
+<tr><td><code>ENDREPEATINGTYPE</code></td><td>Tekrar bitiş türü</td><td>smallint</td></tr>
+<tr><td><code>ENDREPEATINGDATE</code></td><td>Tekrar bitiş tarihi</td><td>datetime</td></tr>
+<tr><td><code>ENDREPEATINGTIME</code></td><td>Tekrar bitiş saati</td><td>int</td></tr>
+<tr><td><code>ENDREPEATINGCOUNT</code></td><td>Tekrar sayısı</td><td>smallint</td></tr>
 <tr><td><code>PRIORITY</code></td><td>Öncelik</td><td>smallint</td></tr>
 <tr><td><code>TASKPARAMS</code></td><td>Görev parametreleri *</td><td>int</td></tr>
 <tr><td><code>WAITTIME</code></td><td>Bekleme süresi *</td><td>smallint</td></tr>
@@ -91,9 +91,9 @@
 <tr><td><code>BMAILBCC</code></td><td>E-posta gizli bilgi (BCC) *</td><td>varchar</td></tr>
 <tr><td><code>BMAILUSER</code></td><td>Başlangıç e-postası kullanıcıları *</td><td>varchar</td></tr>
 <tr><td><code>BMAILROLE</code></td><td>Başlangıç e-postası rolleri *</td><td>varchar</td></tr>
-<tr><td><code>EMAILTO</code></td><td>E-posta alıcısı *</td><td>varchar</td></tr>
-<tr><td><code>EMAILCC</code></td><td>E-posta bilgi (CC) *</td><td>varchar</td></tr>
-<tr><td><code>EMAILBCC</code></td><td>E-posta gizli bilgi (BCC) *</td><td>varchar</td></tr>
+<tr><td><code>EMAILTO</code></td><td>E-posta alıcısı</td><td>varchar</td></tr>
+<tr><td><code>EMAILCC</code></td><td>E-posta bilgi (CC)</td><td>varchar</td></tr>
+<tr><td><code>EMAILBCC</code></td><td>E-posta gizli bilgi (BCC)</td><td>varchar</td></tr>
 <tr><td><code>EMAILROLE</code></td><td>Bitiş e-postası rolleri *</td><td>varchar</td></tr>
 <tr><td><code>EMAILUSER</code></td><td>Bitiş e-postası kullanıcıları *</td><td>varchar</td></tr>
 <tr><td><code>MAILTYPE</code></td><td>E-posta türü *</td><td>smallint</td></tr>

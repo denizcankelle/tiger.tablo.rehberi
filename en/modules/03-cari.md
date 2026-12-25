@@ -13,8 +13,8 @@
 | [`LG_XXX_CLINTEL`](#lg_xxx_clintel) | Customer/vendor credit intelligence |
 | [`LG_XXX_SHIPINFO`](#lg_xxx_shipinfo) | Shipping addresses of the customer/vendor account |
 | [`LG_XXX_TRGPAR`](#lg_xxx_trgpar) | Customer risk parameters |
-| [`LG_XXX_XX_CLCOLLATRLRISK`](#lg_xxx_xx_clcollatrlrisk) | Collateral risk totals of the customer/vendor account * |
-| [`LG_XXX_XX_CLBRANCHPAYPLANS`](#lg_xxx_xx_clbranchpayplans) | Customer/vendor payment plans by division * |
+| [`LG_XXX_XX_CLCOLLATRLRISK`](#lg_xxx_xx_clcollatrlrisk) | Collateral risk totals of the customer/vendor account |
+| [`LG_XXX_XX_CLBRANCHPAYPLANS`](#lg_xxx_xx_clbranchpayplans) | Customer/vendor payment plans by division |
 | [`LG_XXX_XX_CLPARAMHEADER`](#lg_xxx_xx_clparamheader) | Customer/vendor account parameter headers * |
 | [`LG_XXX_XX_CLPARAMS`](#lg_xxx_xx_clparams) | Customer/vendor account parameters * |
 | [`LG_XXX_XX_REMINDHIST`](#lg_xxx_xx_remindhist) | History of reminders sent to customers/vendors |
@@ -65,77 +65,182 @@ Customer/vendor account cards
 | `TEXTINC` | smallint |  | Has a detailed description (0: No, 1: Yes) |
 | `EDINO` | varchar | 25 | Data transfer no. |
 | `TRADINGGRP` | varchar | 17 | Trading group |
-| `PAYMENTPROC` | smallint |  | Debt tracking (0: foreign currency (1: mixed)) † |
-| `CRATEDIFFPROC` | smallint |  | Unclear † |
-| `WFSTATUS` | int |  | Not in use † |
-| `PPGROUPCODE` | varchar | 11 | Payment plan group code † |
-| `PPGROUPREF` | int |  | Payment plan group reference † |
-| `TAXOFFCODE` | varchar | 17 | Tax office code † |
-| `TOWNCODE` | varchar | 13 | District code † |
-| `TOWN` | varchar | 51 | District name † |
-| `DISTRICTCODE` | varchar | 13 | Neighborhood code † |
-| `DISTRICT` | varchar | 51 | Neighborhood name † |
-| `CITYCODE` | varchar | 13 | City code † |
-| `COUNTRYCODE` | varchar | 13 | Country code † |
-| `ORDSENDMETHOD` | smallint |  | Order form sending method † |
-| `ORDSENDEMAILADDR` | varchar | 31 | Order form sending (e-mail address) † |
-| `ORDSENDFAXNR` | varchar | 16 | Order form sending (fax number) † |
-| `DSPSENDMETHOD` | smallint |  | Delivery note form sending method † |
-| `DSPSENDEMAILADDR` | varchar | 31 | Delivery note form sending (e-mail address) † |
-| `DSPSENDFAXNR` | varchar | 16 | Delivery note form sending (fax number) † |
-| `INVSENDMETHOD` | smallint |  | Invoice sending method † |
-| `INVSENDEMAILADDR` | varchar | 31 | Invoice sending (e-mail) † |
-| `INVSENDFAXNR` | varchar | 16 | Invoice sending (fax) † |
-| `SUBSCRIBERSTAT` | smallint |  | Subscriber status † |
-| `SUBSCRIBEREXT` | varchar | 17 | Additional subscriber information † |
-| `AUTOPAIDBANK` | varchar | 25 | Automatic payment bank code † |
-| `PAYMENTTYPE` | smallint |  | Payment type † |
-| `LASTSENDREMLEV` | int |  | Reminder level † |
-| `EXTACCESSFLAGS` | int |  | 1: Accessible in e-business, 2: Accessible at points of sale † |
-| `ORDSENDFORMAT` | smallint |  | Order form sending format † |
-| `DSPSENDFORMAT` | smallint |  | Delivery note form sending format † |
-| `INVSENDFORMAT` | smallint |  | Invoice sending format † |
-| `REMSENDFORMAT` | smallint |  | Reminder form sending format † |
-| `STORECREDITCARDNO` | varchar | 17 | Store credit card no. † |
-| `CLORDFREQ` | smallint |  | Order frequency (days) † |
-| `ORDDAY` | smallint |  | Order days † |
-| `LOGOID` | varchar | 25 | Logo ID † |
-| `LIDCONFIRMED` | smallint |  | Should the Logo ID be approved? (Yes / No) † |
-| `EXPREGNO` | varchar | 25 | Export association plate number † |
-| `EXPDOCNO` | varchar | 25 | Export document number † |
-| `EXPBUSTYPREF` | int |  | Export port permit † |
-| `INVPRINTCNT` | smallint |  | Invoice print count † |
-| `PIECEORDINFLICT` | smallint |  | Partial order delivery † |
-| `COLLECTINVOICING` | smallint |  | Collective invoicing † |
-| `EBUSDATASENDTYPE` | smallint |  | E-business data sending information † |
-| `INISTATUSFLAGS` | int |  | Default value for bank slips and sales invoices † |
-| `SLSORDERSTATUS` | smallint |  | Sets the status given to order transactions received from the customer/vendor through LDX. † |
-| `SLSORDERPRICE` | smallint |  | Sets the status given to order transactions received from the customer/vendor through LDX. † |
-| `LTRSENDMETHOD` | smallint |  | Letter sending method † |
-| `LTRSENDEMAILADDR` | varchar | 31 | E-mail address † |
-| `LTRSENDFAXNR` | varchar | 16 | Fax number † |
-| `LTRSENDFORMAT` | smallint |  | Letter sending format † |
-| `IMAGEINC` | smallint |  | Image † |
-| `CELLPHONE` | pstring |  | Mobile phone no. † |
-| `SAMEITEMCODEUSE` | smallint |  | The same material codes will be used † |
-| `STATECODE` | varchar | 13 | State code † |
-| `STATENAME` | varchar | 41 | State name † |
-| `WFLOWCRDREF` | int |  | Workflow card reference † |
-| `SPECODE2` | varchar |  | Special code 2 ‡ |
-| `SPECODE3` | varchar |  | Special code 3 ‡ |
-| `SPECODE4` | varchar |  | Special code 4 ‡ |
-| `SPECODE5` | varchar |  | Special code 5 ‡ |
-| `NAME` | varchar |  | First name (sole proprietorship) ‡ |
-| `SURNAME` | varchar |  | Last name (sole proprietorship) ‡ |
-| `TCKNO` | varchar |  | Turkish national ID number ‡ |
-| `ISPERSCOMP` | smallint |  | Sole proprietorship (0: No, 1: Yes; if yes, TCKNO is used instead of the tax number) ‡ |
-| `ACCEPTEINV` | smallint |  | Registered e-invoice (e-Fatura) user (0: No, 1: Yes) ‡ |
-| `EMAILADDR2` | varchar |  | E-mail address 2 ‡ |
-| `EMAILADDR3` | varchar |  | E-mail address 3 ‡ |
-| `LONGITUDE` | varchar |  | Longitude ‡ |
-| `LATITUTE` | varchar |  | Latitude (the field name is spelled this way in the database too) ‡ |
+| `PAYMENTPROC` | smallint |  | Debt tracking (0: foreign currency (1: mixed)) |
+| `CRATEDIFFPROC` | smallint |  | Unclear |
+| `WFSTATUS` | int |  | Not in use |
+| `PPGROUPCODE` | varchar | 11 | Payment plan group code |
+| `PPGROUPREF` | int |  | Payment plan group reference |
+| `TAXOFFCODE` | varchar | 17 | Tax office code |
+| `TOWNCODE` | varchar | 13 | District code |
+| `TOWN` | varchar | 51 | District name |
+| `DISTRICTCODE` | varchar | 13 | Neighborhood code |
+| `DISTRICT` | varchar | 51 | Neighborhood name |
+| `CITYCODE` | varchar | 13 | City code |
+| `COUNTRYCODE` | varchar | 13 | Country code |
+| `ORDSENDMETHOD` | smallint |  | Order form sending method |
+| `ORDSENDEMAILADDR` | varchar | 31 | Order form sending (e-mail address) |
+| `ORDSENDFAXNR` | varchar | 16 | Order form sending (fax number) |
+| `DSPSENDMETHOD` | smallint |  | Delivery note form sending method |
+| `DSPSENDEMAILADDR` | varchar | 31 | Delivery note form sending (e-mail address) |
+| `DSPSENDFAXNR` | varchar | 16 | Delivery note form sending (fax number) |
+| `INVSENDMETHOD` | smallint |  | Invoice sending method |
+| `INVSENDEMAILADDR` | varchar | 31 | Invoice sending (e-mail) |
+| `INVSENDFAXNR` | varchar | 16 | Invoice sending (fax) |
+| `SUBSCRIBERSTAT` | smallint |  | Subscriber status |
+| `SUBSCRIBEREXT` | varchar | 17 | Additional subscriber information |
+| `AUTOPAIDBANK` | varchar | 25 | Automatic payment bank code |
+| `PAYMENTTYPE` | smallint |  | Payment type |
+| `LASTSENDREMLEV` | int |  | Reminder level |
+| `EXTACCESSFLAGS` | int |  | 1: Accessible in e-business, 2: Accessible at points of sale |
+| `ORDSENDFORMAT` | smallint |  | Order form sending format |
+| `DSPSENDFORMAT` | smallint |  | Delivery note form sending format |
+| `INVSENDFORMAT` | smallint |  | Invoice sending format |
+| `REMSENDFORMAT` | smallint |  | Reminder form sending format |
+| `STORECREDITCARDNO` | varchar | 17 | Store credit card no. |
+| `CLORDFREQ` | smallint |  | Order frequency (days) |
+| `ORDDAY` | smallint |  | Order days |
+| `LOGOID` | varchar | 25 | Logo ID |
+| `LIDCONFIRMED` | smallint |  | Should the Logo ID be approved? (Yes / No) |
+| `EXPREGNO` | varchar | 25 | Export association plate number |
+| `EXPDOCNO` | varchar | 25 | Export document number |
+| `EXPBUSTYPREF` | int |  | Export port permit |
+| `INVPRINTCNT` | smallint |  | Invoice print count |
+| `PIECEORDINFLICT` | smallint |  | Partial order delivery |
+| `COLLECTINVOICING` | smallint |  | Collective invoicing |
+| `EBUSDATASENDTYPE` | smallint |  | E-business data sending information |
+| `INISTATUSFLAGS` | int |  | Default value for bank slips and sales invoices |
+| `SLSORDERSTATUS` | smallint |  | Sets the status given to order transactions received from the customer/vendor through LDX. |
+| `SLSORDERPRICE` | smallint |  | Sets the status given to order transactions received from the customer/vendor through LDX. |
+| `LTRSENDMETHOD` | smallint |  | Letter sending method |
+| `LTRSENDEMAILADDR` | varchar | 31 | E-mail address |
+| `LTRSENDFAXNR` | varchar | 16 | Fax number |
+| `LTRSENDFORMAT` | smallint |  | Letter sending format |
+| `IMAGEINC` | smallint |  | Image |
+| `CELLPHONE` | pstring |  | Mobile phone no. |
+| `SAMEITEMCODEUSE` | smallint |  | The same material codes will be used |
+| `STATECODE` | varchar | 13 | State code |
+| `STATENAME` | varchar | 41 | State name |
+| `WFLOWCRDREF` | int |  | Workflow card reference |
+| `SPECODE2` | varchar |  | Special code 2 |
+| `SPECODE3` | varchar |  | Special code 3 |
+| `SPECODE4` | varchar |  | Special code 4 |
+| `SPECODE5` | varchar |  | Special code 5 |
+| `NAME` | varchar |  | First name (sole proprietorship) |
+| `SURNAME` | varchar |  | Last name (sole proprietorship) |
+| `TCKNO` | varchar |  | Turkish national ID number |
+| `ISPERSCOMP` | smallint |  | Sole proprietorship (0: No, 1: Yes; if yes, TCKNO is used instead of the tax number) |
+| `ACCEPTEINV` | smallint |  | Registered e-invoice (e-Fatura) user (0: No, 1: Yes) |
+| `EMAILADDR2` | varchar |  | E-mail address 2 |
+| `EMAILADDR3` | varchar |  | E-mail address 3 |
+| `LONGITUDE` | varchar |  | Longitude |
+| `LATITUTE` | varchar |  | Latitude (the field name is spelled this way in the database too) |
+| `PARENTCLREF` | int |  | Parent account reference |
+| `TELCODES1` | varchar | 9 | Phone area code 1 |
+| `TELCODES2` | varchar | 9 | Phone area code 2 |
+| `FAXCODE` | varchar | 9 | Fax area code |
+| `PURCHBRWS` | smallint |  | Used in purchasing |
+| `SALESBRWS` | smallint |  | Used in sales and distribution |
+| `IMPBRWS` | smallint |  | Used in import |
+| `EXPBRWS` | smallint |  | Used in export |
+| `FINBRWS` | smallint |  | Used in finance |
+| `GRPFIRMNR` | smallint |  | Group company firm number |
+| `OFFSENDMETHOD` | smallint |  | Offer form sending method |
+| `OFFSENDEMAILADDR` | varchar | 251 | Offer form sending e-mail address |
+| `OFFSENDFAXNR` | varchar | 16 | Offer form sending fax number |
+| `OFFSENDFORMAT` | smallint |  | Offer form sending format |
+| `BANKNAMES1 … BANKNAMES7` | varchar | 51 | Bank name (7 fields) |
+| `BANKIBANS1 … BANKIBANS7` | varchar | 51 | Bank account IBAN (7 fields) |
+| `EXTSENDMETHOD` | smallint |  | Account statement form sending method |
+| `EXTSENDEMAILADDR` | varchar | 251 | Account statement form sending e-mail address |
+| `EXTSENDFAXNR` | varchar | 16 | Account statement form sending fax number |
+| `EXTSENDFORMAT` | smallint |  | Account statement form sending format |
+| `BANKBICS1 … BANKBICS7` | varchar | 25 | Bank BIC code (7 fields) |
+| `INCHARGE2` | varchar | 41 | Contact person 2 |
+| `INCHARGE3` | varchar | 41 | Contact person 3 |
+| `PROFILEID` | smallint |  | E-Invoice profile |
+| `BANKBCURRENCY1 … BANKBCURRENCY7` | varchar | 4 | Bank account currency (7 fields) |
+| `SHIPBEGTIME1` | int |  | Shipping start time 1 |
+| `SHIPBEGTIME2` | int |  | Shipping start time 2 |
+| `SHIPBEGTIME3` | int |  | Shipping start time 3 |
+| `SHIPENDTIME1` | int |  | Shipping end time 1 |
+| `SHIPENDTIME2` | int |  | Shipping end time 2 |
+| `SHIPENDTIME3` | int |  | Shipping end time 3 |
+| `DBSLIMIT1 … DBSLIMIT7` | float |  | DBS (direct debit) limit (7 fields) |
+| `DBSTOTAL1 … DBSTOTAL7` | float |  | DBS (direct debit) total (7 fields) |
+| `DBSBANKNO1 … DBSBANKNO7` | smallint |  | DBS (direct debit) bank number (7 fields) |
+| `DBSRISKCNTRL1 … DBSRISKCNTRL7` | smallint |  | DBS (direct debit) risk control (7 fields) |
+| `DBSBANKCURRENCY1 … DBSBANKCURRENCY7` | smallint |  | DBS (direct debit) currency type (7 fields) |
+| `BANKCORRPACC1 … BANKCORRPACC7` | varchar | 51 | Bank correspondent account (7 fields) |
+| `BANKVOEN1 … BANKVOEN7` | varchar | 51 | Bank VOEN (tax ID) (7 fields) |
+| `DEFINITION2` | varchar | 201 | Account title 2 |
+| `TELEXTNUMS1` | varchar | 9 | Phone extension 1 |
+| `TELEXTNUMS2` | varchar | 9 | Phone extension 2 |
+| `FAXEXTNUM` | varchar | 9 | Fax extension number |
+| `FACEBOOKURL` | varchar | 121 | Facebook URL |
+| `TWITTERURL` | varchar | 121 | Twitter URL |
+| `APPLEID` | varchar | 121 | Apple ID |
+| `SKYPEID` | varchar | 121 | Skype ID |
+| `GLOBALID` | varchar | 51 | Global identifier |
+| `POSTLABELCODE` | varchar | 101 | E-Invoice mailbox (post box) label |
+| `SENDERLABELCODE` | varchar | 101 | E-Invoice sender unit label |
+| `DEFBNACCREF` | int |  | Default bank account reference |
+| `PROJECTREF` | int |  | Project reference |
+| `SENDMOD` | smallint |  | Sending method |
+| `CURRATETYPE` | smallint |  | Exchange rate type |
+| `INSTEADOFDESP` | smallint |  | Serves as a delivery note |
+| `FBSSENDMETHOD` | smallint |  | BS form sending method |
+| `FBSSENDEMAILADDR` | varchar | 251 | BS form sending e-mail address |
+| `FBSSENDFORMAT` | smallint |  | BS form sending format |
+| `FBSSENDFAXNR` | varchar | 16 | BS form sending fax number |
+| `FBASENDMETHOD` | smallint |  | BA form sending method |
+| `FBASENDEMAILADDR` | varchar | 251 | BA form sending e-mail address |
+| `FBASENDFORMAT` | smallint |  | BA form sending format |
+| `FBASENDFAXNR` | varchar | 16 | BA form sending fax number |
+| `SECTORMAINREF` | int |  | Main sector reference |
+| `SECTORSUBREF` | int |  | Sub-sector reference |
+| `EARCEMAILADDR1` | varchar | 251 | E-Archive e-mail address 1 |
+| `EARCEMAILADDR2` | varchar | 251 | E-Archive e-mail address 2 |
+| `EARCEMAILADDR3` | varchar | 251 | E-Archive e-mail address 3 |
+| `FACTORYDIVNR` | smallint |  | Factory division number |
+| `FACTORYNR` | smallint |  | Factory number |
+| `ACCEPTEDESP` | smallint |  | E-Dispatch user |
+| `PROFILEIDDESP` | smallint |  | E-Dispatch profile |
+| `POSTLABELCODEDESP` | varchar | 101 | E-Dispatch mailbox (post box) label |
+| `SENDERLABELCODEDESP` | varchar | 101 | E-Dispatch sender unit label |
+| `EXIMSENDEMAILADDR` | varchar | 251 | Import/export form sending e-mail address |
+| `EXIMSENDMETHOD` | smallint |  | Import/export form sending method |
+| `EXIMSENDFAXNR` | varchar | 16 | Import/export form sending fax number |
+| `EXIMSENDFORMAT` | smallint |  | Import/export form sending format |
+| `KVKKANONYDATE` | datetime |  | Personal data protection (KVKK) anonymization date |
+| `KVKKBEGDATE` | datetime |  | Personal data protection (KVKK) consent start date |
+| `KVKKPERMSTATUS` | smallint |  | Personal data protection (KVKK) consent status |
+| `KVKKENDDATE` | datetime |  | Personal data protection (KVKK) consent end date |
+| `KVKKANONYSTATUS` | smallint |  | Personal data protection (KVKK) anonymization status |
+| `KVKKCANCELDATE` | datetime |  | Personal data protection (KVKK) consent cancellation date |
+| `EXIMPAYTYPREF` | int |  | Foreign trade payment type reference |
+| `EXIMCUSTOMREF` | int |  | Customs office reference |
+| `EXIMFRGHTCLREF` | int |  | Freight forwarder account reference |
+| `DISPPRINTCNT` | smallint |  | Dispatch note print count |
+| `ORDPRINTCNT` | smallint |  | Order print count |
+| `EXIMREGTYPREF` | int |  | Regime type reference |
+| `EXIMNTFYCLREF` | int |  | Notify party account reference |
+| `EXIMCNSLTCLREF` | int |  | Customs consultant account reference |
+| `INCHTELCODES2` | varchar | 9 | Contact person 2 phone area code |
+| `INCHTELCODES3` | varchar | 9 | Contact person 3 phone area code |
+| `INCHTELCODES1` | varchar | 9 | Contact person 1 phone area code |
+| `INCHTELNRS1` | varchar | 51 | Contact person 1 phone number |
+| `INCHTELNRS2` | varchar | 51 | Contact person 2 phone number |
+| `INCHTELNRS3` | varchar | 51 | Contact person 3 phone number |
+| `INCHTELEXTNUMS3` | varchar | 9 | Contact person 3 phone extension |
+| `INCHTELEXTNUMS1` | varchar | 9 | Contact person 1 phone extension |
+| `INCHTELEXTNUMS2` | varchar | 9 | Contact person 2 phone extension |
+| `INSTAGRAMURL` | varchar | 121 | Instagram URL |
+| `LINKEDINURL` | varchar | 121 | LinkedIn URL |
+| `WHATSAPPID` | varchar | 121 | WhatsApp ID |
+| `COMMRECORDNO` | varchar | 33 | Trade registry number |
+| `MERSISNO` | varchar | 17 | MERSIS (central trade registry system) number |
 
-System fields: `SITEID, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, RECSTATUS`
+System fields: `SITEID, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, RECSTATUS, ORGLOGOID, GUID`
 
 **Related tables**
 
@@ -181,20 +286,40 @@ Headers of customer/vendor account slips
 | `GENEXCTYP` | smallint |  | Currency type (general) |
 | `LINEEXCTYP` | smallint |  | Currency type (line) |
 | `TEXTINC` | smallint |  | Has a detailed description (1: Yes, 0: No) |
-| `WFSTATUS` | int |  | Not in use † |
-| `TIME` | int |  | Time (`FTIME` in newer versions) † |
-| `CLCARDREF` | int |  | Customer card reference † |
-| `BANKACCREF` | int |  | Bank account reference † |
-| `BNACCREF` | int |  | EMUHACC LOGICALREF † |
-| `BNCENTERREF` | int |  | EMCENTER LOGICALREF † |
-| `TRADINGGRP` | varchar | 17 | Trading group † |
-| `POSCOMMACCREF` | int |  | G/L account reference † |
-| `POSCOMMCENREF` | int |  | Cost center reference † |
-| `POINTCOMMACCREF` | int |  | G/L account reference † |
-| `POINTCOMMCENREF` | int |  | Cost center reference † |
-| `PROJECTREF` | int |  | Project reference † |
+| `WFSTATUS` | int |  | Not in use |
+| `TIME` | int |  | Time (`FTIME` in newer versions) |
+| `CLCARDREF` | int |  | Customer card reference |
+| `BANKACCREF` | int |  | Bank account reference |
+| `BNACCREF` | int |  | EMUHACC LOGICALREF |
+| `BNCENTERREF` | int |  | EMCENTER LOGICALREF |
+| `TRADINGGRP` | varchar | 17 | Trading group |
+| `POSCOMMACCREF` | int |  | G/L account reference |
+| `POSCOMMCENREF` | int |  | Cost center reference |
+| `POINTCOMMACCREF` | int |  | G/L account reference |
+| `POINTCOMMCENREF` | int |  | Cost center reference |
+| `PROJECTREF` | int |  | Project reference |
+| `GENEXP5` | varchar | 51 | General description 5 |
+| `GENEXP6` | varchar | 51 | General description 6 |
+| `STATUS` | smallint |  | Status |
+| `AFFECTCOLLATRL` | smallint |  | Affects collateral risk |
+| `GRPFIRMTRANS` | smallint |  | Intercompany (group company) transaction |
+| `AFFECTRISK` | smallint |  | Affects risk |
+| `POSTERMINALNR` | int |  | POS terminal number |
+| `POSTERMINALNUM` | varchar | 31 | POS terminal number |
+| `APPROVE` | smallint |  | Approval status |
+| `APPROVEDATE` | datetime |  | Approval date |
+| `SALESMANREF` | int |  | Salesperson reference |
+| `CSTRANSREF` | int |  | Cheque/promissory note transaction reference |
+| `DOCDATE` | datetime |  | Document date |
+| `DEVIR` | smallint |  | Carry-forward |
+| `PRINTDATE` | datetime |  | Print date |
+| `EINVOICE` | smallint |  | E-Invoice |
+| `HOUR_` | smallint |  | Time |
+| `MINUTE_` | smallint |  | Minute |
+| `DEDUCTCODE` | varchar | 11 | VAT withholding code |
+| `ELECTDOC` | smallint |  | Electronic document |
 
-System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREATEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, CAPIBLOCK_CREADEDDATE, RECSTATUS`
+System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREATEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, ORGLOGICREF, CAPIBLOCK_CREADEDDATE, RECSTATUS, ORGLOGOID, GUID`
 
 **Related tables**
 
@@ -249,26 +374,63 @@ Customer/vendor account transactions
 | `TRADINGGRP` | varchar | 17 | Trading group |
 | `LINEEXCTYP` | smallint |  | Currency type (line) |
 | `ONLYONEPAYLINE` | smallint |  | Single-line payment plan |
-| `DISCFLAG` | smallint |  | Discount line flag † |
-| `DISCRATE` | float |  | Discount rate † |
-| `VATRATE` | float |  | VAT rate † |
-| `CASHAMOUNT` | float |  | Cash (discounted) † |
-| `DISCACCREF` | int |  | Discount G/L account reference † |
-| `DISCCENREF` | int |  | Discount cost center reference † |
-| `VATRACCREF` | int |  | VAT G/L account reference † |
-| `VATRCENREF` | int |  | VAT cost center reference † |
-| `PAYMENTREF` | int |  | Payment plan reference † |
-| `VATAMOUNT` | float |  | VAT amount † |
-| `INFIDX` | float |  | Inflation index † |
-| `POSCOMMACCREF` | int |  | G/L account reference † |
-| `POSCOMMCENREF` | int |  | Cost center reference † |
-| `POINTCOMMACCREF` | int |  | G/L account reference † |
-| `POINTCOMMCENREF` | int |  | Cost center reference † |
-| `CHEQINFO` | varchar | 121 | Check information † |
-| `CREDITCNO` | varchar | 25 | Description 2 † |
-| `CLPRJREF` | int |  | Project reference † |
+| `DISCFLAG` | smallint |  | Discount line flag |
+| `DISCRATE` | float |  | Discount rate |
+| `VATRATE` | float |  | VAT rate |
+| `CASHAMOUNT` | float |  | Cash (discounted) |
+| `DISCACCREF` | int |  | Discount G/L account reference |
+| `DISCCENREF` | int |  | Discount cost center reference |
+| `VATRACCREF` | int |  | VAT G/L account reference |
+| `VATRCENREF` | int |  | VAT cost center reference |
+| `PAYMENTREF` | int |  | Payment plan reference |
+| `VATAMOUNT` | float |  | VAT amount |
+| `INFIDX` | float |  | Inflation index |
+| `POSCOMMACCREF` | int |  | G/L account reference |
+| `POSCOMMCENREF` | int |  | Cost center reference |
+| `POINTCOMMACCREF` | int |  | G/L account reference |
+| `POINTCOMMCENREF` | int |  | Cost center reference |
+| `CHEQINFO` | varchar | 121 | Check information |
+| `CREDITCNO` | varchar | 25 | Description 2 |
+| `CLPRJREF` | int |  | Project reference |
+| `STATUS` | smallint |  | Status |
+| `EXIMFILEREF` | int |  | Import/export file reference |
+| `MONTH_` | smallint |  | Month |
+| `YEAR_` | smallint |  | Year |
+| `AFFECTCOLLATRL` | smallint |  | Affects collateral risk |
+| `GRPFIRMTRANS` | smallint |  | Intercompany (group company) transaction |
+| `AFFECTRISK` | smallint |  | Affects risk |
+| `APPROVENUM` | varchar | 17 | Approval number |
+| `SALESMANREF` | int |  | Salesperson reference |
+| `BANKACCREF` | int |  | Bank account reference |
+| `BNACCREF` | int |  | Bank GL account reference |
+| `BNCENTERREF` | int |  | Bank cost center reference |
+| `DOCDATE` | datetime |  | Document date |
+| `INSTALREF` | int |  | Installment reference |
+| `DEVIR` | smallint |  | Carry-forward |
+| `FTIME` | int |  | Slip time |
+| `OFFERREF` | int |  | Quotation reference |
+| `EMFLINEREF` | int |  | Accounting voucher line reference |
+| `FROMEXCHDIFF` | smallint |  | Created from exchange difference process |
+| `CANDEDUCT` | smallint |  | Withholding applicable |
+| `DEDUCTIONPART1` | smallint |  | Withholding rate (numerator) |
+| `DEDUCTIONPART2` | smallint |  | Withholding rate (denominator) |
+| `UNDERDEDUCTLIMIT` | smallint |  | Below the VAT withholding limit |
+| `VATDEDUCTRATE` | float |  | VAT withholding rate |
+| `VATDEDUCTACCREF` | int |  | Withholding VAT GL account reference |
+| `VATDEDUCTCENREF` | int |  | Withholding VAT cost center reference |
+| `PAIDINCASH` | smallint |  | Paid |
+| `BRUTAMOUNT` | float |  | Gross amount |
+| `NETAMOUNT` | float |  | Net amount |
+| `BRUTAMOUNTTR` | float |  | Gross amount (transaction currency) |
+| `NETAMOUNTTR` | float |  | Net amount in transaction currency |
+| `BRUTAMOUNTREP` | float |  | Gross amount (reporting currency) |
+| `NETAMOUNTREP` | float |  | Net amount in reporting currency |
+| `PRINTDATE` | datetime |  | Print date |
+| `AFFECTCOST` | smallint |  | Affects cost |
+| `EXIMFILECODECLF` | varchar | 25 | Import/export file code |
+| `SPECODE2` | varchar | 41 | Special code 2 |
 
-System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREATEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, CAPIBLOCK_CREADEDDATE, SITEID, RECSTATUS, ORGLOGICREF`
+System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREATEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, CAPIBLOCK_CREADEDDATE, SITEID, RECSTATUS, ORGLOGICREF, ORGLOGOID, GUID`
 
 **Related tables**
 
@@ -311,7 +473,9 @@ Monthly debit/credit totals of customer/vendor accounts
 | `MONTH_` | smallint |  | Month |
 | `DEBIT` | float |  | Debit |
 | `CREDIT` | float |  | Credit |
-| `YEAR_` | smallint |  | Year † |
+| `YEAR_` | smallint |  | Year |
+| `BRANCH` | smallint |  | Division number |
+| `DEPARTMENT` | smallint |  | Department number |
 
 **Related tables**
 
@@ -373,17 +537,48 @@ Customer/vendor risk information and totals
 | `SENETCURR1_CREDIT` | float |  | Promissory note - credit |
 | `ORDRISKOVER` | smallint |  | Order risk limit exceeded |
 | `DESPRISKOVER` | smallint |  | Delivery note risk limit exceeded |
-| `USEREPRISK` | smallint |  | To be used in risk tracking † |
-| `REPRISKTOTAL` | float |  | RC risk total † |
-| `REPDESPRISKTOTAL` | float |  | RC delivery note risk total † |
-| `REPRISKLIMIT` | float |  | RC risk limit † |
-| `REPRISKBALANCED` | float |  | RC adjusted risk † |
-| `REPPS` | float |  | RC protested promissory notes † |
-| `REPKC` | float |  | RC bounced checks † |
-| `ORDRISKTOTAL` | float |  | Order risk total † |
-| `ORDRISKTOTALSUGG` | float |  | Order risk limit (suggested) † |
-| `REPORDRISKTOTAL` | float |  | RC order risk total † |
-| `REPORDRISKTOTALSUGG` | float |  | RC order risk total (suggested) † |
+| `USEREPRISK` | smallint |  | To be used in risk tracking |
+| `REPRISKTOTAL` | float |  | RC risk total |
+| `REPDESPRISKTOTAL` | float |  | RC delivery note risk total |
+| `REPRISKLIMIT` | float |  | RC risk limit |
+| `REPRISKBALANCED` | float |  | RC adjusted risk |
+| `REPPS` | float |  | RC protested promissory notes |
+| `REPKC` | float |  | RC bounced checks |
+| `ORDRISKTOTAL` | float |  | Order risk total |
+| `ORDRISKTOTALSUGG` | float |  | Order risk limit (suggested) |
+| `REPORDRISKTOTAL` | float |  | RC order risk total |
+| `REPORDRISKTOTALSUGG` | float |  | RC order risk total (suggested) |
+| `CSTCEKRISKFACTOR` | float |  | Customer cheques risk factor |
+| `CSTSENETRISKFACTOR` | float |  | Customer promissory notes risk factor |
+| `ACCRISKOVER` | smallint |  | Action when account risk limit is exceeded |
+| `CSTCSRISKOVER` | smallint |  | Action when customer cheques/notes risk limit is exceeded |
+| `MYCSRISKOVER` | smallint |  | Action when own cheques/notes risk limit is exceeded |
+| `ACCRISKTOTAL` | float |  | Account risk total |
+| `REPACCRISKTOTAL` | float |  | Open account credit total (reporting currency) |
+| `CSTCSRISKTOTAL` | float |  | Customer cheque/note risk total |
+| `REPCSTCSRISKTOTAL` | float |  | Customer check/note credit total (reporting currency) |
+| `MYCSRISKTOTAL` | float |  | Own cheques/notes risk total |
+| `REPMYCSRISKTOTAL` | float |  | Own check/note credit total (reporting currency) |
+| `ACCRISKLIMIT` | float |  | Account risk limit |
+| `REPACCRISKLIMIT` | float |  | Open account credit limit (reporting currency) |
+| `CSTCSRISKLIMIT` | float |  | Customer cheque/note risk limit |
+| `REPCSTCSRISKLIMIT` | float |  | Customer check/note credit limit (reporting currency) |
+| `MYCSRISKLIMIT` | float |  | Own cheques/notes risk limit |
+| `REPMYCSRISKLIMIT` | float |  | Own check/note credit limit (reporting currency) |
+| `DESPRISKLIMIT` | float |  | Dispatch risk limit |
+| `REPDESPRISKLIMIT` | float |  | Dispatch credit limit (reporting currency) |
+| `ORDRISKLIMIT` | float |  | Order risk limit |
+| `REPORDRISKLIMIT` | float |  | Order credit limit (reporting currency) |
+| `ORDRISKLIMITSUGG` | float |  | Suggested orders risk limit |
+| `REPORDRISKLIMITSUGG` | float |  | Suggested orders risk limit (reporting currency) |
+| `ORDRISKOVERSUGG` | smallint |  | Action when suggested orders risk limit is exceeded |
+| `CSTCSCIRORISKOVER` | smallint |  | Action when endorsed customer cheques/notes risk limit is exceeded |
+| `CSTCIROCEKRISKFAC` | float |  | Endorsed customer cheques risk factor |
+| `CSTCIROSENETRISKFAC` | float |  | Endorsed customer promissory notes risk factor |
+| `CSTCSCIRORISKLIMIT` | float |  | Endorsed customer cheque/note risk limit |
+| `REPCSTCSCIRORISKLIM` | float |  | Endorsed customer check/note credit limit (reporting currency) |
+| `CSTCSCIRORISKTOTAL` | float |  | Endorsed customer cheque/note risk total |
+| `REPCSTCSCIRORISKTOT` | float |  | Endorsed customer check/note credit total (reporting currency) |
 
 **Related tables**
 
@@ -445,30 +640,30 @@ Shipping addresses of the customer/vendor account
 | `ACTIVE` | smallint |  | Usage status |
 | `TEXTINC` | smallint |  | Contains a detailed description |
 | `EMAILADDR` | varchar |  | E-mail address |
-| `INCHANGE` | varchar |  | Contact person * |
-| `TELCODES1` | varchar |  | Phone area code 1 * |
-| `TELCODES2` | varchar |  | Phone area code 2 * |
-| `FAXCODE` | varchar |  | Fax area code * |
-| `LONGITUDE` | varchar |  | Longitude * |
-| `LATITUTE` | varchar |  | Latitude * |
+| `INCHANGE` | varchar |  | Contact person |
+| `TELCODES1` | varchar |  | Phone area code 1 |
+| `TELCODES2` | varchar |  | Phone area code 2 |
+| `FAXCODE` | varchar |  | Fax area code |
+| `LONGITUDE` | varchar |  | Longitude |
+| `LATITUTE` | varchar |  | Latitude |
 | `CITYID` | varchar |  | City ID * |
 | `TOWNID` | varchar |  | District ID * |
-| `SHIPBEGTIME1` | int |  | Shipping start time 1 * |
-| `SHIPBEGTIME2` | int |  | Shipping start time 2 * |
-| `SHIPBEGTIME3` | int |  | Shipping start time 3 * |
-| `SHIPENDTIME1` | int |  | Shipping end time 1 * |
-| `SHIPENDTIME2` | int |  | Shipping end time 2 * |
-| `SHIPENDTIME3` | int |  | Shipping end time 3 * |
-| `POSTLABELCODE` | varchar |  | Mailbox label (PK, the receiver's e-invoice alias) * |
-| `SENDERLABELCODE` | varchar |  | Sender unit label (GB, the sender's e-invoice alias) * |
+| `SHIPBEGTIME1` | int |  | Shipping start time 1 |
+| `SHIPBEGTIME2` | int |  | Shipping start time 2 |
+| `SHIPBEGTIME3` | int |  | Shipping start time 3 |
+| `SHIPENDTIME1` | int |  | Shipping end time 1 |
+| `SHIPENDTIME2` | int |  | Shipping end time 2 |
+| `SHIPENDTIME3` | int |  | Shipping end time 3 |
+| `POSTLABELCODE` | varchar |  | Mailbox label (PK, the receiver's e-invoice alias) |
+| `SENDERLABELCODE` | varchar |  | Sender unit label (GB, the sender's e-invoice alias) |
 | `TITLE` | varchar |  | Title |
 | `DEFAULTFLG` | smallint |  | Default |
-| `POSTCODELEDESP` | varchar |  | e-delivery note ("e-İrsaliye") mailbox label * |
-| `SENDERCODELEDESP` | varchar |  | e-delivery note ("e-İrsaliye") sender unit label * |
-| `ISPERSCOMP` | smallint |  | Sole proprietorship * |
-| `TCKNO` | varchar |  | Turkish national ID number * |
-| `SNAME` | varchar |  | Person's first name * |
-| `SSURNAME` | varchar |  | Person's last name * |
+| `POSTCODELEDESP` | varchar |  | e-delivery note ("e-İrsaliye") mailbox label |
+| `SENDERCODELEDESP` | varchar |  | e-delivery note ("e-İrsaliye") sender unit label |
+| `ISPERSCOMP` | smallint |  | Sole proprietorship |
+| `TCKNO` | varchar |  | Turkish national ID number |
+| `SNAME` | varchar |  | Person's first name |
+| `SSURNAME` | varchar |  | Person's last name |
 | `GUID` | varchar |  | Unique record identifier (GUID) |
 
 System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF`
@@ -492,13 +687,17 @@ Customer risk parameters
 | `RISKOVER` | smallint |  | Warn when the customer's general risk limit is exceeded |
 | `ORDRISKOVER` | smallint |  | Warn when the customer's order risk limit is exceeded |
 | `DESPRISKOVER` | smallint |  | Warn when the customer's delivery note risk limit is exceeded |
-| `USEREPRISK` | smallint |  | Risk tracking (local currency or RC) † |
-| `PRETURNEFFECTORDER` | smallint |  | Return transaction affects the order (purchasing) † |
-| `SRETURNEFFECTORDER` | smallint |  | Return transaction affects the order (sales) † |
+| `USEREPRISK` | smallint |  | Risk tracking (local currency or RC) |
+| `PRETURNEFFECTORDER` | smallint |  | Return transaction affects the order (purchasing) |
+| `SRETURNEFFECTORDER` | smallint |  | Return transaction affects the order (sales) |
+| `FIRMREPCURR` | smallint |  | Company reporting currency |
+| `ACCRISKOVER` | smallint |  | Action when account risk limit is exceeded |
+| `MYCSRISKOVER` | smallint |  | Action when own cheques/notes risk limit is exceeded |
+| `ORDRISKOVERSUGG` | smallint |  | Action when suggested orders risk limit is exceeded |
 
 ## LG_XXX_XX_CLCOLLATRLRISK
 
-Collateral risk totals of the customer/vendor account *
+Collateral risk totals of the customer/vendor account
 
 **Fields**
 
@@ -527,15 +726,15 @@ Collateral risk totals of the customer/vendor account *
 | `REPORDRISKTOTAL` | float |  | RC order risk total |
 | `ORDRISKTOTALSUGG` | float |  | Order risk total (suggested) |
 | `REPORDRISKTOTALSUGG` | float |  | RC order risk total (suggested) |
-| `RISKFACTOR` | float |  | Risk coefficient * |
+| `RISKFACTOR` | float |  | Risk coefficient |
 | `SEPARATECSRISKTOTAL` | smallint |  | Track check/note risk separately * |
 | `CSRISKOVER` | smallint |  | Check/note risk limit exceeded * |
 | `CSRISKTOTAL` | float |  | Check/note risk total * |
-| `REPCSRISKTOTAL` | float |  | Check/note risk total (RC) * |
+| `REPCSRISKTOTAL` | float |  | Check/note risk total (RC) |
 
 ## LG_XXX_XX_CLBRANCHPAYPLANS
 
-Customer/vendor payment plans by division *
+Customer/vendor payment plans by division
 
 **Fields**
 
@@ -544,8 +743,8 @@ Customer/vendor payment plans by division *
 | `LOGICALREF` | int |  | Record number |
 | `CLCARDREF` | int |  | Customer/vendor account reference |
 | `BRANCH` | smallint |  | Division |
-| `PAYPREF` | int |  | Payment plan reference * |
-| `PROJREF` | int |  | Project reference * |
+| `PAYPREF` | int |  | Payment plan reference |
+| `PROJREF` | int |  | Project reference |
 | `FCTYPE1 … FCTYPE13` | smallint |  | Slip type * (13 fields) |
 
 ## LG_XXX_XX_CLPARAMHEADER
@@ -558,19 +757,19 @@ Customer/vendor account parameter headers *
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
 | `CLLOGOID` | varchar |  | Logo ID of the customer/vendor account * |
-| `ISDEFAULT` | smallint |  | Default * |
-| `INACTIVE` | smallint |  | Not in use * |
+| `ISDEFAULT` | smallint |  | Default |
+| `INACTIVE` | smallint |  | Not in use |
 | `GROUPED` | smallint |  | Grouped * |
 | `GROUPTYPE` | smallint |  | Group type * |
 | `BCINITIALIZED` | smallint |  | Barcode configured * |
-| `BCBARCODETYPE` | smallint |  | Barcode type * |
-| `BCCODE128SUBSET` | smallint |  | Code 128 barcode subset * |
-| `BCROTATION` | smallint |  | Barcode rotation angle * |
-| `BCSHOWCODE` | smallint |  | Show barcode code * |
-| `BCBARWIDTH` | smallint |  | Barcode bar width * |
-| `BCBACKCOLOR` | int |  | Barcode background color * |
-| `BCBARCOLOR` | int |  | Barcode bar color * |
-| `BCFONTCOLOR` | int |  | Barcode font color * |
+| `BCBARCODETYPE` | smallint |  | Barcode type |
+| `BCCODE128SUBSET` | smallint |  | Code 128 barcode subset |
+| `BCROTATION` | smallint |  | Barcode rotation angle |
+| `BCSHOWCODE` | smallint |  | Show barcode code |
+| `BCBARWIDTH` | smallint |  | Barcode bar width |
+| `BCBACKCOLOR` | int |  | Barcode background color |
+| `BCBARCOLOR` | int |  | Barcode bar color |
+| `BCFONTCOLOR` | int |  | Barcode font color |
 | `CARDTYPE` | smallint |  | Card type |
 | `BCINITIALIZEDEA` | smallint |  | Barcode configured (e-archive invoice, "e-Arşiv") * |
 | `BCINITIALIZEDDE` | smallint |  | Barcode configured (e-delivery note, "e-İrsaliye") * |

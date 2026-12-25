@@ -1,20 +1,21 @@
 # Banka ve Kredi Modülü
 
-[← Ana sayfa](../README.md) · 11 tablo
+[← Ana sayfa](../README.md) · 12 tablo
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`LG_XXX_BNCARD`](#lg_xxx_bncard) | Banka kartları | 37 |
-| [`LG_XXX_BANKACC`](#lg_xxx_bankacc) | Banka hesapları | 36 |
-| [`LG_XXX_XX_BNFICHE`](#lg_xxx_xx_bnfiche) | Banka fişlerinin başlık bilgileri | 45 |
-| [`LG_XXX_XX_BNFLINE`](#lg_xxx_xx_bnfline) | Banka hareketleri | 86 |
-| [`LG_XXX_XX_BNTOTFIL`](#lg_xxx_xx_bntotfil) | Banka hesaplarının aylık toplamları | 7 |
+| [`LG_XXX_BNCARD`](#lg_xxx_bncard) | Banka kartları | 40 |
+| [`LG_XXX_BANKACC`](#lg_xxx_bankacc) | Banka hesapları | 49 |
+| [`LG_XXX_XX_BNFICHE`](#lg_xxx_xx_bnfiche) | Banka fişlerinin başlık bilgileri | 64 |
+| [`LG_XXX_XX_BNFLINE`](#lg_xxx_xx_bnfline) | Banka hareketleri | 139 |
+| [`LG_XXX_XX_BNTOTFIL`](#lg_xxx_xx_bntotfil) | Banka hesaplarının aylık toplamları | 9 |
 | [`LG_XXX_XX_GNTOTBN`](#lg_xxx_xx_gntotbn) | Banka hesabı genel toplamları | 7 |
-| [`LG_XXX_BNCREDITCARD`](#lg_xxx_bncreditcard) | Banka kredi kartları (kredi tanımları) * | 55 |
-| [`LG_XXX_BNCREPAYTR`](#lg_xxx_bncrepaytr) | Banka kredisi geri ödeme hareketleri * | 45 |
-| [`LG_XXX_CREDITLETTERS`](#lg_xxx_creditletters) | Akreditifler * | 72 |
+| [`LG_XXX_BNCREDITCARD`](#lg_xxx_bncreditcard) | Banka kredi kartları (kredi tanımları) | 55 |
+| [`LG_XXX_BNCREPAYTR`](#lg_xxx_bncrepaytr) | Banka kredisi geri ödeme hareketleri | 45 |
+| [`LG_XXX_CREDITLETTERS`](#lg_xxx_creditletters) | Akreditifler | 72 |
 | [`L_BANKCODE`](#l_bankcode) | Banka kodları | 11 |
 | [`L_BNBRANCH`](#l_bnbranch) | Banka şubeleri | 9 |
+| [`LG_XXX_BNCRROTINTRATE`](#lg_xxx_bncrrotintrate) | Banka kredisi değişken faiz oranları | 16 |
 
 ## LG_XXX_BNCARD
 
@@ -46,12 +47,14 @@ Banka kartları
 | `EMAILADDR` | varchar | 31 | E-Posta Adresi |
 | `WEBADDR` | varchar | 41 | WEB adresi |
 | `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir |
-| `WFSTATUS` | int |  | Kullanımda Değil † |
-| `CNTRYCODE` | varchar | 13 | Ülke Kodu † |
-| `TOWN` | varchar | 21 | İlçe † |
-| `DISTRICT` | varchar | 21 | Semt † |
+| `WFSTATUS` | int |  | Kullanımda Değil |
+| `CNTRYCODE` | varchar | 13 | Ülke Kodu |
+| `TOWN` | varchar | 21 | İlçe |
+| `DISTRICT` | varchar | 21 | Semt |
+| `CORRPACC` | varchar | 51 | Muhabir hesap |
+| `VOEN` | varchar | 51 | VÖEN (Azerbaycan vergi numarası) |
 
-Sistem alanları: `SITEID`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `RECSTATUS`
+Sistem alanları: `SITEID`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `RECSTATUS`, `GUID`
 
 **İndeksler:** `CODE` (tekil); `DEFINITION_` + `LOGICALREF`
 
@@ -87,10 +90,22 @@ Banka hesapları
 | `ACTIVE` | smallint |  | Durum (0: Kullanımda, 1: Kullanım dışı) |
 | `ACCOUNTNO` | varchar | 17 | Genel Muhasebe Hesabı Numarası |
 | `TEXTINC` | smallint |  | Detay açıklama var (1: Evet, 0: Hayır) |
-| `WFSTATUS` | int |  | Kullanımda Değil † |
-| `KKUSAGE` | smallint |  | Kredi Kartı Hareketleri † |
+| `WFSTATUS` | int |  | Kullanımda Değil |
+| `KKUSAGE` | smallint |  | Kredi Kartı Hareketleri |
+| `COLLATRLLIMIT` | float |  | Teminat limiti |
+| `CURRATETYPE` | smallint |  | Kur türü |
+| `IBAN` | varchar | 51 | IBAN numarası |
+| `CUTOFFDAY` | smallint |  | Hesap kesim günü |
+| `LASTPAYMENTDAY` | smallint |  | Son ödeme günü |
+| `CREDITCARDLIMIT` | float |  | Kredi kartı limiti |
+| `CREDITCARDNO` | varchar | 25 | Kredi kartı numarası |
+| `POSTERMINALNUM` | varchar | 31 | POS terminal numarası |
+| `BRANCH` | smallint |  | İşyeri numarası |
+| `ISPRECIOUSMETAL` | smallint |  | Kıymetli maden hesabı |
+| `POSTERMINALNUM2` | varchar | 31 | POS terminal numarası 2 |
+| `CRDTCRDEXPDATE` | datetime |  | Kredi kartı son kullanma tarihi |
 
-Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
+Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `GUID`
 
 **İlişkiler**
 
@@ -137,14 +152,31 @@ Banka fişlerinin başlık bilgileri
 | `REPDEBIT` | float |  | Borç (RD) |
 | `REPCREDIT` | float |  | Alacak (RD) |
 | `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir (1: Evet, 0: Hayır) |
-| `CANCELLEDACC` | smallint |  | Muhasebeleştirme İşlemi İptal Edilmiş † |
-| `WFSTATUS` | int |  | Kullanımda Değil † |
-| `CRCARDWZD` | smallint |  | Kredi kartı sihirbazıyla oluşturuldu * † |
-| `BNACCOUNTREF` | int |  | Banka Hesapları Referansı † |
-| `TRANGRPNO` | varchar | 10 | Hareket grup numarası (fiş) † |
-| `PROJECTREF` | int |  | Proje Referansı † |
+| `CANCELLEDACC` | smallint |  | Muhasebeleştirme İşlemi İptal Edilmiş |
+| `WFSTATUS` | int |  | Kullanımda Değil |
+| `CRCARDWZD` | smallint |  | Kredi kartı sihirbazıyla oluşturuldu * |
+| `BNACCOUNTREF` | int |  | Banka Hesapları Referansı |
+| `TRANGRPNO` | varchar | 10 | Hareket grup numarası (fiş) |
+| `PROJECTREF` | int |  | Proje Referansı |
+| `GENEXP5` | varchar | 51 | Genel açıklama 5 |
+| `GENEXP6` | varchar | 51 | Genel açıklama 6 |
+| `COLLATROLLREF` | int |  | Teminat bordrosu referansı |
+| `COLLATTRNREF` | int |  | Teminat hareketi referansı |
+| `BNCRREF` | int |  | Banka kredisi referansı |
+| `REFLECTED` | smallint |  | Yansıtıldı |
+| `REFLACCFICHEREF` | int |  | Yansıtma muhasebe fişi referansı |
+| `CANCELLEDREFLACC` | smallint |  | Yansıtma muhasebeleştirmesi iptal edildi |
+| `APPROVE` | smallint |  | Onay durumu |
+| `APPROVEDATE` | datetime |  | Onay tarihi |
+| `COLLATCARDREF` | int |  | Teminat kartı referansı |
+| `SALESMANREF` | int |  | Satış elemanı referansı |
+| `LEASINGREF` | int |  | Leasing kaydı referansı |
+| `OFFERREF` | int |  | Teklif referansı |
+| `PRINTDATE` | datetime |  | Yazdırılma tarihi |
+| `FTIME` | int |  | Fiş saati |
+| `STATUS` | smallint |  | Durum |
 
-Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `ORGLOGICREF`, `RECSTATUS`
+Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `ORGLOGICREF`, `RECSTATUS`, `ORGLOGOID`, `GUID`
 
 **İlişkiler**
 
@@ -206,41 +238,92 @@ Banka hareketleri
 | `TRNSTATE` | varchar |  | Hareket durumu |
 | `TRADINGGRP` | varchar | 17 | Ticari İşlem Grubu |
 | `LINEEXCTYP` | smallint |  | Döviz Türü (Satır) |
-| `DISCFLAG` | smallint |  | İndirim Satırı (Evet / Hayır) † |
-| `DISCRATE` | float |  | İndirim Oranı † |
-| `VATRATE` | float |  | KDV oranı † |
-| `ARCLOSEAMOUNT` | float |  | Belirsiz † |
-| `DISCACCREF` | int |  | İndirim Genel Muhasebe Hesabı referansı † |
-| `DISCCENREF` | int |  | İndirim Masraf Merkezi referansı † |
-| `VATRACCREF` | int |  | KDV muhasebe hesabı referansı † |
-| `VATRCENREF` | int |  | KDV masraf merkezi referansı † |
-| `PAYMENTREF` | int |  | Ödeme Planı Referansı † |
-| `BANKPROCTYPE` | smallint |  | Banka Hareket Türü † |
-| `BANKPROCCODE` | smallint |  | Banka Hareket Kodu † |
-| `TRANSDUEDATE` | datetime |  | Hareket tarihi † |
-| `OPSTAT` | smallint |  | Hareket durumu † |
-| `INFIDX` | float |  | Enflasyon Endeksi † |
-| `EXIMFICHENO` | varchar | 31 | İthalat/İhracat Fiş Nr. † |
-| `BNTRANVATINC` | smallint |  | KDV dahil / hariç † |
-| `BNTRANVATRAT` | float |  | KDV oranı † |
-| `BNTRANVATACCREF` | int |  | KDV muhasebe hesabı referansı † |
-| `BNTRANVATCENREF` | int |  | KDV masraf merkezi referansı † |
-| `BNTRANVATTOT` | float |  | KDV tutarı † |
-| `CHEQINFO` | varchar | 121 | Çek Bilgisi † |
-| `EXIMINFOREF` | int |  | INVEXIMINFO referansı † |
-| `EXIMINFOPAR` | float |  | Eximbank kredisi paritesi † |
-| `EXCREREF` | int |  | İhracat Kredisi referansı † |
-| `CRCARDWZD` | smallint |  | Kredi kartı sihirbazıyla oluşturuldu * † |
-| `COMSTYPE` | smallint |  | Komisyon Türü (1:Puan Komisyonu; 2:Hizmet Komisyonu) † |
-| `PROVISIONREF` | int |  | Provizyon referansı * † |
-| `TRANGRPLINENO` | smallint |  | Hareket grup numarası (fiş satırı) † |
-| `PROJECTREF` | int |  | Proje Referansı † |
-| `TRANGRPDATE` | datetime |  | Hareket grup tarihi † |
-| `TRANGRPNO` | varchar | 10 | Hareket grup numarası (öndeğer) † |
-| `BANKREFNR` | varchar | 25 | Banka Referans Numarası † |
-| `CUSTOMDOCNR` | varchar | 17 | Gümrük belge numarası * † |
+| `DISCFLAG` | smallint |  | İndirim Satırı (Evet / Hayır) |
+| `DISCRATE` | float |  | İndirim Oranı |
+| `VATRATE` | float |  | KDV oranı |
+| `ARCLOSEAMOUNT` | float |  | Belirsiz |
+| `DISCACCREF` | int |  | İndirim Genel Muhasebe Hesabı referansı |
+| `DISCCENREF` | int |  | İndirim Masraf Merkezi referansı |
+| `VATRACCREF` | int |  | KDV muhasebe hesabı referansı |
+| `VATRCENREF` | int |  | KDV masraf merkezi referansı |
+| `PAYMENTREF` | int |  | Ödeme Planı Referansı |
+| `BANKPROCTYPE` | smallint |  | Banka Hareket Türü |
+| `BANKPROCCODE` | smallint |  | Banka Hareket Kodu |
+| `TRANSDUEDATE` | datetime |  | Hareket tarihi |
+| `OPSTAT` | smallint |  | Hareket durumu |
+| `INFIDX` | float |  | Enflasyon Endeksi |
+| `EXIMFICHENO` | varchar | 31 | İthalat/İhracat Fiş Nr. |
+| `BNTRANVATINC` | smallint |  | KDV dahil / hariç |
+| `BNTRANVATRAT` | float |  | KDV oranı |
+| `BNTRANVATACCREF` | int |  | KDV muhasebe hesabı referansı |
+| `BNTRANVATCENREF` | int |  | KDV masraf merkezi referansı |
+| `BNTRANVATTOT` | float |  | KDV tutarı |
+| `CHEQINFO` | varchar | 121 | Çek Bilgisi |
+| `EXIMINFOREF` | int |  | INVEXIMINFO referansı |
+| `EXIMINFOPAR` | float |  | Eximbank kredisi paritesi |
+| `EXCREREF` | int |  | İhracat Kredisi referansı |
+| `CRCARDWZD` | smallint |  | Kredi kartı sihirbazıyla oluşturuldu * |
+| `COMSTYPE` | smallint |  | Komisyon Türü (1:Puan Komisyonu; 2:Hizmet Komisyonu) |
+| `PROVISIONREF` | int |  | Provizyon referansı * |
+| `TRANGRPLINENO` | smallint |  | Hareket grup numarası (fiş satırı) |
+| `PROJECTREF` | int |  | Proje Referansı |
+| `TRANGRPDATE` | datetime |  | Hareket grup tarihi |
+| `TRANGRPNO` | varchar | 10 | Hareket grup numarası (öndeğer) |
+| `BANKREFNR` | varchar | 25 | Banka Referans Numarası |
+| `CUSTOMDOCNR` | varchar | 17 | Gümrük belge numarası * |
+| `AFFECTCOLLATRL` | smallint |  | Teminat riskini etkiler |
+| `COLLATROLLREF` | int |  | Teminat bordrosu referansı |
+| `COLLATTRNREF` | int |  | Teminat hareketi referansı |
+| `COLLATCARDREF` | int |  | Teminat kartı referansı |
+| `GRPFIRMTRANS` | smallint |  | Grup şirketleri arası işlem |
+| `AFFECTRISK` | smallint |  | Riski etkiler |
+| `BNCRREF` | int |  | Banka kredisi referansı |
+| `CSTRANSREF` | int |  | Çek/senet hareketi referansı |
+| `REFLECTED` | smallint |  | Yansıtıldı |
+| `REFLACCFICHEREF` | int |  | Yansıtma muhasebe fişi referansı |
+| `IBAN` | varchar | 51 | IBAN numarası |
+| `BANKBRANCHS` | varchar | 25 | Banka şubesi |
+| `BANKACCOUNTS` | varchar | 51 | Banka hesap numarası |
+| `COSTACCOUNT` | varchar | 25 | Masraf muhasebe hesabı kodu |
+| `COSTACCREF` | int |  | Masraf muhasebe hesabı referansı |
+| `COSTTOT` | float |  | Masraf toplamı |
+| `BSMVTOT` | float |  | BSMV tutarı |
+| `BNBSMVACCREF` | int |  | BSMV muhasebe hesabı referansı |
+| `BNBSMVCENREF` | int |  | BSMV masraf merkezi referansı |
+| `REPCOSTTOT` | float |  | Masraf toplamı (raporlama dövizi) |
+| `REPBSMVTOT` | float |  | BSMV toplamı (raporlama dövizi) |
+| `TRCOSTTOT` | float |  | İşlem dövizi cinsinden masraf toplamı |
+| `TRBSMVTOT` | float |  | İşlem dövizi cinsinden BSMV toplamı |
+| `CLTRCURR` | smallint |  | Cari hesap işlem dövizi türü |
+| `CLTRRATE` | float |  | Cari hesap işlem dövizi kuru |
+| `CLTRNET` | float |  | Cari hesap işlem dövizi cinsinden net tutar |
+| `SALESMANREF` | int |  | Satış elemanı referansı |
+| `BNINTACCREF` | int |  | Faiz muhasebe hesabı referansı |
+| `BNINTCENREF` | int |  | Faiz masraf merkezi referansı |
+| `BNKKDFACCREF` | int |  | KKDF muhasebe hesabı referansı |
+| `BNKKDFCENREF` | int |  | KKDF masraf merkezi referansı |
+| `CLFLINEREF` | int |  | Cari hesap hareketi referansı |
+| `CLFICHEREF` | int |  | Cari hesap fişi referansı |
+| `CRELETTERREF` | int |  | Akreditif referansı |
+| `OFFERREF` | int |  | Teklif referansı |
+| `EMFLINEREF` | int |  | Muhasebe fişi satırı referansı |
+| `DOCDATE` | datetime |  | Belge tarihi |
+| `PRINTDATE` | datetime |  | Yazdırılma tarihi |
+| `CUSTTITLE` | varchar | 201 | Unvan |
+| `BNGPADDR` | varchar | 201 | Gider pusulası adresi |
+| `BNGPPLATE` | varchar | 17 | Gider pusulası plaka numarası |
+| `BNGPTAXACCREF` | int |  | Gider pusulası stopaj muhasebe hesabı referansı |
+| `BNGPTAXCENREF` | int |  | Gider pusulası stopaj masraf merkezi referansı |
+| `BNGPFUNDACCREF` | int |  | Gider pusulası fon payı muhasebe hesabı referansı |
+| `BNGPFUNDCENREF` | int |  | Gider pusulası fon payı masraf merkezi referansı |
+| `BNGPOPTYPE` | smallint |  | Gider pusulası malzeme/hizmet türü |
+| `BNGPINCOMETAXRAT` | float |  | Gider pusulası stopaj oranı |
+| `BNGPFUNDSHARERAT` | float |  | Gider pusulası fon payı oranı |
+| `STATUS` | smallint |  | Durum |
+| `TIME_` | int |  | Zaman |
+| `SPECODE2` | varchar | 41 | Özel kod 2 |
 
-Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`
+Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `ORGLOGOID`, `GUID`
 
 **İlişkiler**
 
@@ -284,7 +367,9 @@ Banka hesaplarının aylık toplamları
 | `MONTH_` | smallint |  | Ay |
 | `DEBIT` | float |  | Borç |
 | `CREDIT` | float |  | Alacak |
-| `YEAR_` | smallint |  | Yıl † |
+| `YEAR_` | smallint |  | Yıl |
+| `BRANCH` | smallint |  | İşyeri numarası |
+| `DEPARTMENT` | smallint |  | Bölüm numarası |
 
 **İlişkiler**
 
@@ -318,7 +403,7 @@ Banka hesabı genel toplamları
 
 ## LG_XXX_BNCREDITCARD
 
-Banka kredi kartları (kredi tanımları) *
+Banka kredi kartları (kredi tanımları)
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -345,22 +430,22 @@ Banka kredi kartları (kredi tanımları) *
 | `BNCRACCREF` | int |  | Kredi banka hesabı referansı * |
 | `BNCRREF` | int |  | Banka kredisi referansı * |
 | `BNACCREF` | int |  | Banka hesabı referansı |
-| `BNREF` | int |  | Banka referansı * |
+| `BNREF` | int |  | Banka referansı |
 | `REPAYPLANREF` | int |  | Geri Ödeme Planları Referansı |
 | `INTRATE` | float |  | Faiz Oranı |
 | `INTTOTAL` | float |  | Faiz tutarı |
-| `BSMVRATE` | float |  | BSMV oranı * |
-| `BSMVTOTAL` | float |  | BSMV tutarı * |
-| `KKDFRATE` | float |  | KKDF oranı * |
-| `KKDFTOTAL` | float |  | KKDF tutarı * |
-| `COMMTOTAL` | float |  | Komisyon tutarı * |
+| `BSMVRATE` | float |  | BSMV oranı |
+| `BSMVTOTAL` | float |  | BSMV tutarı |
+| `KKDFRATE` | float |  | KKDF oranı |
+| `KKDFTOTAL` | float |  | KKDF tutarı |
+| `COMMTOTAL` | float |  | Komisyon tutarı |
 | `TEXTINC` | smallint |  | Ayrıntılı açıklama var |
 | `BRANCH` | smallint |  | İşyeri |
 | `DUEDATE` | smallint |  | Vade |
 | `REVERSEPAYMENT` | smallint |  | Ters ödeme * |
 | `PROJECTREF` | int |  | Proje Referansı |
 | `CREATEBNFICHE` | smallint |  | Banka fişi oluştur * |
-| `PAYBEGDATE` | datetime |  | Ödeme başlangıç tarihi * |
+| `PAYBEGDATE` | datetime |  | Ödeme başlangıç tarihi |
 | `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 | `CRESTATUS` | smallint |  | Kredi durumu * |
 | `PPIASDEBT` | smallint |  | Peşin ödenen faizi borç say * |
@@ -376,7 +461,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `
 
 ## LG_XXX_BNCREPAYTR
 
-Banka kredisi geri ödeme hareketleri *
+Banka kredisi geri ödeme hareketleri
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -385,34 +470,34 @@ Banka kredisi geri ödeme hareketleri *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `CREDITREF` | int |  | Kredi referansı * |
+| `CREDITREF` | int |  | Kredi referansı |
 | `PERNR` | smallint |  | Dönem numarası * |
 | `TRANSTYPE` | smallint |  | Hareket türü |
 | `PARENTREF` | int |  | Üst kayıt referansı |
 | `DUEDATE` | datetime |  | Vade |
-| `OPRDATE` | datetime |  | İşlem tarihi * |
+| `OPRDATE` | datetime |  | İşlem tarihi |
 | `LINENR` | smallint |  | Satır numarası |
 | `TOTAL` | float |  | Toplam |
 | `INTTOTAL` | float |  | Faiz tutarı |
-| `BSMVTOTAL` | float |  | BSMV tutarı * |
-| `KKDFTOTAL` | float |  | KKDF tutarı * |
+| `BSMVTOTAL` | float |  | BSMV tutarı |
+| `KKDFTOTAL` | float |  | KKDF tutarı |
 | `BNFCHREF` | int |  | Banka Fişleri Referansı |
 | `MODIFIED` | smallint |  | Değiştirilmiş |
 | `BNACCREF` | int |  | Banka hesabı referansı |
 | `TRRATECR` | float |  | Kredi kuru * |
 | `TRRATEACC` | float |  | Muhasebe kuru * |
 | `EARLYINTRATE` | float |  | Erken ödeme faizi |
-| `EARLYINTTOT` | float |  | Erken ödeme faiz tutarı * |
-| `LATEINTRATE` | float |  | Geç ödeme faiz oranı * |
-| `LATEINTTOT` | float |  | Geç ödeme faiz tutarı * |
+| `EARLYINTTOT` | float |  | Erken ödeme faiz tutarı |
+| `LATEINTRATE` | float |  | Gecikme faizi oranı |
+| `LATEINTTOT` | float |  | Gecikme faizi tutarı |
 | `ORGLOGICALREF` | int |  | Orijinal Kayıt referansı |
 | `WFSTATUS` | int |  | İş akışı durumu |
 | `LINEEXP` | varchar |  | Satır Açıklaması |
 | `INTRATE` | float |  | Faiz Oranı |
-| `BSMVRATE` | float |  | BSMV oranı * |
+| `BSMVRATE` | float |  | BSMV oranı |
 | `FROMCREDITCLOSE` | smallint |  | Kredi kapamadan oluştu * |
-| `TRANLINEEXP` | varchar |  | Hareket satır açıklaması * |
-| `TRANSPECODE` | varchar |  | Hareket özel kodu * |
+| `TRANLINEEXP` | varchar |  | Hareket satır açıklaması |
+| `TRANSPECODE` | varchar |  | Hareket özel kodu |
 | `SINTRATE` | float |  | Standart faiz oranı * |
 | `SBSMVRATE` | float |  | Standart BSMV oranı * |
 | `STRUCTED` | smallint |  | Yapılandırıldı * |
@@ -425,7 +510,7 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 
 ## LG_XXX_CREDITLETTERS
 
-Akreditifler *
+Akreditifler
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -435,17 +520,17 @@ Akreditifler *
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `TYP` | smallint |  | Tür |
-| `LETTERNR` | varchar |  | Akreditif numarası * |
-| `ISSUEDATE` | datetime |  | Düzenlenme tarihi * |
+| `LETTERNR` | varchar |  | Akreditif numarası |
+| `ISSUEDATE` | datetime |  | Düzenlenme tarihi |
 | `DUEDATE` | datetime |  | Vade |
-| `DOCDELIVERYDATE` | datetime |  | Belge teslim tarihi * |
+| `DOCDELIVERYDATE` | datetime |  | Belge teslim tarihi |
 | `POLICYDUE` | datetime |  | Poliçe vadesi * |
 | `SPECODE` | varchar |  | Özel Kod |
 | `CYPHCODE` | varchar |  | Yetki Kodu |
 | `EXPLAIN` | varchar |  | Açıklama |
 | `EXIMFICHEREF` | int |  | Dış ticaret fişi referansı * |
-| `CURRENCYTYPE` | smallint |  | Döviz türü * |
-| `CURRENCYRATE` | float |  | Döviz kuru * |
+| `CURRENCYTYPE` | smallint |  | Döviz türü |
+| `CURRENCYRATE` | float |  | Döviz kuru |
 | `CURRTOTAL` | float |  | Döviz tutarı * |
 | `REPORTRATE` | float |  | RD Kuru |
 | `REPORTNET` | float |  | RD Tutarı |
@@ -453,18 +538,18 @@ Akreditifler *
 | `SENDLTDFLAG` | smallint |  | Gönderim sınırı işareti * |
 | `TRANSFERFLAG` | smallint |  | Devredilebilir * |
 | `RETURNFLAG` | smallint |  | İade işareti * |
-| `CONFIRMFLAG` | smallint |  | Teyitli * |
+| `CONFIRMFLAG` | smallint |  | Teyitli |
 | `INSURANCERANGE` | smallint |  | Sigorta kapsamı * |
 | `USAGETYPE` | smallint |  | Kullanım türü * |
 | `BANKREF` | int |  | Banka Referansı |
 | `BNACCREF` | int |  | Banka hesabı referansı |
-| `REFERENCENR` | varchar |  | Referans numarası * |
+| `REFERENCENR` | varchar |  | Referans numarası |
 | `INFOBANKNAME` | varchar |  | İhbar bankası adı * |
 | `INFOBANKADDR1` | varchar |  | İhbar bankası adresi 1 * |
 | `INFOBANKADDR2` | varchar |  | İhbar bankası adresi 2 * |
-| `CONFBANKNAME` | varchar |  | Teyit bankası adı * |
-| `CONFBANKADDR1` | varchar |  | Teyit bankası adresi 1 * |
-| `CONFBANKADDR2` | varchar |  | Teyit bankası adresi 2 * |
+| `CONFBANKNAME` | varchar |  | Teyit bankası adı |
+| `CONFBANKADDR1` | varchar |  | Teyit bankası adresi 1 |
+| `CONFBANKADDR2` | varchar |  | Teyit bankası adresi 2 |
 | `PAYMENTTYPE` | smallint |  | Ödeme türü |
 | `RAMSBANKNAME` | varchar |  | Rambursman bankası adı * |
 | `RAMSBANKADDR1` | varchar |  | Rambursman bankası adresi 1 * |
@@ -474,19 +559,19 @@ Akreditifler *
 | `INFOBANKCOMMFLAG` | smallint |  | İhbar bankası komisyonu işareti * |
 | `COMMASTBANK` | float |  | Amir banka komisyonu * |
 | `COMINFOBANK` | float |  | İhbar bankası komisyonu * |
-| `DELIVERYPLACE` | varchar |  | Teslim yeri * |
-| `DELIVERYDATE` | datetime |  | Teslim tarihi * |
-| `DELIVERYADDR` | varchar |  | Teslim adresi * |
+| `DELIVERYPLACE` | varchar |  | Teslim yeri |
+| `DELIVERYDATE` | datetime |  | Teslim tarihi |
+| `DELIVERYADDR` | varchar |  | Teslim adresi |
 | `CREDITREF` | int |  | Kredi referansı * |
 | `CREDITTOTAL` | float |  | Kredi tutarı * |
 | `CREDITCRATE` | float |  | Kredi komisyon oranı * |
 | `FRGTYPCOD` | varchar |  | Taşıma türü kodu |
 | `STATUS` | smallint |  | Durum |
-| `REVOLVING` | smallint |  | Rotatif (dönerli) akreditif * |
-| `BACKTOBACK` | smallint |  | Karşılıklı akreditif * |
+| `REVOLVING` | smallint |  | Rotatif (dönerli) akreditif |
+| `BACKTOBACK` | smallint |  | Karşılıklı akreditif |
 | `STANDBY` | smallint |  | Teminat akreditifi * |
-| `REDCLAUSE` | smallint |  | Kırmızı şartlı akreditif * |
-| `GREENCLAUSE` | smallint |  | Yeşil şartlı akreditif * |
+| `REDCLAUSE` | smallint |  | Kırmızı şartlı akreditif |
+| `GREENCLAUSE` | smallint |  | Yeşil şartlı akreditif |
 | `TEXTINC` | smallint |  | Ayrıntılı açıklama var |
 | `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 | `INSTALLDATE` | datetime |  | Kurulum tarihi * |
@@ -509,13 +594,13 @@ Banka kodları
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `CNTRNR` | int |  | Ülke numarası * |
+| `CNTRNR` | int |  | Ülke numarası |
 | `CODE` | varchar |  | Kod |
 | `NAME` | varchar |  | Ad/açıklama |
-| `EDICODE` | varchar |  | EDI kodu * |
-| `BICODE` | varchar |  | BIC/SWIFT kodu * |
+| `EDICODE` | varchar |  | EDI kodu |
+| `BICODE` | varchar |  | BIC/SWIFT kodu |
 | `CORRPACC` | varchar |  | Muhabir hesap * |
-| `VOEN` | varchar |  | Vergi numarası (Azerbaycan VÖEN) * |
+| `VOEN` | varchar |  | Vergi numarası (Azerbaycan VÖEN) |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
@@ -535,10 +620,30 @@ Banka şubeleri
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `CODE` | varchar |  | Kod |
 | `NAME` | varchar |  | Ad/açıklama |
-| `CNTRNR` | int |  | Ülke numarası * |
+| `CNTRNR` | int |  | Ülke numarası |
 | `BANKREF` | int |  | Banka Referansı |
-| `EDICODE` | varchar |  | EDI kodu * |
+| `EDICODE` | varchar |  | EDI kodu |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
 **İndeksler:** `CNTRNR` + `BANKREF` + `CODE`; `NAME`
+
+
+## LG_XXX_BNCRROTINTRATE
+
+Banka kredisi değişken faiz oranları
+
+**Birincil anahtar:** `LOGICALREF`
+
+**Alanlar**
+
+| Alan | Tip | Uzunluk | Açıklama |
+|---|---|---|---|
+| `LOGICALREF` | int |  | Kayıt numarası (birincil anahtar) |
+| `BNREF` | int |  | Banka referansı |
+| `BNACCREF` | int |  | Banka hesabı referansı |
+| `CREDITREF` | int |  | Banka kredisi referansı |
+| `DATE_` | datetime |  | Tarih |
+| `RATE` | float |  | Oran |
+
+Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`

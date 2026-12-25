@@ -16,7 +16,7 @@
 <main>
 <nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m27">Workflow and Approval</a></nav>
 <h1><code>LG_XXX_WFTASK</code> table</h1>
-<p>Workflow tasks *. Part of the Workflow and Approval module in the Logo Tiger database.</p>
+<p>Workflow tasks. Part of the Workflow and Approval module in the Logo Tiger database.</p>
 <p>In the table name, <code>XXX</code> is the company number. For company 001 the name is <code>LG_001_WFTASK</code>.</p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
@@ -31,25 +31,25 @@
 <tr><td><code>ENDDATE</code></td><td>End date</td><td>datetime</td></tr>
 <tr><td><code>ENDTIME</code></td><td>End hour</td><td>int</td></tr>
 <tr><td><code>STATUS</code></td><td>Status</td><td>smallint</td></tr>
-<tr><td><code>COMPLETEDPER</code></td><td>Completion percentage *</td><td>smallint</td></tr>
+<tr><td><code>COMPLETEDPER</code></td><td>Completion percentage</td><td>smallint</td></tr>
 <tr><td><code>USERNR</code></td><td>User number</td><td>smallint</td></tr>
 <tr><td><code>WFROLEREF</code></td><td>Workflow role reference</td><td>int</td></tr>
 <tr><td><code>TASKTYPE</code></td><td>Task type</td><td>smallint</td></tr>
 <tr><td><code>PROCESSTYPE</code></td><td>Transaction type</td><td>smallint</td></tr>
 <tr><td><code>PERTASKREF</code></td><td>Periodic task reference</td><td>int</td></tr>
-<tr><td><code>REMINDCOUNT</code></td><td>Number of reminders *</td><td>int</td></tr>
-<tr><td><code>REMINDER</code></td><td>Reminder *</td><td>smallint</td></tr>
-<tr><td><code>REMINDDATE</code></td><td>Reminder date *</td><td>datetime</td></tr>
-<tr><td><code>REMINDTIME</code></td><td>Reminder hour *</td><td>int</td></tr>
+<tr><td><code>REMINDCOUNT</code></td><td>Number of reminders</td><td>int</td></tr>
+<tr><td><code>REMINDER</code></td><td>Reminder</td><td>smallint</td></tr>
+<tr><td><code>REMINDDATE</code></td><td>Reminder date</td><td>datetime</td></tr>
+<tr><td><code>REMINDTIME</code></td><td>Reminder hour</td><td>int</td></tr>
 <tr><td><code>REMINDDAY</code></td><td>Reminder day *</td><td>smallint</td></tr>
 <tr><td><code>REMINDMINUTE</code></td><td>Reminder minute *</td><td>smallint</td></tr>
 <tr><td><code>DEFINITION_</code></td><td>Description</td><td>varchar</td></tr>
 <tr><td><code>WORKPLACETYPE</code></td><td>Division type *</td><td>int</td></tr>
-<tr><td><code>RECORDREF</code></td><td>Record reference *</td><td>int</td></tr>
+<tr><td><code>RECORDREF</code></td><td>Record reference</td><td>int</td></tr>
 <tr><td><code>RECORDPERIOD</code></td><td>Record period *</td><td>smallint</td></tr>
 <tr><td><code>PARENTTASKREF</code></td><td>Parent task reference</td><td>int</td></tr>
 <tr><td><code>RECORDCUROP</code></td><td>Current operation of the record *</td><td>smallint</td></tr>
-<tr><td><code>APPROVESTAT</code></td><td>Approval status *</td><td>smallint</td></tr>
+<tr><td><code>APPROVESTAT</code></td><td>Approval status</td><td>smallint</td></tr>
 <tr><td><code>WARNED</code></td><td>Warned *</td><td>smallint</td></tr>
 <tr><td><code>TASKGRPNR</code></td><td>Task group number *</td><td>smallint</td></tr>
 <tr><td><code>ACTENDDATE</code></td><td>Actual end date</td><td>datetime</td></tr>
@@ -64,7 +64,7 @@
 <tr><td><code>ENDMAILGROUP</code></td><td>End e-mail group *</td><td>varchar</td></tr>
 <tr><td><code>BEGINALERT</code></td><td>Warn at the start *</td><td>smallint</td></tr>
 <tr><td><code>ENDALERT</code></td><td>Warn at the end *</td><td>smallint</td></tr>
-<tr><td><code>REPEATTYPE</code></td><td>Recurrence type *</td><td>smallint</td></tr>
+<tr><td><code>REPEATTYPE</code></td><td>Recurrence type</td><td>smallint</td></tr>
 <tr><td><code>REPDATE</code></td><td>Recurrence date *</td><td>datetime</td></tr>
 <tr><td><code>REPTIME</code></td><td>Recurrence time *</td><td>int</td></tr>
 <tr><td><code>REPMONTH</code></td><td>Recurrence month *</td><td>smallint</td></tr>
@@ -78,10 +78,10 @@
 <tr><td><code>REPMINSPIN</code></td><td>Recurrence interval (minutes) *</td><td>smallint</td></tr>
 <tr><td><code>BEGINREPEATINGTIME</code></td><td>Recurrence start time *</td><td>int</td></tr>
 <tr><td><code>BEGINREPEATINGDATE</code></td><td>Recurrence start date *</td><td>datetime</td></tr>
-<tr><td><code>ENDREPEATINGTYPE</code></td><td>Recurrence end type *</td><td>smallint</td></tr>
-<tr><td><code>ENDREPEATINGDATE</code></td><td>Recurrence end date *</td><td>datetime</td></tr>
-<tr><td><code>ENDREPEATINGTIME</code></td><td>Recurrence end time *</td><td>int</td></tr>
-<tr><td><code>ENDREPEATINGCOUNT</code></td><td>Number of recurrences *</td><td>smallint</td></tr>
+<tr><td><code>ENDREPEATINGTYPE</code></td><td>Recurrence end type</td><td>smallint</td></tr>
+<tr><td><code>ENDREPEATINGDATE</code></td><td>Recurrence end date</td><td>datetime</td></tr>
+<tr><td><code>ENDREPEATINGTIME</code></td><td>Recurrence end time</td><td>int</td></tr>
+<tr><td><code>ENDREPEATINGCOUNT</code></td><td>Number of recurrences</td><td>smallint</td></tr>
 <tr><td><code>PRIORITY</code></td><td>Priority</td><td>smallint</td></tr>
 <tr><td><code>TASKPARAMS</code></td><td>Task parameters *</td><td>int</td></tr>
 <tr><td><code>WAITTIME</code></td><td>Waiting time *</td><td>smallint</td></tr>
@@ -91,9 +91,9 @@
 <tr><td><code>BMAILBCC</code></td><td>E-mail blind copy (BCC) *</td><td>varchar</td></tr>
 <tr><td><code>BMAILUSER</code></td><td>Start e-mail users *</td><td>varchar</td></tr>
 <tr><td><code>BMAILROLE</code></td><td>Start e-mail roles *</td><td>varchar</td></tr>
-<tr><td><code>EMAILTO</code></td><td>E-mail recipient *</td><td>varchar</td></tr>
-<tr><td><code>EMAILCC</code></td><td>E-mail copy (CC) *</td><td>varchar</td></tr>
-<tr><td><code>EMAILBCC</code></td><td>E-mail blind copy (BCC) *</td><td>varchar</td></tr>
+<tr><td><code>EMAILTO</code></td><td>E-mail recipient</td><td>varchar</td></tr>
+<tr><td><code>EMAILCC</code></td><td>E-mail copy (CC)</td><td>varchar</td></tr>
+<tr><td><code>EMAILBCC</code></td><td>E-mail blind copy (BCC)</td><td>varchar</td></tr>
 <tr><td><code>EMAILROLE</code></td><td>End e-mail roles *</td><td>varchar</td></tr>
 <tr><td><code>EMAILUSER</code></td><td>End e-mail users *</td><td>varchar</td></tr>
 <tr><td><code>MAILTYPE</code></td><td>E-mail type *</td><td>smallint</td></tr>

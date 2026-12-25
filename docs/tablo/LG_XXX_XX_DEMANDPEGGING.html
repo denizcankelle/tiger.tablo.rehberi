@@ -26,7 +26,7 @@
 <tr><td><code>PARENTTYPE</code></td><td>Talep/Kaynak Türü (0=Manüel 1=MPS 2=MRP)</td><td>smallint</td></tr>
 <tr><td><code>PARENTREF</code></td><td>MRPHEAD (Alt Tür = 1 ==&gt;)</td><td>int</td></tr>
 <tr><td><code>CHILDTYPE</code></td><td>Talep Karşılama Türü (0=Verilen sipariş; 1=Üretim emri; 2=Ambar fişi; 3=Stoktan Karşılanan)</td><td>smallint</td></tr>
-<tr><td><code>CHILDREF</code></td><td>Bağlı alt satır referansı *</td><td>int</td></tr>
+<tr><td><code>CHILDREF</code></td><td>Bağlı alt satır referansı</td><td>int</td></tr>
 <tr><td><code>ITEMALTER</code></td><td>Alternatif Malzeme Temini</td><td>smallint</td></tr>
 <tr><td><code>ITEMREF</code></td><td>Malzemeler referansı</td><td>int</td></tr>
 <tr><td><code>UNITREF</code></td><td>Birim seti log. referansı</td><td>int</td></tr>
@@ -47,9 +47,9 @@
 <tr><td><code>PRICE</code></td><td>Fiyat</td><td>float</td></tr>
 <tr><td><code>PROJECTREF</code></td><td>Proje Referansı</td><td>int</td></tr>
 <tr><td><code>VARIANTREF</code></td><td>Varyant referansı</td><td>int</td></tr>
-<tr><td><code>MAINVARIANTREF</code></td><td>Ana varyant referansı *</td><td>int</td></tr>
+<tr><td><code>MAINVARIANTREF</code></td><td>Ana varyant referansı</td><td>int</td></tr>
 <tr><td><code>FICHETYPE</code></td><td>Fiş Türü</td><td>smallint</td></tr>
-<tr><td><code>BOMTYPE</code></td><td>Reçete türü *</td><td>smallint</td></tr>
+<tr><td><code>BOMTYPE</code></td><td>Reçete türü</td><td>smallint</td></tr>
 </tbody></table>
 <p>Sistem alanları: <code>SITEID, RECSTATUS, ORGLOGICREF</code></p>
 <h2>Bağlandığı tablolar</h2>

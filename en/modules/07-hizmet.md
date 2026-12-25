@@ -28,9 +28,28 @@ Cards for services received and services provided
 | `EXTENREF` | int |  | File extension reference |
 | `PAYMENTREF` | int |  | Payment plan reference PAYPLANS |
 | `UNITSETREF` | int |  | Unit set record reference UNITSETF |
-| `WFSTATUS` | int |  | Not in use † |
-| `RETURNVAT` | float |  | Sales VAT rate † |
-| `IMPORTEXPNS` | smallint |  | Import expenses † |
+| `WFSTATUS` | int |  | Not in use |
+| `RETURNVAT` | float |  | Sales VAT rate |
+| `IMPORTEXPNS` | smallint |  | Import expenses |
+| `AFFECTCOST` | smallint |  | Affects cost |
+| `ADDTAXREF` | int |  | Additional tax reference |
+| `DISTTYPE` | smallint |  | Distribution type |
+| `EXTACCESSFLAGS` | int |  | External access options (e-business, point of sale) |
+| `CANDEDUCT` | smallint |  | Withholding applicable |
+| `DEDUCTIONPART1` | smallint |  | Withholding rate (numerator) |
+| `DEDUCTIONPART2` | smallint |  | Withholding rate (denominator) |
+| `EXEMPTFROMTAXDECL` | smallint |  | Exempt from tax declaration |
+| `DEDUCTCODE` | varchar | 11 | VAT withholding code |
+| `PROJECTREF` | int |  | Project reference |
+| `DEFINITION2` | varchar | 201 | Description 2 |
+| `PARENTSRVREF` | int |  | Parent service card reference |
+| `SPECODE2 … SPECODE5` | varchar | 11 | Special code (4 fields) |
+| `MULTIADDTAX` | smallint |  | Multiple additional taxes |
+| `GTIPCODE` | varchar | 25 | Customs tariff (GTIP) code |
+| `CPACODE` | varchar | 25 | CPA code |
+| `OPPOSESRVREF` | int |  | Opposite service card reference |
+| `TEXTINC` | smallint |  | Has attached text |
+| `TEXTINCENG` | smallint |  | Has attached english text |
 
 System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF`
 
@@ -77,8 +96,11 @@ Monthly purchase/sales totals of service cards
 | `TOTALS_AMOUNT` | float |  | Quantity of services received / provided |
 | `TOTALS_CAHAMNT` | float |  | Monthly total sales amounts (for all months) |
 | `TOTALS_CURRAMNT` | float |  | Total (RC) |
-| `TOTALS_CASHAMNT` | float |  | Total (TRL) † |
-| `YEAR_` | smallint |  | Year † |
+| `TOTALS_CASHAMNT` | float |  | Total (TRL) |
+| `YEAR_` | smallint |  | Year |
+| `TOTALS_VATAMNT` | float |  | VAT amount |
+| `TOTALS_DISCAMNT` | float |  | Discount amount |
+| `TOTALS_RETAMNT` | float |  | Return amount |
 
 **Related tables**
 
@@ -100,7 +122,7 @@ Service card totals
 | `DURATION` | smallint |  | Duration |
 | `ORDERED` | float |  | Purchase order quantity |
 | `SHIPPED` | float |  | Shipped quantity |
-| `LASTTRDATE` | datetime |  | Last transaction date † |
+| `LASTTRDATE` | datetime |  | Last transaction date |
 
 **Related tables**
 

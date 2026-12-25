@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>LG_XXX_BANKACC tablosu: Banka hesapları | Logo Tiger</title>
-<meta name="description" content="Logo Tiger LG_XXX_BANKACC tablosu: Banka hesapları. 23 alanın Türkçe açıklaması ve tipi: LOGICALREF, CARDTYPE, CODE, DEFINITION_, SPECODE, CYPHCODE.">
+<meta name="description" content="Logo Tiger LG_XXX_BANKACC tablosu: Banka hesapları. 35 alanın Türkçe açıklaması ve tipi: LOGICALREF, CARDTYPE, CODE, DEFINITION_, SPECODE, CYPHCODE.">
 <link rel="canonical" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_BANKACC.html">
 <link rel="alternate" hreflang="tr" href="https://denizcankelle.github.io/tiger.tablo.rehberi/tablo/LG_XXX_BANKACC.html">
 <link rel="alternate" hreflang="en" href="https://denizcankelle.github.io/tiger.tablo.rehberi/en/tablo/LG_XXX_BANKACC.html">
@@ -41,10 +41,22 @@
 <tr><td><code>ACTIVE</code></td><td>Durum (0: Kullanımda, 1: Kullanım dışı)</td><td>smallint</td></tr>
 <tr><td><code>ACCOUNTNO</code></td><td>Genel Muhasebe Hesabı Numarası</td><td>varchar (17)</td></tr>
 <tr><td><code>TEXTINC</code></td><td>Detay açıklama var (1: Evet, 0: Hayır)</td><td>smallint</td></tr>
-<tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil †</td><td>int</td></tr>
-<tr><td><code>KKUSAGE</code></td><td>Kredi Kartı Hareketleri †</td><td>smallint</td></tr>
+<tr><td><code>WFSTATUS</code></td><td>Kullanımda Değil</td><td>int</td></tr>
+<tr><td><code>KKUSAGE</code></td><td>Kredi Kartı Hareketleri</td><td>smallint</td></tr>
+<tr><td><code>COLLATRLLIMIT</code></td><td>Teminat limiti</td><td>float</td></tr>
+<tr><td><code>CURRATETYPE</code></td><td>Kur türü</td><td>smallint</td></tr>
+<tr><td><code>IBAN</code></td><td>IBAN numarası</td><td>varchar (51)</td></tr>
+<tr><td><code>CUTOFFDAY</code></td><td>Hesap kesim günü</td><td>smallint</td></tr>
+<tr><td><code>LASTPAYMENTDAY</code></td><td>Son ödeme günü</td><td>smallint</td></tr>
+<tr><td><code>CREDITCARDLIMIT</code></td><td>Kredi kartı limiti</td><td>float</td></tr>
+<tr><td><code>CREDITCARDNO</code></td><td>Kredi kartı numarası</td><td>varchar (25)</td></tr>
+<tr><td><code>POSTERMINALNUM</code></td><td>POS terminal numarası</td><td>varchar (31)</td></tr>
+<tr><td><code>BRANCH</code></td><td>İşyeri numarası</td><td>smallint</td></tr>
+<tr><td><code>ISPRECIOUSMETAL</code></td><td>Kıymetli maden hesabı</td><td>smallint</td></tr>
+<tr><td><code>POSTERMINALNUM2</code></td><td>POS terminal numarası 2</td><td>varchar (31)</td></tr>
+<tr><td><code>CRDTCRDEXPDATE</code></td><td>Kredi kartı son kullanma tarihi</td><td>datetime</td></tr>
 </tbody></table>
-<p>Sistem alanları: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF</code></p>
+<p>Sistem alanları: <code>CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF, GUID</code></p>
 <h2>Bağlandığı tablolar</h2>
 <table><thead><tr><th>Alan</th><th>Tablo</th><th>Koşul</th></tr></thead><tbody>
 <tr><td><code>BANKREF</code></td><td><a href="LG_XXX_BNCARD.html"><code>LG_XXX_BNCARD</code></a></td><td></td></tr>

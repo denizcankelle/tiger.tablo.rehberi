@@ -30,15 +30,15 @@
 <tr><td><code>SPECODE</code></td><td>Özel Kod</td><td>varchar</td></tr>
 <tr><td><code>CYPHCODE</code></td><td>Yetki Kodu</td><td>varchar</td></tr>
 <tr><td><code>DOCODE</code></td><td>Belge Numarası</td><td>varchar</td></tr>
-<tr><td><code>COLLATRLTYPE</code></td><td>Teminat türü *</td><td>smallint</td></tr>
+<tr><td><code>COLLATRLTYPE</code></td><td>Teminat türü</td><td>smallint</td></tr>
 <tr><td><code>COLLUSETYPE</code></td><td>Teminat kullanım türü *</td><td>smallint</td></tr>
 <tr><td><code>PROJECTREF</code></td><td>Proje Referansı</td><td>int</td></tr>
 <tr><td><code>BANKREF</code></td><td>Banka Referansı</td><td>int</td></tr>
 <tr><td><code>BANKPROCTYPE</code></td><td>Banka Hareket Türü</td><td>smallint</td></tr>
 <tr><td><code>CLCARDREF</code></td><td>Cari hesap referansı</td><td>int</td></tr>
-<tr><td><code>CLBANKNAME</code></td><td>Cari hesap banka adı *</td><td>varchar</td></tr>
-<tr><td><code>CLBANKBRANCH</code></td><td>Cari hesap banka şubesi *</td><td>varchar</td></tr>
-<tr><td><code>CLBANKACCNO</code></td><td>Cari hesap banka hesap no *</td><td>varchar</td></tr>
+<tr><td><code>CLBANKNAME</code></td><td>Cari hesap banka adı</td><td>varchar</td></tr>
+<tr><td><code>CLBANKBRANCH</code></td><td>Cari hesap banka şubesi</td><td>varchar</td></tr>
+<tr><td><code>CLBANKACCNO</code></td><td>Cari hesap banka hesap no</td><td>varchar</td></tr>
 <tr><td><code>LINEEXCTYP</code></td><td>Döviz Türü (Satır)</td><td>smallint</td></tr>
 <tr><td><code>TEXTINC</code></td><td>Ayrıntılı açıklama var</td><td>smallint</td></tr>
 <tr><td><code>AMOUNT</code></td><td>Miktar/tutar</td><td>float</td></tr>
@@ -47,13 +47,13 @@
 <tr><td><code>TRNET</code></td><td>İşlem dövizi tutarı</td><td>float</td></tr>
 <tr><td><code>REPORTRATE</code></td><td>RD Kuru</td><td>float</td></tr>
 <tr><td><code>REPORTNET</code></td><td>RD Tutarı</td><td>float</td></tr>
-<tr><td><code>COMMTYPE</code></td><td>Komisyon türü *</td><td>smallint</td></tr>
-<tr><td><code>COMMRATE</code></td><td>Komisyon oranı *</td><td>float</td></tr>
-<tr><td><code>COMMAMOUNT</code></td><td>Komisyon tutarı *</td><td>float</td></tr>
+<tr><td><code>COMMTYPE</code></td><td>Komisyon türü</td><td>smallint</td></tr>
+<tr><td><code>COMMRATE</code></td><td>Komisyon oranı</td><td>float</td></tr>
+<tr><td><code>COMMAMOUNT</code></td><td>Komisyon tutarı</td><td>float</td></tr>
 <tr><td><code>BSMV</code></td><td>BSMV *</td><td>float</td></tr>
-<tr><td><code>STAMPTAX</code></td><td>Damga vergisi *</td><td>float</td></tr>
+<tr><td><code>STAMPTAX</code></td><td>Damga vergisi</td><td>float</td></tr>
 <tr><td><code>CANCELLED</code></td><td>İptal Edilmiş</td><td>smallint</td></tr>
-<tr><td><code>RISKFACTOR</code></td><td>Risk katsayısı *</td><td>float</td></tr>
+<tr><td><code>RISKFACTOR</code></td><td>Risk katsayısı</td><td>float</td></tr>
 <tr><td><code>DEFINITION_</code></td><td>Açıklama</td><td>varchar</td></tr>
 <tr><td><code>OWING</code></td><td>Borçlu - Çek/Senet</td><td>varchar</td></tr>
 <tr><td><code>SERINO</code></td><td>Seri numarası</td><td>varchar</td></tr>
@@ -65,28 +65,28 @@
 <tr><td><code>STAMPAMOUNT</code></td><td>Damga vergisi tutarı *</td><td>float</td></tr>
 <tr><td><code>COMPAYOWNER</code></td><td>Komisyonu ödeyen taraf *</td><td>smallint</td></tr>
 <tr><td><code>COMPAYBANKREF</code></td><td>Komisyon ödeme bankası referansı *</td><td>int</td></tr>
-<tr><td><code>MORTGTYPE</code></td><td>İpotek türü *</td><td>varchar</td></tr>
-<tr><td><code>MORTGRANK</code></td><td>İpotek derecesi *</td><td>varchar</td></tr>
-<tr><td><code>MORTGYEVMINO</code></td><td>İpotek yevmiye numarası *</td><td>varchar</td></tr>
-<tr><td><code>MORTGCILTNO</code></td><td>Cilt numarası *</td><td>varchar</td></tr>
-<tr><td><code>MORTGPAGENO</code></td><td>Sayfa numarası *</td><td>varchar</td></tr>
+<tr><td><code>MORTGTYPE</code></td><td>İpotek türü</td><td>varchar</td></tr>
+<tr><td><code>MORTGRANK</code></td><td>İpotek derecesi</td><td>varchar</td></tr>
+<tr><td><code>MORTGYEVMINO</code></td><td>İpotek yevmiye numarası</td><td>varchar</td></tr>
+<tr><td><code>MORTGCILTNO</code></td><td>Cilt numarası</td><td>varchar</td></tr>
+<tr><td><code>MORTGPAGENO</code></td><td>Sayfa numarası</td><td>varchar</td></tr>
 <tr><td><code>MORTGLINENO</code></td><td>Sıra numarası *</td><td>varchar</td></tr>
-<tr><td><code>MORTGDATE</code></td><td>İpotek tarihi *</td><td>datetime</td></tr>
-<tr><td><code>MORTGPAFTANO</code></td><td>Pafta numarası *</td><td>varchar</td></tr>
-<tr><td><code>MORTGADANO</code></td><td>Ada numarası *</td><td>varchar</td></tr>
-<tr><td><code>MORTGPARSELNO</code></td><td>Parsel numarası *</td><td>varchar</td></tr>
-<tr><td><code>MORTGAREA</code></td><td>Yüzölçümü *</td><td>varchar</td></tr>
+<tr><td><code>MORTGDATE</code></td><td>İpotek tarihi</td><td>datetime</td></tr>
+<tr><td><code>MORTGPAFTANO</code></td><td>Pafta numarası</td><td>varchar</td></tr>
+<tr><td><code>MORTGADANO</code></td><td>Ada numarası</td><td>varchar</td></tr>
+<tr><td><code>MORTGPARSELNO</code></td><td>Parsel numarası</td><td>varchar</td></tr>
+<tr><td><code>MORTGAREA</code></td><td>Yüzölçümü</td><td>varchar</td></tr>
 <tr><td><code>MORTGBUILDAMNT</code></td><td>İpotekli bina sayısı *</td><td>varchar</td></tr>
-<tr><td><code>MORTGBLOCKNO</code></td><td>Blok numarası *</td><td>varchar</td></tr>
-<tr><td><code>MORTGLAYERNO</code></td><td>Kat numarası *</td><td>varchar</td></tr>
-<tr><td><code>MORTGINDPARTNO</code></td><td>Bağımsız bölüm numarası *</td><td>varchar</td></tr>
-<tr><td><code>MORTGADDR1</code></td><td>İpotek adresi 1 *</td><td>varchar</td></tr>
-<tr><td><code>MORTGADDR2</code></td><td>İpotek adresi 2 *</td><td>varchar</td></tr>
+<tr><td><code>MORTGBLOCKNO</code></td><td>Blok numarası</td><td>varchar</td></tr>
+<tr><td><code>MORTGLAYERNO</code></td><td>Kat numarası</td><td>varchar</td></tr>
+<tr><td><code>MORTGINDPARTNO</code></td><td>Bağımsız bölüm numarası</td><td>varchar</td></tr>
+<tr><td><code>MORTGADDR1</code></td><td>İpotek adresi 1</td><td>varchar</td></tr>
+<tr><td><code>MORTGADDR2</code></td><td>İpotek adresi 2</td><td>varchar</td></tr>
 <tr><td><code>REPAYPLANREF</code></td><td>Geri Ödeme Planları Referansı</td><td>int</td></tr>
 <tr><td><code>DEVIR</code></td><td>Devir</td><td>smallint</td></tr>
 <tr><td><code>GUID</code></td><td>Benzersiz kayıt kimliği (GUID)</td><td>varchar</td></tr>
 <tr><td><code>PRINTCNT</code></td><td>Yazdırma sayısı</td><td>smallint</td></tr>
-<tr><td><code>PRINTDATE</code></td><td>Yazdırma tarihi *</td><td>datetime</td></tr>
+<tr><td><code>PRINTDATE</code></td><td>Yazdırma tarihi</td><td>datetime</td></tr>
 <tr><td><code>EXCSTAMPTAX</code></td><td>Damga vergisinden muaf *</td><td>smallint</td></tr>
 <tr><td><code>BSMVTAX</code></td><td>BSMV uygulanır *</td><td>smallint</td></tr>
 </tbody></table>

@@ -16,16 +16,16 @@
 <main>
 <nav><a href="../">Logo Tiger Table Guide</a> / <a href="../tablolar.html#m0">Material Management</a></nav>
 <h1><code>LG_XXX_XX_INVENVAL</code> table</h1>
-<p>Inventory valuation slips *. Part of the Material Management module in the Logo Tiger database.</p>
+<p>Inventory valuation slips. Part of the Material Management module in the Logo Tiger database.</p>
 <p>In the table name, <code>XXX</code> is the company number and <code>XX</code> is the period number. For company 001 and period 01 the name is <code>LG_001_01_INVENVAL</code>.</p>
 <h2>Fields</h2>
 <table class="al"><thead><tr><th>Field</th><th>Description</th><th>Type</th></tr></thead><tbody>
 <tr><td><code>LOGICALREF</code></td><td>Record number</td><td>int</td></tr>
 <tr><td><code>FICHENO</code></td><td>Slip number</td><td>varchar</td></tr>
-<tr><td><code>CALCDATE</code></td><td>Calculation date *</td><td>datetime</td></tr>
+<tr><td><code>CALCDATE</code></td><td>Calculation date</td><td>datetime</td></tr>
 <tr><td><code>BRANCH</code></td><td>Division</td><td>smallint</td></tr>
 <tr><td><code>DEPARTMENT</code></td><td>Department</td><td>smallint</td></tr>
-<tr><td><code>COSTMETHOD</code></td><td>Costing method *</td><td>smallint</td></tr>
+<tr><td><code>COSTMETHOD</code></td><td>Costing method</td><td>smallint</td></tr>
 <tr><td><code>VALUEDEC</code></td><td>Value decrease *</td><td>float</td></tr>
 <tr><td><code>VALUEINC</code></td><td>Value increase *</td><td>float</td></tr>
 <tr><td><code>DEBITACCREF</code></td><td>Debit account reference *</td><td>int</td></tr>

@@ -1,0 +1,10 @@
+-- Sales dispatch notes that are not invoiced
+-- Retail (7) and wholesale (8) dispatch notes. Use TRCODE = 1 for purchase dispatch notes.
+SELECT f.FICHENO AS DISPATCH_NO, f.DATE_ AS DISPATCH_DATE,
+       c.CODE AS ACCOUNT_CODE, c.DEFINITION_ AS ACCOUNT_NAME,
+       f.NETTOTAL AS TOTAL,
+       DATEDIFF(DAY, f.DATE_, CAST(GETDATE() AS DATE)) AS DAYS_WAITING
+FROM LG_001_01_STFICHE f
+JOIN LG_001_CLCARD c ON c.LOGICALREF = f.CLIENTREF
+WHERE f.TRCODE IN (7, 8) AND f.CANCELLED = 0 AND f.BILLED = 0 AND COALESCE(f.INVOICEREF, 0) = 0
+ORDER BY f.DATE_, f.FICHENO;

@@ -2,6 +2,12 @@
 
 Sürüm numarası: ilk sayı yapı değişince, ikinci sayı içerik eklenince, üçüncü sayı küçük düzeltmelerde artar.
 
+## 1.8.0 (2026-12-25)
+
+- Alan adları açık lisanslı bir Tiger 3 şemasıyla karşılaştırıldı: 1.443 alan ve 138 tablonun `*`, 736 alanın `†` işareti kalktı
+- 1.228 yeni alan ve 5 yeni tablo eklendi
+- 10 yeni rapor: açık siparişler, mizan, kasa, banka, çek ve senet, asgari stok, en çok satanlar, satış elemanı, faturalanmamış irsaliyeler, cari ekstre; toplam 21
+
 ## 1.7.0 (2026-12-23)
 
 - Bordro: izin hareketleri için `LH_XXX_ACTPLNLN` ve `LH_XXX_ACTIVITY` tablolarının alanları, personel kartına 4 alan eklendi

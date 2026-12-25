@@ -4,17 +4,17 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`LG_XXX_SUPPASGN`](#lg_xxx_suppasgn) | Malzemenin tedarikçi/müşteri bağlantıları | 23 |
-| [`LG_XXX_SUPPEVALCR`](#lg_xxx_suppevalcr) | Tedarikçi değerlendirme kriterleri * | 23 |
-| [`LG_XXX_SUPPEVALCRLN`](#lg_xxx_suppevalcrln) | Değerlendirme kriteri satırları * | 11 |
-| [`LG_XXX_SPEVALLNSCORE`](#lg_xxx_spevallnscore) | Kriter puan aralıkları * | 12 |
-| [`LG_XXX_SUPPCRSET`](#lg_xxx_suppcrset) | Değerlendirme kriter setleri * | 32 |
-| [`LG_XXX_SUPPCRSETLN`](#lg_xxx_suppcrsetln) | Kriter seti satırları * | 9 |
-| [`LG_XXX_SUPPCRSETSUB`](#lg_xxx_suppcrsetsub) | Kriter seti alt satırları * | 11 |
-| [`LG_XXX_SUPPEVALFICHE`](#lg_xxx_suppevalfiche) | Tedarikçi değerlendirme fişleri * | 24 |
-| [`LG_XXX_SUPPEVALTRANS`](#lg_xxx_suppevaltrans) | Tedarikçi değerlendirme sonuçları * | 18 |
-| [`LG_XXX_SUPPEVALTRSET`](#lg_xxx_suppevaltrset) | Kriter bazında değerlendirme sonuçları * | 11 |
-| [`LG_XXX_SUPPEVALTRSUB`](#lg_xxx_suppevaltrsub) | Alt kriter bazında değerlendirme sonuçları * | 14 |
+| [`LG_XXX_SUPPASGN`](#lg_xxx_suppasgn) | Malzemenin tedarikçi/müşteri bağlantıları | 25 |
+| [`LG_XXX_SUPPEVALCR`](#lg_xxx_suppevalcr) | Tedarikçi değerlendirme kriterleri | 23 |
+| [`LG_XXX_SUPPEVALCRLN`](#lg_xxx_suppevalcrln) | Değerlendirme kriteri satırları | 11 |
+| [`LG_XXX_SPEVALLNSCORE`](#lg_xxx_spevallnscore) | Kriter puan aralıkları | 12 |
+| [`LG_XXX_SUPPCRSET`](#lg_xxx_suppcrset) | Değerlendirme kriter setleri | 32 |
+| [`LG_XXX_SUPPCRSETLN`](#lg_xxx_suppcrsetln) | Kriter seti satırları | 9 |
+| [`LG_XXX_SUPPCRSETSUB`](#lg_xxx_suppcrsetsub) | Kriter seti alt satırları | 11 |
+| [`LG_XXX_SUPPEVALFICHE`](#lg_xxx_suppevalfiche) | Tedarikçi değerlendirme fişleri | 24 |
+| [`LG_XXX_SUPPEVALTRANS`](#lg_xxx_suppevaltrans) | Tedarikçi değerlendirme sonuçları | 18 |
+| [`LG_XXX_SUPPEVALTRSET`](#lg_xxx_suppevaltrset) | Kriter bazında değerlendirme sonuçları | 11 |
+| [`LG_XXX_SUPPEVALTRSUB`](#lg_xxx_suppevaltrsub) | Alt kriter bazında değerlendirme sonuçları | 14 |
 
 ## LG_XXX_SUPPASGN
 
@@ -40,15 +40,17 @@ Malzemenin tedarikçi/müşteri bağlantıları
 | `BEGDATE` | datetime |  | Başlangıç tarihi |
 | `SPECIALIZED` | smallint |  | Özelleştirilmiş (0: Hayır, 1: Evet) |
 | `ICUSTSUPCODE` | varchar | 25 | Müşteri / Tedarikçi Kodu |
-| `TRADINGGRP` | varchar | 17 | Ticari İşlem Grubu † |
-| `ICUSTSUPNAME` | varchar | 51 | Müşteri / Tedarikçi Açıklaması † |
-| `QTYDEPLEADTIME` | float |  | Miktar bağımlı teslim/temin süresi † |
-| `PACKETREF` | int |  | Malzemeler referansı † |
-| `PACKAGINGAMNT` | float |  | Paketleme tutarı † |
-| `PACKAGINGUOMREF` | int |  | Birim seti log. referansı † |
-| `PACKETUSETYPE` | smallint |  | Paket kullanım türü † |
-| `ORDPERC` | float |  | Cari Hesap Sipariş Oranı (%) † |
-| `ORDFREQ` | smallint |  | Cari Hesap Sipariş Periyodu (Gün) † |
+| `TRADINGGRP` | varchar | 17 | Ticari İşlem Grubu |
+| `ICUSTSUPNAME` | varchar | 51 | Müşteri / Tedarikçi Açıklaması |
+| `QTYDEPLEADTIME` | float |  | Miktar bağımlı teslim/temin süresi |
+| `PACKETREF` | int |  | Malzemeler referansı |
+| `PACKAGINGAMNT` | float |  | Paketleme tutarı |
+| `PACKAGINGUOMREF` | int |  | Birim seti log. referansı |
+| `PACKETUSETYPE` | smallint |  | Paket kullanım türü |
+| `ORDPERC` | float |  | Cari Hesap Sipariş Oranı (%) |
+| `ORDFREQ` | smallint |  | Cari Hesap Sipariş Periyodu (Gün) |
+| `VARIANTREF` | int |  | Varyant referansı |
+| `ICUSTSUPBARCODE` | varchar | 25 | Müşteri / tedarikçi barkodu |
 
 **İlişkiler**
 
@@ -62,7 +64,7 @@ Malzemenin tedarikçi/müşteri bağlantıları
 
 ## LG_XXX_SUPPEVALCR
 
-Tedarikçi değerlendirme kriterleri *
+Tedarikçi değerlendirme kriterleri
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -77,7 +79,7 @@ Tedarikçi değerlendirme kriterleri *
 | `CYPHCODE` | varchar |  | Yetki Kodu |
 | `WFSTATUS` | int |  | İş akışı durumu |
 | `TEXTINC` | smallint |  | Ayrıntılı açıklama var |
-| `DEFAULT_` | smallint |  | Öndeğer * |
+| `DEFAULT_` | smallint |  | Öndeğer |
 | `CRTYPE` | smallint |  | Tür |
 | `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 
@@ -88,7 +90,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `
 
 ## LG_XXX_SUPPEVALCRLN
 
-Değerlendirme kriteri satırları *
+Değerlendirme kriteri satırları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -97,7 +99,7 @@ Değerlendirme kriteri satırları *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `SPEVALCRREF` | int |  | Değerlendirme kriteri referansı * |
+| `SPEVALCRREF` | int |  | Değerlendirme kriteri referansı |
 | `LINENO_` | smallint |  | Satır numarası |
 | `CODE` | varchar |  | Kod |
 | `NAME` | varchar |  | Ad/açıklama |
@@ -112,7 +114,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
 ## LG_XXX_SPEVALLNSCORE
 
-Kriter puan aralıkları *
+Kriter puan aralıkları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -121,8 +123,8 @@ Kriter puan aralıkları *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `SPEVALCRREF` | int |  | Değerlendirme kriteri referansı * |
-| `SPEVALCRLNREF` | int |  | Değerlendirme kriteri satırı referansı * |
+| `SPEVALCRREF` | int |  | Değerlendirme kriteri referansı |
+| `SPEVALCRLNREF` | int |  | Değerlendirme kriteri satırı referansı |
 | `VALUETYPE` | smallint |  | Değer türü * |
 | `VALUE_` | float |  | Değer * |
 | `SCORE` | float |  | Puan |
@@ -137,7 +139,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
 ## LG_XXX_SUPPCRSET
 
-Değerlendirme kriter setleri *
+Değerlendirme kriter setleri
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -153,9 +155,9 @@ Değerlendirme kriter setleri *
 | `CLIENTCODE` | varchar |  | Cari Hesap Kodu |
 | `CLSPECODE` | varchar |  | Cari Hesap Özel Kodu |
 | `CLSPECODE1` | varchar |  | Cari hesap özel kodu 1 * |
-| `CLSPECODE2` | varchar |  | Cari hesap özel kodu 2 * |
-| `CLSPECODE3` | varchar |  | Cari hesap özel kodu 3 * |
-| `CLSPECODE4` | varchar |  | Cari hesap özel kodu 4 * |
+| `CLSPECODE2` | varchar |  | Cari hesap özel kodu 2 |
+| `CLSPECODE3` | varchar |  | Cari hesap özel kodu 3 |
+| `CLSPECODE4` | varchar |  | Cari hesap özel kodu 4 |
 | `TRADINGGRP` | varchar |  | Ticari İşlem Grubu |
 | `CITYCODE` | varchar |  | Şehir kodu |
 | `TOWNCODE` | varchar |  | İlçe kodu |
@@ -172,7 +174,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `
 
 ## LG_XXX_SUPPCRSETLN
 
-Kriter seti satırları *
+Kriter seti satırları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -181,8 +183,8 @@ Kriter seti satırları *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `SPEVALCRSETREF` | int |  | Değerlendirme kriter seti referansı * |
-| `SPEVALCRREF` | int |  | Değerlendirme kriteri referansı * |
+| `SPEVALCRSETREF` | int |  | Değerlendirme kriter seti referansı |
+| `SPEVALCRREF` | int |  | Değerlendirme kriteri referansı |
 | `LINENO_` | smallint |  | Satır numarası |
 | `WEIGHT` | float |  | Ağırlık |
 | `WFSTATUS` | int |  | İş akışı durumu |
@@ -194,7 +196,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
 ## LG_XXX_SUPPCRSETSUB
 
-Kriter seti alt satırları *
+Kriter seti alt satırları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -203,10 +205,10 @@ Kriter seti alt satırları *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `SPEVALCRSETREF` | int |  | Değerlendirme kriter seti referansı * |
-| `SPEVALCRSETLNREF` | int |  | Kriter seti satırı referansı * |
-| `SPEVALCRREF` | int |  | Değerlendirme kriteri referansı * |
-| `SPEVALCRLNREF` | int |  | Değerlendirme kriteri satırı referansı * |
+| `SPEVALCRSETREF` | int |  | Değerlendirme kriter seti referansı |
+| `SPEVALCRSETLNREF` | int |  | Kriter seti satırı referansı |
+| `SPEVALCRREF` | int |  | Değerlendirme kriteri referansı |
+| `SPEVALCRLNREF` | int |  | Değerlendirme kriteri satırı referansı |
 | `LINENO_` | smallint |  | Satır numarası |
 | `WEIGHT` | float |  | Ağırlık |
 | `WFSTATUS` | int |  | İş akışı durumu |
@@ -218,7 +220,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
 ## LG_XXX_SUPPEVALFICHE
 
-Tedarikçi değerlendirme fişleri *
+Tedarikçi değerlendirme fişleri
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -245,7 +247,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `
 
 ## LG_XXX_SUPPEVALTRANS
 
-Tedarikçi değerlendirme sonuçları *
+Tedarikçi değerlendirme sonuçları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -254,7 +256,7 @@ Tedarikçi değerlendirme sonuçları *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `SPEVALFICHEREF` | int |  | Değerlendirme fişi referansı * |
+| `SPEVALFICHEREF` | int |  | Değerlendirme fişi referansı |
 | `FICHENO` | varchar |  | Fiş Numarası |
 | `DATE_` | datetime |  | Tarih |
 | `TIME_` | int |  | Zaman |
@@ -263,7 +265,7 @@ Tedarikçi değerlendirme sonuçları *
 | `CLIENTREF` | int |  | Cari hesap referansı |
 | `ITEMREF` | int |  | Malzeme Kartı Referansı |
 | `VARIANTREF` | int |  | Varyant referansı |
-| `SPEVALCRSETREF` | int |  | Değerlendirme kriter seti referansı * |
+| `SPEVALCRSETREF` | int |  | Değerlendirme kriter seti referansı |
 | `SCORE` | float |  | Puan |
 | `WFSTATUS` | int |  | İş akışı durumu |
 | `TEXTINC` | smallint |  | Ayrıntılı açıklama var |
@@ -276,7 +278,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
 ## LG_XXX_SUPPEVALTRSET
 
-Kriter bazında değerlendirme sonuçları *
+Kriter bazında değerlendirme sonuçları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -285,10 +287,10 @@ Kriter bazında değerlendirme sonuçları *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `SPEVALFICHEREF` | int |  | Değerlendirme fişi referansı * |
-| `SPEVALTRANSREF` | int |  | Değerlendirme hareketi referansı * |
-| `SPEVALCRSETREF` | int |  | Değerlendirme kriter seti referansı * |
-| `SPEVALCRREF` | int |  | Değerlendirme kriteri referansı * |
+| `SPEVALFICHEREF` | int |  | Değerlendirme fişi referansı |
+| `SPEVALTRANSREF` | int |  | Değerlendirme hareketi referansı |
+| `SPEVALCRSETREF` | int |  | Değerlendirme kriter seti referansı |
+| `SPEVALCRREF` | int |  | Değerlendirme kriteri referansı |
 | `CLIENTREF` | int |  | Cari hesap referansı |
 | `ITEMREF` | int |  | Malzeme Kartı Referansı |
 | `VARIANTREF` | int |  | Varyant referansı |
@@ -299,7 +301,7 @@ Kriter bazında değerlendirme sonuçları *
 
 ## LG_XXX_SUPPEVALTRSUB
 
-Alt kriter bazında değerlendirme sonuçları *
+Alt kriter bazında değerlendirme sonuçları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -308,13 +310,13 @@ Alt kriter bazında değerlendirme sonuçları *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `SPEVALFICHEREF` | int |  | Değerlendirme fişi referansı * |
-| `SPEVALTRANSREF` | int |  | Değerlendirme hareketi referansı * |
+| `SPEVALFICHEREF` | int |  | Değerlendirme fişi referansı |
+| `SPEVALTRANSREF` | int |  | Değerlendirme hareketi referansı |
 | `SPEVALTRSETREF` | int |  | Değerlendirme seti hareketi referansı * |
-| `SPEVALCRSETREF` | int |  | Değerlendirme kriter seti referansı * |
-| `SPEVALCRSETLNREF` | int |  | Kriter seti satırı referansı * |
-| `SPEVALCRREF` | int |  | Değerlendirme kriteri referansı * |
-| `SPEVALCRLNREF` | int |  | Değerlendirme kriteri satırı referansı * |
+| `SPEVALCRSETREF` | int |  | Değerlendirme kriter seti referansı |
+| `SPEVALCRSETLNREF` | int |  | Kriter seti satırı referansı |
+| `SPEVALCRREF` | int |  | Değerlendirme kriteri referansı |
+| `SPEVALCRLNREF` | int |  | Değerlendirme kriteri satırı referansı |
 | `CLIENTREF` | int |  | Cari hesap referansı |
 | `ITEMREF` | int |  | Malzeme Kartı Referansı |
 | `VARIANTREF` | int |  | Varyant referansı |

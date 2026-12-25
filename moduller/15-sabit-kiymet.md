@@ -4,20 +4,20 @@
 
 | Tablo | Açıklama | Alan |
 |---|---|---|
-| [`LG_XXX_FAREGIST`](#lg_xxx_faregist) | Sabit kıymet kayıtları | 85 |
-| [`LG_XXX_FAYEAR`](#lg_xxx_fayear) | Sabit kıymetlerin yıllık amortisman ve değerleme bilgileri | 50 |
-| [`LG_XXX_FAYEARSTOP`](#lg_xxx_fayearstop) | Amortismanın durdurulduğu dönemler * | 8 |
-| [`LG_XXX_FATRANS`](#lg_xxx_fatrans) | Sabit kıymet zimmet hareketleri * | 41 |
+| [`LG_XXX_FAREGIST`](#lg_xxx_faregist) | Sabit kıymet kayıtları | 119 |
+| [`LG_XXX_FAYEAR`](#lg_xxx_fayear) | Sabit kıymetlerin yıllık amortisman ve değerleme bilgileri | 57 |
+| [`LG_XXX_FAYEARSTOP`](#lg_xxx_fayearstop) | Amortismanın durdurulduğu dönemler | 8 |
+| [`LG_XXX_FATRANS`](#lg_xxx_fatrans) | Sabit kıymet zimmet hareketleri | 41 |
 | [`LG_XXX_FAEXPENSE`](#lg_xxx_faexpense) | Sabit kıymete bağlanan giderler * | 12 |
-| [`LG_XXX_FAREGNEWVALUE`](#lg_xxx_faregnewvalue) | Sabit kıymet yeni değer kayıtları * | 11 |
-| [`LG_XXX_FAPRODNUMS`](#lg_xxx_faprodnums) | Sabit kıymetin aylık üretim miktarları * | 8 |
-| [`LG_XXX_GUARANTEELINE`](#lg_xxx_guaranteeline) | Sabit kıymet garanti bilgileri * | 20 |
-| [`LG_XXX_MAINTANENCELINE`](#lg_xxx_maintanenceline) | Sabit kıymet bakım kayıtları * | 22 |
+| [`LG_XXX_FAREGNEWVALUE`](#lg_xxx_faregnewvalue) | Sabit kıymet yeni değer kayıtları | 11 |
+| [`LG_XXX_FAPRODNUMS`](#lg_xxx_faprodnums) | Sabit kıymetin aylık üretim miktarları | 8 |
+| [`LG_XXX_GUARANTEELINE`](#lg_xxx_guaranteeline) | Sabit kıymet garanti bilgileri | 20 |
+| [`LG_XXX_MAINTANENCELINE`](#lg_xxx_maintanenceline) | Sabit kıymet bakım kayıtları | 22 |
 | [`LG_XXX_MOBILEASSET`](#lg_xxx_mobileasset) | Mobil cihaz/hat kayıtları * | 6 |
-| [`LG_XXX_LEASINGREG`](#lg_xxx_leasingreg) | Leasing (finansal kiralama) kayıtları * | 40 |
-| [`LG_XXX_LEASINGREGLN`](#lg_xxx_leasingregln) | Leasing kaydına bağlı sabit kıymetler * | 7 |
-| [`LG_XXX_LEASINGPAYMENTS`](#lg_xxx_leasingpayments) | Leasing ödeme planları * | 25 |
-| [`LG_XXX_LEASINGPAYMENTSLNS`](#lg_xxx_leasingpaymentslns) | Leasing ödeme planı satırları * | 39 |
+| [`LG_XXX_LEASINGREG`](#lg_xxx_leasingreg) | Leasing (finansal kiralama) kayıtları | 40 |
+| [`LG_XXX_LEASINGREGLN`](#lg_xxx_leasingregln) | Leasing kaydına bağlı sabit kıymetler | 7 |
+| [`LG_XXX_LEASINGPAYMENTS`](#lg_xxx_leasingpayments) | Leasing ödeme planları | 25 |
+| [`LG_XXX_LEASINGPAYMENTSLNS`](#lg_xxx_leasingpaymentslns) | Leasing ödeme planı satırları | 39 |
 | [`L_FAREGEXPC`](#l_faregexpc) | Sabit kıymet gider kodları * | 3 |
 | [`L_FAREGTYPES`](#l_faregtypes) | Sabit kıymet türleri * | 3 |
 
@@ -71,50 +71,70 @@ Sabit kıymet kayıtları
 | `BEGREVALX` | float |  | Kayıtlı sabit kıymet değerleme (RD) |
 | `BEGDEPRX` | float |  | Kayıtlı sabit kıymet amortismanı (RD) |
 | `BEGREVDEPRX` | float |  | Kayıtlı sabit kıymet değerleme amortismanı (RD) |
-| `OPVALS_BEGREVAL` | float |  | Kayıtlı sabit kıymet değerleme (açılışta) † |
-| `OPVALS_BEGDEPR` | float |  | Kayıtlı sabit kıymet amortismanı (açılışta) † |
-| `OPVALS_BEGREVDEPR` | float |  | Kayıtlı sabit kıymet değerleme amortismanı (açılışta) † |
-| `OPVALSX_BEGREVAL` | float |  | Kayıtlı sabit kıymet değerleme (açılışta, RD) † |
-| `OPVALSX_BEGDEPR` | float |  | Kayıtlı sabit kıymet amortismanı (açılışta, RD) † |
-| `OPVALSX_BEGREVDEPR` | float |  | Kayıtlı sabit kıymet değerleme amortismanı (açılışta, RD) † |
-| `DATEOFDEPR2` | int |  | Amortisman Başlangıcı 2 † |
-| `PARTDEP2` | smallint |  | Parçalı Amortisman 2 † |
-| `DEPRTYPE3` | smallint |  | Enflasyon Muhasebesi Amortisman Türü † |
-| `DEPRRATE3` | float |  | Enflasyon Muhasebesi Amortisman Oranı † |
-| `DEPRDUR3` | smallint |  | Enflasyon Muhasebesi Amortisman Periyodu † |
-| `PARTDEP3` | smallint |  | Enflasyon Muhasebesi Parçalı Amortisman † |
-| `DATEOFDEPR3` | int |  | Enflasyon Muhasebesi Amortisman Tarihi † |
-| `OPVALSINF_BEGREVAL` | float |  | Enflasyon Muhasebesi Amortisman Artırımı † |
-| `OPVALSINF_BEGDEPR` | float |  | Enflasyon Muhasebesi Sabit Kıymet Amortismanı (Devir) † |
-| `OPVALSINF_BEGREVDEPR` | float |  | Enflasyon Muhasebesi Sabit Kıymet Değerleme Amortismanı (Devir) † |
-| `OPVALSINFX_BEGREVAL` | float |  | Enflasyon Muhasebesi Sabit Kıymet Değerleme (Devir, RD) † |
-| `OPVALSINFX_BEGDEPR` | float |  | Enflasyon Muhasebesi Sabit Kıymet Amortismanı (Devir, RD) † |
-| `OPVALSINFX_BEGREVDEPR` | float |  | Enflasyon Muhasebesi Sabit Kıymet Değerleme Amortismanı (Devir, RD) † |
-| `DIFFPRICE` | float |  | Fiyat farkı † |
-| `DIFFREPPRICE` | float |  | Fiyat farkı (RD) † |
-| `INFIDX` | float |  | Enflasyon Endeksi † |
-| `INVDISCINCL` | smallint |  | Yatırım İndirim Oranı † |
-| `INVDISCRATE` | float |  | Yatırım İndirim Oranı † |
-| `ANNUALDISTVAL` | smallint |  | Yıllara Yaygın Maliyet Kullanılacak † |
-| `INFLBASEDVALUE` | float |  | Enf. Düz. Esas Tutar † |
-| `REGDEFINITION` | varchar | 51 | Sabit Kıymet Kaydı Açıklaması † |
-| `DEPRTYPE4` | smallint |  | Enflasyon Muhasebesi Amortisman Türü † |
-| `DEPRRATE4` | float |  | Enflasyon Muhasebesi Amortisman Oranı † |
-| `DEPRDUR4` | smallint |  | Enflasyon Muhasebesi Amortisman Periyodu † |
-| `PARTDEP4` | smallint |  | Enflasyon Muhasebesi Parçalı Amortisman † |
-| `DATEOFDEPR4` | int |  | Enflasyon Muhasebesi Amortisman Tarihi † |
-| `OPVALSINF2_BEGREVAL` | float |  | Enflasyon Muhasebesi Amortisman Artırımı † |
-| `OPVALSINF2_BEGDEPR` | float |  | Enflasyon Muhasebesi Sabit Kıymet Amortismanı (Devir) † |
-| `OPVALSINF2_BEGREVDEPR` | float |  | Enflasyon Muhasebesi Sabit Kıymet Değerleme Amortismanı (Devir) † |
-| `OPVALSINFX2_BEGREVAL` | float |  | Enflasyon Muhasebesi Sabit Kıymet Değerleme (Devir, RD) † |
-| `OPVALSINFX2_BEGDEPR` | float |  | Enflasyon Muhasebesi Sabit Kıymet Amortismanı (Devir, RD) † |
-| `OPVALSINFX2_BEGREVDEPR` | float |  | Enflasyon Muhasebesi Sabit Kıymet Değerleme Amortismanı (Devir, RD) † |
-| `INFIDX2` | float |  | Enflasyon Endeksi2 † |
-| `ANNUALDISTVAL2` | smallint |  | Yıllara Yaygın Maliyet Kullanılacak † |
-| `INFLBASEDVALUE2` | float |  | Enf. Düz. Esas Tutar † |
-| `DATEACTIVE` | int |  | Aktif Tarihi † |
+| `OPVALS_BEGREVAL` | float |  | Kayıtlı sabit kıymet değerleme (açılışta) |
+| `OPVALS_BEGDEPR` | float |  | Kayıtlı sabit kıymet amortismanı (açılışta) |
+| `OPVALS_BEGREVDEPR` | float |  | Kayıtlı sabit kıymet değerleme amortismanı (açılışta) |
+| `OPVALSX_BEGREVAL` | float |  | Kayıtlı sabit kıymet değerleme (açılışta, RD) |
+| `OPVALSX_BEGDEPR` | float |  | Kayıtlı sabit kıymet amortismanı (açılışta, RD) |
+| `OPVALSX_BEGREVDEPR` | float |  | Kayıtlı sabit kıymet değerleme amortismanı (açılışta, RD) |
+| `DATEOFDEPR2` | int |  | Amortisman Başlangıcı 2 |
+| `PARTDEP2` | smallint |  | Parçalı Amortisman 2 |
+| `DEPRTYPE3` | smallint |  | Enflasyon Muhasebesi Amortisman Türü |
+| `DEPRRATE3` | float |  | Enflasyon Muhasebesi Amortisman Oranı |
+| `DEPRDUR3` | smallint |  | Enflasyon Muhasebesi Amortisman Periyodu |
+| `PARTDEP3` | smallint |  | Enflasyon Muhasebesi Parçalı Amortisman |
+| `DATEOFDEPR3` | int |  | Enflasyon Muhasebesi Amortisman Tarihi |
+| `OPVALSINF_BEGREVAL` | float |  | Enflasyon Muhasebesi Amortisman Artırımı |
+| `OPVALSINF_BEGDEPR` | float |  | Enflasyon Muhasebesi Sabit Kıymet Amortismanı (Devir) |
+| `OPVALSINF_BEGREVDEPR` | float |  | Enflasyon Muhasebesi Sabit Kıymet Değerleme Amortismanı (Devir) |
+| `OPVALSINFX_BEGREVAL` | float |  | Enflasyon Muhasebesi Sabit Kıymet Değerleme (Devir, RD) |
+| `OPVALSINFX_BEGDEPR` | float |  | Enflasyon Muhasebesi Sabit Kıymet Amortismanı (Devir, RD) |
+| `OPVALSINFX_BEGREVDEPR` | float |  | Enflasyon Muhasebesi Sabit Kıymet Değerleme Amortismanı (Devir, RD) |
+| `DIFFPRICE` | float |  | Fiyat farkı |
+| `DIFFREPPRICE` | float |  | Fiyat farkı (RD) |
+| `INFIDX` | float |  | Enflasyon Endeksi |
+| `INVDISCINCL` | smallint |  | Yatırım İndirim Oranı |
+| `INVDISCRATE` | float |  | Yatırım İndirim Oranı |
+| `ANNUALDISTVAL` | smallint |  | Yıllara Yaygın Maliyet Kullanılacak |
+| `INFLBASEDVALUE` | float |  | Enf. Düz. Esas Tutar |
+| `REGDEFINITION` | varchar | 51 | Sabit Kıymet Kaydı Açıklaması |
+| `DEPRTYPE4` | smallint |  | Enflasyon Muhasebesi Amortisman Türü |
+| `DEPRRATE4` | float |  | Enflasyon Muhasebesi Amortisman Oranı |
+| `DEPRDUR4` | smallint |  | Enflasyon Muhasebesi Amortisman Periyodu |
+| `PARTDEP4` | smallint |  | Enflasyon Muhasebesi Parçalı Amortisman |
+| `DATEOFDEPR4` | int |  | Enflasyon Muhasebesi Amortisman Tarihi |
+| `OPVALSINF2_BEGREVAL` | float |  | Enflasyon Muhasebesi Amortisman Artırımı |
+| `OPVALSINF2_BEGDEPR` | float |  | Enflasyon Muhasebesi Sabit Kıymet Amortismanı (Devir) |
+| `OPVALSINF2_BEGREVDEPR` | float |  | Enflasyon Muhasebesi Sabit Kıymet Değerleme Amortismanı (Devir) |
+| `OPVALSINFX2_BEGREVAL` | float |  | Enflasyon Muhasebesi Sabit Kıymet Değerleme (Devir, RD) |
+| `OPVALSINFX2_BEGDEPR` | float |  | Enflasyon Muhasebesi Sabit Kıymet Amortismanı (Devir, RD) |
+| `OPVALSINFX2_BEGREVDEPR` | float |  | Enflasyon Muhasebesi Sabit Kıymet Değerleme Amortismanı (Devir, RD) |
+| `INFIDX2` | float |  | Enflasyon Endeksi2 |
+| `ANNUALDISTVAL2` | smallint |  | Yıllara Yaygın Maliyet Kullanılacak |
+| `INFLBASEDVALUE2` | float |  | Enf. Düz. Esas Tutar |
+| `DATEACTIVE` | int |  | Aktif Tarihi |
+| `ACCFICHEREF` | int |  | Muhasebe fişi referansı |
+| `DEPRSTPREASN` | smallint |  | Amortisman durdurma nedeni |
+| `DEPRSTPDATE` | datetime |  | Amortisman durdurma tarihi |
+| `CAPACITYUNIT` | varchar | 51 | Kapasite birimi |
+| `CURRTYPE` | smallint |  | Döviz türü |
+| `CYPHCODE` | varchar | 11 | Yetki kodu |
+| `APPROVE` | smallint |  | Onay durumu |
+| `APPROVEDATE` | datetime |  | Onay tarihi |
+| `PROJECTREF` | int |  | Proje referansı |
+| `TFRSVALUE` | float |  | TFRS değeri |
+| `SOURCEINDEX` | smallint |  | Ambar numarası |
+| `CENTERREF` | int |  | Masraf merkezi referansı |
+| `FAUSEFULLIFECODE` | varchar | 11 | Faydalı ömür kodu |
+| `FAUSEFULLIFECODE2` … `FAUSEFULLIFECODE5` | varchar | 11 | Faydalı ömür kodu (4 alan) |
+| `TOTREVAMOUNT` | float |  | Toplam yeniden değerleme tutarı |
+| `MAINTBEGDATE` | datetime |  | Bakım başlangıç tarihi |
+| `MAINTTYPE` | smallint |  | Bakım türü |
+| `OTVAMOUNT` | float |  | ÖTV tutarı |
+| `WSREF` | int |  | İş istasyonu referansı |
+| `SPECODE` | varchar | 11 | Özel kod |
 
-Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
+Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `GUID`
 
 **İlişkiler**
 
@@ -175,15 +195,22 @@ Sabit kıymetlerin yıllık amortisman ve değerleme bilgileri
 | `RACCFLAG` | smallint |  | Değerleme Muhasebeleştirme İşareti |
 | `VACCFLAG` | smallint |  | KDV muhasebeleştirme işareti |
 | `CALCMON` | smallint |  | Hesaplanan Dönem Sonu |
-| `ACCFICHEREF` | int |  | Genel Muhasebe Fişleri Referansı † |
-| `LOCFIGS2_PERDREVAL` | float |  | Periyodik aktif değerleme † |
-| `LOCFIGS2_PERDACCDEPRRV` | float |  | Periyodik birikmiş amortisman değerlemesi † |
-| `LOCFIGS2_PERDDEPR` | float |  | Periyodik amortisman † |
-| `CURFIGS2_PERDREVAL` | float |  | Periyodik aktif değerleme (RD) † |
-| `CURFIGS2_PERDACCDEPRRV` | float |  | Periyodik birikmiş amortisman değerlemesi (RD) † |
-| `CURFIGS2_PERDDEPR` | float |  | Periyodik amortisman (RD) † |
-| `INFIDX` | float |  | Enflasyon Endeksi † |
-| `CLOSED` | smallint |  | Amortisman Tablosu Kapama † |
+| `ACCFICHEREF` | int |  | Genel Muhasebe Fişleri Referansı |
+| `LOCFIGS2_PERDREVAL` | float |  | Periyodik aktif değerleme |
+| `LOCFIGS2_PERDACCDEPRRV` | float |  | Periyodik birikmiş amortisman değerlemesi |
+| `LOCFIGS2_PERDDEPR` | float |  | Periyodik amortisman |
+| `CURFIGS2_PERDREVAL` | float |  | Periyodik aktif değerleme (RD) |
+| `CURFIGS2_PERDACCDEPRRV` | float |  | Periyodik birikmiş amortisman değerlemesi (RD) |
+| `CURFIGS2_PERDDEPR` | float |  | Periyodik amortisman (RD) |
+| `INFIDX` | float |  | Enflasyon Endeksi |
+| `CLOSED` | smallint |  | Amortisman Tablosu Kapama |
+| `BRANCH` | smallint |  | İşyeri numarası |
+| `CURFIGS2_PERDDEPRKKEG` | float |  | Periyodik amortisman KKEG tutarı (raporlama dövizi) |
+| `CURFIGS2_REVFUND` | float |  | Yeniden değerleme fonu (raporlama dövizi) |
+| `REVACCFICHEREF` | int |  | Yeniden değerleme muhasebe fişi referansı |
+| `CURFIGS_NETVALRV` | float |  | Değerleme sonrası net değer (raporlama dövizi) |
+| `CURFIGS_NETFAVAL` | float |  | Net sabit kıymet değeri (raporlama dövizi) |
+| `CURFIGS_TOTCOST` | float |  | Toplam maliyet (raporlama dövizi) |
 
 **İlişkiler**
 
@@ -197,7 +224,7 @@ Sabit kıymetlerin yıllık amortisman ve değerleme bilgileri
 
 ## LG_XXX_FAYEARSTOP
 
-Amortismanın durdurulduğu dönemler *
+Amortismanın durdurulduğu dönemler
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -217,7 +244,7 @@ Amortismanın durdurulduğu dönemler *
 
 ## LG_XXX_FATRANS
 
-Sabit kıymet zimmet hareketleri *
+Sabit kıymet zimmet hareketleri
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -228,7 +255,7 @@ Sabit kıymet zimmet hareketleri *
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `PERREF` | int |  | Çalışan referansı * |
 | `EMPGRPREF` | int |  | Çalışan Grup referansı |
-| `FAREF` | int |  | Sabit kıymet referansı * |
+| `FAREF` | int |  | Sabit kıymet referansı |
 | `TRCODE` | smallint |  | Hareket türü |
 | `FICHENO` | varchar |  | Fiş Numarası |
 | `DOCODE` | varchar |  | Belge Numarası |
@@ -237,7 +264,7 @@ Sabit kıymet zimmet hareketleri *
 | `BRANCH` | smallint |  | İşyeri |
 | `FACTORY` | smallint |  | Fabrika |
 | `DEPARTMENT` | smallint |  | Bölüm |
-| `WAREHOUSE` | smallint |  | Ambar * |
+| `WAREHOUSE` | smallint |  | Ambar |
 | `FADEPARTMENT` | varchar |  | Sabit kıymetin bölümü * |
 | `AMOUNT` | float |  | Miktar/tutar |
 | `DATE_` | datetime |  | Tarih |
@@ -246,7 +273,7 @@ Sabit kıymet zimmet hareketleri *
 | `PLNDUEDATE` | datetime |  | Planlanan vade tarihi * |
 | `DUEDATE` | datetime |  | Vade |
 | `FASTATUS` | smallint |  | Sabit kıymet durumu * |
-| `EXP` | varchar |  | Açıklama * |
+| `EXP` | varchar |  | Açıklama |
 | `ISEMPGRP` | smallint |  | Çalışan grubu mu * |
 | `FATRANSREF` | int |  | Sabit kıymet hareketi referansı * |
 | `OLDAMNT` | float |  | Eski miktar * |
@@ -270,7 +297,7 @@ Sabit kıymete bağlanan giderler *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `FAREGISTREF` | int |  | Sabit kıymet kaydı referansı * |
+| `FAREGISTREF` | int |  | Sabit kıymet kaydı referansı |
 | `FAEXPITEMREF` | int |  | Gider kalemi referansı * |
 | `FAEXSTFCREF` | int |  | Giderin malzeme fişi referansı * |
 | `FAEXSTLINEREF` | int |  | Giderin malzeme hareketi referansı * |
@@ -284,7 +311,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
 ## LG_XXX_FAREGNEWVALUE
 
-Sabit kıymet yeni değer kayıtları *
+Sabit kıymet yeni değer kayıtları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -295,19 +322,19 @@ Sabit kıymet yeni değer kayıtları *
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `FAREGREF` | int |  | Sabit Kıymet Kaydı referansı |
 | `DATE_` | datetime |  | Tarih |
-| `NEWVALUE` | float |  | Yeni değer * |
+| `NEWVALUE` | float |  | Yeni değer |
 | `LINENO_` | smallint |  | Satır numarası |
 | `ACCFLG` | smallint |  | Muhasebeleştirildi işareti * |
 | `ACCFICHEREF` | int |  | Genel Muhasebe Fişi Referansı |
 | `REPORTRATE` | float |  | RD Kuru |
-| `NEWREPORTNET` | float |  | Yeni değer (RD) * |
+| `NEWREPORTNET` | float |  | Yeni değer (RD) |
 | `DEPTABTYP` | smallint |  | Amortisman tablosu türü * |
 | `LINEEXP` | varchar |  | Satır Açıklaması |
 
 
 ## LG_XXX_FAPRODNUMS
 
-Sabit kıymetin aylık üretim miktarları *
+Sabit kıymetin aylık üretim miktarları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -328,7 +355,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`
 
 ## LG_XXX_GUARANTEELINE
 
-Sabit kıymet garanti bilgileri *
+Sabit kıymet garanti bilgileri
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -337,11 +364,11 @@ Sabit kıymet garanti bilgileri *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `FAREF` | int |  | Sabit kıymet referansı * |
-| `GRNTDOCNO` | varchar |  | Garanti belgesi numarası * |
+| `FAREF` | int |  | Sabit kıymet referansı |
+| `GRNTDOCNO` | varchar |  | Garanti belgesi numarası |
 | `BEGDATE` | datetime |  | Başlangıç tarihi |
 | `ENDDATE` | datetime |  | Bitiş Tarihi |
-| `EXP` | varchar |  | Açıklama * |
+| `EXP` | varchar |  | Açıklama |
 | `LINENO_` | smallint |  | Satır numarası |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
@@ -349,7 +376,7 @@ Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `
 
 ## LG_XXX_MAINTANENCELINE
 
-Sabit kıymet bakım kayıtları *
+Sabit kıymet bakım kayıtları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -360,11 +387,11 @@ Sabit kıymet bakım kayıtları *
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `MNTLOCTYPE` | smallint |  | Bakım yeri türü * |
 | `CLIENTREF` | int |  | Cari hesap referansı |
-| `FAREF` | int |  | Sabit kıymet referansı * |
+| `FAREF` | int |  | Sabit kıymet referansı |
 | `DATE_` | datetime |  | Tarih |
 | `AMOUNT` | float |  | Miktar/tutar |
 | `TOTAL` | float |  | Toplam |
-| `EXP` | varchar |  | Açıklama * |
+| `EXP` | varchar |  | Açıklama |
 | `LINENO_` | smallint |  | Satır numarası |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
@@ -381,7 +408,7 @@ Mobil cihaz/hat kayıtları *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `TELNUMBER` | varchar |  | Telefon numarası * |
+| `TELNUMBER` | varchar |  | Telefon numarası |
 | `DEFINITION_` | varchar |  | Açıklama |
 | `CYPHCODE` | varchar |  | Yetki Kodu |
 | `SPECODE` | varchar |  | Özel Kod |
@@ -390,7 +417,7 @@ Mobil cihaz/hat kayıtları *
 
 ## LG_XXX_LEASINGREG
 
-Leasing (finansal kiralama) kayıtları *
+Leasing (finansal kiralama) kayıtları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -412,21 +439,21 @@ Leasing (finansal kiralama) kayıtları *
 | `ACCOUNTED` | smallint |  | Muhasebeleştirildi |
 | `ACCFICHEREF` | int |  | Genel Muhasebe Fişi Referansı |
 | `RIGHTSACCREF` | int |  | Haklar hesabı referansı * |
-| `SDEBTCOSTACCREF` | int |  | Kısa vadeli borçlanma maliyeti hesabı referansı * |
+| `SDEBTCOSTACCREF` | int |  | Kısa vadeli borçlanma maliyeti hesabı referansı |
 | `LDEBTCOSTACCREF` | int |  | Uzun vadeli borçlanma maliyeti hesabı referansı * |
-| `SDEBTACCREF` | int |  | Kısa vadeli borç hesabı referansı * |
+| `SDEBTACCREF` | int |  | Kısa vadeli borç hesabı referansı |
 | `LDEBTACCREF` | int |  | Uzun vadeli borç hesabı referansı * |
 | `RIGHTSCNTRREF` | int |  | Haklar masraf merkezi referansı * |
-| `SDEBTCOSTCNTRREF` | int |  | Kısa vadeli borçlanma maliyeti masraf merkezi referansı * |
+| `SDEBTCOSTCNTRREF` | int |  | Kısa vadeli borçlanma maliyeti masraf merkezi referansı |
 | `LDEBTCOSTCNTRREF` | int |  | Uzun vadeli borçlanma maliyeti masraf merkezi referansı * |
-| `SDEBTCNTRREF` | int |  | Kısa vadeli borç masraf merkezi referansı * |
+| `SDEBTCNTRREF` | int |  | Kısa vadeli borç masraf merkezi referansı |
 | `LDEBTCNTRREF` | int |  | Uzun vadeli borç masraf merkezi referansı * |
-| `PRINTDATE` | datetime |  | Yazdırma tarihi * |
+| `PRINTDATE` | datetime |  | Yazdırma tarihi |
 | `RENTTYPE` | smallint |  | Kiralama türü * |
 | `CLIENTREF` | int |  | Cari hesap referansı |
-| `INTACCREF` | int |  | Faiz hesabı referansı * |
+| `INTACCREF` | int |  | Faiz hesabı referansı |
 | `DEPACCREF` | int |  | Amortisman hesabı referansı * |
-| `INTCNTRREF` | int |  | Faiz masraf merkezi referansı * |
+| `INTCNTRREF` | int |  | Faiz masraf merkezi referansı |
 | `DEPCNTRREF` | int |  | Amortisman masraf merkezi referansı * |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
@@ -436,7 +463,7 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 
 ## LG_XXX_LEASINGREGLN
 
-Leasing kaydına bağlı sabit kıymetler *
+Leasing kaydına bağlı sabit kıymetler
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -445,8 +472,8 @@ Leasing kaydına bağlı sabit kıymetler *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `LEASINGREGREF` | int |  | Leasing kaydı referansı * |
-| `FIXASSETREF` | int |  | Sabit kıymet referansı * |
+| `LEASINGREGREF` | int |  | Leasing kaydı referansı |
+| `FIXASSETREF` | int |  | Sabit kıymet referansı |
 | `AMOUNT` | float |  | Miktar/tutar |
 | `UOMREF` | int |  | Birim referansı |
 | `DESCRIPTION` | varchar |  | Açıklama |
@@ -457,7 +484,7 @@ Leasing kaydına bağlı sabit kıymetler *
 
 ## LG_XXX_LEASINGPAYMENTS
 
-Leasing ödeme planları *
+Leasing ödeme planları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -467,23 +494,23 @@ Leasing ödeme planları *
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `FICHEREF` | int |  | Fiş referansı |
-| `PAYMENTSTARTDATE` | datetime |  | Ödeme başlangıç tarihi * |
+| `PAYMENTSTARTDATE` | datetime |  | Ödeme başlangıç tarihi |
 | `INTRATE` | float |  | Faiz Oranı |
-| `PAYMENTCOUNT` | smallint |  | Ödeme sayısı * |
-| `PAYMENTPERIOD` | smallint |  | Ödeme periyodu * |
+| `PAYMENTCOUNT` | smallint |  | Ödeme sayısı |
+| `PAYMENTPERIOD` | smallint |  | Ödeme periyodu |
 | `VATRATE` | float |  | KDV oranı |
 | `CASHAMOUNT` | float |  | Nakit (İndirimli) |
-| `INTERESTTYPE` | smallint |  | Faiz türü * |
+| `INTERESTTYPE` | smallint |  | Faiz türü |
 | `WFSTATUS` | int |  | İş akışı durumu |
-| `LEASINGREF` | int |  | Leasing kaydı referansı * |
-| `PAYMENTENDDATE` | datetime |  | Ödeme bitiş tarihi * |
+| `LEASINGREF` | int |  | Leasing kaydı referansı |
+| `PAYMENTENDDATE` | datetime |  | Ödeme bitiş tarihi |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`
 
 
 ## LG_XXX_LEASINGPAYMENTSLNS
 
-Leasing ödeme planı satırları *
+Leasing ödeme planı satırları
 
 **Birincil anahtar:** `LOGICALREF`
 
@@ -494,8 +521,8 @@ Leasing ödeme planı satırları *
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `FICHEREF` | int |  | Fiş referansı |
 | `LINENR` | smallint |  | Satır numarası |
-| `PAYMENTDATE` | datetime |  | Ödeme tarihi * |
-| `PAYMENTTOTAL` | float |  | Ödeme tutarı * |
+| `PAYMENTDATE` | datetime |  | Ödeme tarihi |
+| `PAYMENTTOTAL` | float |  | Ödeme tutarı |
 | `INTTOTAL` | float |  | Faiz tutarı |
 | `MAINTOTAL` | float |  | Ana para tutarı * |
 | `MAINREMAINED` | float |  | Kalan ana para * |
@@ -506,12 +533,12 @@ Leasing ödeme planı satırları *
 | `PAYMENTTYPE` | smallint |  | Ödeme türü |
 | `WFSTATUS` | int |  | İş akışı durumu |
 | `BNACCREF` | int |  | Banka hesabı referansı |
-| `LEASINGREF` | int |  | Leasing kaydı referansı * |
+| `LEASINGREF` | int |  | Leasing kaydı referansı |
 | `TRANSTYPE` | smallint |  | Hareket türü |
 | `PARENTREF` | int |  | Üst kayıt referansı |
 | `BNFCHREF` | int |  | Banka Fişleri Referansı |
 | `INTRATE` | float |  | Faiz Oranı |
-| `NPVTODAYVAL` | float |  | Net bugünkü değer * |
+| `NPVTODAYVAL` | float |  | Net bugünkü değer |
 | `TENANCY` | float |  | Kira tutarı * |
 | `RENTOBL` | float |  | Kira yükümlülüğü * |
 | `DEPRECIATION` | float |  | Amortisman * |
@@ -532,8 +559,8 @@ Sabit kıymet gider kodları *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `RCODE` | varchar |  | Kod * |
-| `RDEF` | varchar |  | Açıklama * |
+| `RCODE` | varchar |  | Kod |
+| `RDEF` | varchar |  | Açıklama |
 
 **İndeksler:** `RCODE`
 
@@ -549,7 +576,7 @@ Sabit kıymet türleri *
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `RCODE` | varchar |  | Kod * |
-| `RDEF` | varchar |  | Açıklama * |
+| `RCODE` | varchar |  | Kod |
+| `RDEF` | varchar |  | Açıklama |
 
 **İndeksler:** `RCODE`
