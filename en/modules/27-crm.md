@@ -667,7 +667,7 @@ Offer lines †
 | `LOGICALREF` | int |  | Record number |
 | `STOCKREF` | int |  | Card on the line; its type is set by LINETYPE |
 | `ORDFICHEREF` | int |  | Offer alternative reference * |
-| `CLIENTREF` | int |  | Offer alternative reference |
+| `CLIENTREF` | int |  | Customer/vendor account reference |
 | `LINETYPE` | smallint |  | Line type (0: Item, 1: Promotion, 2: Discount, 3: Surcharge, 4: Service, 5: Deposit, 6: Mixed case, 7: Mixed case detail, 8: Fixed asset) |
 | `PREVLINEREF` | int |  | Parent material class line reference |
 | `PREVLINENO` | smallint |  | Parent material class line number |

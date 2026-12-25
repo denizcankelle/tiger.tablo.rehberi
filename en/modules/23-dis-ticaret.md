@@ -190,8 +190,8 @@ Import/export warehouse transactions
 | `USREF` | int |  | Unit set reference |
 | `AMOUNT` | float |  | Transaction quantity |
 | `PRICE` | float |  | Unit price |
-| `TOTAL` | float |  | TC type |
-| `TRCURR` | smallint |  | TC exchange rate |
+| `TOTAL` | float |  | Total amount |
+| `TRCURR` | smallint |  | TC type |
 | `TRRATE` | float |  | TC exchange rate |
 | `REPORTRATE` | float |  | RC rate |
 | `SPECODE` | varchar | 11 | Transaction special code |
@@ -215,7 +215,7 @@ Import/export warehouse transactions
 | `PRCURR` | smallint |  | Pricing currency type |
 | `PRRATE` | float |  | Pricing currency exchange rate |
 | `PRPRICE` | float |  | Price (pricing currency) |
-| `SRCACCREF` | int |  | Import/export warehouse transaction reference |
+| `SRCACCREF` | int |  | Source G/L account reference |
 | `SRCCENTERREF` | int |  | Cost center reference |
 | `DSTACCREF` | int |  | G/L account reference |
 | `DSTCENTERREF` | int |  | Cost center reference |
@@ -413,7 +413,7 @@ Export loan cards
 | `INTTOTAL` | float |  | Interest amount |
 | `TEXTINC` | smallint |  | Contains a detailed description |
 | `BANKACCREF` | int |  | Bank account reference |
-| `BANKREF` | int |  | Cost center reference |
+| `BANKREF` | int |  | Bank reference |
 | `GUID` | varchar |  | Unique record identifier (GUID) |
 
 System fields: `SITEID, RECSTATUS, ORGLOGICREF, CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC`

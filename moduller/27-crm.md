@@ -765,7 +765,7 @@ Teklif satırları †
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `STOCKREF` | int |  | Satırdaki kart; türünü LINETYPE belirler |
 | `ORDFICHEREF` | int |  | Teklif alternatifi referansı * |
-| `CLIENTREF` | int |  | Teklif alternatifi referansı |
+| `CLIENTREF` | int |  | Cari hesap referansı |
 | `LINETYPE` | smallint |  | Satır türü (0: Malzeme, 1: Promosyon, 2: İndirim, 3: Masraf, 4: Hizmet, 5: Depozito, 6: Karma koli, 7: Karma koli detayı, 8: Sabit kıymet) |
 | `PREVLINEREF` | int |  | Üst Malzeme Sınıfı Satır Referansı |
 | `PREVLINENO` | smallint |  | Üst Malzeme Sınıfı Satır Numarası |

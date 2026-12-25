@@ -41,7 +41,7 @@ Production orders
 | `METHOD` | smallint |  | Method (0: Backward 1: Forward) |
 | `SCHEDULED` | smallint |  | Scheduled |
 | `PARTIALDEL` | smallint |  | Partial material issue from the warehouse |
-| `DIFFWHOUSEUSE` | smallint |  | Phase tracking will be performed |
+| `DIFFWHOUSEUSE` | smallint |  | Use of a different warehouse |
 | `AUTOMTRISSUE` | smallint |  | Automatic material issue |
 | `REWORK` | smallint |  | Rework possible |
 | `ROUTINGREF` | int |  | Production routing reference |

@@ -275,7 +275,7 @@ Headers of customer/vendor account slips
 | `CREDIT` | float |  | Credit (`CREDITTOT` in newer versions) |
 | `REPDEBIT` | float |  | Debit (RC) |
 | `REPCREDIT` | float |  | Credit (RC) |
-| `ACCOUNTED` | smallint |  | Reference of the posted account |
+| `ACCOUNTED` | smallint |  | Posted to the ledger? |
 | `INVOREF` | int |  | Customer/vendor account transaction reference |
 | `CASHACCREF` | int |  | Cash desk G/L account reference |
 | `CASHCENREF` | int |  | Cash desk cost center reference |
@@ -290,8 +290,8 @@ Headers of customer/vendor account slips
 | `TIME` | int |  | Time (`FTIME` in newer versions) |
 | `CLCARDREF` | int |  | Customer card reference |
 | `BANKACCREF` | int |  | Bank account reference |
-| `BNACCREF` | int |  | EMUHACC LOGICALREF |
-| `BNCENTERREF` | int |  | EMCENTER LOGICALREF |
+| `BNACCREF` | int |  | G/L account reference |
+| `BNCENTERREF` | int |  | Cost center reference |
 | `TRADINGGRP` | varchar | 17 | Trading group |
 | `POSCOMMACCREF` | int |  | G/L account reference |
 | `POSCOMMCENREF` | int |  | Cost center reference |
@@ -815,7 +815,7 @@ History of reminders sent to customers/vendors
 | `FICHEREF` | int |  | Material slip reference |
 | `PAYTRANSREF` | int |  | Payment/collection transaction reference |
 | `PAYPLANREF` | int |  | Payment plan reference |
-| `PAYTRCURR` | smallint |  | Payment exchange rate |
+| `PAYTRCURR` | smallint |  | Payment currency type |
 | `CANCELLED` | smallint |  | Canceled |
 
 **Related tables**

@@ -207,8 +207,8 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 | `USREF` | int |  | Birim Seti Referansı |
 | `AMOUNT` | float |  | Hareket Miktarı |
 | `PRICE` | float |  | Birim fiyat |
-| `TOTAL` | float |  | İD Türü |
-| `TRCURR` | smallint |  | İD Kuru |
+| `TOTAL` | float |  | Toplam tutar |
+| `TRCURR` | smallint |  | İD Türü |
 | `TRRATE` | float |  | İD Kuru |
 | `REPORTRATE` | float |  | RD oranı |
 | `SPECODE` | varchar | 11 | Hareket özel kodu |
@@ -232,7 +232,7 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 | `PRCURR` | smallint |  | Fiyatlandırma dövizi türü |
 | `PRRATE` | float |  | Fiyatlandırma dövizi kuru |
 | `PRPRICE` | float |  | Fiyat (Fiyatlandırma dövizi) |
-| `SRCACCREF` | int |  | İthalat / İhracat Ambar Hareketi Referansı |
+| `SRCACCREF` | int |  | Kaynak muhasebe hesabı referansı |
 | `SRCCENTERREF` | int |  | Masraf Merkezi Referansı |
 | `DSTACCREF` | int |  | Genel Muhasebe Hesapları Referansı |
 | `DSTCENTERREF` | int |  | Masraf Merkezi Referansı |
@@ -463,7 +463,7 @@ Dış ticaret iş türleri
 | `INTTOTAL` | float |  | Faiz Tutarı |
 | `TEXTINC` | smallint |  | Ayrıntılı Açıklama İçerir |
 | `BANKACCREF` | int |  | Banka Hesapları Referansı |
-| `BANKREF` | int |  | Masraf Merkezi Referansı |
+| `BANKREF` | int |  | Banka referansı |
 | `GUID` | varchar |  | Benzersiz kayıt kimliği (GUID) |
 
 Sistem alanları: `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`

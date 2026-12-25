@@ -157,8 +157,8 @@ Serial/lot quality control results
 | `STTRANSREF` | int |  | Material transaction reference |
 | `SLTRANSREF` | int |  | Lot/serial/storage location transaction reference |
 | `QCSETREF` | int |  | Quality control set reference |
-| `QCCODEREF` | int |  | Quality control code |
-| `QCVALREF` | int |  | Quality control value code |
+| `QCCODEREF` | int |  | Quality control code reference |
+| `QCVALREF` | int |  | Quality control value reference |
 | `QCASGNLOGICREF` | int |  | Quality control assignment reference |
 | `QCREVNO` | int |  | Quality control assignment revision number |
 | `QTYPE` | smallint |  | Type (0: Quantitative, 1: Qualitative) |

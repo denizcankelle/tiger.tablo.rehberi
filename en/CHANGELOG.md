@@ -2,6 +2,11 @@
 
 [← Home](README.md) · [Türkçe](../DEGISIKLIKLER.md)
 
+## 1.8.1 (2026-12-25)
+
+- The type and description of 41 fields were corrected
+- The relationship diagrams are now on the site too, with the linking field and a description of each table
+
 ## 1.8.0 (2026-12-25)
 
 - Field names were compared with an openly licensed Tiger 3 schema: the `*` mark was removed from 1,443 fields and 138 tables, and `†` from 736 fields
