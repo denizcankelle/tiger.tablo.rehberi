@@ -541,10 +541,10 @@ Service card distribution rates
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
-| `CARDREF` | int |  | Overhead - material reference_Service type |
+| `CARDREF` | int |  | Overhead centre reference |
 | `COSTPRDREF` | int |  | Cost period reference |
-| `CENTERREF` | int |  | Overhead - material reference_Production type |
-| `DISTRATE` | float |  | Service distribution type |
+| `CENTERREF` | int |  | Overhead centre that receives the share |
+| `DISTRATE` | float |  | Distribution rate |
 
 **Related tables**
 

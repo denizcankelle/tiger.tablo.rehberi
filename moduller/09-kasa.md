@@ -242,8 +242,8 @@ Kasa işlemlerinin muhasebe dağıtım detayları
 | `CASHTRANSREF` | int |  | KSLINES LOGICALREF |
 | `LINENR` | smallint |  | Satır Numarası |
 | `CSDISTTEMPLINE` | smallint |  | Kasa hesabı (0: Karşı hesap; 1: Kasa) |
-| `ACCREF` | int |  | EMUHACC LOGICALREF |
-| `CENTERREF` | int |  | EMCENTER LOGICALREF |
+| `ACCREF` | int |  | Muhasebe hesabı referansı |
+| `CENTERREF` | int |  | Masraf merkezi referansı |
 | `PROJECTREF` | int |  | Proje referansı |
 | `DISTRATE` | float |  | Dağıtım Oranı |
 | `DATE_` | datetime |  | Tarih |

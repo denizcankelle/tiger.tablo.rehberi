@@ -220,8 +220,8 @@ G/L distribution details of cash desk transactions
 | `CASHTRANSREF` | int |  | KSLINES LOGICALREF |
 | `LINENR` | smallint |  | Line number |
 | `CSDISTTEMPLINE` | smallint |  | Cash desk account (0: Offset account; 1: Cash desk) |
-| `ACCREF` | int |  | EMUHACC LOGICALREF |
-| `CENTERREF` | int |  | EMCENTER LOGICALREF |
+| `ACCREF` | int |  | G/L account reference |
+| `CENTERREF` | int |  | Cost center reference |
 | `PROJECTREF` | int |  | Project reference |
 | `DISTRATE` | float |  | Distribution rate |
 | `DATE_` | datetime |  | Date |

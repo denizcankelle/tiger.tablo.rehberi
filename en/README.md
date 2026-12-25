@@ -55,7 +55,7 @@ A reference to the tables of the Logo Tiger database, grouped by module. Logo Ti
 - [Ready-made reports](reports/README.md): 21 reports; aging, account statement, open orders, trial balance, cash, bank, checks and notes, stock by warehouse, profitability, VAT, inventory turnover, purchasing performance, VAT check and more
 - How to: [Logo Tiger: open orders query](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/logo-tiger-acik-siparisler.html), [Logo Tiger: customer and vendor balance query](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/logo-tiger-cari-bakiye.html), [Logo Tiger: account statement query with running balance](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/logo-tiger-cari-ekstre.html), [Logo Tiger: sales invoice query](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/logo-tiger-satis-faturalari.html), [Logo Tiger: which table holds the stock balance?](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/logo-tiger-stok-bakiyesi.html), [Logo Tiger TRCODE list: invoice and material slip types](https://denizcankelle.github.io/erp.tablo.rehberi/en/nasil/logo-tiger-trcode-kodlari.html)
 - [Example queries](guide/example-queries.sql)
-- [Table relationships](guide/relations.md)
+- [Table relationships](guide/relations.md) ([view on the site](https://denizcankelle.github.io/erp.tablo.rehberi/en/sema/logo-tiger.html))
 - [Common mistakes](guide/common-mistakes.md)
 - [Checking against your own database](guide/verification.md)
 

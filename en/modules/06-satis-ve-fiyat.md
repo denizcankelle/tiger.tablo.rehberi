@@ -451,8 +451,8 @@ Campaign lines
 | `UOMREF` | int |  | Unit reference |
 | `PROMISCLASS` | smallint |  | Material class |
 | `LINEEXP` | varchar | 31 | Line description |
-| `ACCOUNTREF` | int |  | EMUHACC LOGICALREF |
-| `CENTERREF` | int |  | EMCENTER LOGICALREF |
+| `ACCOUNTREF` | int |  | G/L account reference |
+| `CENTERREF` | int |  | Cost center reference |
 | `VARIANTREF` | int |  | Variant reference |
 | `PAYDEFREF` | int |  | Payment plan reference |
 

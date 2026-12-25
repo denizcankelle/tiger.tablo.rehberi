@@ -483,8 +483,8 @@ Kampanya satırları
 | `UOMREF` | int |  | Birim referansı |
 | `PROMISCLASS` | smallint |  | Malzeme Sınıfı |
 | `LINEEXP` | varchar | 31 | Satır Açıklaması |
-| `ACCOUNTREF` | int |  | EMUHACC LOGICALREF |
-| `CENTERREF` | int |  | EMCENTER LOGICALREF |
+| `ACCOUNTREF` | int |  | Muhasebe hesabı referansı |
+| `CENTERREF` | int |  | Masraf merkezi referansı |
 | `VARIANTREF` | int |  | Varyant referansı |
 | `PAYDEFREF` | int |  | Ödeme Planı Referansı |
 

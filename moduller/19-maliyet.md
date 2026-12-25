@@ -619,10 +619,10 @@ Hizmet kartı dağıtım oranları
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `CARDREF` | int |  | Genel gider - Malzeme referansı_Hizmet Tipi |
+| `CARDREF` | int |  | Genel gider merkezi referansı |
 | `COSTPRDREF` | int |  | Maliyet Periyodu referansı |
-| `CENTERREF` | int |  | Genel gider - Malzeme referansı_Üretim Tipi |
-| `DISTRATE` | float |  | Hizmet dağıtım türü |
+| `CENTERREF` | int |  | Payın dağıtıldığı genel gider merkezi referansı |
+| `DISTRATE` | float |  | Dağıtım oranı |
 
 **İlişkiler**
 

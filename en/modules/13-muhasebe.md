@@ -65,7 +65,7 @@ Chart of accounts
 | `MONETARY` | smallint |  | Monetary / non-monetary |
 | `PROJECTCTRL` | smallint |  | Project control (0=Continue; 1=Warn the user; 2=Stop the transaction) |
 | `NOTINFLATED` | smallint |  | Inflation calculation flag (0=Combine; 1=Do not combine) |
-| `CURRDIFFDEBTREF` | int |  | EMUHACC LOGICALREF |
+| `CURRDIFFDEBTREF` | int |  | G/L account reference |
 | `INFDIFFACCREF` | int |  | Inflation difference account reference |
 | `CCURRENCY` | smallint |  | Currency type |
 | `CURRATETYPE` | smallint |  | Exchange rate type |
@@ -224,7 +224,7 @@ Monthly totals of G/L accounts
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
-| `ACCOUNTREF` | int |  | EMUHACC LOGICALREF |
+| `ACCOUNTREF` | int |  | G/L account reference |
 | `TRANCOUNT` | int |  | Number of transactions |
 | `TOTTYPE` | smallint |  | Total type (1: G/L total in TL, 2: G/L total in foreign currency, 3: G/L total in units, 4: Cost center total in TL, 5: Cost center total in foreign currency) |
 | `MONTH_` | smallint |  | Month |
@@ -448,7 +448,7 @@ G/L distribution templates
 | Field | Type | Length | Description |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
-| `ACCOUNTREF` | int |  | EMUHACC LOGICALREF |
+| `ACCOUNTREF` | int |  | G/L account reference |
 | `CODE` | varchar | 25 | G/L distribution template code |
 | `NAME` | varchar | 51 | G/L distribution template description |
 | `SPECODE` | varchar | 11 | G/L distribution template special code |
@@ -476,7 +476,7 @@ G/L distribution template lines
 |---|---|---|---|
 | `LOGICALREF` | int |  | Record number |
 | `DISTTEMPREF` | int |  | Account distribution template LOGICALREF |
-| `CENTERREF` | int |  | EMCENTER LOGICALREF |
+| `CENTERREF` | int |  | Cost center reference |
 | `PROJECTREF` | int |  | Project reference |
 | `DISTFACT` | float |  | Distribution factor |
 | `LINENR` | smallint |  | Line number |
@@ -493,9 +493,9 @@ Distribution details of G/L slip lines
 | `LOGICALREF` | int |  | Record number |
 | `ACCFICHEREF` | int |  | EMFICHE LOGICALREF |
 | `LINENR` | smallint |  | Line number |
-| `ACCOUNTREF` | int |  | EMUHACC LOGICALREF |
+| `ACCOUNTREF` | int |  | G/L account reference |
 | `PREVLINEREF` | int |  | Project reference |
-| `CENTERREF` | int |  | EMCENTER LOGICALREF |
+| `CENTERREF` | int |  | Cost center reference |
 | `PROJECTREF` | int |  | Project reference |
 | `BRANCH` | smallint |  | Division |
 | `DISTRATE` | float |  | Distribution rate |
@@ -790,7 +790,7 @@ Inflation adjustment coefficients of G/L lines
 | `FICHEREF` | int |  | Emfiche reference |
 | `INVREF` | int |  | Invoice reference |
 | `LINEREF` | int |  | Emfline reference |
-| `FICHEDATE` | datetime |  | Account slip type |
+| `FICHEDATE` | datetime |  | Slip date |
 | `COEFARR0 … COEFARR13` | float |  | Inflation coefficient (14 fields) |
 
 ## LG_XXX_XX_JOURNAL

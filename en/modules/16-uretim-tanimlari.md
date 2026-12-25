@@ -802,9 +802,9 @@ Workstation groups
 | `FACTORYNR` | smallint |  | Factory number |
 | `IMAGEINC` | smallint |  | Contains an image |
 | `WFSTATUS` | int |  | Not in use |
-| `HOURDIFFACCREF` | int |  | EMUHACC LOGICALREF |
+| `HOURDIFFACCREF` | int |  | G/L account reference |
 | `HOURDIFFCENTER` | int |  | Time variance cost center |
-| `PAYDIFFACCREF` | int |  | EMUHACC LOGICALREF |
+| `PAYDIFFACCREF` | int |  | G/L account reference |
 | `PAYDIFFCENTER` | int |  | Wage variance (cost center) |
 
 System fields: `CAPIBLOCK_CREATEDBY, CAPIBLOCK_CREADEDDATE, CAPIBLOCK_CREATEDHOUR, CAPIBLOCK_CREATEDMIN, CAPIBLOCK_CREATEDSEC, CAPIBLOCK_MODIFIEDBY, CAPIBLOCK_MODIFIEDDATE, CAPIBLOCK_MODIFIEDHOUR, CAPIBLOCK_MODIFIEDMIN, CAPIBLOCK_MODIFIEDSEC, SITEID, RECSTATUS, ORGLOGICREF, GUID`

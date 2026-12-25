@@ -2,6 +2,11 @@
 
 Sürüm numarası: ilk sayı yapı değişince, ikinci sayı içerik eklenince, üçüncü sayı küçük düzeltmelerde artar.
 
+## 1.8.1 (2026-12-25)
+
+- 41 alanın tipi ve açıklaması düzeltildi
+- İlişki şemaları artık sitede de var: her bağlantının alanı ve tablonun açıklamasıyla
+
 ## 1.8.0 (2026-12-25)
 
 - Alan adları açık lisanslı bir Tiger 3 şemasıyla karşılaştırıldı: 1.443 alan ve 138 tablonun `*`, 736 alanın `†` işareti kalktı

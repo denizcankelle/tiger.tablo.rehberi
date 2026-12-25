@@ -282,7 +282,7 @@ Cari hesap fişlerinin başlık bilgileri
 | `CREDIT` | float |  | Alacak (yeni sürümde `CREDITTOT`) |
 | `REPDEBIT` | float |  | Borç (RD) |
 | `REPCREDIT` | float |  | Alacak (RD) |
-| `ACCOUNTED` | smallint |  | Muhasebeleşen hesap referansı |
+| `ACCOUNTED` | smallint |  | Muhasebeleşti mi? |
 | `INVOREF` | int |  | Cari Hesap Hareketi referansı |
 | `CASHACCREF` | int |  | Kasa muhasebe hesabı referansı |
 | `CASHCENREF` | int |  | Kasa masraf merkezi referansı |
@@ -297,8 +297,8 @@ Cari hesap fişlerinin başlık bilgileri
 | `TIME` | int |  | Zaman (yeni sürümde `FTIME`) |
 | `CLCARDREF` | int |  | Müşteri Kartı referansı |
 | `BANKACCREF` | int |  | Banka Hesabı referansı |
-| `BNACCREF` | int |  | EMUHACC LOGICALREF |
-| `BNCENTERREF` | int |  | EMCENTER LOGICALREF |
+| `BNACCREF` | int |  | Muhasebe hesabı referansı |
+| `BNCENTERREF` | int |  | Masraf merkezi referansı |
 | `TRADINGGRP` | varchar | 17 | Ticari İşlem Grubu |
 | `POSCOMMACCREF` | int |  | Genel Muhasebe Hesapları Referansı |
 | `POSCOMMCENREF` | int |  | Masraf Merkezi Referansı |
@@ -878,7 +878,7 @@ Cari hesaplara gönderilen ihtar geçmişi
 | `FICHEREF` | int |  | Malzeme Fişleri Referansı |
 | `PAYTRANSREF` | int |  | Ödeme / Tahsilat hareket referansı |
 | `PAYPLANREF` | int |  | Ödeme Planları referansı |
-| `PAYTRCURR` | smallint |  | Ödeme kuru |
+| `PAYTRCURR` | smallint |  | Ödeme döviz türü |
 | `CANCELLED` | smallint |  | İptal Edilmiş |
 
 **İlişkiler**

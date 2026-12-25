@@ -917,9 +917,9 @@ Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CRE
 | `FACTORYNR` | smallint |  | Fabrika Numarası |
 | `IMAGEINC` | smallint |  | Resim İçeriyor |
 | `WFSTATUS` | int |  | Kullanımda Değil |
-| `HOURDIFFACCREF` | int |  | EMUHACC LOGICALREF |
+| `HOURDIFFACCREF` | int |  | Muhasebe hesabı referansı |
 | `HOURDIFFCENTER` | int |  | Zaman farkı masraf merkezi |
-| `PAYDIFFACCREF` | int |  | EMUHACC LOGICALREF |
+| `PAYDIFFACCREF` | int |  | Muhasebe hesabı referansı |
 | `PAYDIFFCENTER` | int |  | Ücret Farkı (Masraf Merkezi) |
 
 Sistem alanları: `CAPIBLOCK_CREATEDBY`, `CAPIBLOCK_CREADEDDATE`, `CAPIBLOCK_CREATEDHOUR`, `CAPIBLOCK_CREATEDMIN`, `CAPIBLOCK_CREATEDSEC`, `CAPIBLOCK_MODIFIEDBY`, `CAPIBLOCK_MODIFIEDDATE`, `CAPIBLOCK_MODIFIEDHOUR`, `CAPIBLOCK_MODIFIEDMIN`, `CAPIBLOCK_MODIFIEDSEC`, `SITEID`, `RECSTATUS`, `ORGLOGICREF`, `GUID`

@@ -43,7 +43,7 @@
 | `METHOD` | smallint |  | Metod (0: Geri 1: Ileri) |
 | `SCHEDULED` | smallint |  | Çizelgelenen |
 | `PARTIALDEL` | smallint |  | Ambardan parçalı malzeme çekişi |
-| `DIFFWHOUSEUSE` | smallint |  | Safha takibi yapılacaktır |
+| `DIFFWHOUSEUSE` | smallint |  | Farklı ambar kullanımı |
 | `AUTOMTRISSUE` | smallint |  | Otomatik Malzeme Çekişi |
 | `REWORK` | smallint |  | Yeniden çalışılabilir |
 | `ROUTINGREF` | int |  | Üretim rotası referansı |

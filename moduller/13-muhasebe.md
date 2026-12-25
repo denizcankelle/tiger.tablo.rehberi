@@ -67,7 +67,7 @@ Muhasebe hesap planı
 | `MONETARY` | smallint |  | Parasal / Parasal Olmayan |
 | `PROJECTCTRL` | smallint |  | Proje kontrol (0=İşleme devam edilecek; 1= Kullanıcı uyarılacak; 2= İşlem durdurulacak) |
 | `NOTINFLATED` | smallint |  | Enflasyon Hesaplama İşareti (0=Birleştir; 1=Birleştirme) |
-| `CURRDIFFDEBTREF` | int |  | EMUHACC LOGICALREF |
+| `CURRDIFFDEBTREF` | int |  | Muhasebe hesabı referansı |
 | `INFDIFFACCREF` | int |  | Enflasyon Fark Hesabı referansı |
 | `CCURRENCY` | smallint |  | Döviz türü |
 | `CURRATETYPE` | smallint |  | Kur türü |
@@ -241,7 +241,7 @@ Muhasebe hesaplarının aylık toplamları
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `ACCOUNTREF` | int |  | EMUHACC LOGICALREF |
+| `ACCOUNTREF` | int |  | Muhasebe hesabı referansı |
 | `TRANCOUNT` | int |  | Hareket sayısı |
 | `TOTTYPE` | smallint |  | Toplam türü (1: muhasebe tl toplam, 2: muh. dövizli toplam, 3: muh. Birimli toplam, 4: mas.mer. tl toplam, 5: mas.mer. dövizli toplam) |
 | `MONTH_` | smallint |  | Ay |
@@ -515,7 +515,7 @@ Muhasebe dağıtım şablonları
 | Alan | Tip | Uzunluk | Açıklama |
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
-| `ACCOUNTREF` | int |  | EMUHACC LOGICALREF |
+| `ACCOUNTREF` | int |  | Muhasebe hesabı referansı |
 | `CODE` | varchar | 25 | Genel Muh. Dağıtım Şablonu Kodu |
 | `NAME` | varchar | 51 | Genel Muh. Dağıtım Şablonu Açıklaması |
 | `SPECODE` | varchar | 11 | Genel Muh. Dağıtım Şablonu Özel Kodu |
@@ -548,7 +548,7 @@ Muhasebe dağıtım şablonu satırları
 |---|---|---|---|
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `DISTTEMPREF` | int |  | Hesap Dağıtım Şablonu LOGICALREF |
-| `CENTERREF` | int |  | EMCENTER LOGICALREF |
+| `CENTERREF` | int |  | Masraf merkezi referansı |
 | `PROJECTREF` | int |  | Proje referansı |
 | `DISTFACT` | float |  | Dağıtım Katsayısı |
 | `LINENR` | smallint |  | Satır Numarası |
@@ -568,9 +568,9 @@ Muhasebe fişi satırlarının dağıtım detayları
 | `LOGICALREF` | int |  | Kayıt numarası |
 | `ACCFICHEREF` | int |  | EMFICHE LOGICALREF |
 | `LINENR` | smallint |  | Satır Numarası |
-| `ACCOUNTREF` | int |  | EMUHACC LOGICALREF |
+| `ACCOUNTREF` | int |  | Muhasebe hesabı referansı |
 | `PREVLINEREF` | int |  | Proje referansı |
-| `CENTERREF` | int |  | EMCENTER LOGICALREF |
+| `CENTERREF` | int |  | Masraf merkezi referansı |
 | `PROJECTREF` | int |  | Proje referansı |
 | `BRANCH` | smallint |  | İşyeri |
 | `DISTRATE` | float |  | Dağıtım Oranı |
@@ -895,7 +895,7 @@ Muhasebe satırlarının enflasyon düzeltme katsayıları
 | `FICHEREF` | int |  | Emfiche referansı |
 | `INVREF` | int |  | Fatura referansı |
 | `LINEREF` | int |  | Emfline referansı |
-| `FICHEDATE` | datetime |  | Hesap Fiş Türü |
+| `FICHEDATE` | datetime |  | Fiş tarihi |
 | `COEFARR0` … `COEFARR13` | float |  | Enflasyon Katsayısı (14 alan) |
 
 **İndeksler:** `FICHEREF` + `LINEREF`

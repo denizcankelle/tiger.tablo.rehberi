@@ -179,8 +179,8 @@ Seri/lot kalite kontrol sonuçları
 | `STTRANSREF` | int |  | Malzeme Hareketi referansı |
 | `SLTRANSREF` | int |  | Lot / Seri / Stok Yeri Hareket referansı |
 | `QCSETREF` | int |  | Kalite Kontrol Seti referansı |
-| `QCCODEREF` | int |  | Kalite Kontrol Kodu |
-| `QCVALREF` | int |  | Kalite Kontrol Değeri Kodu |
+| `QCCODEREF` | int |  | Kalite kontrol kodu referansı |
+| `QCVALREF` | int |  | Kalite kontrol değeri referansı |
 | `QCASGNLOGICREF` | int |  | Kalite Kontrol Ataması referansı |
 | `QCREVNO` | int |  | Kalite Kontrol Ataması Revizyon Numarası |
 | `QTYPE` | smallint |  | Türü (0: Nicel, 1: Nitel) |
